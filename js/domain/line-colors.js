@@ -1,0 +1,94 @@
+const neutral = ['#FFFFFF', '#000000'];
+const cacheKey = 'national-line-colors-v1';
+const serviceDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Zurich', dateStyle: 'short' });
+const operatorAliases = {
+  sbb: '11', cff: '11', ffs: '11', bls: '33', flp: '47', rhb: '72', szu: '78',
+  rbs: '88', tl: '151', transn: '153', snl: '190', zsg: '194', pag: '801',
+  postauto: '801', postbus: '801', carpostal: '801', bvb: '823',
+  bernmobil: '827', vzo: '838', vbz: '849',
+};
+
+function normalize(value) {
+  return String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '');
+}
+
+function timetableYear(departure) {
+  const scheduled = new Date(departure.stop?.departure ?? NaN);
+  const date = departure.trip?.date || (Number.isFinite(+scheduled) ? serviceDate.format(scheduled) : '');
+  if (date >= '2025-12-14' && date < '2026-12-13') return '2026';
+  if (date >= '2026-12-13' && date < '2027-12-12') return '2027';
+}
+
+function modeGroup(mode) {
+  return mode === '401' ? mode : String(Math.floor(Number(mode) / 100) * 100);
+}
+
+export function createLineColorLookup(catalog, evidence) {
+  const { background, foreground } = catalog?.defaultColors ?? {};
+  const defaults = background && foreground ? [background, foreground] : neutral;
+  const years = new Map();
+
+  for (const [year, agencies] of Object.entries(catalog?.years ?? {})) {
+    const routes = new Map();
+    const labels = new Map();
+    const operators = new Map();
+
+    for (const [agency, name] of Object.entries(evidence?.years?.[year]?.operators ?? {})) {
+      const key = normalize(name);
+      operators.set(key, operators.has(key) ? null : agency);
+    }
+    for (const [agency, modes] of Object.entries(agencies)) {
+      for (const [mode, entries] of Object.entries(modes)) {
+        const group = modeGroup(mode);
+        for (const [id, entry] of Object.entries(entries)) {
+          const colors = entry.colors ?? defaults;
+          routes.set(id, colors);
+          const key = [agency, group, normalize(entry.line)].join('/');
+          const previous = labels.get(key);
+          if (!labels.has(key)) labels.set(key, colors);
+          else if (previous?.join() !== colors.join()) labels.set(key, null);
+        }
+      }
+    }
+    years.set(year, { routes, labels, operators });
+  }
+
+  return (departure, label, vehicle) => {
+    const match = /^\.ojp-([^.]+)\..*\.j(\d{2})$/i.exec(departure.trip?.id ?? '');
+    const routeId = departure.route_id ?? departure.routeId
+      ?? (match ? `${match[1]}-j${match[2]}-1` : '');
+    const routeYear = /-j(\d{2})-\d+$/.exec(routeId)?.[1];
+    const index = years.get(routeYear ? `20${routeYear}` : timetableYear(departure));
+    if (!index) return defaults;
+    if (routeId) return index.routes.get(routeId) ?? defaults;
+
+    const operator = normalize(departure.operator);
+    const agency = departure.agency_id ?? departure.agencyId
+      ?? operatorAliases[operator] ?? index.operators.get(operator);
+    const mode = { Bus: '700', Tram: '900', Metro: '401', Zug: '100', 'S-Bahn': '100',
+      Schiff: '1000', Fähre: '1000', Standseilbahn: '1400', Seilbahn: '1300' }[vehicle];
+    return index.labels.get([agency, mode, normalize(label)].join('/')) ?? defaults;
+  };
+}
+
+export async function loadLineColorLookup(storage) {
+  const dataUrl = new URL('../../data/', import.meta.url);
+  const read = async (file) => {
+    const response = await fetch(new URL(file, dataUrl), { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  };
+
+  let cached;
+  try { cached = JSON.parse(storage.getItem(cacheKey)); } catch {}
+  try {
+    const catalog = await read('national-line-colors.json');
+    if (!catalog.years || !catalog.defaultColors?.background || !catalog.defaultColors?.foreground) throw new Error('Invalid line color catalog');
+    const evidence = await read('national-line-color-evidence.json').catch(() => cached?.evidence);
+    try { storage.setItem(cacheKey, JSON.stringify({ catalog, evidence })); } catch {}
+    return createLineColorLookup(catalog, evidence);
+  } catch {
+    return createLineColorLookup(cached?.catalog, cached?.evidence);
+  }
+}
