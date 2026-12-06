@@ -61,3 +61,55 @@ test('restores the manual tab selection and search text after reload without lea
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).gps.selected.name)).toBe('Zürich, Triemli');
   expect(errors).toEqual([]);
 });
+
+test('keeps forecasted departures, colours the arrival window and shows cancelled times', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 780 });
+  const start = new Date('2026-12-06T10:45:00Z');
+  await page.clock.install({ time: new Date(start.getTime() - 60000) });
+  await page.clock.pauseAt(start);
+  const expectedTrip = {
+    trip: { id: 'bus-80', date: '2026-12-06' },
+    number: '80', category: 'B', to: 'Triemlispital',
+    stop: {
+      station: { id: '8503610' }, departure: '2026-12-06T10:46:00Z',
+      prognosis: { arrival: '2026-12-06T10:40:00Z', departure: '2026-12-06T10:48:00Z' },
+    },
+  };
+  const cancelledTrip = {
+    trip: { id: 'tram-14', date: '2026-12-06' },
+    number: '14', category: 'T', to: 'Bahnhofplatz/HB', cancelled: true,
+    stop: { departure: '2026-12-06T10:49:00Z' },
+  };
+  let calls = 0;
+  await page.route('https://transport.opendata.ch/v1/stationboard**', route => {
+    expect(new URL(route.request().url()).searchParams.get('showCancelled')).toBe('1');
+    return route.fulfill({ json: { stationboard: ++calls === 1 ? [expectedTrip, cancelledTrip] : [cancelledTrip] } });
+  });
+  await page.route('https://transport.opendata.ch/v1/locations**', route => route.fulfill({ json: { stations: [] } }));
+  await page.route('https://transport.opendata.ch/v1/trip**', route => route.fulfill({
+    json: { trips: [{ passList: [{
+      ...expectedTrip.stop,
+      arrival: '2026-12-06T10:45:00Z',
+      prognosis: { ...expectedTrip.stop.prognosis, arrival: '2026-12-06T10:46:00Z' },
+    }] }] },
+  }));
+  await page.goto('/');
+  const bus = page.locator('#board .trip').filter({ hasText: 'Triemlispital' });
+  const cancelled = page.locator('#board .trip').filter({ hasText: 'Fällt aus' });
+  await expect(bus).toBeVisible();
+  await expect(bus.locator('.departure-at-stop')).toHaveCount(0);
+  await expect(cancelled.locator('.timing-row')).toHaveText('11:49');
+  await expect(cancelled.locator('.count')).toHaveText('Fällt aus');
+
+  await page.clock.fastForward(40000);
+  await page.locator('body').dispatchEvent('pointerdown');
+  await page.clock.fastForward(30000);
+  await expect.poll(() => calls).toBeGreaterThan(1);
+  await expect(bus.locator('.departure-at-stop')).toHaveCSS('color', 'rgb(124, 207, 145)');
+  await expect(bus).not.toContainText('Voraussichtlich am Halt');
+  for (const step of [41000, 41000, 39000]) {
+    await page.locator('body').dispatchEvent('pointerdown');
+    await page.clock.fastForward(step);
+  }
+  await expect(bus).toHaveCount(0);
+});
