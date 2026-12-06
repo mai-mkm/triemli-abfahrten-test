@@ -82,7 +82,7 @@ test('keeps forecasted departures, colours the arrival window and shows cancelle
   };
   const imminentTram = {
     number: '7', category: 'T', to: 'Wollishofen',
-    stop: { departure: '2026-12-06T10:45:30Z' },
+    stop: { departure: '2026-12-06T10:45:30Z', prognosis: { departure: '2026-12-06T10:45:30Z' } },
   };
   let calls = 0;
   await page.route('https://transport.opendata.ch/v1/stationboard**', route => {
@@ -105,10 +105,14 @@ test('keeps forecasted departures, colours the arrival window and shows cancelle
   await expect(cancelled.locator('.timing-row')).toHaveText('11:49');
   await expect(cancelled.locator('.count')).toHaveText('Fällt aus');
   const tram = page.locator('#board .trip').filter({ hasText: 'Wollishofen' });
-  await expect(tram.locator('.count.imminent')).toHaveCSS('color', 'rgb(255, 212, 90)');
+  const countdown = tram.locator('.count.imminent');
+  await expect(countdown).toHaveCSS('color', 'rgb(255, 212, 90)');
+  await expect(countdown).toHaveText('30 s');
   await expect(tram.locator('.departure-at-stop')).toHaveCount(0);
+  await page.clock.fastForward(10000);
+  await expect(countdown).toHaveText('20 s');
 
-  await page.clock.fastForward(40000);
+  await page.clock.fastForward(30000);
   await page.locator('body').dispatchEvent('pointerdown');
   await page.clock.fastForward(30000);
   await expect.poll(() => calls).toBeGreaterThan(1);

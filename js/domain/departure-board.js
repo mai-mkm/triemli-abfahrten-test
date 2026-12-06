@@ -63,6 +63,6 @@ export function visibleDepartures(rows, now, horizon, arrivals) {
     const remaining = timing.departure - now;
     const atStop = !timing.cancelled && hasArrivalWindow && arrival <= now && remaining > 0;
     const imminent = !timing.cancelled && !hasArrivalWindow && remaining > 0 && remaining <= 30000;
-    return [{ row, ...timing, atStop, imminent }];
+    return [{ row, ...timing, atStop, imminent, remaining }];
   }).sort((a, b) => a.departure - b.departure);
 }
