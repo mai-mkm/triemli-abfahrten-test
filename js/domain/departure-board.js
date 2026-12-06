@@ -59,7 +59,10 @@ export function visibleDepartures(rows, now, horizon, arrivals) {
     if (!(now <= timing.departure && timing.departure <= end)) return [];
     const fromBoard = arrivalForecast(row.stop);
     const arrival = Number.isFinite(fromBoard) ? fromBoard : arrivals.get(departureKey(row))?.arrival;
-    const atStop = !timing.cancelled && arrival <= now && now < timing.departure;
-    return [{ row, ...timing, atStop }];
+    const hasArrivalWindow = arrival < timing.departure;
+    const remaining = timing.departure - now;
+    const atStop = !timing.cancelled && hasArrivalWindow && arrival <= now && remaining > 0;
+    const imminent = !timing.cancelled && !hasArrivalWindow && remaining > 0 && remaining <= 30000;
+    return [{ row, ...timing, atStop, imminent }];
   }).sort((a, b) => a.departure - b.departure);
 }

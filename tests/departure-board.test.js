@@ -47,3 +47,22 @@ test('marks the displayed departure only during the relevant call’s arrival wi
   assert.equal(visibleDepartures([boardRow], at('46'), 30, arrivals)[0].atStop, true);
   assert.equal(visibleDepartures([boardRow], at('48'), 30, arrivals)[0].atStop, false);
 });
+
+test('highlights the final 30 seconds when there is no usable arrival window', () => {
+  const read = (offset, row = boardRow, arrivals = new Map()) =>
+    visibleDepartures([row], at('48') + offset, 30, arrivals)[0];
+
+  assert.equal(read(-30001).imminent, false);
+  assert.equal(read(-30000).imminent, true);
+  assert.equal(read(-1).atStop, false);
+  assert.equal(read(0).imminent, false);
+
+  const forecastAtDeparture = new Map([[departureKey(boardRow), { arrival: at('48') }]]);
+  assert.equal(read(-30000, boardRow, forecastAtDeparture).imminent, true);
+  const forecastBeforeDeparture = new Map([[departureKey(boardRow), { arrival: at('47') }]]);
+  assert.equal(read(-30000, boardRow, forecastBeforeDeparture).imminent, false);
+
+  const cancelled = { ...boardRow, cancelled: true };
+  const [entry] = visibleDepartures([cancelled], at('46') - 30000, 30, new Map());
+  assert.equal(entry.imminent, false);
+});
