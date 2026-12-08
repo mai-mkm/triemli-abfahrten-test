@@ -1,3 +1,6 @@
+const MINUTE_MS = 60000;
+const DEPARTED_DISPLAY_MS = 10000;
+
 function timestamp(value) {
   return value ? Date.parse(String(value).replace(/([+-]\d{2})(\d{2})$/, '$1:$2')) : NaN;
 }
@@ -34,35 +37,58 @@ export function tripArrivalForecast(trips, row, stationId) {
   const planned = timestamp(row.stop?.departure);
   for (const trip of trips ?? []) {
     if (trip.cancelled === true) continue;
-    const call = trip.passList?.find(stop => String(stop.station?.id) === stopId
+    const stops = trip.passList ?? [];
+    const index = stops.findIndex(stop => String(stop.station?.id) === stopId
       && timestamp(stop.departure) === planned);
-    if (call) return arrivalForecast(call);
+    if (index >= 0) {
+      return index > 0 && index < stops.length - 1 ? arrivalForecast(stops[index]) : NaN;
+    }
   }
   return NaN;
 }
 
-export function mergeDepartures(previous, incoming, now) {
+function countdownTiming(row, arrivals) {
+  const timing = departureTiming(row);
+  if (timing.cancelled) {
+    return { ...timing, countdownEnd: timing.departure, expiresAt: timing.departure + 1 };
+  }
+
+  const fromBoard = arrivalForecast(row.stop);
+  const estimated = Number.isFinite(fromBoard) ? fromBoard : arrivals.get(departureKey(row))?.arrival;
+  const arrival = estimated <= timing.departure ? estimated : NaN;
+  const countdownEnd = Number.isFinite(arrival)
+    ? Math.max(timing.departure, arrival + MINUTE_MS)
+    : timing.departure;
+  const greenFrom = Number.isFinite(arrival) ? Math.min(countdownEnd - MINUTE_MS, arrival) : countdownEnd - MINUTE_MS;
+  return { ...timing, arrival, countdownEnd, greenFrom, expiresAt: countdownEnd + DEPARTED_DISPLAY_MS };
+}
+
+export function mergeDepartures(previous, incoming, now, arrivals = new Map()) {
   const merged = new Map(incoming.map(row => [departureKey(row), row]));
   for (const row of previous) {
     const key = departureKey(row);
-    const { cancelled, departure, forecast, delay } = departureTiming(row);
-    const expiry = cancelled || Number.isFinite(forecast) || Number.isFinite(delay) ? departure : NaN;
-    if (!merged.has(key) && expiry >= now) merged.set(key, row);
+    if (merged.has(key)) continue;
+    const timing = countdownTiming(row, arrivals);
+    const hasTiming = timing.cancelled || Number.isFinite(timing.forecast)
+      || Number.isFinite(timing.delay) || Number.isFinite(timing.arrival);
+    if (now < timing.expiresAt && (hasTiming || timing.countdownEnd - now <= MINUTE_MS)) {
+      merged.set(key, row);
+    }
   }
   return [...merged.values()];
 }
 
 export function visibleDepartures(rows, now, horizon, arrivals) {
-  const end = now + horizon * 60000;
+  const end = now + horizon * MINUTE_MS;
   return rows.flatMap(row => {
-    const timing = departureTiming(row);
-    if (!(now <= timing.departure && timing.departure <= end)) return [];
-    const fromBoard = arrivalForecast(row.stop);
-    const arrival = Number.isFinite(fromBoard) ? fromBoard : arrivals.get(departureKey(row))?.arrival;
-    const hasArrivalWindow = arrival < timing.departure;
-    const remaining = timing.departure - now;
-    const atStop = !timing.cancelled && hasArrivalWindow && arrival <= now && remaining > 0;
-    const imminent = !timing.cancelled && !hasArrivalWindow && remaining > 0 && remaining <= 30000;
-    return [{ row, ...timing, atStop, imminent, remaining }];
+    const timing = countdownTiming(row, arrivals);
+    if (!(now < timing.expiresAt && timing.departure <= end)) return [];
+    if (timing.cancelled) return [{ row, ...timing, nextChangeAt: timing.expiresAt }];
+
+    const minutes = Math.max(0, Math.ceil((timing.countdownEnd - now) / MINUTE_MS));
+    const green = now >= timing.greenFrom;
+    const nextMinute = minutes > 0 ? timing.countdownEnd - (minutes - 1) * MINUTE_MS : timing.expiresAt;
+    const nextChangeAt = green ? nextMinute : Math.min(nextMinute, timing.greenFrom);
+    return [{ row, ...timing, minutes, green, nextChangeAt }];
   }).sort((a, b) => a.departure - b.departure);
 }

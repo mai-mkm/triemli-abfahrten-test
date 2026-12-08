@@ -62,7 +62,7 @@ test('restores the manual tab selection and search text after reload without lea
   expect(errors).toEqual([]);
 });
 
-test('keeps forecasted departures, colours the arrival window and shows cancelled times', async ({ page }) => {
+test('shows a green minute countdown, holds zero for ten seconds and shows cancelled times', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 780 });
   const start = new Date('2026-12-06T10:45:00Z');
   await page.clock.install({ time: new Date(start.getTime() - 60000) });
@@ -91,36 +91,48 @@ test('keeps forecasted departures, colours the arrival window and shows cancelle
   });
   await page.route('https://transport.opendata.ch/v1/locations**', route => route.fulfill({ json: { stations: [] } }));
   await page.route('https://transport.opendata.ch/v1/trip**', route => route.fulfill({
-    json: { trips: [{ passList: [{
-      ...expectedTrip.stop,
-      arrival: '2026-12-06T10:45:00Z',
-      prognosis: { ...expectedTrip.stop.prognosis, arrival: '2026-12-06T10:46:00Z' },
-    }] }] },
+    json: { trips: [{ passList: [
+      { station: { id: 'previous' } },
+      {
+        ...expectedTrip.stop,
+        arrival: '2026-12-06T10:45:00Z',
+        prognosis: { ...expectedTrip.stop.prognosis, arrival: '2026-12-06T10:47:42Z' },
+      },
+      { station: { id: 'next' } },
+    ] }] },
   }));
   await page.goto('/');
   const bus = page.locator('#board .trip').filter({ hasText: 'Triemlispital' });
   const cancelled = page.locator('#board .trip').filter({ hasText: 'Fällt aus' });
   await expect(bus).toBeVisible();
-  await expect(bus.locator('.departure-at-stop')).toHaveCount(0);
+  await expect(bus.locator('.count.green')).toHaveCount(0);
   await expect(cancelled.locator('.timing-row')).toHaveText('11:49');
   await expect(cancelled.locator('.count')).toHaveText('Fällt aus');
   const tram = page.locator('#board .trip').filter({ hasText: 'Wollishofen' });
-  const countdown = tram.locator('.count.imminent');
-  await expect(countdown).toHaveCSS('color', 'rgb(255, 212, 90)');
-  await expect(countdown).toHaveText('30 s');
-  await expect(tram.locator('.departure-at-stop')).toHaveCount(0);
-  await page.clock.fastForward(10000);
-  await expect(countdown).toHaveText('20 s');
-
-  await page.clock.fastForward(30000);
-  await page.locator('body').dispatchEvent('pointerdown');
-  await page.clock.fastForward(30000);
+  const countdown = tram.locator('.count.green');
+  await expect(countdown).toHaveCSS('color', 'rgb(124, 207, 145)');
+  await expect(countdown).toHaveText('1′');
+  await page.clock.runFor(10000);
   await expect.poll(() => calls).toBeGreaterThan(1);
-  await expect(bus.locator('.departure-at-stop')).toHaveCSS('color', 'rgb(124, 207, 145)');
-  await expect(bus).not.toContainText('Voraussichtlich am Halt');
-  for (const step of [41000, 41000, 39000]) {
+  await expect(countdown).toHaveText('1′');
+  await page.clock.runFor(20000);
+  await expect(countdown).toHaveText('0′');
+  await page.clock.runFor(9999);
+  await expect(countdown).toHaveText('0′');
+  await page.clock.runFor(1);
+  await expect(tram).toHaveCount(0);
+
+  for (const step of [50000, 50000, 22000]) {
     await page.locator('body').dispatchEvent('pointerdown');
     await page.clock.fastForward(step);
   }
+  await expect(bus.locator('.count.green')).toHaveText('1′');
+  await expect(bus).not.toContainText('Voraussichtlich am Halt');
+  await page.locator('body').dispatchEvent('pointerdown');
+  await page.clock.fastForward(59999);
+  await expect(bus.locator('.count.green')).toHaveText('1′');
+  await page.clock.runFor(1);
+  await expect(bus.locator('.count.green')).toHaveText('0′');
+  await page.clock.runFor(10000);
   await expect(bus).toHaveCount(0);
 });
