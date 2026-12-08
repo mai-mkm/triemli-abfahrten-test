@@ -32,7 +32,7 @@ export function arrivalForecast(stop) {
   return Number.isFinite(timestamp(stop?.arrival)) ? timestamp(stop?.prognosis?.arrival) : NaN;
 }
 
-export function tripArrivalForecast(trips, row, stationId) {
+export function tripDepartureCall(trips, row, stationId) {
   const stopId = String(row.stop?.station?.id ?? stationId);
   const planned = timestamp(row.stop?.departure);
   for (const trip of trips ?? []) {
@@ -41,10 +41,11 @@ export function tripArrivalForecast(trips, row, stationId) {
     const index = stops.findIndex(stop => String(stop.station?.id) === stopId
       && timestamp(stop.departure) === planned);
     if (index >= 0) {
-      return index > 0 && index < stops.length - 1 ? arrivalForecast(stops[index]) : NaN;
+      const through = index > 0 && index < stops.length - 1;
+      return { startsHere: index === 0 && stops.length > 1, arrival: through ? arrivalForecast(stops[index]) : NaN };
     }
   }
-  return NaN;
+  return null;
 }
 
 function countdownTiming(row, arrivals) {

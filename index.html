@@ -140,9 +140,10 @@ main{position:relative!important}
 #board .trip .line-detail{display:flex;justify-content:center;padding:0}
 #board .trip .vehicle-label{font-size:11px;letter-spacing:0}
 @media(max-width:360px){#board .trip{grid-template-columns:54px minmax(0,1fr) 78px 49px}}
-</style></head><body class="theme-dark"><div id="app"><div class="view view-main"><div class="page page-current"><div class="page-content"><main><header class="f7-heading"><h1 id="stopTitle">Fahrplan</h1><span class="heading-mark" aria-hidden="true">•••</span></header><div id="modeChoice" role="tablist" aria-label="Haltestellenmodus"><button type="button" id="gpsMode" class="modeButton" role="tab" aria-selected="true" aria-controls="modeContent">Mein Standort</button><button type="button" id="manualMode" class="modeButton" role="tab" aria-selected="false" aria-controls="modeContent">Auswahl</button></div><div id="modeContent" role="tabpanel" aria-labelledby="gpsMode"><section id="picker" hidden aria-label="Haltestelle auswählen"><input id="stopSearch" type="search" placeholder="Name oder Zahlencode eingeben" autocomplete="off" aria-label="Haltestelle suchen"><p id="stopInfo" role="status"></p><div id="searchResults"><div id="wheelFrame"><div id="stopList" tabindex="0" role="listbox" aria-label="Haltestellen-Auswahlrad"></div><div id="wheelHighlight" aria-hidden="true"></div></div><button id="confirmStop" type="button">Haltestelle auswählen</button><button id="moreStops" class="secondary" hidden>Weitere Haltestellen</button></div></section><p id="geoStatus" role="status">Standort wird ermittelt …</p><section id="nearby" aria-label="Haltestellen in deiner Nähe" hidden><div id="nearbyCarousel" aria-label="Zehn Haltestellen"><button id="prevNearby" type="button" aria-label="Vorherige Haltestelle"><svg class="chevron-icon" viewBox="0 0 24 48" width="16" height="26" aria-hidden="true"><path d="M19 5 L5 24 L19 43" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="nearbyList" aria-live="polite"></div><button id="nextNearby" type="button" aria-label="Nächste Haltestelle"><svg class="chevron-icon" viewBox="0 0 24 48" width="16" height="26" aria-hidden="true"><path d="M5 5 L19 24 L5 43" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><details id="mapAccordion"><summary>Karte</summary><div id="mapStatus" role="status"></div><div id="googleMap" hidden aria-label="Karte der nächsten Haltestellen"></div><details id="mapSettings"><summary>Google Maps einrichten</summary><p><small>Maps JavaScript API-Schlüssel eingeben. Er wird nur in diesem Browser gespeichert, nicht im GitHub-Repository. Google erhält beim Kartenabruf Standort- und Kartendaten.</small></p><input id="mapKey" type="password" autocomplete="off" placeholder="Google Maps API-Key" aria-label="Google Maps API-Key"><input id="mapId" type="text" placeholder="Map-ID (optional für Test)" aria-label="Google Maps Map-ID"><button id="saveMap" type="button">Karte aktivieren</button><p><small><a href="https://developers.google.com/maps/documentation/javascript/get-api-key" target="_blank" rel="noopener">API-Key erstellen</a></small></p></details></details></section></div><p id="status" role="status">JavaScript wird gestartet …</p><section id="board" class="f7-departures" aria-live="polite"></section><details id="appInfo"><summary>Informationen</summary><p><small>Bei Standortfreigabe werden deine Koordinaten zur Haltestellensuche an transport.opendata.ch übermittelt. Die Entfernung ist Luftlinie.</small></p><p><small>Fahrplandaten: <a href="https://opentransportdata.swiss/">opentransportdata.swiss</a> via <a href="https://transport.opendata.ch/">transport.opendata.ch</a>. Zeiten ohne Echtzeitprognose sind Fahrplanzeiten.</small></p></details><small id="buildVersion">Version 2026.12.08-F7.16-beta</small><noscript>Bitte JavaScript in Safari aktivieren.</noscript></main></div></div></div></div><script src="https://cdn.jsdelivr.net/npm/framework7@8/framework7-bundle.min.js"></script><script type="module">
+</style></head><body class="theme-dark"><div id="app"><div class="view view-main"><div class="page page-current"><div class="page-content"><main><header class="f7-heading"><h1 id="stopTitle">Fahrplan</h1><span class="heading-mark" aria-hidden="true">•••</span></header><div id="modeChoice" role="tablist" aria-label="Haltestellenmodus"><button type="button" id="gpsMode" class="modeButton" role="tab" aria-selected="true" aria-controls="modeContent">Mein Standort</button><button type="button" id="manualMode" class="modeButton" role="tab" aria-selected="false" aria-controls="modeContent">Auswahl</button></div><div id="modeContent" role="tabpanel" aria-labelledby="gpsMode"><section id="picker" hidden aria-label="Haltestelle auswählen"><input id="stopSearch" type="search" placeholder="Name oder Zahlencode eingeben" autocomplete="off" aria-label="Haltestelle suchen"><p id="stopInfo" role="status"></p><div id="searchResults"><div id="wheelFrame"><div id="stopList" tabindex="0" role="listbox" aria-label="Haltestellen-Auswahlrad"></div><div id="wheelHighlight" aria-hidden="true"></div></div><button id="confirmStop" type="button">Haltestelle auswählen</button><button id="moreStops" class="secondary" hidden>Weitere Haltestellen</button></div></section><p id="geoStatus" role="status">Standort wird ermittelt …</p><section id="nearby" aria-label="Haltestellen in deiner Nähe" hidden><div id="nearbyCarousel" aria-label="Zehn Haltestellen"><button id="prevNearby" type="button" aria-label="Vorherige Haltestelle"><svg class="chevron-icon" viewBox="0 0 24 48" width="16" height="26" aria-hidden="true"><path d="M19 5 L5 24 L19 43" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="nearbyList" aria-live="polite"></div><button id="nextNearby" type="button" aria-label="Nächste Haltestelle"><svg class="chevron-icon" viewBox="0 0 24 48" width="16" height="26" aria-hidden="true"><path d="M5 5 L19 24 L5 43" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><details id="mapAccordion"><summary>Karte</summary><div id="mapStatus" role="status"></div><div id="googleMap" hidden aria-label="Karte der nächsten Haltestellen"></div><details id="mapSettings"><summary>Google Maps einrichten</summary><p><small>Maps JavaScript API-Schlüssel eingeben. Er wird nur in diesem Browser gespeichert, nicht im GitHub-Repository. Google erhält beim Kartenabruf Standort- und Kartendaten.</small></p><input id="mapKey" type="password" autocomplete="off" placeholder="Google Maps API-Key" aria-label="Google Maps API-Key"><input id="mapId" type="text" placeholder="Map-ID (optional für Test)" aria-label="Google Maps Map-ID"><button id="saveMap" type="button">Karte aktivieren</button><p><small><a href="https://developers.google.com/maps/documentation/javascript/get-api-key" target="_blank" rel="noopener">API-Key erstellen</a></small></p></details></details></section></div><p id="status" role="status">JavaScript wird gestartet …</p><section id="board" class="f7-departures" aria-live="polite"></section><details id="appInfo"><summary>Informationen</summary><p><small>Bei Standortfreigabe werden deine Koordinaten zur Haltestellensuche an transport.opendata.ch übermittelt. Die Entfernung ist Luftlinie.</small></p><p><small>Fahrplandaten: <a href="https://opentransportdata.swiss/">opentransportdata.swiss</a> via <a href="https://transport.opendata.ch/">transport.opendata.ch</a>. Zeiten ohne Echtzeitprognose sind Fahrplanzeiten.</small></p></details><small id="buildVersion">Version 2026.12.08-F7.17-beta</small><noscript>Bitte JavaScript in Safari aktivieren.</noscript></main></div></div></div></div><script src="https://cdn.jsdelivr.net/npm/framework7@8/framework7-bundle.min.js"></script><script type="module">
 import {createLineColorLookup, loadLineColorLookup} from "./js/domain/line-colors.js";
-import {arrivalForecast, departureKey, departureTiming, mergeDepartures, tripArrivalForecast, visibleDepartures} from "./js/domain/departure-board.js?v=20261208";
+import {mergeDepartures, visibleDepartures} from "./js/domain/departure-board.js?v=20261208-2";
+import {createArrivalLookup, stationboard} from "./js/application/arrival-lookup.js?v=20261208-2";
 import {ActivityController} from "./js/application/activity-controller.js";
 import {restoreSavedTabs,serializeSavedTabs} from "./js/domain/tab-state.js";
 import {shouldRefreshNearby,shouldSwitchStation,distanceMeters as gpsDistance} from "./js/domain/location-policy.js";
@@ -151,6 +152,11 @@ let selected={id:'8503610',name:'Zürich, Triemli'},generation=0;try{const s=JSO
 const status=document.getElementById('status'),board=document.getElementById('board'),toggle=document.getElementById('window');
 let lookupLineColors=createLineColorLookup();
 let arrivalLookups=new Map(),countdownTimer=null;
+let findArrivals=createArrivalLookup();
+function resetArrivalLookup(){
+  findArrivals=createArrivalLookup();
+  arrivalLookups=new Map();
+}
 const fmt=new Intl.DateTimeFormat('de-CH',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Zurich'});
 function kind(d){const c=String(d.category||'').toUpperCase(),o=String(d.operator||'');if(c==='T'||c==='TRAM')return 'Tram';if(/postauto|postbus/i.test(o))return 'Postauto';if(c==='B'||c==='BUS'||c==='NFB')return /VBZ|Verkehrsbetriebe Zürich/i.test(o)?'Stadtbus':'Bus';return c==='S'?'S-Bahn':c==='FUN'?'Standseilbahn':c||'ÖV'}
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
@@ -185,35 +191,6 @@ timing.append(el('span','',Number.isFinite(x.planned)?fmt.format(x.planned):'–
 if(!x.cancelled)timing.append(renderDelay(x.delay));
 times.append(timing);const parts=splitDestination(d.to);dest.textContent=parts[0];const station=el('div','destination station-name',parts[1]);station.title=parts[1];trip.append(line,dest,station,operatorRow,times,right);board.append(trip)}
 if(loaded&&!visible.length&&!error)board.append(el('p','','Keine Abfahrten im gewählten Zeitraum.'))}
-async function refreshArrivals(stationId, signal) {
-  const lookups=arrivalLookups;
-  const now=Date.now();
-  const keep=new Set(rows.map(departureKey));
-  for(const key of lookups.keys())if(!keep.has(key))lookups.delete(key);
-
-  await Promise.all(rows.map(async row=>{
-    const {departure,cancelled}=departureTiming(row);
-    if(cancelled||!row.trip?.id||!(now<=departure&&departure<=now+5*60000)
-      ||Number.isFinite(arrivalForecast(row.stop)))return;
-    const key=departureKey(row);
-    const previous=lookups.get(key);
-    if(previous&&now-previous.checkedAt<30000)return;
-    lookups.set(key,{checkedAt:now,arrival:previous?.arrival});
-    const url=new URL('https://transport.opendata.ch/v1/trip');
-    url.searchParams.set('id',row.trip.id);
-    if(row.trip.date)url.searchParams.set('date',row.trip.date);
-    try{
-      const response=await fetch(url,{signal,cache:'no-store'});
-      if(!response.ok)return;
-      const data=await response.json();
-      if(!signal.aborted){
-        const arrival=tripArrivalForecast(data.trips,row,stationId);
-        lookups.set(key,{checkedAt:now,arrival:Number.isFinite(arrival)?arrival:previous?.arrival});
-      }
-    }catch{}
-  }));
-}
-
 async function refresh(){
   if(!activityController?.active||loading)return;
   loading=true;
@@ -223,20 +200,14 @@ async function refresh(){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
   requestController=controller;
   try{
-    const url=new URL('https://transport.opendata.ch/v1/stationboard');
-    url.searchParams.set('id',stationId);
-    url.searchParams.set('limit','100');
-    url.searchParams.set('showCancelled','1');
-    const r=await fetch(url,{signal:controller.signal,cache:'no-store'});
-    if(!r.ok)throw Error('HTTP '+r.status);
-    const data=await r.json();
-    if(!Array.isArray(data.stationboard))throw Error('Keine Abfahrtsliste erhalten');
+    const departures=await stationboard(stationId,controller.signal);
     if(requestGeneration!==generation)return;
-    rows=mergeDepartures(rows,data.stationboard,Date.now(),arrivalLookups);
+    const forecasts=await findArrivals(stationId,departures,rows,horizon,controller.signal);
+    if(requestGeneration!==generation)return;
+    arrivalLookups=forecasts;
+    rows=mergeDepartures(rows,departures,Date.now(),arrivalLookups);
     loaded=true;
     updated=new Date();
-    render();
-    await refreshArrivals(stationId,controller.signal);
   }catch(e){
     if(requestGeneration!==generation)return;
     error='Abruf fehlgeschlagen: '+(e.name==='AbortError'?'Zeitüberschreitung':e.message)+'. Bitte erneut aktualisieren.';
@@ -261,7 +232,7 @@ if(window.Framework7){try{window.fahrplanF7=new Framework7({el:'#app',name:'Fahr
 const picker=document.getElementById('picker'),search=document.getElementById('stopSearch'),list=document.getElementById('stopList'),info=document.getElementById('stopInfo'),more=document.getElementById('moreStops');
 let allStops=null,stopLoading=false,shown=0,matches=[];
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de-CH').trim();
-function chooseStop(s,fromGeo=false){if(!fromGeo){geoGeneration++;geoStatus.textContent="Haltestelle manuell gewählt";}const sameStop=String(s.id)===String(selected.id);selected=s;updateNearbySelection();rememberTab();if(!sameStop){generation++;rows=[];arrivalLookups=new Map();loaded=false;error='';updated=null;}try{localStorage.setItem('selectedStop',JSON.stringify(s))}catch(e){}search.blur();render();refresh()}
+function chooseStop(s,fromGeo=false){if(!fromGeo){geoGeneration++;geoStatus.textContent="Haltestelle manuell gewählt";}const sameStop=String(s.id)===String(selected.id);selected=s;updateNearbySelection();rememberTab();if(!sameStop){generation++;rows=[];resetArrivalLookup();loaded=false;error='';updated=null;}try{localStorage.setItem('selectedStop',JSON.stringify(s))}catch(e){}search.blur();render();refresh()}
 let wheelIndex=0,wheelFrameRequest=0;
 const confirmStop=document.getElementById('confirmStop');
 function updateWheel(){const options=list.children;if(!options.length){confirmStop.disabled=true;return}wheelIndex=Math.max(0,Math.min(options.length-1,Math.round(list.scrollTop/48)));for(let i=0;i<options.length;i++){const active=i===wheelIndex;options[i].setAttribute('aria-selected',String(active))}list.setAttribute('aria-activedescendant','wheel-stop-'+wheelIndex);confirmStop.disabled=false}
@@ -278,7 +249,7 @@ const stateKey='fahrplan-state-v2';
 let storedTabs=null;try{storedTabs=JSON.parse(localStorage.getItem(stateKey))}catch(e){}
 const tabs=restoreSavedTabs(storedTabs);
 function rememberTab(){const t=tabs[mode];t.selected={...selected};t.stops=nearbyStops.map(s=>({...s}));t.index=nearbyIndex;t.mapData=mapData;t.mapOpen=document.getElementById('mapAccordion').classList.contains('map-expanded');if(mode==='manual')t.manualLocation=search.value;try{localStorage.setItem(stateKey,JSON.stringify(serializeSavedTabs(tabs)))}catch(e){}}
-function restoreTab(){const t=tabs[mode];selected=t.selected?{...t.selected}:{id:'8503610',name:'Zürich, Triemli'};nearbyStops=t.stops||[];nearbyIndex=Math.max(0,Math.min(t.index||0,nearbyStops.length-1));mapData=t.mapData;nearby.hidden=!nearbyStops.length;renderNearbyCard();if(mode==='manual')search.value=t.manualLocation||'';setStationMapOpen(!!t.mapOpen&&!!mapData,false);generation++;rows=[];arrivalLookups=new Map();loaded=false;updated=null;render();refresh()}
+function restoreTab(){const t=tabs[mode];selected=t.selected?{...t.selected}:{id:'8503610',name:'Zürich, Triemli'};nearbyStops=t.stops||[];nearbyIndex=Math.max(0,Math.min(t.index||0,nearbyStops.length-1));mapData=t.mapData;nearby.hidden=!nearbyStops.length;renderNearbyCard();if(mode==='manual')search.value=t.manualLocation||'';setStationMapOpen(!!t.mapOpen&&!!mapData,false);generation++;rows=[];resetArrivalLookup();loaded=false;updated=null;render();refresh()}
 
 const nearby=document.getElementById('nearby'),nearbyList=document.getElementById('nearbyList');
 let nearbyStops=[],nearbyIndex=0;

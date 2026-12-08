@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { departureKey, mergeDepartures, tripArrivalForecast, visibleDepartures } from '../js/domain/departure-board.js';
+import { departureKey, mergeDepartures, tripDepartureCall, visibleDepartures } from '../js/domain/departure-board.js';
 
 const at = minute => Date.parse(`2026-12-06T11:${minute}:00+01:00`);
 const trip = { id: 'route-80', date: '2026-12-06' };
@@ -43,10 +43,12 @@ test('uses the relevant intermediate stop to start a green countdown at arrival'
     arrival: '2026-12-06T11:45:00+0100',
     prognosis: { arrival: '2026-12-06T11:46:00+0100', departure: '2026-12-06T11:48:00+0100' },
   };
-  const forecast = tripArrivalForecast([{ passList: [otherStop, call, otherStop] }], boardRow, '8503610');
+  const forecast = tripDepartureCall([{ passList: [otherStop, call, otherStop] }], boardRow, '8503610').arrival;
   assert.equal(forecast, at('46'));
-  assert.ok(Number.isNaN(tripArrivalForecast([{ passList: [call, otherStop] }], boardRow, '8503610')));
-  assert.ok(Number.isNaN(tripArrivalForecast([{ passList: [otherStop, call] }], boardRow, '8503610')));
+  const origin = tripDepartureCall([{ passList: [call, otherStop] }], boardRow, '8503610');
+  assert.equal(origin.startsHere, true);
+  assert.ok(Number.isNaN(origin.arrival));
+  assert.ok(Number.isNaN(tripDepartureCall([{ passList: [otherStop, call] }], boardRow, '8503610').arrival));
   const arrivals = new Map([[departureKey(boardRow), { arrival: forecast }]]);
   const read = now => visibleDepartures([boardRow], now, 30, arrivals)[0];
   assert.equal(read(at('46') - 1).green, false);

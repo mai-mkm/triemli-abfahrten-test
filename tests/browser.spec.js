@@ -86,7 +86,9 @@ test('shows a green minute countdown, holds zero for ten seconds and shows cance
   };
   let calls = 0;
   await page.route('https://transport.opendata.ch/v1/stationboard**', route => {
-    expect(new URL(route.request().url()).searchParams.get('showCancelled')).toBe('1');
+    const params = new URL(route.request().url()).searchParams;
+    expect(params.get('showCancelled')).toBe('1');
+    if (params.has('type') || params.has('datetime')) return route.fulfill({ json: { stationboard: [] } });
     return route.fulfill({ json: { stationboard: ++calls === 1 ? [expectedTrip, cancelledTrip, imminentTram] : [cancelledTrip] } });
   });
   await page.route('https://transport.opendata.ch/v1/locations**', route => route.fulfill({ json: { stations: [] } }));
@@ -135,4 +137,63 @@ test('shows a green minute countdown, holds zero for ten seconds and shows cance
   await expect(bus.locator('.count.green')).toHaveText('0′');
   await page.clock.runFor(10000);
   await expect(bus).toHaveCount(0);
+});
+
+test('uses each terminal arrival once and shows the two trams in scheduled departure order', async ({ page }) => {
+  const start = new Date('2026-12-08T10:45:00Z');
+  await page.clock.install({ time: new Date(start.getTime() - 60000) });
+  await page.clock.pauseAt(start);
+  const station = { id: '8503610' };
+  const nextStation = { id: 'next' };
+  const at = value => `2026-12-08T10:${value}Z`;
+  function departure(id, minute, to) {
+    return {
+      trip: { id, date: '2026-12-08' }, operator: 'VBZ', category: 'T', number: '14', to,
+      stop: { station, departure: at(minute) },
+    };
+  }
+  function arrival(id, scheduled, forecast) {
+    const row = departure(id, scheduled, 'Zürich, Triemli');
+    return {
+      ...row,
+      stop: { ...row.stop, prognosis: { arrival: at('43:00'), departure: at(forecast) } },
+      passList: [{ station }],
+    };
+  }
+  const past = departure('past', '43:00', 'Depot');
+  const first = departure('first', '47:00', 'Bahnhofplatz/HB');
+  const second = departure('second', '50:00', 'Wiedikon');
+  const arrivals = [
+    arrival('later', '44:30', '46:00'),
+    arrival('earlier', '44:00', '44:24'),
+    arrival('used-by-past', '42:00', '42:12'),
+  ];
+  await page.route('https://transport.opendata.ch/v1/stationboard**', route => {
+    const params = new URL(route.request().url()).searchParams;
+    if (params.get('type') === 'arrival') {
+      expect(params.get('datetime')).toBe('2026-12-08 11:15');
+      return route.fulfill({ json: { stationboard: arrivals } });
+    }
+    return route.fulfill({ json: { stationboard: params.has('datetime') ? [past] : [second, first] } });
+  });
+  await page.route('https://transport.opendata.ch/v1/locations**', route => route.fulfill({ json: { stations: [] } }));
+  await page.route('https://transport.opendata.ch/v1/trip**', route => {
+    const id = new URL(route.request().url()).searchParams.get('id');
+    const row = [past, first, second].find(x => x.trip.id === id);
+    return route.fulfill({ json: { trips: row ? [{ passList: [row.stop, { station: nextStation }] }] : [] } });
+  });
+
+  await page.goto('/');
+  const firstCount = page.locator('#board .trip').filter({ hasText: 'Bahnhofplatz/HB' }).locator('.count');
+  const secondCount = page.locator('#board .trip').filter({ hasText: 'Wiedikon' }).locator('.count');
+  await expect(firstCount).toHaveText('2′');
+  await expect(firstCount).toHaveClass('count green');
+  await expect(secondCount).toHaveText('5′');
+  await expect(secondCount).toHaveClass('count');
+
+  await page.clock.fastForward(59999);
+  await expect(secondCount).toHaveClass('count');
+  await page.clock.runFor(1);
+  await expect(secondCount).toHaveText('4′');
+  await expect(secondCount).toHaveClass('count green');
 });
