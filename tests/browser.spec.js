@@ -124,10 +124,14 @@ test('shows a green minute countdown, holds zero for ten seconds and shows cance
   await page.clock.runFor(1);
   await expect(tram).toHaveCount(0);
 
-  for (const step of [50000, 50000, 22000]) {
+  for (const step of [50000, 50000]) {
     await page.locator('body').dispatchEvent('pointerdown');
+    const tripResponse = page.waitForResponse(response => response.url().includes('/v1/trip?id=bus-80'));
     await page.clock.fastForward(step);
+    await tripResponse;
   }
+  await page.locator('body').dispatchEvent('pointerdown');
+  await page.clock.fastForward(22000);
   await expect(bus.locator('.count.green')).toHaveText('1′');
   await expect(bus).not.toContainText('Voraussichtlich am Halt');
   await page.locator('body').dispatchEvent('pointerdown');

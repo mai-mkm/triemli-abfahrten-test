@@ -43,7 +43,36 @@ test('keeps same-line pairs in timetable order when forecasts change or an earli
   assert.equal(matches.get(departureKey(second)).arrival, at('37'));
   assert.equal(matches.has(departureKey(third)), false);
   assignTerminalArrivals([second, third], arrivals, calls, matches, at('32'));
-  assert.equal(matches.get(departureKey(first)).arrival, at('41'));
+  assert.equal(matches.get(departureKey(first)).key, departureKey(earlier));
+});
+
+test('replaces the withdrawn arrival and keeps unaffected pairs', () => {
+  const first = row('first', '43');
+  const second = row('second', '46');
+  const arrives = row('incoming', '36');
+  const later = row('later', '37');
+  const replacement = row('replacement', '41');
+  const calls = new Map([first, second].map(r => [departureKey(r), { startsHere: true }]));
+  const matches = new Map();
+  assignTerminalArrivals([first, second], terminalArrivals([arrives, later, replacement], station.id), calls, matches, at('30'));
+  const cancelled = { ...arrives, cancelled: true, passList: [] };
+  assignTerminalArrivals([first, second], terminalArrivals([cancelled, later, replacement], station.id), calls, matches, at('30'));
+  assert.equal(matches.get(departureKey(first)).key, departureKey(replacement));
+  assert.equal(matches.get(departureKey(second)).key, departureKey(later));
+});
+
+test('releases the arrival reserved for a cancelled departure', () => {
+  const first = row('first', '43');
+  const second = row('second', '46');
+  const arrives = row('incoming', '36');
+  const calls = new Map([first, second].map(r => [departureKey(r), { startsHere: true }]));
+  const matches = new Map();
+  const arrivals = terminalArrivals([arrives], station.id);
+  assignTerminalArrivals([first, second], arrivals, calls, matches, at('30'));
+  assert.equal(matches.has(departureKey(second)), false);
+  assignTerminalArrivals([{ ...first, cancelled: true }, second], arrivals, calls, matches, at('30'));
+  assert.equal(matches.has(departureKey(first)), false);
+  assert.equal(matches.get(departureKey(second)).key, departureKey(arrives));
 });
 
 test('through and cancelled departures leave an arrival available for a confirmed origin', () => {

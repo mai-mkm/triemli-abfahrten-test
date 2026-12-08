@@ -1,4 +1,4 @@
-import { arrivalForecast, departureKey, departureTiming } from './departure-board.js?v=20261208-2';
+import { arrivalForecast, departureKey, departureTiming } from './departure-board.js?v=20261208-3';
 
 export function lineKey(row) {
   const { operator, category, number, trip } = row;
@@ -9,7 +9,9 @@ export function lineKey(row) {
 export function terminalArrivals(rows, stationId) {
   const byKey = new Map();
   for (const row of rows) {
-    if (!row.trip?.id || row.passList?.length !== 1 || String(row.passList[0]?.station?.id) !== String(stationId)) {
+    const terminal = row.passList?.length === 1 && String(row.passList[0]?.station?.id) === String(stationId);
+    const cancelledHere = row.cancelled && String(row.stop?.station?.id) === String(stationId);
+    if (!row.trip?.id || (!terminal && !cancelledHere)) {
       continue;
     }
     const line = lineKey(row);
@@ -23,16 +25,18 @@ export function terminalArrivals(rows, stationId) {
   return byKey;
 }
 
-export function assignTerminalArrivals(departures, arrivals, calls, assignments, since) {
+export function assignTerminalArrivals(departures, arrivals, calls, assignments, since, haveRecentHistory = true) {
+  const cancelledDepartures = new Set(departures.filter(row => row.cancelled).map(departureKey));
   // Keep past assignments while their arrivals can still appear in the queried window.
   for (const [key, arrival] of assignments) {
-    if (arrival.planned < since) {
-      assignments.delete(key);
-      continue;
-    }
     const updated = arrivals.get(arrival.key);
-    if (updated && (updated.cancelled || updated.realtime || !arrival.realtime)) assignments.set(key, updated);
+    if (arrival.planned < since || cancelledDepartures.has(key) || updated?.cancelled) {
+      assignments.delete(key);
+    } else if (updated) {
+      assignments.set(key, updated);
+    }
   }
+  if (!haveRecentHistory) return;
   const used = new Set(Array.from(assignments.values(), arrival => arrival.key));
   const queues = new Map();
   for (const arrival of [...arrivals.values()].sort((a, b) => a.planned - b.planned || a.key.localeCompare(b.key))) {
