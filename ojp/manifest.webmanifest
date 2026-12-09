@@ -1,0 +1,9 @@
+{
+  "name": "Fahrplan OJP",
+  "short_name": "Fahrplan OJP",
+  "start_url": "./",
+  "display": "standalone",
+  "lang": "de-CH",
+  "background_color": "#141414",
+  "theme_color": "#141414"
+}
