@@ -1,3 +1,5 @@
+import {destinationName, stationName} from '../domain/station-names.js?v=20261209-stops';
+
 const OJP_NS = 'http://www.vdv.de/ojp';
 const SIRI_NS = 'http://www.siri.org.uk/siri';
 const XML_ENTITIES = {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;'};
@@ -87,20 +89,20 @@ function delivery(raw, kind) {
   return result;
 }
 
-export function parseLocations(raw) {
+export function parseLocations(raw, names = {}) {
   const result = delivery(raw, 'OJPLocationInformationDelivery');
   const stations = new Map();
   for (const row of children(result, 'PlaceResult')) {
     const place = child(row, 'Place');
     const stop = child(place, 'StopPlace');
     const ref = text(stop, 'StopPlaceRef');
-    const name = text(stop, 'StopPlaceName/Text') || text(place, 'Name/Text');
+    const id = stationId(ref);
+    const name = stationName(names, id, text(stop, 'StopPlaceName/Text') || text(place, 'Name/Text'));
     if (!ref || !name) continue;
     const latitude = text(place, 'GeoPosition/Latitude');
     const longitude = text(place, 'GeoPosition/Longitude');
     const coordinate = latitude && longitude && Number.isFinite(+latitude) && Number.isFinite(+longitude)
       ? {x: +latitude, y: +longitude} : null;
-    const id = stationId(ref);
     stations.set(id, {id, name, coordinate});
   }
   return [...stations.values()];
@@ -112,7 +114,7 @@ function cancelled(event, service, call, timing) {
     || /^cancell?ed$/i.test(text(timing, 'Status', 'ArrivalStatus', 'DepartureStatus') || '');
 }
 
-export function parseBoard(raw, station, type, operators = {}) {
+export function parseBoard(raw, station, type, operators = {}, names = {}) {
   const result = delivery(raw, 'OJPStopEventDelivery');
   const entries = children(result, 'StopEventResult');
   const rows = [];
@@ -126,12 +128,13 @@ export function parseBoard(raw, station, type, operators = {}) {
     const date = text(service, 'OperatingDayRef');
     const point = text(call, 'StopPointRef');
     if (!planned || !ref || !date || !point) continue;
-    const callStation = {id: station, name: text(call, 'StopPointName/Text') || station};
+    const callStation = {id: station, name: stationName(names, station, text(call, 'StopPointName/Text') || station)};
     const operatorRef = text(service, 'OperatorRef') || '';
     const agency = operatorRef.split(':').at(-1);
     const mode = text(service, 'Mode/PtMode');
     const order = text(call, 'Order') || point;
-    const endsHere = text(service, 'DestinationStopPointRef') === point;
+    const destination = text(service, 'DestinationStopPointRef');
+    const endsHere = destination === point;
     const number = text(service, 'PublicCode', 'PublishedServiceName/Text', 'TrainNumber') || '';
     rows.push({
       trip: {id: ref, date}, callOrder: order, lineRef: text(service, 'LineRef'),
@@ -141,7 +144,7 @@ export function parseBoard(raw, station, type, operators = {}) {
       category: text(service, 'ProductCategory/ShortName/Text', 'Mode/ShortName/Text') || mode,
       number, name: text(service, 'PublishedServiceName/Text') || number,
       trainNumber: mode === 'rail' ? text(service, 'TrainNumber') : null,
-      to: text(service, 'DestinationText/Text') || '',
+      to: destinationName(names, stationId(destination), text(service, 'DestinationText/Text')),
       cancelled: cancelled(event, service, call, timing),
       stop: {
         station: callStation, departure: planned,

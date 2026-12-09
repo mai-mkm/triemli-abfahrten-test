@@ -1,4 +1,5 @@
-import {locationRequest, parseBoard, parseLocations, stopEventRequest} from './ojp-xml.js?v=20261209-colors';
+import {locationRequest, parseBoard, parseLocations, stopEventRequest} from './ojp-xml.js?v=20261209-stops';
+import {loadStationNames} from '../domain/station-names.js?v=20261209-stops';
 
 const API = 'https://api.opentransportdata.swiss/ojp20';
 const KEY_NAME = 'fahrplan-ojp-device-key';
@@ -47,7 +48,8 @@ export async function saveOjpKey(key) {
 
 export async function getOjpLocations(params, signal) {
   const payload = locationRequest(params, new Date());
-  return parseLocations(await post(payload, deviceOjpKey(), signal));
+  const [response, names] = await Promise.all([post(payload, deviceOjpKey(), signal), loadStationNames()]);
+  return parseLocations(response, names);
 }
 
 function loadOperators() {
@@ -58,12 +60,12 @@ function loadOperators() {
   return operatorNames;
 }
 
-async function boardEvents(id, from, to, type, now, key, signal, operators) {
+async function boardEvents(id, from, to, type, now, key, signal, operators, names) {
   const results = new Map();
   let start = from;
   for (;;) {
     const request = stopEventRequest(id, new Date(start), PAGE_SIZE, type, now);
-    const {rows, count} = parseBoard(await post(request, key, signal), id, type, operators);
+    const {rows, count} = parseBoard(await post(request, key, signal), id, type, operators, names);
     let latest = start;
     for (const row of rows) {
       const planned = Date.parse(row.stop.departure);
@@ -83,10 +85,10 @@ export async function getOjpBoard(id, minutes, signal) {
   const now = new Date();
   const from = +now - 30 * MINUTE_MS;
   const to = +now + minutes * MINUTE_MS;
-  const operators = await loadOperators();
+  const [operators, names] = await Promise.all([loadOperators(), loadStationNames()]);
   const [departures, arrivals] = await Promise.all([
-    boardEvents(id, from, to, 'departure', now, key, signal, operators),
-    boardEvents(id, from, to, 'arrival', now, key, signal, operators).catch(() => null),
+    boardEvents(id, from, to, 'departure', now, key, signal, operators, names),
+    boardEvents(id, from, to, 'arrival', now, key, signal, operators, names).catch(() => null),
   ]);
   return {departures, arrivals};
 }

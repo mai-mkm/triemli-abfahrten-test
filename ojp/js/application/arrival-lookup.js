@@ -1,6 +1,6 @@
 import {arrivalForecast, arrivalForecastExpiry, departureKey, departureTiming} from '../domain/departure-board.js?v=20261208-3';
 import {assignTerminalArrivals, terminalArrivals} from '../domain/terminal-arrivals.js?v=20261208-3';
-import {getOjpBoard} from './ojp-client.js?v=20261209-colors';
+import {getOjpBoard} from './ojp-client.js?v=20261209-stops';
 
 const MINUTE_MS = 60_000;
 const LOOKBACK_MS = 30 * MINUTE_MS;
