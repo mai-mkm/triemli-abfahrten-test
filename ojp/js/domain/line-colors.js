@@ -24,6 +24,23 @@ function modeGroup(mode) {
   return mode === '401' ? mode : String(Math.floor(Number(mode) / 100) * 100);
 }
 
+function catalogLineReference(routeId) {
+  const match = /^(\d{2})-([\w+]{1,3})(?:-([\w+]))?-j\d{2}-1$/.exec(routeId);
+  if (!match) return null;
+  const [, network, line, variant = ''] = match;
+  return `${network}${line.padStart(3, '0')}:${variant}`;
+}
+
+function ojpLineReference(value) {
+  if (!value?.startsWith('ojp:')) return null;
+  return value.slice(4).replace(/_x([\da-f]{4})_/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16))).trim();
+}
+
+function indexColors(index, key, colors) {
+  if (!index.has(key)) index.set(key, colors);
+  else if (index.get(key)?.join() !== colors.join()) index.set(key, null);
+}
+
 export function createLineColorLookup(catalog, evidence) {
   const { background, foreground } = catalog?.defaultColors ?? {};
   const defaults = background && foreground ? [background, foreground] : neutral;
@@ -31,6 +48,7 @@ export function createLineColorLookup(catalog, evidence) {
 
   for (const [year, agencies] of Object.entries(catalog?.years ?? {})) {
     const routes = new Map();
+    const lineRefs = new Map();
     const labels = new Map();
     const operators = new Map();
 
@@ -44,14 +62,13 @@ export function createLineColorLookup(catalog, evidence) {
         for (const [id, entry] of Object.entries(entries)) {
           const colors = entry.colors ?? defaults;
           routes.set(id, colors);
-          const key = [agency, group, normalize(entry.line)].join('/');
-          const previous = labels.get(key);
-          if (!labels.has(key)) labels.set(key, colors);
-          else if (previous?.join() !== colors.join()) labels.set(key, null);
+          const lineRef = catalogLineReference(id);
+          if (lineRef) indexColors(lineRefs, lineRef, colors);
+          indexColors(labels, [agency, group, normalize(entry.line)].join('/'), colors);
         }
       }
     }
-    years.set(year, { routes, labels, operators });
+    years.set(year, { routes, lineRefs, labels, operators });
   }
 
   return (departure, label, vehicle) => {
@@ -62,6 +79,9 @@ export function createLineColorLookup(catalog, evidence) {
     const index = years.get(routeYear ? `20${routeYear}` : timetableYear(departure));
     if (!index) return defaults;
     if (routeId) return index.routes.get(routeId) ?? defaults;
+
+    const colors = index.lineRefs.get(ojpLineReference(departure.lineRef));
+    if (colors) return colors;
 
     const operator = normalize(departure.operator);
     const agency = departure.agency_id ?? departure.agencyId

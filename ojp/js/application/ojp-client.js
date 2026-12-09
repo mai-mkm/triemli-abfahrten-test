@@ -1,4 +1,4 @@
-import {locationRequest, parseBoard, parseLocations, stopEventRequest} from './ojp-xml.js';
+import {locationRequest, parseBoard, parseLocations, stopEventRequest} from './ojp-xml.js?v=20261209-colors';
 
 const API = 'https://api.opentransportdata.swiss/ojp20';
 const KEY_NAME = 'fahrplan-ojp-device-key';

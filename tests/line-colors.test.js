@@ -3,6 +3,8 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { createLineColorLookup } from '../js/domain/line-colors.js';
 
+import { createLineColorLookup as createOjpLineColorLookup } from '../ojp/js/domain/line-colors.js';
+
 const catalog = JSON.parse(readFileSync(new URL('../data/national-line-colors.json', import.meta.url)));
 const neutral = ['#FFFFFF', '#000000'];
 
@@ -40,4 +42,26 @@ test('uses the Swiss timetable change and leaves conflicting or unknown routes n
   assert.deepEqual(lookup({ ...departure, route_id: 'missing-j27-1' }, '502', 'Bus'), neutral);
   departure.stop.departure = '2026-12-12T22:55:00Z';
   assert.deepEqual(lookup(departure, '502', 'Bus'), neutral);
+});
+
+
+test('matches the original board colors for OJP line references in both timetables', () => {
+  const original = createLineColorLookup(catalog);
+  const ojp = createOjpLineColorLookup(catalog);
+  const encode = value => value.replace(/[+_ ]/g, char => `_x${char.charCodeAt(0).toString(16).padStart(4, '0')}_`);
+  for (const [year, agencies] of Object.entries(catalog.years)) {
+    const shortYear = year.slice(-2);
+    for (const modes of Object.values(agencies)) {
+      for (const entries of Object.values(modes)) {
+        for (const routeId of Object.keys(entries)) {
+          const route = routeId.replace(/-j\d{2}-1$/, '');
+          const [network, line, variant = ' '] = route.split('-');
+          const id = `.ojp-${route}.1.TA.403.j${shortYear}`;
+          const lineRef = `ojp:${network}${encode(line.padStart(3, '0'))}:${encode(variant)}`;
+          const departure = {lineRef, trip: {date: `${year}-02-01`}};
+          assert.deepEqual(ojp(departure), original({trip: {id}}), routeId);
+        }
+      }
+    }
+  }
 });

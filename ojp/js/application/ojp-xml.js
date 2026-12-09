@@ -134,7 +134,7 @@ export function parseBoard(raw, station, type, operators = {}) {
     const endsHere = text(service, 'DestinationStopPointRef') === point;
     const number = text(service, 'PublicCode', 'PublishedServiceName/Text', 'TrainNumber') || '';
     rows.push({
-      trip: {id: ref, date}, callOrder: order,
+      trip: {id: ref, date}, callOrder: order, lineRef: text(service, 'LineRef'),
       startsHere: text(service, 'OriginStopPointRef') === point || order === '1', endsHere,
       operator: DEFAULT_OPERATORS[agency] || operators[agency] || operatorRef,
       agency_id: agency || null,
