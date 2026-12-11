@@ -51,6 +51,12 @@ export function locationRequest({query, x, y}, now) {
     <Restrictions><Type>stop</Type><NumberOfResults>20</NumberOfResults></Restrictions>`);
 }
 
+export function tripInfoRequest({id, date}, now) {
+  return envelope('OJPTripInfoRequest', now, `
+    <JourneyRef>${escapeXml(id)}</JourneyRef><OperatingDayRef>${escapeXml(date)}</OperatingDayRef>
+    <Params><UseRealtimeData>explanatory</UseRealtimeData></Params>`);
+}
+
 function child(node, name) {
   return node && Array.from(node.children).find(element => element.localName === name);
 }
@@ -114,9 +120,48 @@ function cancelled(event, service, call, timing) {
     || /^cancell?ed$/i.test(text(timing, 'Status', 'ArrivalStatus', 'DepartureStatus') || '');
 }
 
+function statusMessages(result) {
+  const messages = new Map();
+  for (const situation of result?.getElementsByTagNameNS('*', 'PtSituationElement') ?? []) {
+    const number = text(situation, 'SituationNumber');
+    const message = text(situation, 'Description/Text', 'Description', 'Summary/Text', 'Summary');
+    if (number && message) messages.set(number, message);
+  }
+  return messages;
+}
+
+function affectedMessages(event, messages) {
+  if (!messages.size) return [];
+  const refs = Array.from(event.getElementsByTagNameNS('*', 'SituationFullRef'));
+  return [...new Set(refs.map(ref => messages.get(text(ref, 'SituationNumber'))).filter(Boolean))];
+}
+
+export function parseTripInfo(raw, trip) {
+  for (const result of children(delivery(raw, 'OJPTripInfoDelivery'), 'TripInfoResult')) {
+    const service = child(result, 'Service');
+    if (text(service, 'JourneyRef') !== trip.id || text(service, 'OperatingDayRef') !== trip.date) continue;
+    return Array.from(result.children)
+      .filter(call => ['PreviousCall', 'CurrentCall', 'CallAtStop', 'OnwardCall'].includes(call.localName))
+      .map(node => {
+        const call = child(node, 'CallAtStop') || node;
+        return {
+          stationId: stationId(text(call, 'StopPointRef')),
+          order: text(call, 'Order'),
+          arrival: text(call, 'ServiceArrival/TimetabledTime'),
+          departure: text(call, 'ServiceDeparture/TimetabledTime'),
+          estimatedArrival: text(call, 'ServiceArrival/EstimatedTime'),
+          estimatedDeparture: text(call, 'ServiceDeparture/EstimatedTime'),
+          cancelled: cancelled(result, service, call, child(call, 'ServiceDeparture')),
+        };
+      });
+  }
+  return [];
+}
+
 export function parseBoard(raw, station, type, operators = {}, names = {}) {
   const result = delivery(raw, 'OJPStopEventDelivery');
   const entries = children(result, 'StopEventResult');
+  const messages = statusMessages(result);
   const rows = [];
   for (const entry of entries) {
     const event = child(entry, 'StopEvent');
@@ -139,6 +184,11 @@ export function parseBoard(raw, station, type, operators = {}, names = {}) {
     rows.push({
       trip: {id: ref, date}, callOrder: order, lineRef: text(service, 'LineRef'),
       startsHere: text(service, 'OriginStopPointRef') === point || order === '1', endsHere,
+      vehicleRef: text(service, 'VehicleRef'),
+      deviation: flag(service, ['Deviation']) || flag(event, ['Deviation']),
+      unplanned: flag(service, ['Unplanned']) || flag(event, ['Unplanned']),
+      noBoarding: type === 'departure' && flag(call, ['NoBoardingAtStop']),
+      notices: affectedMessages(event, messages),
       operator: DEFAULT_OPERATORS[agency] || operators[agency] || operatorRef,
       agency_id: agency || null,
       category: text(service, 'ProductCategory/ShortName/Text', 'Mode/ShortName/Text') || mode,

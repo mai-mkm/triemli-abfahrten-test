@@ -1,4 +1,4 @@
-import { arrivalForecast, departureKey, departureTiming } from './departure-board.js?v=20261208-3';
+import { arrivalForecast, departureKey, departureTiming } from './departure-board.js?v=20261211-reliability';
 
 export function lineKey(row) {
   const { operator, category, number, trip } = row;
@@ -20,17 +20,21 @@ export function terminalArrivals(rows, stationId) {
     // On the arrival board, the stop's departure fields describe the requested arrival event.
     const key = departureKey(row);
     const realtime = Number.isFinite(forecast) || Number.isFinite(delay);
-    byKey.set(key, { key, line, planned, arrival: departure, cancelled, realtime });
+    byKey.set(key, {key, line, planned, arrival: departure, cancelled, realtime, vehicleRef: row.vehicleRef});
   }
   return byKey;
 }
 
 export function assignTerminalArrivals(departures, arrivals, calls, assignments, since, haveRecentHistory = true) {
   const cancelledDepartures = new Set(departures.filter(row => row.cancelled).map(departureKey));
+  const departureRows = new Map(departures.map(row => [departureKey(row), row]));
   // Keep past assignments while their arrivals can still appear in the queried window.
   for (const [key, arrival] of assignments) {
     const updated = arrivals.get(arrival.key);
-    if (arrival.planned < since || cancelledDepartures.has(key) || updated?.cancelled) {
+    const arrivingVehicle = (updated ?? arrival).vehicleRef;
+    const departingVehicle = departureRows.get(key)?.vehicleRef;
+    const differentVehicle = arrivingVehicle && departingVehicle && arrivingVehicle !== departingVehicle;
+    if (arrival.planned < since || cancelledDepartures.has(key) || updated?.cancelled || differentVehicle) {
       assignments.delete(key);
     } else if (updated) {
       assignments.set(key, updated);
@@ -57,8 +61,13 @@ export function assignTerminalArrivals(departures, arrivals, calls, assignments,
     if (!call && !Number.isFinite(arrivalForecast(row.stop))) {
       // A still unresolved older departure may consume the first arrival.
       pendingLines.add(line);
-    } else if (call?.startsHere) {
-      assignments.set(key, queue.shift());
+    } else if (call?.startsHere && !row.noBoarding) {
+      const sameVehicle = row.vehicleRef
+        ? queue.findIndex(arrival => arrival.vehicleRef === row.vehicleRef && arrival.planned <= planned)
+        : -1;
+      const index = sameVehicle >= 0 ? sameVehicle
+        : !row.vehicleRef || !queue[0].vehicleRef ? 0 : -1;
+      if (index >= 0) assignments.set(key, queue.splice(index, 1)[0]);
     }
   }
 }

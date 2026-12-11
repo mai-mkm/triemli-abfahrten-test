@@ -1,11 +1,13 @@
-import {locationRequest, parseBoard, parseLocations, stopEventRequest} from './ojp-xml.js?v=20261209-stops';
+import {locationRequest, parseBoard, parseLocations, parseTripInfo, stopEventRequest, tripInfoRequest} from './ojp-xml.js?v=20261211-reliability';
 import {loadStationNames} from '../domain/station-names.js?v=20261209-stops';
+import {mergeStopEvent, stopEventKey} from '../domain/stop-event.js?v=20261211-reliability';
 
 const API = 'https://api.opentransportdata.swiss/ojp20';
 const KEY_NAME = 'fahrplan-ojp-device-key';
 const MINUTE_MS = 60_000;
 const PAGE_SIZE = 150;
 let rateLimitedUntil = 0;
+let nextTripInfoAt = 0;
 let operatorNames;
 
 export function deviceOjpKey() {
@@ -52,6 +54,13 @@ export async function getOjpLocations(params, signal) {
   return parseLocations(response, names);
 }
 
+export async function getOjpTripCalls(trip, signal) {
+  const now = new Date();
+  if (+now < nextTripInfoAt || signal?.aborted) return null;
+  nextTripInfoAt = +now + MINUTE_MS;
+  return parseTripInfo(await post(tripInfoRequest(trip, now), deviceOjpKey(), signal), trip);
+}
+
 function loadOperators() {
   operatorNames ??= fetch(new URL('../../data/national-line-color-evidence.json', import.meta.url))
     .then(response => response.json())
@@ -71,7 +80,10 @@ async function boardEvents(id, from, to, type, now, key, signal, operators, name
       const planned = Date.parse(row.stop.departure);
       if (!Number.isFinite(planned)) continue;
       latest = Math.max(latest, planned);
-      if (planned <= to) results.set(JSON.stringify([row.trip.date, row.trip.id, row.callOrder]), row);
+      if (planned <= to) {
+        const event = stopEventKey(row);
+        results.set(event, mergeStopEvent(results.get(event), row));
+      }
     }
     if (count < PAGE_SIZE || latest >= to || latest <= start) return [...results.values()];
     // Repeat the boundary second so departures with the same scheduled time are retained.
