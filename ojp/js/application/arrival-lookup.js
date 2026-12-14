@@ -2,7 +2,7 @@ import {arrivalForecastExpiry, departureKey, departureTiming} from '../domain/de
 import {arrivalFromTrip, MINUTE_MS} from '../domain/forecast-policy.js?v=20261211-reliability';
 import {mergeStopEvent, stopEventKey} from '../domain/stop-event.js?v=20261211-reliability';
 import {assignTerminalArrivals, terminalArrivals} from '../domain/terminal-arrivals.js?v=20261211-reliability';
-import {getOjpBoard, getOjpTripCalls} from './ojp-client.js?v=20261214-triemliplatz';
+import {getOjpBoard, getOjpTripCalls} from './ojp-client.js?v=20261214-stations';
 import {applyZvvStatus, createZvvCheck} from './zvv-check.js?v=20261211-reliability';
 
 const LOOKBACK_MS = 30 * MINUTE_MS;

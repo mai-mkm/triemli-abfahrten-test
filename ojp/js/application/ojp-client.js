@@ -1,5 +1,5 @@
-import {locationRequest, parseBoard, parseLocations, parseTripInfo, stopEventRequest, tripInfoRequest} from './ojp-xml.js?v=20261214-triemliplatz';
-import {loadStationNames} from '../domain/station-names.js?v=20261214-triemliplatz';
+import {locationRequest, parseBoard, parseLocations, parseTripInfo, stopEventRequest, tripInfoRequest} from './ojp-xml.js?v=20261214-stations';
+import {loadStationDirectory} from '../domain/station-names.js?v=20261214-stations';
 import {mergeStopEvent, stopEventKey} from '../domain/stop-event.js?v=20261211-reliability';
 
 const API = 'https://api.opentransportdata.swiss/ojp20';
@@ -50,8 +50,8 @@ export async function saveOjpKey(key) {
 
 export async function getOjpLocations(params, signal) {
   const payload = locationRequest(params, new Date());
-  const [response, names] = await Promise.all([post(payload, deviceOjpKey(), signal), loadStationNames()]);
-  return parseLocations(response, names);
+  const [response, directory] = await Promise.all([post(payload, deviceOjpKey(), signal), loadStationDirectory()]);
+  return parseLocations(response, directory);
 }
 
 export async function getOjpTripCalls(trip, signal) {
@@ -69,12 +69,12 @@ function loadOperators() {
   return operatorNames;
 }
 
-async function boardEvents(id, from, to, type, now, key, signal, operators, names) {
+async function boardEvents(id, from, to, type, now, key, signal, operators, directory) {
   const results = new Map();
   let start = from;
   for (;;) {
     const request = stopEventRequest(id, new Date(start), PAGE_SIZE, type, now);
-    const {rows, count} = parseBoard(await post(request, key, signal), id, type, operators, names);
+    const {rows, count} = parseBoard(await post(request, key, signal), id, type, operators, directory);
     let latest = start;
     for (const row of rows) {
       const planned = Date.parse(row.stop.departure);
@@ -97,10 +97,10 @@ export async function getOjpBoard(id, minutes, signal) {
   const now = new Date();
   const from = +now - 30 * MINUTE_MS;
   const to = +now + minutes * MINUTE_MS;
-  const [operators, names] = await Promise.all([loadOperators(), loadStationNames()]);
+  const [operators, directory] = await Promise.all([loadOperators(), loadStationDirectory()]);
   const [departures, arrivals] = await Promise.all([
-    boardEvents(id, from, to, 'departure', now, key, signal, operators, names),
-    boardEvents(id, from, to, 'arrival', now, key, signal, operators, names).catch(() => null),
+    boardEvents(id, from, to, 'departure', now, key, signal, operators, directory),
+    boardEvents(id, from, to, 'arrival', now, key, signal, operators, directory).catch(() => null),
   ]);
   return {departures, arrivals};
 }

@@ -3,13 +3,15 @@ import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {destinationName, stationName} from '../ojp/js/domain/station-names.js';
 
-const {names} = JSON.parse(readFileSync(new URL('../ojp/data/station-names.json', import.meta.url)));
+const directory = JSON.parse(readFileSync(new URL('../ojp/data/station-names.json', import.meta.url)));
 
 test('uses the same station names as the first test app by station ID', () => {
-  assert.equal(stationName(names, '8503610', 'Zürich, Triemli'), 'Zürich, Triemliplatz');
+  assert.equal(stationName(directory, '8503610', 'Zürich, Triemli'), 'Zürich, Triemliplatz');
   assert.equal(stationName({}, '8503610', 'Zürich, Triemli'), 'Zürich, Triemliplatz');
-  assert.equal(stationName(names, '8503054', 'Triemli'), 'Zürich Triemli');
-  assert.equal(stationName(names, 'unknown', 'OJP-Name'), 'OJP-Name');
+  assert.equal(stationName(directory, '8503054', 'Triemli'), 'Zürich Triemli');
+  assert.equal(stationName(directory, '8503368', 'Rufi, Maseltrangen'), 'Maseltrangen, Dörfli');
+  assert.equal(stationName(directory, '8589766', 'Luzern, Allmend/Messe'), 'Luzern Allmend/Messe, Bahnhof');
+  assert.equal(stationName(directory, 'unknown', 'OJP-Name'), 'OJP-Name');
 });
 
 test('matches shortened OJP destinations to their registered station', () => {
@@ -22,13 +24,17 @@ test('matches shortened OJP destinations to their registered station', () => {
     ['8503610', 'Zürich, Triemli', 'Zürich, Triemliplatz'],
     ['8503610', 'Triemliplatz', 'Zürich, Triemliplatz'],
     ['8503054', 'Zürich Triemli', 'Zürich Triemli'],
+    ['8503368', 'Rufi, Maseltrangen', 'Maseltrangen, Dörfli'],
+    ['8589766', 'Luzern, Allmend/Messe', 'Luzern Allmend/Messe, Bahnhof'],
+    ['8592708', 'Chêne-Bourg, gare-Place', 'Chêne-Bourg, gare'],
   ]) {
-    assert.equal(destinationName(names, id, label), official);
+    assert.equal(destinationName(directory, id, label), official);
   }
 });
 
 test('preserves the passenger destination if the reference points to another stop', () => {
-  assert.equal(destinationName(names, '8503000', 'Luzern'), 'Luzern');
-  assert.equal(destinationName(names, '8503424', 'Thayngen'), 'Thayngen');
-  assert.equal(destinationName(names, '8503000', 'Luzern via Zürich HB'), 'Luzern via Zürich HB');
+  assert.equal(destinationName(directory, '8503000', 'Luzern'), 'Luzern');
+  assert.equal(destinationName(directory, '8503424', 'Thayngen'), 'Thayngen');
+  assert.equal(destinationName(directory, '8503000', 'Luzern via Zürich HB'), 'Luzern via Zürich HB');
+  assert.equal(destinationName(directory, '8503368', 'Rufi, Maseltrangen via Kaltbrunn'), 'Rufi, Maseltrangen via Kaltbrunn');
 });
