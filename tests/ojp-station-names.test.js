@@ -6,7 +6,8 @@ import {destinationName, stationName} from '../ojp/js/domain/station-names.js';
 const {names} = JSON.parse(readFileSync(new URL('../ojp/data/station-names.json', import.meta.url)));
 
 test('uses the same station names as the first test app by station ID', () => {
-  assert.equal(stationName(names, '8503610', 'Zürich, Triemliplatz'), 'Zürich, Triemli');
+  assert.equal(stationName(names, '8503610', 'Zürich, Triemli'), 'Zürich, Triemliplatz');
+  assert.equal(stationName({}, '8503610', 'Zürich, Triemli'), 'Zürich, Triemliplatz');
   assert.equal(stationName(names, '8503054', 'Triemli'), 'Zürich Triemli');
   assert.equal(stationName(names, 'unknown', 'OJP-Name'), 'OJP-Name');
 });
@@ -18,7 +19,9 @@ test('matches shortened OJP destinations to their registered station', () => {
     ['8572744', 'Muri', 'Muri AG, Bahnhof'],
     ['8502758', 'Hausen am Albis, Post', 'Hausen a.A., Post'],
     ['8573178', 'Affoltern a.A., Bhf.', 'Affoltern a.A., Bahnhof'],
-    ['8503610', 'Zürich, Triemliplatz', 'Zürich, Triemli'],
+    ['8503610', 'Zürich, Triemli', 'Zürich, Triemliplatz'],
+    ['8503610', 'Triemliplatz', 'Zürich, Triemliplatz'],
+    ['8503054', 'Zürich Triemli', 'Zürich Triemli'],
   ]) {
     assert.equal(destinationName(names, id, label), official);
   }

@@ -37,7 +37,11 @@ test('restores the manual tab selection and search text after reload without lea
     sessionStorage.setItem('tab-test-seeded', '1');
     localStorage.clear();
     localStorage.setItem('fahrplan-state-v2', JSON.stringify({
-      gps: { selected: { id: '8503610', name: 'Zürich, Triemli' }, stops: [], index: 0 },
+      gps: {
+        selected: { id: '8503610', name: 'Zürich, Triemli' },
+        stops: [{ id: '8503610', name: 'Zürich, Triemli', distance: 0 }],
+        index: 0
+      },
       manual: { selected: { id: '8503000', name: 'Zürich HB' }, stops: [], index: 0, manualLocation: 'Zürich HB' }
     }));
   });
@@ -49,16 +53,17 @@ test('restores the manual tab selection and search text after reload without lea
   );
   await page.goto('/');
   await expect(page.locator('#status')).not.toContainText('JavaScript wird gestartet');
+  await expect(page.locator('#nearbyList .stationName')).toHaveText('Zürich, Triemliplatz');
   await page.locator('#manualMode').click();
   await expect(page.locator('#stopSearch')).toHaveValue('Zürich HB');
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).manual.selected.name)).toBe('Zürich HB');
   await page.locator('#gpsMode').click();
-  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).gps.selected.name)).toBe('Zürich, Triemli');
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).gps.selected.name)).toBe('Zürich, Triemliplatz');
   await page.reload();
   await page.locator('#manualMode').click();
   await expect(page.locator('#stopSearch')).toHaveValue('Zürich HB');
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).manual.selected.name)).toBe('Zürich HB');
-  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).gps.selected.name)).toBe('Zürich, Triemli');
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('fahrplan-state-v2')).gps.selected.name)).toBe('Zürich, Triemliplatz');
   expect(errors).toEqual([]);
 });
 

@@ -1,4 +1,4 @@
-import {destinationName, stationName} from '../domain/station-names.js?v=20261209-stops';
+import {destinationName, stationName} from '../domain/station-names.js?v=20261214-triemliplatz';
 
 const OJP_NS = 'http://www.vdv.de/ojp';
 const SIRI_NS = 'http://www.siri.org.uk/siri';

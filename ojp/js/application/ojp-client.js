@@ -1,5 +1,5 @@
-import {locationRequest, parseBoard, parseLocations, parseTripInfo, stopEventRequest, tripInfoRequest} from './ojp-xml.js?v=20261211-reliability';
-import {loadStationNames} from '../domain/station-names.js?v=20261209-stops';
+import {locationRequest, parseBoard, parseLocations, parseTripInfo, stopEventRequest, tripInfoRequest} from './ojp-xml.js?v=20261214-triemliplatz';
+import {loadStationNames} from '../domain/station-names.js?v=20261214-triemliplatz';
 import {mergeStopEvent, stopEventKey} from '../domain/stop-event.js?v=20261211-reliability';
 
 const API = 'https://api.opentransportdata.swiss/ojp20';
