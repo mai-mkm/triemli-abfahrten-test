@@ -1,0 +1,2048 @@
+{
+  "checked_at": "2026-12-16T01:06:26+01:00",
+  "catalog_commit": "cc66007eaca0b0229a501d8e4d7f215b86584e50",
+  "period": [
+    "20261213",
+    "20271211"
+  ],
+  "national": {
+    "archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/5e9c3651-d3c5-47de-bdb9-541160b81f0c/download/gtfs_fp2027_20261210.zip",
+    "crc32": {
+      "agency.txt": "34a528b8",
+      "routes.txt": "b286925f",
+      "trips.txt": "84dcce80",
+      "calendar.txt": "78bec1fa",
+      "calendar_dates.txt": "2b7c4b67",
+      "feed_info.txt": "7bd403c8"
+    },
+    "operator_counts": {
+      "active": 452,
+      "catalog": 445
+    },
+    "raw_route_count": 4485,
+    "active_route_count": 4485,
+    "catalog_route_count": 4381,
+    "shared_route_count": 4331,
+    "active_source_only": [
+      {
+        "route_id": "91-10-E-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "10"
+        ]
+      },
+      {
+        "route_id": "91-11-C-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "11"
+        ]
+      },
+      {
+        "route_id": "91-13-B-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "13"
+        ]
+      },
+      {
+        "route_id": "91-14-E-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "14"
+        ]
+      },
+      {
+        "route_id": "91-15-E-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "15"
+        ]
+      },
+      {
+        "route_id": "91-15-F-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "15"
+        ]
+      },
+      {
+        "route_id": "91-17-E-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "17"
+        ]
+      },
+      {
+        "route_id": "91-18-D-j27-1",
+        "identity": [
+          "46",
+          "109",
+          "S18"
+        ]
+      },
+      {
+        "route_id": "91-19-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "19"
+        ]
+      },
+      {
+        "route_id": "91-1W-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-2-D-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "2"
+        ]
+      },
+      {
+        "route_id": "91-2-H-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "2"
+        ]
+      },
+      {
+        "route_id": "91-3-J-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "3"
+        ]
+      },
+      {
+        "route_id": "91-38-C-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "38"
+        ]
+      },
+      {
+        "route_id": "91-4-B-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "4"
+        ]
+      },
+      {
+        "route_id": "91-4-F-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "4"
+        ]
+      },
+      {
+        "route_id": "91-4-O-j27-1",
+        "identity": [
+          "72",
+          "106",
+          "R4"
+        ]
+      },
+      {
+        "route_id": "91-42-F-j27-1",
+        "identity": [
+          "82",
+          "109",
+          "S42"
+        ]
+      },
+      {
+        "route_id": "91-45-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-46-Y-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-4D-Y-j27-1",
+        "identity": [
+          "82",
+          "103",
+          "IR"
+        ]
+      },
+      {
+        "route_id": "91-4I-Y-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-4K-Y-j27-1",
+        "identity": [
+          "33",
+          "109",
+          "S"
+        ]
+      },
+      {
+        "route_id": "91-5-H-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "5"
+        ]
+      },
+      {
+        "route_id": "91-51-E-j27-1",
+        "identity": [
+          "33",
+          "102",
+          "IC51"
+        ]
+      },
+      {
+        "route_id": "91-56-D-j27-1",
+        "identity": [
+          "33",
+          "106",
+          "RE56"
+        ]
+      },
+      {
+        "route_id": "91-5G-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-5O-Y-j27-1",
+        "identity": [
+          "33",
+          "109",
+          "S"
+        ]
+      },
+      {
+        "route_id": "91-6-K-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "6"
+        ]
+      },
+      {
+        "route_id": "91-6-R-j27-1",
+        "identity": [
+          "11",
+          "106",
+          "R6"
+        ]
+      },
+      {
+        "route_id": "91-7-G-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "7"
+        ]
+      },
+      {
+        "route_id": "91-8-H-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "8"
+        ]
+      },
+      {
+        "route_id": "91-9-I-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "9"
+        ]
+      },
+      {
+        "route_id": "91-9Z-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-A5-Y-j27-1",
+        "identity": [
+          "33",
+          "109",
+          "S"
+        ]
+      },
+      {
+        "route_id": "91-AK-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-AL-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-AP-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-AW-Y-j27-1",
+        "identity": [
+          "11",
+          "117",
+          "EXT"
+        ]
+      },
+      {
+        "route_id": "91-E-A-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "E"
+        ]
+      },
+      {
+        "route_id": "91-M1-j27-1",
+        "identity": [
+          "151",
+          "401",
+          "M1"
+        ]
+      },
+      {
+        "route_id": "91-M2-j27-1",
+        "identity": [
+          "151",
+          "401",
+          "M2"
+        ]
+      },
+      {
+        "route_id": "91-RS3-A-j27-1",
+        "identity": [
+          "800693",
+          "106",
+          "RS3"
+        ]
+      },
+      {
+        "route_id": "91-RS3-j27-1",
+        "identity": [
+          "800693",
+          "106",
+          "RS3"
+        ]
+      },
+      {
+        "route_id": "92-1-I-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "01"
+        ]
+      },
+      {
+        "route_id": "92-1-X-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "1"
+        ]
+      },
+      {
+        "route_id": "92-10-L-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "10"
+        ]
+      },
+      {
+        "route_id": "92-11-N-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "11"
+        ]
+      },
+      {
+        "route_id": "92-11B-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "11B"
+        ]
+      },
+      {
+        "route_id": "92-11T-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "11T"
+        ]
+      },
+      {
+        "route_id": "92-12-N-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "12"
+        ]
+      },
+      {
+        "route_id": "92-12-Q-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "12"
+        ]
+      },
+      {
+        "route_id": "92-13-A-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "13"
+        ]
+      },
+      {
+        "route_id": "92-14-G-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "14"
+        ]
+      },
+      {
+        "route_id": "92-142-C-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "142"
+        ]
+      },
+      {
+        "route_id": "92-2-J-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "02"
+        ]
+      },
+      {
+        "route_id": "92-2-V-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "2"
+        ]
+      },
+      {
+        "route_id": "92-21-C-j27-1",
+        "identity": [
+          "820",
+          "700",
+          "21"
+        ]
+      },
+      {
+        "route_id": "92-22-F-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "22"
+        ]
+      },
+      {
+        "route_id": "92-23-G-j27-1",
+        "identity": [
+          "849",
+          "700",
+          "23"
+        ]
+      },
+      {
+        "route_id": "92-267-A-j27-1",
+        "identity": [
+          "834",
+          "700",
+          "267"
+        ]
+      },
+      {
+        "route_id": "92-3-H-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "03"
+        ]
+      },
+      {
+        "route_id": "92-30-A-j27-1",
+        "identity": [
+          "820",
+          "700",
+          "30"
+        ]
+      },
+      {
+        "route_id": "92-33-K-j27-1",
+        "identity": [
+          "7256",
+          "700",
+          "33"
+        ]
+      },
+      {
+        "route_id": "92-4-M-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "04"
+        ]
+      },
+      {
+        "route_id": "92-4-V-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "4"
+        ]
+      },
+      {
+        "route_id": "92-4-W-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "4"
+        ]
+      },
+      {
+        "route_id": "92-40-D-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "40"
+        ]
+      },
+      {
+        "route_id": "92-41-H-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "41"
+        ]
+      },
+      {
+        "route_id": "92-42-F-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "42"
+        ]
+      },
+      {
+        "route_id": "92-430-D-j27-1",
+        "identity": [
+          "773",
+          "700",
+          "430"
+        ]
+      },
+      {
+        "route_id": "92-5-V-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "5"
+        ]
+      },
+      {
+        "route_id": "92-5-W-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "5"
+        ]
+      },
+      {
+        "route_id": "92-56-B-j27-1",
+        "identity": [
+          "7256",
+          "700",
+          "56"
+        ]
+      },
+      {
+        "route_id": "92-57-A-j27-1",
+        "identity": [
+          "7256",
+          "700",
+          "57"
+        ]
+      },
+      {
+        "route_id": "92-591-A-j27-1",
+        "identity": [
+          "7078",
+          "700",
+          "591"
+        ]
+      },
+      {
+        "route_id": "92-591-B-j27-1",
+        "identity": [
+          "7078",
+          "715",
+          "591"
+        ]
+      },
+      {
+        "route_id": "92-611-D-j27-1",
+        "identity": [
+          "815",
+          "705",
+          "611"
+        ]
+      },
+      {
+        "route_id": "92-7-U-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "7"
+        ]
+      },
+      {
+        "route_id": "92-702-A-j27-1",
+        "identity": [
+          "849",
+          "700",
+          "702"
+        ]
+      },
+      {
+        "route_id": "92-8-P-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "8"
+        ]
+      },
+      {
+        "route_id": "92-80-B-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "80"
+        ]
+      },
+      {
+        "route_id": "92-82-B-j27-1",
+        "identity": [
+          "87_SIB",
+          "700",
+          "82"
+        ]
+      },
+      {
+        "route_id": "92-820-j27-1",
+        "identity": [
+          "797",
+          "700",
+          "820"
+        ]
+      },
+      {
+        "route_id": "92-90-j27-1",
+        "identity": [
+          "7046",
+          "700",
+          "90"
+        ]
+      },
+      {
+        "route_id": "92-A-A-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "A"
+        ]
+      },
+      {
+        "route_id": "92-A-B-j27-1",
+        "identity": [
+          "87_RDT",
+          "700",
+          "A"
+        ]
+      },
+      {
+        "route_id": "92-A00-P-j27-1",
+        "identity": [
+          "87_EVA",
+          "700",
+          "05"
+        ]
+      },
+      {
+        "route_id": "92-A01-0-j27-1",
+        "identity": [
+          "7250",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-A01-7-j27-1",
+        "identity": [
+          "7250",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A02-B-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-A02-V-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A06-M-j27-1",
+        "identity": [
+          "7259",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A06-N-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A08-U-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A09-F-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-A0A-6-j27-1",
+        "identity": [
+          "7252",
+          "700",
+          "EV15"
+        ]
+      },
+      {
+        "route_id": "92-A0B-1-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A0C-F-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "6"
+        ]
+      },
+      {
+        "route_id": "92-B-A-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "B"
+        ]
+      },
+      {
+        "route_id": "92-B-C-j27-1",
+        "identity": [
+          "87_RDT",
+          "700",
+          "B"
+        ]
+      },
+      {
+        "route_id": "92-C-A-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "C"
+        ]
+      },
+      {
+        "route_id": "92-C20-+-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "C20+"
+        ]
+      },
+      {
+        "route_id": "92-C21-A-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "C21"
+        ]
+      },
+      {
+        "route_id": "92-C50-+-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "C50+"
+        ]
+      },
+      {
+        "route_id": "92-C53-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "C53"
+        ]
+      },
+      {
+        "route_id": "92-D-B-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "D"
+        ]
+      },
+      {
+        "route_id": "92-E-G-j27-1",
+        "identity": [
+          "841",
+          "700",
+          "E"
+        ]
+      },
+      {
+        "route_id": "92-E-H-j27-1",
+        "identity": [
+          "841",
+          "700",
+          "E"
+        ]
+      },
+      {
+        "route_id": "92-EV-B-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-EV-C-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-EV-D-j27-1",
+        "identity": [
+          "7230",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-EV-L-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-EV1-A-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV1-B-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV1-C-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV1-G-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV1-O-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV1-T-j27-1",
+        "identity": [
+          "7230",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV1-Y-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV2-1-j27-1",
+        "identity": [
+          "823",
+          "700",
+          "EV21"
+        ]
+      },
+      {
+        "route_id": "92-EV2-A-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-EV2-B-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-EV2-S-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-EV3-A-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-C-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-F-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-N-j27-1",
+        "identity": [
+          "7250",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-O-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-Y-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-Z-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV4-A-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV4-D-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV4-H-j27-1",
+        "identity": [
+          "7250",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV4-I-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV5-E-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV5"
+        ]
+      },
+      {
+        "route_id": "92-EV7-W-j27-1",
+        "identity": [
+          "7259",
+          "700",
+          "EV7"
+        ]
+      },
+      {
+        "route_id": "92-EV8-S-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV8"
+        ]
+      },
+      {
+        "route_id": "92-EV9-J-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV9"
+        ]
+      },
+      {
+        "route_id": "92-K45-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "K45"
+        ]
+      },
+      {
+        "route_id": "92-M-A-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "M"
+        ]
+      },
+      {
+        "route_id": "92-M52-j27-1",
+        "identity": [
+          "883",
+          "705",
+          "M52"
+        ]
+      },
+      {
+        "route_id": "92-N-C-j27-1",
+        "identity": [
+          "87_BUT",
+          "700",
+          "N"
+        ]
+      },
+      {
+        "route_id": "92-N28-A-j27-1",
+        "identity": [
+          "723",
+          "705",
+          "N28"
+        ]
+      },
+      {
+        "route_id": "92-N60-j27-1",
+        "identity": [
+          "723",
+          "705",
+          "N60"
+        ]
+      },
+      {
+        "route_id": "92-P17-3-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "P173"
+        ]
+      },
+      {
+        "route_id": "92-P47-j27-1",
+        "identity": [
+          "87_LEX",
+          "700",
+          "P47"
+        ]
+      },
+      {
+        "route_id": "92-T1-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "T1"
+        ]
+      },
+      {
+        "route_id": "92-T2-j27-1",
+        "identity": [
+          "87_TAC",
+          "700",
+          "T2"
+        ]
+      },
+      {
+        "route_id": "93-23-B-j27-1",
+        "identity": [
+          "849",
+          "1400",
+          "23"
+        ]
+      },
+      {
+        "route_id": "96-110-5-j27-1",
+        "identity": [
+          "801",
+          "700",
+          "156"
+        ]
+      },
+      {
+        "route_id": "96-180-3-j27-1",
+        "identity": [
+          "801",
+          "700",
+          "217"
+        ]
+      },
+      {
+        "route_id": "96-199-5-j27-1",
+        "identity": [
+          "801",
+          "700",
+          "E"
+        ]
+      },
+      {
+        "route_id": "96-292-5-j27-1",
+        "identity": [
+          "801",
+          "715",
+          "711"
+        ]
+      }
+    ],
+    "catalog_only": [
+      {
+        "route_id": "91-1-L-j27-1",
+        "identity": [
+          "72",
+          "117",
+          "1"
+        ]
+      },
+      {
+        "route_id": "91-10-G-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "10"
+        ]
+      },
+      {
+        "route_id": "91-11-F-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "11"
+        ]
+      },
+      {
+        "route_id": "91-13-D-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "13"
+        ]
+      },
+      {
+        "route_id": "91-14-F-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "14"
+        ]
+      },
+      {
+        "route_id": "91-15-A-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "15"
+        ]
+      },
+      {
+        "route_id": "91-17-H-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "17"
+        ]
+      },
+      {
+        "route_id": "91-18-B-j27-1",
+        "identity": [
+          "46",
+          "109",
+          "S18"
+        ]
+      },
+      {
+        "route_id": "91-2-X-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "2"
+        ]
+      },
+      {
+        "route_id": "91-3-Z-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "3"
+        ]
+      },
+      {
+        "route_id": "91-4-H-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "4"
+        ]
+      },
+      {
+        "route_id": "91-5-P-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "5"
+        ]
+      },
+      {
+        "route_id": "91-6-C-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "6"
+        ]
+      },
+      {
+        "route_id": "91-7-E-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "7"
+        ]
+      },
+      {
+        "route_id": "91-8-D-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "8"
+        ]
+      },
+      {
+        "route_id": "91-9-C-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "9"
+        ]
+      },
+      {
+        "route_id": "91-E-B-j27-1",
+        "identity": [
+          "849",
+          "900",
+          "E"
+        ]
+      },
+      {
+        "route_id": "91-M1-A-j27-1",
+        "identity": [
+          "151",
+          "401",
+          "M1"
+        ]
+      },
+      {
+        "route_id": "91-M2-A-j27-1",
+        "identity": [
+          "151",
+          "401",
+          "M2"
+        ]
+      },
+      {
+        "route_id": "92-30-B-j27-1",
+        "identity": [
+          "820",
+          "700",
+          "30"
+        ]
+      },
+      {
+        "route_id": "92-400-A-j27-1",
+        "identity": [
+          "138",
+          "705",
+          "400"
+        ]
+      },
+      {
+        "route_id": "92-611-E-j27-1",
+        "identity": [
+          "815",
+          "705",
+          "611"
+        ]
+      },
+      {
+        "route_id": "92-A00-O-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-A01-L-j27-1",
+        "identity": [
+          "7259",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-A01-T-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A02-9-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A02-C-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-A02-L-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A02-R-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-A04-T-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-A05-A-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-A05-M-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-A05-X-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-A06-F-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-A07-E-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-A07-Q-j27-1",
+        "identity": [
+          "7230",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-A0A-N-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV2"
+        ]
+      },
+      {
+        "route_id": "92-EV-G-j27-1",
+        "identity": [
+          "7096",
+          "700",
+          "EV"
+        ]
+      },
+      {
+        "route_id": "92-EV1-J-j27-1",
+        "identity": [
+          "7230",
+          "700",
+          "EV1"
+        ]
+      },
+      {
+        "route_id": "92-EV3-B-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-M-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV3-X-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV3"
+        ]
+      },
+      {
+        "route_id": "92-EV4-C-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV4-L-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV4-P-j27-1",
+        "identity": [
+          "7231",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-EV4-U-j27-1",
+        "identity": [
+          "7259",
+          "700",
+          "EV4"
+        ]
+      },
+      {
+        "route_id": "92-M52-A-j27-1",
+        "identity": [
+          "883",
+          "705",
+          "M52"
+        ]
+      },
+      {
+        "route_id": "92-N28-B-j27-1",
+        "identity": [
+          "723",
+          "700",
+          "N28"
+        ]
+      },
+      {
+        "route_id": "93-23-A-j27-1",
+        "identity": [
+          "849",
+          "1400",
+          "23"
+        ]
+      },
+      {
+        "route_id": "96-292-B-j27-1",
+        "identity": [
+          "801",
+          "715",
+          "711"
+        ]
+      }
+    ],
+    "shared_identity_differences": [
+      {
+        "route_id": "92-21-F-j27-1",
+        "catalog": [
+          "820",
+          "700",
+          "21"
+        ],
+        "source": [
+          "87_EVA",
+          "700",
+          "21"
+        ]
+      }
+    ],
+    "line_group_counts": {
+      "active": 3822,
+      "catalog": 3747,
+      "source_only": 81,
+      "catalog_only": 6
+    }
+  },
+  "zurich": {
+    "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+    "crc32": {
+      "agency.txt": "f3fb85db",
+      "routes.txt": "b2208900",
+      "trips.txt": "529ad13a",
+      "calendar.txt": "b1ed8a67",
+      "calendar_dates.txt": "44f994ad"
+    },
+    "route_count": 389,
+    "new_route_ids": [],
+    "removed_route_ids": [
+      "41-853-P-j27-1"
+    ],
+    "previous_city_route_fields_available": true,
+    "city_route_palette_differences": [],
+    "previous_city_catalog_palettes_compared": 261,
+    "previous_city_catalog_palette_differences": [],
+    "previous_city_catalog_palettes_unresolved": 1
+  },
+  "color_candidates": {
+    "new_or_previously_uncertain": [
+      {
+        "route_id": "91-10-E-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "10",
+        "city_route_ids": {
+          "1-10-P-j27-1": 1759
+        },
+        "new": [
+          "#E12472",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-10-G-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-11-C-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "11",
+        "city_route_ids": {
+          "1-11-P-j27-1": 1146
+        },
+        "new": [
+          "#00892F",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-11-F-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-13-B-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "13",
+        "city_route_ids": {
+          "1-13-P-j27-1": 1195
+        },
+        "new": [
+          "#FFCC00",
+          "#000000"
+        ],
+        "previous_catalog_ids": [
+          "91-13-D-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-14-E-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "14",
+        "city_route_ids": {
+          "1-14-P-j27-1": 1360
+        },
+        "new": [
+          "#008DC5",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-14-F-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-15-E-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "15",
+        "city_route_ids": {
+          "1-15-P-j27-1": 1462
+        },
+        "new": [
+          "#E20A16",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-15-A-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-17-E-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "17",
+        "city_route_ids": {
+          "1-17-P-j27-1": 1530
+        },
+        "new": [
+          "#8E224D",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-17-H-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-2-H-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "2",
+        "city_route_ids": {
+          "1-2-P-j27-1": 1274
+        },
+        "new": [
+          "#E20A16",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-2-X-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-3-J-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "3",
+        "city_route_ids": {
+          "1-3-P-j27-1": 1526
+        },
+        "new": [
+          "#00892F",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-3-Z-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-4-F-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "4",
+        "city_route_ids": {
+          "1-4-P-j27-1": 1784
+        },
+        "new": [
+          "#11296F",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-4-H-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-5-H-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "5",
+        "city_route_ids": {
+          "1-5-P-j27-1": 942
+        },
+        "new": [
+          "#734522",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-5-P-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-6-K-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "6",
+        "city_route_ids": {
+          "1-6-P-j27-1": 1963
+        },
+        "new": [
+          "#CA7D3C",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-6-C-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-7-G-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "7",
+        "city_route_ids": {
+          "1-7-P-j27-1": 1935
+        },
+        "new": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-7-E-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-8-H-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "8",
+        "city_route_ids": {
+          "1-8-P-j27-1": 1516
+        },
+        "new": [
+          "#8AB51F",
+          "#000000"
+        ],
+        "previous_catalog_ids": [
+          "91-8-D-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-9-I-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "9",
+        "city_route_ids": {
+          "1-9-P-j27-1": 2106
+        },
+        "new": [
+          "#11296F",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-9-C-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "91-E-A-j27-1",
+        "operator": "849",
+        "mode": "900",
+        "line": "E",
+        "city_route_ids": {
+          "1-1-P-j27-1": 2
+        },
+        "new": [
+          "#E20A16",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [
+          "91-E-B-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "92-702-A-j27-1",
+        "operator": "849",
+        "mode": "700",
+        "line": "702",
+        "city_route_ids": {
+          "8-702-P-j27-1": 130
+        },
+        "new": [
+          "#734522",
+          "#FFFFFF"
+        ],
+        "previous_catalog_ids": [],
+        "old": null
+      },
+      {
+        "route_id": "93-23-B-j27-1",
+        "operator": "849",
+        "mode": "1400",
+        "line": "23",
+        "city_route_ids": {
+          "15-23-P-j27-1": 1128
+        },
+        "new": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "previous_catalog_ids": [
+          "93-23-A-j27-1"
+        ],
+        "old": null
+      },
+      {
+        "route_id": "96-180-3-j27-1",
+        "operator": "801",
+        "mode": "700",
+        "line": "217",
+        "city_route_ids": {
+          "61-217-P-j27-1": 887
+        },
+        "new": [
+          "#FFCC00",
+          "#000000"
+        ],
+        "previous_catalog_ids": [
+          "96-173-1-j27-1",
+          "96-284-3-j27-1"
+        ],
+        "old": null
+      }
+    ],
+    "changed_confirmed_city_palettes": [],
+    "validity": "2026-12-13 bis 2027-12-11, nach Abgleich der Fahrttage und gemeinsamer original_trip_id",
+    "review_status": "Geprüfte Quellenzuordnungen auf dem Arbeitsbranch. Veröffentlichung ausstehend."
+  },
+  "tram_14": {
+    "stop_id": "8503610",
+    "departure": "2026-12-16T07:06:00+0100",
+    "trip_id": ".ojp-91-14-E.1.TA.1331.j27",
+    "national_route_id": "91-14-E-j27-1",
+    "published_catalog_route_id": "91-14-F-j27-1",
+    "national_route_active": true,
+    "catalog_route_active_in_source": false,
+    "compatible_city_journeys": {
+      "1-14-P-j27-1": 1360
+    },
+    "source_palette": [
+      "#008DC5",
+      "#FFFFFF"
+    ],
+    "standard_app_actual_payload_result": [
+      "#FFFFFF",
+      "#000000"
+    ],
+    "ojp_live_payload_verified": false
+  },
+  "atlas": {
+    "source": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "public_integration_or_production_export_found": false
+  },
+  "audit_runtime_seconds": 25.601,
+  "checks": {
+    "repository_main_verified": true,
+    "syntax_check": "passed",
+    "node_test_files_passed": 8,
+    "node_test_duration_seconds": 8.548
+  }
+}
