@@ -1,0 +1,1774 @@
+{
+  "publication_date": "2026-12-18",
+  "validated_at": "2026-12-18T18:37:02+01:00",
+  "previous_published_commit": "a6739ea1c6ab73e797cdeb1eae3434f2bcec7c50",
+  "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+  "policies": {
+    "funicular_standard": "Weisser Hintergrund und schwarze Schrift für GTFS-Gruppe 1400.",
+    "rail_category_neutral": "Neutrale Darstellung für im Fahrgastangebot belegte Sammelbezeichnungen.",
+    "named_ship_neutral": "Weiss mit schwarzer Schrift für offiziell unter einem Namen oder einer Strecke ohne eigene Linienplakette dargestellte Schiffsverbindungen."
+  },
+  "years": {
+    "2026": {
+      "funicular_routes": 53,
+      "funicular_open_groups_resolved": 35,
+      "funicular_route_ids": [
+        "93-110-j26-1",
+        "93-111-j26-1",
+        "93-112-j26-1",
+        "93-16-Y-j26-1",
+        "93-200-3-j26-1",
+        "93-201-6-j26-1",
+        "93-202-0-j26-1",
+        "93-203-0-j26-1",
+        "93-204-5-j26-1",
+        "93-22-j26-1",
+        "93-222-5-j26-1",
+        "93-229-A-j26-1",
+        "93-23-A-j26-1",
+        "93-23-j26-1",
+        "93-230-A-j26-1",
+        "93-235-0-j26-1",
+        "93-235-1-j26-1",
+        "93-235-5-j26-1",
+        "93-236-0-j26-1",
+        "93-236-1-j26-1",
+        "93-24-j26-1",
+        "93-240-5-j26-1",
+        "93-246-3-j26-1",
+        "93-247-0-j26-1",
+        "93-247-5-j26-1",
+        "93-25-j26-1",
+        "93-251-0-j26-1",
+        "93-251-5-j26-1",
+        "93-253-3-j26-1",
+        "93-255-4-j26-1",
+        "93-256-6-j26-1",
+        "93-257-7-j26-1",
+        "93-260-3-j26-1",
+        "93-262-0-j26-1",
+        "93-265-0-j26-1",
+        "93-265-2-j26-1",
+        "93-265-3-j26-1",
+        "93-271-0-j26-1",
+        "93-276-7-j26-1",
+        "93-284-0-j26-1",
+        "93-5Y-Y-j26-1",
+        "93-6L-Y-j26-1",
+        "93-6N-Y-j26-1",
+        "93-6W-Y-j26-1",
+        "93-6Z-Y-j26-1",
+        "93-71-Y-j26-1",
+        "93-76-Y-j26-1",
+        "93-8E-Y-j26-1",
+        "93-F-Y-j26-1",
+        "93-J-Y-j26-1",
+        "93-LAS-j26-1",
+        "93-TG-j26-1",
+        "93-VCP-j26-1"
+      ],
+      "open_groups_remaining": 631
+    },
+    "2027": {
+      "funicular_routes": 54,
+      "funicular_open_groups_resolved": 41,
+      "funicular_route_ids": [
+        "93-110-j27-1",
+        "93-111-j27-1",
+        "93-112-j27-1",
+        "93-16-Y-j27-1",
+        "93-200-3-j27-1",
+        "93-201-6-j27-1",
+        "93-202-0-j27-1",
+        "93-203-0-j27-1",
+        "93-204-B-j27-1",
+        "93-214-3-j27-1",
+        "93-214-A-j27-1",
+        "93-22-j27-1",
+        "93-220-1-j27-1",
+        "93-222-5-j27-1",
+        "93-229-C-j27-1",
+        "93-23-A-j27-1",
+        "93-23-j27-1",
+        "93-230-A-j27-1",
+        "93-230-D-j27-1",
+        "93-235-0-j27-1",
+        "93-235-1-j27-1",
+        "93-235-5-j27-1",
+        "93-236-0-j27-1",
+        "93-236-1-j27-1",
+        "93-24-j27-1",
+        "93-240-5-j27-1",
+        "93-246-3-j27-1",
+        "93-247-0-j27-1",
+        "93-247-5-j27-1",
+        "93-247-A-j27-1",
+        "93-25-j27-1",
+        "93-251-5-j27-1",
+        "93-253-3-j27-1",
+        "93-255-4-j27-1",
+        "93-256-6-j27-1",
+        "93-257-7-j27-1",
+        "93-260-3-j27-1",
+        "93-262-0-j27-1",
+        "93-265-0-j27-1",
+        "93-265-2-j27-1",
+        "93-265-3-j27-1",
+        "93-271-0-j27-1",
+        "93-276-7-j27-1",
+        "93-284-0-j27-1",
+        "93-5Y-Y-j27-1",
+        "93-6L-Y-j27-1",
+        "93-6W-Y-j27-1",
+        "93-6Z-Y-j27-1",
+        "93-71-Y-j27-1",
+        "93-76-Y-j27-1",
+        "93-8E-Y-j27-1",
+        "93-LAS-j27-1",
+        "93-TG-j27-1",
+        "93-VCP-j27-1"
+      ],
+      "open_groups_remaining": 472
+    }
+  },
+  "ship_or_rail_changes": [
+    {
+      "route_id": "94-310-0-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "3100",
+        "status": "default"
+      },
+      "after": {
+        "line": "3100",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3100.pdf",
+        "title": "3100 Lausanne-Ouchy - St-Gingolph (Lac Léman) État: 28. Octobre 2026",
+        "sha256": "bb10bcb8b597eefcc3a1d7a6ae65d883379639a099f3d447a1def400f6288fce",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "St-Gingolph (Suisse) (lac)",
+          "Vevey-Marché (lac)",
+          "Lausanne-Ouchy (lac)",
+          "Cully (lac)",
+          "Villeneuve VD (lac)",
+          "Bouveret (lac)",
+          "Château-de-Chillon (lac)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-315-0-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "3150",
+        "status": "default"
+      },
+      "after": {
+        "line": "3150",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3150.pdf",
+        "title": "3150 Lausanne-Ouchy - Genève (Lac Léman) État: 2. Novembre 2026",
+        "sha256": "afe441d6d431b815df2052c5d07421b623f06a0fe363f26c358db4b98398eb96",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Genève-Mt-Blanc (lac)",
+          "Yvoire (F) (lac)",
+          "Nyon (lac)",
+          "Lausanne-Ouchy (lac)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-315-4-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "3154",
+        "status": "default"
+      },
+      "after": {
+        "line": "3154",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3154.pdf",
+        "title": "3154 Genève-Mont-Blanc – Bellevue GE (Lac Léman)",
+        "sha256": "ff28bcc40f338ce9464c6f65dd39eeab3435845fdaa0ba93eba56b70c84e977b",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.cgn.ch"
+        ],
+        "destinations": [
+          "Genève-Jardin-Anglais (lac)",
+          "Genève-Mt-Blanc (lac)",
+          "Hermance (lac)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-320-1-j27-1",
+      "agency": "3181",
+      "mode": "1000",
+      "before": {
+        "line": "3201",
+        "status": "default"
+      },
+      "after": {
+        "line": "3201",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3201.pdf",
+        "title": "3201 Lac de Joux État: 15. Septembre 2026",
+        "sha256": "c29e4df7157fa98ab2ae1842d8a80b8b70ec8ec8467f1e3b01a2a815dcd84b29",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.caprice2.ch",
+          "www.tp-info.ch"
+        ],
+        "destinations": [
+          "Le Pont (lac)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-0-j27-1",
+      "agency": "189",
+      "mode": "1000",
+      "before": {
+        "line": "3210",
+        "status": "default"
+      },
+      "after": {
+        "line": "3210",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3210.pdf",
+        "title": "3210 Neuchâtel - Cudrefin - Portalban - Neuchâtel (Lac de Neuchâtel) État: 26. Août 2026",
+        "sha256": "c81277893af29ed7f55ba4df415e7785f4e112800e1f6deb163fcda95ee66b04",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lnm.ch",
+          "www.tp-info.ch"
+        ],
+        "destinations": [
+          "Neuchâtel (bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-1-j27-1",
+      "agency": "189",
+      "mode": "1000",
+      "before": {
+        "line": "3211",
+        "status": "default"
+      },
+      "after": {
+        "line": "3211",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3211.pdf",
+        "title": "3211 Yverdon-les-Bains - St-Aubin-Yverdon-les-Bains (Lac de Neuchâtel) État: 10. Septembre 2026",
+        "sha256": "9d1b7c15b1374ca6933d36dae743d860352288b06e2977432e1d7fe0e8ecc4b0",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lnm.ch",
+          "www.tp-info.ch"
+        ],
+        "destinations": [
+          "Yverdon-les-Bains (bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-2-j27-1",
+      "agency": "189",
+      "mode": "1000",
+      "before": {
+        "line": "3212",
+        "status": "default"
+      },
+      "after": {
+        "line": "3212",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3212.pdf",
+        "title": "3212 Neuchâtel - La Sauge - Murten/Morat (Canal de la Broye) État: 10. Septembre 2026",
+        "sha256": "521e79db1d3b1ae993101ad2e9defce928fdfef1ece1277c3e5691b3da11f5a5",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lnm.ch",
+          "www.tp-info.ch"
+        ],
+        "destinations": [
+          "Neuchâtel (bateau)",
+          "Neuchâtel",
+          "Murten/Morat (Schiff/bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-3-j27-1",
+      "agency": "189",
+      "mode": "1000",
+      "before": {
+        "line": "3213",
+        "status": "default"
+      },
+      "after": {
+        "line": "3213",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3213.pdf",
+        "title": "3213 Murten/Morat - Praz - Môtier - Vallamand - Faoug - Murten/Morat État: 10. Septembre 2026",
+        "sha256": "7f0b59a45640a702a1788dc5f0102c2b07d5afa7c5ccce27a41059a50b3ff117",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lnm.ch",
+          "www.tp-info.ch"
+        ],
+        "destinations": [
+          "Murten/Morat (Schiff/bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-4-j27-1",
+      "agency": "189",
+      "mode": "1000",
+      "before": {
+        "line": "3214",
+        "status": "default"
+      },
+      "after": {
+        "line": "3214",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3214.pdf",
+        "title": "3214 Neuchâtel - Estavayer-le-Lac - Chevroux (Lac de Neuchâtel) État: 10. Septembre 2026",
+        "sha256": "563cde7c04eee394c63861b330564702e3a90b70f8881846592bc09e876d31ed",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lnm.ch",
+          "www.tp-info.ch"
+        ],
+        "destinations": [
+          "Neuchâtel (bateau)",
+          "Estavayer-le-Lac (bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-5-j27-1",
+      "agency": "189",
+      "mode": "1000",
+      "before": {
+        "line": "3215",
+        "status": "default"
+      },
+      "after": {
+        "line": "3215",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3215.pdf",
+        "title": "3215 Biel/Bienne - Neuchâtel - Murten/Morat",
+        "sha256": "58dbb19328382b7218be408eb1b606a29ef1ef3f59f8514173a0cce9a539a2d1",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.bielersee.ch",
+          "www.lnm.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Murten/Morat (Schiff/bateau)",
+          "Neuchâtel (bateau)",
+          "Biel/Bienne (Schiff/bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-6-j27-1",
+      "agency": "182",
+      "mode": "1000",
+      "before": {
+        "line": "3216",
+        "status": "default"
+      },
+      "after": {
+        "line": "3216",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3216.pdf",
+        "title": "3216 Biel/Bienne - Solothurn (Aarefahrt/L'Aar) Stand: 25. August 2026",
+        "sha256": "c5aec6f5a99f01c09c55f6cea8b16e49da5f3fb60c1eb9231a5518a149c5cd48",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.bielersee.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Solothurn (Schiff)",
+          "Grenchen (Schiff)",
+          "Biel/Bienne (Schiff/bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-7-j27-1",
+      "agency": "182",
+      "mode": "1000",
+      "before": {
+        "line": "3217",
+        "status": "default"
+      },
+      "after": {
+        "line": "3217",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3217.pdf",
+        "title": "3217 Biel/Bienne - Erlach (Bielersee/Lac de Bienne) Stand: 15. Oktober 2026",
+        "sha256": "8d76367a75a88cb06433625bd0e05fae79f143038735c76493775be7af8ac9a6",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Erlach (Schiff)",
+          "Biel/Bienne (Schiff/bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-321-A-j27-1",
+      "agency": "182",
+      "mode": "1000",
+      "before": {
+        "line": "3215",
+        "status": "default"
+      },
+      "after": {
+        "line": "3215",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3215.pdf",
+        "title": "3215 Biel/Bienne - Neuchâtel - Murten/Morat",
+        "sha256": "58dbb19328382b7218be408eb1b606a29ef1ef3f59f8514173a0cce9a539a2d1",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.bielersee.ch",
+          "www.lnm.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Murten/Morat (Schiff/bateau)",
+          "Biel/Bienne (Schiff/bateau)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-331-0-j27-1",
+      "agency": "192",
+      "mode": "1000",
+      "before": {
+        "line": "3310",
+        "status": "default"
+      },
+      "after": {
+        "line": "3310",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3310.pdf",
+        "title": "3310 Thun - Interlaken (Thunersee) Stand: 22. Oktober 2026",
+        "sha256": "791ed928c016af08065477d77302c89054ce7c8ce4417560e9e983c22731a5f9",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Spiez Schiffstation",
+          "Interlaken West (See)",
+          "Thun (See)",
+          "Beatenbucht (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-347-0-j27-1",
+      "agency": "183",
+      "mode": "1000",
+      "before": {
+        "line": "3470",
+        "status": "default"
+      },
+      "after": {
+        "line": "3470",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3470.pdf",
+        "title": "3470 Interlaken - Brienz (Brienzersee) Stand: 22. Oktober 2026",
+        "sha256": "19e9db3479c336fe391576295fecd96ea59f94d740d2825fcd84ac9b15c612ff",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Iseltwald (See)",
+          "Brienz (See)",
+          "Interlaken Ost (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-350-0-j27-1",
+      "agency": "3199",
+      "mode": "1000",
+      "before": {
+        "line": "3500",
+        "status": "default"
+      },
+      "after": {
+        "line": "3500",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3500.pdf",
+        "title": "3500 Sarnersee Stand: 14. Juli 2026",
+        "sha256": "03a5e990af4a2f5f57a2fd623040aa12419bc3fdde462dab906430b85daa1b1c",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.ms-seestern.ch"
+        ],
+        "destinations": [
+          "Sarnen Seefeld"
+        ]
+      }
+    },
+    {
+      "route_id": "94-360-0-j27-1",
+      "agency": "185",
+      "mode": "1000",
+      "before": {
+        "line": "3600",
+        "status": "default"
+      },
+      "after": {
+        "line": "3600",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://www.lakelucerne.ch/de/informationen/fahrplan-schiffseinsaetze/",
+        "title": "Luzern, Weggis, Vitznau, Brunnen und Flüelen",
+        "published_period": "19.10.2026–16.04.2027",
+        "destinations": [
+          "Brunnen (See)",
+          "Vitznau",
+          "Luzern Bahnhofquai",
+          "Flüelen (See)",
+          "Beckenried (See)",
+          "Weggis",
+          "Treib",
+          "Rütli"
+        ]
+      }
+    },
+    {
+      "route_id": "94-360-1-j27-1",
+      "agency": "185",
+      "mode": "1000",
+      "before": {
+        "line": "3601",
+        "status": "default"
+      },
+      "after": {
+        "line": "3601",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3601.pdf",
+        "title": "3601 Luzern - Stansstad - Alpnachstad (Vierwaldstättersee) Stand: 30. September 2026",
+        "sha256": "0c6bbba0d014041e9a4600f32fd8536ede95c6b7711e9fda75fb24e240f08a4b",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lakelucerne.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Alpnachstad (See)",
+          "Luzern Bahnhofquai"
+        ]
+      }
+    },
+    {
+      "route_id": "94-360-2-j27-1",
+      "agency": "185",
+      "mode": "1000",
+      "before": {
+        "line": "3602",
+        "status": "default"
+      },
+      "after": {
+        "line": "3602",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3602.pdf",
+        "title": "3602 Luzern - Kehrsiten-Bürgenstock (Vierwaldstättersee), alle Verbindungen Stand: 30. September 2026",
+        "sha256": "8d764c560b2e76dfefed7971ad54a74bb07d81bbd97aea1e2dad3a653729eeb5",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lakelucerne.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Kehrsiten-Bürgenstock",
+          "Luzern Bahnhofquai"
+        ]
+      }
+    },
+    {
+      "route_id": "94-360-3-j27-1",
+      "agency": "185",
+      "mode": "1000",
+      "before": {
+        "line": "3603",
+        "status": "default"
+      },
+      "after": {
+        "line": "3603",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3603.pdf",
+        "title": "3603 Luzern - Küssnacht am Rigi Stand: 30. September 2026",
+        "sha256": "9325b0ef7caaffdbfca8f6dbc8fad7f387688619a0e22aa588f29b3c8b688a80",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lakelucerne.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Küssnacht am Rigi (See)",
+          "Luzern Bahnhofquai"
+        ]
+      }
+    },
+    {
+      "route_id": "94-360-4-j27-1",
+      "agency": "185",
+      "mode": "1000",
+      "before": {
+        "line": "3604",
+        "status": "default"
+      },
+      "after": {
+        "line": "3604",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3604.pdf",
+        "title": "3604 Luzern - Meggenhorn (Vierwaldstättersee) Stand: 30. September 2026",
+        "sha256": "2b929df5c6506b8d09b7e7ab01aa8c02369a95dc3345130a20ba2d26ee08d233",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lakelucerne.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Meggenhorn",
+          "Luzern Bahnhofquai"
+        ]
+      }
+    },
+    {
+      "route_id": "94-360-5-j27-1",
+      "agency": "185",
+      "mode": "1000",
+      "before": {
+        "line": "3605",
+        "status": "default"
+      },
+      "after": {
+        "line": "3605",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3605.pdf",
+        "title": "3605 Luzern-Kastanienbaum (Vierwaldstättersee) Stand: 30. September 2026",
+        "sha256": "ba25077ef4835f565549971aa0fb77d94fbaba2084dcd4f5e4e7f0476a64d28f",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.lakelucerne.ch",
+          "www.oev-info.ch"
+        ],
+        "destinations": [
+          "Luzern Bahnhofquai"
+        ]
+      }
+    },
+    {
+      "route_id": "94-361-0-j27-1",
+      "agency": "3190",
+      "mode": "1000",
+      "before": {
+        "line": "3610",
+        "status": "default"
+      },
+      "after": {
+        "line": "3610",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3610.pdf",
+        "title": "3610 Autofähre Beckenried - Gersau (Vierwaldstättersee) Stand: 14. Juli 2026",
+        "sha256": "29e84bfc7bbf77431a00244b061241cbcb2d4f67de59ebc501144df0c6f42c39",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.autofaehre.ch"
+        ],
+        "destinations": [
+          "Gersau Förstli (Fähre)",
+          "Beckenried Niederdorf (Fähre)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-363-0-j27-1",
+      "agency": "190",
+      "mode": "1000",
+      "before": {
+        "line": "3630",
+        "status": "default"
+      },
+      "after": {
+        "line": "3630",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://lakelocarno.com/",
+        "title": "Ascona–Locarno und Brissago",
+        "national_field": "https://widgets.oev-info.ch/publikation/jahresfpl/3630.pdf",
+        "destinations": [
+          "Locarno (lago)",
+          "Ascona (lago)",
+          "Isole di Brissago",
+          "Brissago (lago)",
+          "Cannobio (lago)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-365-1-j27-1",
+      "agency": "181",
+      "mode": "1000",
+      "before": {
+        "line": "3651",
+        "status": "default"
+      },
+      "after": {
+        "line": "3651",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3651.pdf",
+        "title": "3651 Meisterschwanden - Beinwil am See (Hallwilersee) Stand: 23. Juli 2026",
+        "sha256": "b1a5f39b289d0d4bcd17fed1c5c102ec779bcbfd1b229c9bd9e4127d817c95a4",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.schifffahrt-hallwilersee.ch"
+        ],
+        "destinations": [
+          "Meisterschwanden Delphin"
+        ]
+      }
+    },
+    {
+      "route_id": "94-365-2-j27-1",
+      "agency": "181",
+      "mode": "1000",
+      "before": {
+        "line": "3652",
+        "status": "default"
+      },
+      "after": {
+        "line": "3652",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3652.pdf",
+        "title": "3652 Meisterschwanden - Mosen - Beinwil am See - Seengen (Hallwilersee) Stand: 24. Juli 2026",
+        "sha256": "6b93270caea9d5da13425d74f737d25d79a66caa2957e0b2930e96f21cac9a36",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.schifffahrt-hallwilersee.ch"
+        ],
+        "destinations": [
+          "Meisterschwanden Delphin"
+        ]
+      }
+    },
+    {
+      "route_id": "94-365-3-j27-1",
+      "agency": "181",
+      "mode": "1000",
+      "before": {
+        "line": "3653",
+        "status": "default"
+      },
+      "after": {
+        "line": "3653",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3653.pdf",
+        "title": "3653 Meisterschwanden - Beinwil am See - Mosen (Hallwilersee) Stand: 23. Juli 2026",
+        "sha256": "ff63529796765142fd26c86b3d4ad45f8cf696401609a4798f438ac5e0b2bb9a",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.schifffahrt-hallwilersee.ch"
+        ],
+        "destinations": [
+          "Meisterschwanden Delphin"
+        ]
+      }
+    },
+    {
+      "route_id": "94-366-0-j27-1",
+      "agency": "186",
+      "mode": "1000",
+      "before": {
+        "line": "3660",
+        "status": "default"
+      },
+      "after": {
+        "line": "3660",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3660.pdf",
+        "title": "3660 Zug - Arth am See (Zugersee) Stand: 14. Oktober 2026",
+        "sha256": "437598ee6011e4b57175c902558ee24e8e9100717189b212ee1e679822c237e3",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.zugersee-schifffahrt.ch"
+        ],
+        "destinations": [
+          "Arth am See (Schiff)",
+          "Zug Bahnhofsteg (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-366-1-j27-1",
+      "agency": "179",
+      "mode": "1000",
+      "before": {
+        "line": "3661",
+        "status": "default"
+      },
+      "after": {
+        "line": "3661",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3661.pdf",
+        "title": "3661 Unterägeri - Oberägeri - Morgarten (Ägerisee) Stand: 15. Juli 2026",
+        "sha256": "51e6cefa7048ac550f7a45f3c70aa0e6eccc43d44faf46a4057f15099f91fbf5",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.aegerisee-schifffahrt.ch"
+        ],
+        "destinations": [
+          "Unterägeri (See)",
+          "Oberägeri (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-376-2-j27-1",
+      "agency": "3186",
+      "mode": "1000",
+      "before": {
+        "line": "3762",
+        "status": "default"
+      },
+      "after": {
+        "line": "3762",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3762.pdf",
+        "title": "3762 Ellikon - Tössegg - Eglisau - Rheinsfelden Stand: 12. Oktober 2026",
+        "sha256": "77120aec1e81caaaabdf80a9f05b83f006d2e924f5c44bad31dfafdcedbf7cf5",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.szr.ch"
+        ],
+        "destinations": [
+          "Rüdlingen (Schiffstation)",
+          "Eglisau bei der Kirche",
+          "Tössegg",
+          "Ellikon am Rhein"
+        ]
+      }
+    },
+    {
+      "route_id": "94-376-3-j27-1",
+      "agency": "3186",
+      "mode": "1000",
+      "before": {
+        "line": "3763",
+        "status": "default"
+      },
+      "after": {
+        "line": "3763",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3763.pdf",
+        "title": "3763 Rüdlingen - Tössegg - Eglisau Stand: 12. Oktober 2026",
+        "sha256": "d9cbd2c28a29424ea7c3d72a3d78088b357ff19bb662e9f449d6ac070cd60497",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.szr.ch"
+        ],
+        "destinations": [
+          "Eglisau bei der Kirche",
+          "Tössegg",
+          "Rüdlingen (Schiffstation)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-376-5-j27-1",
+      "agency": "3186",
+      "mode": "1000",
+      "before": {
+        "line": "3765",
+        "status": "default"
+      },
+      "after": {
+        "line": "3765",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3765.pdf",
+        "title": "3765 Tössegg - Buchberg (Fähre) Stand: 21. Oktober 2026",
+        "sha256": "df8102ea03945f633652d7337144d1a6d7df2c694466900c6235e898178cdea3",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.szr.ch"
+        ],
+        "destinations": [
+          "Tössegg",
+          "Buchberg (Fähre)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-380-0-j27-1",
+      "agency": "195",
+      "mode": "1000",
+      "before": {
+        "line": "3800",
+        "status": "default"
+      },
+      "after": {
+        "line": "3800",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://www.bodensee-schiffe.ch/kursschifffahrt-fahrplaene/",
+        "timetable": "https://www.bodensee-schiffe.ch/wp-content/uploads/2026/11/Fahrplan-2027_digital_26.11.26.pdf",
+        "sha256": "fa9ce27d91a0a15c2d6c44d5d603d7e61542d9bccb4f467dcc912ad42725ad6e",
+        "title": "Benannte Bodenseeverbindungen im Kursfahrplan 2027",
+        "destinations": [
+          "Rorschach Hafen (See)",
+          "Meersburg (Bodensee)",
+          "Romanshorn (See)",
+          "Kreuzlingen Hafen (See)",
+          "Lindau Hafen",
+          "Arbon (See)",
+          "Langenargen Hafen"
+        ]
+      }
+    },
+    {
+      "route_id": "94-380-1-j27-1",
+      "agency": "195",
+      "mode": "1000",
+      "before": {
+        "line": "3801",
+        "status": "default"
+      },
+      "after": {
+        "line": "3801",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3801.pdf",
+        "title": "3801 Romanshorn-Immenstaad-Hagnau-Altnau-Güttingen (Bodensee) Stand: 21. September 2026",
+        "sha256": "f945d736f907dc7edaf5c50988b74eb3e0f137c58ed0de52aac8a43780512356",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.bodensee-schiffe.ch"
+        ],
+        "destinations": [
+          "Immenstaad (Bodensee)",
+          "Romanshorn (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-381-0-j27-1",
+      "agency": "195",
+      "mode": "1000",
+      "before": {
+        "line": "3810",
+        "status": "default"
+      },
+      "after": {
+        "line": "3810",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3810.pdf",
+        "title": "3810 Romanshorn - Friedrichshafen (Bodenseefähre) Stand: 21. September 2026",
+        "sha256": "c939aa02faa7ceaf01e83d830775caf80e5bbb881b2d7d0e1b4f479c08c98215",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.bodensee-schiffe.ch",
+          "www.bsb.de"
+        ],
+        "destinations": [
+          "Friedrichshafen Fähre",
+          "Romanshorn Autoquai"
+        ]
+      }
+    },
+    {
+      "route_id": "94-382-0-j27-1",
+      "agency": "193",
+      "mode": "1000",
+      "before": {
+        "line": "3820",
+        "status": "default"
+      },
+      "after": {
+        "line": "3820",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3820.pdf",
+        "title": "3820 Schaffhausen-Kreuzlingen (Untersee und Rhein) Stand: 22. September 2026",
+        "sha256": "d262dccfc696c60453f25083f8851e0e0eaa2244bd14c20087643efd629827dc",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Gaienhofen (See)",
+          "Kreuzlingen Hafen (See)",
+          "Schaffhausen (Schifflände)",
+          "Stein am Rhein (Schifflände)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-383-0-j27-1",
+      "agency": "195",
+      "mode": "1000",
+      "before": {
+        "line": "3830",
+        "status": "default"
+      },
+      "after": {
+        "line": "3830",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3830.pdf",
+        "title": "3830 Rorschach-Rheineck Stand: 21. September 2026",
+        "sha256": "6ab157212e01c9e671c6f6fe0e7f13ec374875cc8181d8f67c98aa78f1c40ed3",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [
+          "www.bodensee-schiffe.ch"
+        ],
+        "destinations": [
+          "Rheineck Schifflände",
+          "Rorschach Hafen (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-390-0-j27-1",
+      "agency": "197",
+      "mode": "1000",
+      "before": {
+        "line": "3900",
+        "status": "default"
+      },
+      "after": {
+        "line": "3900",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3900.pdf",
+        "title": "3900 Weesen - Walenstadt (Walensee) Stand: 29. September 2026",
+        "sha256": "f7a8f25f152ee05ca977334757378c4398f5392c7b07000c1191b511b3638836",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Walenstadt (See)",
+          "Weesen (See)",
+          "Quinten",
+          "Unterterzen (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-390-1-j27-1",
+      "agency": "197",
+      "mode": "1000",
+      "before": {
+        "line": "3901",
+        "status": "default"
+      },
+      "after": {
+        "line": "3901",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3901.pdf",
+        "title": "3901 Unterterzen-Quinten-Murg (Walensee) Stand: 29. September 2026",
+        "sha256": "4307e06132ccbe55103a16c2103915ee6a0f4e9c9285f4ba04f9943363670944",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Murg West (See)",
+          "Unterterzen (See)",
+          "Quinten"
+        ]
+      }
+    },
+    {
+      "route_id": "94-394-0-j27-1",
+      "agency": "3183",
+      "mode": "1000",
+      "before": {
+        "line": "3940",
+        "status": "default"
+      },
+      "after": {
+        "line": "3940",
+        "status": "named_ship_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "type": "official_named_service",
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/3940.pdf",
+        "title": "3940 Sils/Segl Maria-Maloja (Silsersee) Stand: 16. Juli 2026",
+        "sha256": "fc29cb973de0978d65a1942744a84b3f1906195ba5f0ee4abe5996e647dcafeb",
+        "publisher_title_colors": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "valid_timetable_year": 2027,
+        "operator_domains": [],
+        "destinations": [
+          "Isola (See)",
+          "Sils/Segl Maria Barchiröls",
+          "Maloja (See)"
+        ]
+      }
+    },
+    {
+      "route_id": "94-N1-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "N1",
+        "status": "default"
+      },
+      "after": {
+        "line": "N1",
+        "status": "official_badge",
+        "colors": [
+          "#E6006D",
+          "#FFFFFF"
+        ]
+      },
+      "source": {
+        "type": "official_route_badge",
+        "url": "https://www.cgn.ch/fr/cgn-mobilite",
+        "badge": "https://www.cgn.ch/media/wysiwyg/CGN-Mobilite/n1-cgn-mobilite.jpg",
+        "badge_sha256": "441d4bee1a8a7bdce4ce0ff3b7fef2ef4c445cc4a9415f32eb9d2a31595b9c3e",
+        "service_timetable": "https://www.cgn.ch/media/pdf/MOBILITE/Horaire_tarifs_N1_2027.pdf",
+        "timetable_sha256": "6714c4041b5e992fe8b33c8974fe8184d546af3a446bb10f69e7d16a64c00203",
+        "destinations": [
+          "Evian-les-Bains (F) (lac)",
+          "Lausanne-Ouchy (lac)"
+        ],
+        "background_sample_rgb": [
+          230,
+          0,
+          109
+        ],
+        "background_sample_count": 8568,
+        "method": "Linienzeichen visuell geprüft. Dominierende Innenpixel des offiziellen Piktogramms für den Hintergrund und die weisse Schrift gemessen."
+      }
+    },
+    {
+      "route_id": "94-N2-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "N2",
+        "status": "default"
+      },
+      "after": {
+        "line": "N2",
+        "status": "official_badge",
+        "colors": [
+          "#5CB132",
+          "#FFFFFF"
+        ]
+      },
+      "source": {
+        "type": "official_route_badge",
+        "url": "https://www.cgn.ch/fr/cgn-mobilite",
+        "badge": "https://www.cgn.ch/media/wysiwyg/CGN-Mobilite/n2-cgn-mobilite.jpg",
+        "badge_sha256": "185c6361f7c8205a9b9c56bb583454a2baf71d695df80cc8b6bbfc55eaedfb0e",
+        "service_timetable": "https://www.cgn.ch/media/pdf/MOBILITE/Horaire_tarifs_N2_2027.pdf",
+        "timetable_sha256": "0d84193dd6902ccaa1f5b27229201cf53177f043e078184a3c2d8d9fecc3350e",
+        "destinations": [
+          "Thonon-les-Bains (F) (lac)",
+          "Lausanne-Ouchy (lac)"
+        ],
+        "background_sample_rgb": [
+          92,
+          177,
+          50
+        ],
+        "background_sample_count": 8568,
+        "method": "Linienzeichen visuell geprüft. Dominierende Innenpixel des offiziellen Piktogramms für den Hintergrund und die weisse Schrift gemessen."
+      }
+    },
+    {
+      "route_id": "94-N3-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "N3",
+        "status": "default"
+      },
+      "after": {
+        "line": "N3",
+        "status": "official_badge",
+        "colors": [
+          "#EB6001",
+          "#FFFFFF"
+        ]
+      },
+      "source": {
+        "type": "official_route_badge",
+        "url": "https://www.cgn.ch/fr/cgn-mobilite",
+        "badge": "https://www.cgn.ch/media/wysiwyg/CGN-Mobilite/n3-cgn-mobilite.jpg",
+        "badge_sha256": "d0d0229b19611892755b62ca9940c7e649a1a10db80d07e2ebe18f0aea34d2d0",
+        "service_timetable": "https://www.cgn.ch/media/pdf/MOBILITE/Horaire_tarifs_N3_2027.pdf",
+        "timetable_sha256": "f9415ac6cd1476c44757fd88f0b7b8a8a95a534e5485b77f583516f40f70c6bc",
+        "destinations": [
+          "Yvoire (F) (lac)",
+          "Nyon (lac)"
+        ],
+        "background_sample_rgb": [
+          235,
+          96,
+          1
+        ],
+        "background_sample_count": 8568,
+        "method": "Linienzeichen visuell geprüft. Dominierende Innenpixel des offiziellen Piktogramms für den Hintergrund und die weisse Schrift gemessen."
+      }
+    },
+    {
+      "route_id": "94-N4-j27-1",
+      "agency": "184",
+      "mode": "1000",
+      "before": {
+        "line": "N4",
+        "status": "default"
+      },
+      "after": {
+        "line": "N4",
+        "status": "official_badge",
+        "colors": [
+          "#1188B3",
+          "#FFFFFF"
+        ]
+      },
+      "source": {
+        "type": "official_route_badge",
+        "url": "https://www.cgn.ch/fr/cgn-mobilite",
+        "badge": "https://www.cgn.ch/media/wysiwyg/CGN-Mobilite/N4_img.jpg",
+        "badge_sha256": "85a2d2d08a68c4bf10bfeef34f99336566680d42522c0731ea267967e86b327d",
+        "service_timetable": "https://www.cgn.ch/media/pdf/MOBILITE/Horaire_tarifs_N4_2027.pdf",
+        "timetable_sha256": "b16c5b15b52e83aca3af52d5fc517dc29b2da214434968ed260798344fed15f3",
+        "destinations": [
+          "Corsier GE (lac)",
+          "Bellevue GE (lac)"
+        ],
+        "background_sample_rgb": [
+          17,
+          136,
+          179
+        ],
+        "background_sample_count": 8568,
+        "method": "Linienzeichen visuell geprüft. Dominierende Innenpixel des offiziellen Piktogramms für den Hintergrund und die weisse Schrift gemessen."
+      }
+    },
+    {
+      "route_id": "91-R-j27-1",
+      "agency": "528",
+      "mode": "106",
+      "before": {
+        "line": "R",
+        "status": "default"
+      },
+      "after": {
+        "line": "R",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "url": "https://www.emmentalbahn.ch/",
+        "title": "Historische Emmentalbahn, öffentliche Fahrten 2027",
+        "destinations": [
+          "Huttwil",
+          "Sumiswald-Grünen",
+          "Wasen i.E."
+        ],
+        "historical_service_label": "Zugfahrten nach Strecke und Anlass",
+        "type": "official_train_category",
+        "national_feed_category": "R",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip"
+      }
+    },
+    {
+      "route_id": "91-83-Y-j27-1",
+      "agency": "3271",
+      "mode": "106",
+      "before": {
+        "line": "R",
+        "status": "default"
+      },
+      "after": {
+        "line": "R",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "source": {
+        "url": "https://museedutram.ch/wp/events/event/circulations-publiques/",
+        "timetable": "https://museedutram.ch/wp/wp-content/uploads/2025/12/Horaires-2027-Courses-publiques-1024x529.png",
+        "timetable_sha256": "2d2dd81c106adb2f391f0633e90feb1d852d2189f3cda325e2f988ed0b7e5cb5",
+        "title": "Circulations publiques 2027, historischer Littorail",
+        "destinations": [
+          "Boudry Littorail",
+          "Neuchâtel Place Pury Littorail"
+        ],
+        "historical_service_label": "Historische Fahrten im eigenen Fahrplan",
+        "type": "official_train_category",
+        "national_feed_category": "R",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip"
+      }
+    }
+  ],
+  "open_ship_fields": [
+    {
+      "field": "3623",
+      "route_id": "94-362-3-j27-1",
+      "reason": "Das Kursbuch nennt die Strecke, enthält jedoch noch keine Fahrplandaten. Das aktuelle Fahrgastangebot des Betreibers war ohne Fahrplanansicht abrufbar.",
+      "national_field": "https://widgets.oev-info.ch/publikation/jahresfpl/3623.pdf"
+    },
+    {
+      "field": "3624",
+      "route_id": "94-362-4-j27-1",
+      "reason": "Das Kursbuch nennt die Strecke, enthält jedoch noch keine Fahrplandaten. Das aktuelle Fahrgastangebot des Betreibers war ohne Fahrplanansicht abrufbar.",
+      "national_field": "https://widgets.oev-info.ch/publikation/jahresfpl/3624.pdf"
+    }
+  ],
+  "remaining_review_for_other_rail_categories": [
+    "91-1A-Y-j27-1",
+    "91-1H-Y-j27-1",
+    "91-2D-Y-j27-1",
+    "91-2U-Y-j27-1",
+    "91-39-Y-j27-1",
+    "91-43-Y-j27-1",
+    "91-47-Y-j27-1",
+    "91-F-Y-j27-1"
+  ],
+  "verified_ship_and_rail_counts": {
+    "named_ship_neutral": 40,
+    "official_badge": 4,
+    "rail_category_neutral": 2
+  }
+}

@@ -27,7 +27,7 @@ function modeGroup(mode) {
 export function createLineColorLookup(catalog, evidence) {
   const { background, foreground } = catalog?.defaultColors ?? {};
   const defaults = background && foreground ? [background, foreground] : neutral;
-  const { postAuto, aerialLift } = catalog?.displayPolicies ?? {};
+  const { postAuto, aerialLift, funicular } = catalog?.displayPolicies ?? {};
   const postAutoAgencies = new Set(postAuto?.agencyIds);
   const years = new Map();
 
@@ -71,6 +71,7 @@ export function createLineColorLookup(catalog, evidence) {
       ?? operatorAliases[operator] ?? index?.operators.get(operator) ?? '');
     if (index?.foreignAgencies.has(agency)) return neutral;
     if (vehicle === 'Seilbahn' && aerialLift?.colors) return aerialLift.colors;
+    if (vehicle === 'Standseilbahn' && funicular?.colors) return funicular.colors;
     if (postAuto?.colors && postAutoAgencies.has(agency)) return postAuto.colors;
     if (!index) return defaults;
     if (routeId) return index.routes.get(routeId) ?? defaults;

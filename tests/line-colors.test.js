@@ -86,5 +86,10 @@ test('applies the fixed PostAuto and aerial lift colors before a route lookup', 
     const cableRoute = { route_id: '93-23-A-j27-1' };
     assert.deepEqual(lookup(cableRoute, '23', 'Seilbahn'), neutral);
     assert.deepEqual(lookup(cableRoute, '23', 'Standseilbahn'), item.colors);
+    const funicularLookup = createLookup({ ...sampleCatalog, displayPolicies: {
+      ...sampleCatalog.displayPolicies, funicular: { colors: neutral },
+    } }, evidence);
+    assert.deepEqual(funicularLookup(cableRoute, '23', 'Standseilbahn'), neutral);
+    assert.deepEqual(funicularLookup(unknownRoute, '23', 'Standseilbahn'), neutral);
   }
 });
