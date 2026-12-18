@@ -1,0 +1,640 @@
+{
+  "checked_at": "2026-12-17T01:07:38+01:00",
+  "previous_published_commit": "cc66007eaca0b0229a501d8e4d7f215b86584e50",
+  "timetable_period": [
+    "2026-12-13",
+    "2027-12-11"
+  ],
+  "confirmed_color_assignments": 20,
+  "open_operator_mode_line_groups": 1877,
+  "changes": [
+    {
+      "route_id": "91-10-E-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "10",
+      "before": null,
+      "after": {
+        "line": "10",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#E12472",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-10-G-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-10-P-j27-1": 1759
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-11-C-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "11",
+      "before": null,
+      "after": {
+        "line": "11",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#00892F",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-11-F-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-11-P-j27-1": 1360
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-13-B-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "13",
+      "before": null,
+      "after": {
+        "line": "13",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#FFCC00",
+          "#000000"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-13-D-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-13-P-j27-1": 1195
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-14-E-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "14",
+      "before": null,
+      "after": {
+        "line": "14",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#008DC5",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-14-F-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-14-P-j27-1": 1360
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-15-E-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "15",
+      "before": null,
+      "after": {
+        "line": "15",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#E20A16",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-15-A-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-15-P-j27-1": 1503
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-17-E-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "17",
+      "before": null,
+      "after": {
+        "line": "17",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#8E224D",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-17-H-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-17-P-j27-1": 1530
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-2-H-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "2",
+      "before": null,
+      "after": {
+        "line": "2",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#E20A16",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-2-X-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-2-P-j27-1": 1274
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-3-J-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "3",
+      "before": null,
+      "after": {
+        "line": "3",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#00892F",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-3-Z-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-3-P-j27-1": 1526
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-4-F-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "4",
+      "before": null,
+      "after": {
+        "line": "4",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#11296F",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-4-H-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-4-P-j27-1": 1784
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-5-H-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "5",
+      "before": null,
+      "after": {
+        "line": "5",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#734522",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-5-P-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-5-P-j27-1": 942
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-6-K-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "6",
+      "before": null,
+      "after": {
+        "line": "6",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#CA7D3C",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-6-C-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-6-P-j27-1": 1971
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-7-G-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "7",
+      "before": null,
+      "after": {
+        "line": "7",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-7-E-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-7-P-j27-1": 1935
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-8-H-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "8",
+      "before": null,
+      "after": {
+        "line": "8",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#8AB51F",
+          "#000000"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-8-D-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-8-P-j27-1": 1516
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-9-I-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "9",
+      "before": null,
+      "after": {
+        "line": "9",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#11296F",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-9-C-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-9-P-j27-1": 2106
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "91-E-A-j27-1",
+      "operator": "849",
+      "mode": "900",
+      "line": "E",
+      "before": null,
+      "after": {
+        "line": "E",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#E20A16",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [
+        "91-E-B-j27-1"
+      ],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "1-1-P-j27-1": 2
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "92-702-A-j27-1",
+      "operator": "849",
+      "mode": "700",
+      "line": "702",
+      "before": null,
+      "after": {
+        "line": "702",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#734522",
+          "#FFFFFF"
+        ]
+      },
+      "previous_references_with_matching_palette": [],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "8-702-P-j27-1": 130
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "96-180-3-j27-1",
+      "operator": "801",
+      "mode": "700",
+      "line": "217",
+      "before": null,
+      "after": {
+        "line": "217",
+        "status": "zvv_gtfs",
+        "colors": [
+          "#FFCC00",
+          "#000000"
+        ]
+      },
+      "previous_references_with_matching_palette": [],
+      "source": {
+        "type": "zvv_gtfs",
+        "archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+        "routes_crc32": "b2208900",
+        "matching_journeys_by_source_route": {
+          "61-217-P-j27-1": 997
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87"
+      }
+    },
+    {
+      "route_id": "92-21-C-j27-1",
+      "operator": "820",
+      "mode": "700",
+      "line": "21",
+      "before": null,
+      "after": {
+        "line": "21",
+        "status": "official_badge",
+        "colors": [
+          "#113F93",
+          "#FFFFFF"
+        ]
+      },
+      "source": {
+        "type": "official_network_map",
+        "url": "https://www.vbl.ch/fileadmin/01_vblAG/01_Fahrplaene_Netz/Agglo_Luzern_A4_quer_26-web.pdf",
+        "sha256": "4cd188fbe6e32ce423745384222017b1b4f7a0fd93e794f2fa7bb09e102fcac8",
+        "valid_from": "2026-12-13",
+        "matching_departures": [
+          {
+            "station": "Emmenbrücke, Bahnhof Süd",
+            "destination": "Ebikon, Bahnhof",
+            "trip_id": ".ojp-92-21-C.1.TA.85.j27"
+          },
+          {
+            "station": "Emmenbrücke, Bahnhof Süd",
+            "destination": "Ebikon, Bahnhof",
+            "trip_id": ".ojp-92-21-C.1.TA.89.j27"
+          }
+        ],
+        "measured_source_color": [
+          "#113F93",
+          "#FFFFFF"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "national_destinations": [
+          "Ebikon, Bahnhof",
+          "Emmenbrücke, Bahnhof Süd",
+          "Luzern, Kreuzstutz"
+        ]
+      }
+    },
+    {
+      "route_id": "92-30-A-j27-1",
+      "operator": "820",
+      "mode": "700",
+      "line": "30",
+      "before": null,
+      "after": {
+        "line": "30",
+        "status": "official_badge",
+        "colors": [
+          "#00943C",
+          "#FFFFFF"
+        ]
+      },
+      "source": {
+        "type": "official_network_map",
+        "url": "https://www.vbl.ch/fileadmin/01_vblAG/01_Fahrplaene_Netz/Agglo_Luzern_A4_quer_26-web.pdf",
+        "sha256": "4cd188fbe6e32ce423745384222017b1b4f7a0fd93e794f2fa7bb09e102fcac8",
+        "valid_from": "2026-12-13",
+        "matching_departures": [
+          {
+            "station": "Horw, Zentrum",
+            "destination": "Luzern, Brüelstrasse",
+            "trip_id": ".ojp-92-30-A.1.TA.242.j27"
+          },
+          {
+            "station": "Horw, Zentrum",
+            "destination": "Luzern, Brüelstrasse",
+            "trip_id": ".ojp-92-30-A.1.TA.238.j27"
+          },
+          {
+            "station": "Horw, Zentrum",
+            "destination": "Luzern, Brüelstrasse",
+            "trip_id": ".ojp-92-30-A.1.TA.243.j27"
+          }
+        ],
+        "measured_source_color": [
+          "#00943C",
+          "#FFFFFF"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "national_destinations": [
+          "Horw, Zentrum",
+          "Kriens, Pilatusmarkt",
+          "Luzern, Bahnhof",
+          "Luzern, Brüelstrasse",
+          "Luzern, Pilatusplatz",
+          "Luzern, Wey"
+        ]
+      }
+    },
+    {
+      "route_id": "92-21-F-j27-1",
+      "operator": "87_EVA",
+      "mode": "700",
+      "line": "21",
+      "before": {
+        "line": "21",
+        "status": "official_badge",
+        "colors": [
+          "#113F93",
+          "#FFFFFF"
+        ],
+        "operator": "820"
+      },
+      "after": {
+        "line": "21",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#877DB4"
+        ]
+      },
+      "source": {
+        "type": "official_route_badge",
+        "url": "https://www.evad.fr/ligne/ligne-21/",
+        "icon": "https://www.evad.fr/wp-content/uploads/sites/2/2026/09/picto-ligne-21-EVAD.png",
+        "icon_sha256": "8951bdeb3c8958c1250cb7deeae1ccde33cbe442fe5312e874e8d6be43bc2aeb",
+        "timetable": "https://www.evad.fr/wp-content/uploads/sites/2/2026/11/Horaires-ligne-21.pdf",
+        "timetable_sha256": "d90df6f8a51d3a7b85e1c92645a91b1314d2ffbd026b63c8eb4d27493d72b511",
+        "valid_from": "2026-12-19",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "national_destinations": [
+          "Abondance, Maison du Fromage",
+          "Chevenoz, chef-lieu",
+          "Châtel, Linga"
+        ],
+        "method": "Flächen und Ziffern im offiziellen Linienpiktogramm visuell geprüft und vollständige Pixel gezählt.",
+        "opaque_text_and_background_swatch_counts": {
+          "#FFFFFF": 1379,
+          "#877DB4": 681
+        }
+      }
+    }
+  ],
+  "publication_date": "2026-12-18",
+  "validated_at": "2026-12-18T01:08:09+01:00",
+  "operator_reassignments": 1,
+  "source_validation": {
+    "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+    "national_routes_crc32": "9eaf9b87",
+    "national_active_routes": 4508,
+    "zurich_archive": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+    "zurich_routes_crc32": "b2208900",
+    "omitted_candidates": [
+      {
+        "route_id": "93-23-B-j27-1",
+        "reason": "Im nationalen GTFS-Stand vom 15. Dezember 2026 für das Fahrplanjahr 2027 keine gültigen Fahrten gefunden."
+      }
+    ]
+  }
+}
