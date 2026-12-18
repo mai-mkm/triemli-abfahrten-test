@@ -44,6 +44,8 @@ function indexColors(index, key, colors) {
 export function createLineColorLookup(catalog, evidence) {
   const { background, foreground } = catalog?.defaultColors ?? {};
   const defaults = background && foreground ? [background, foreground] : neutral;
+  const { postAuto, aerialLift } = catalog?.displayPolicies ?? {};
+  const postAutoAgencies = new Set(postAuto?.agencyIds);
   const years = new Map();
 
   for (const [year, agencies] of Object.entries(catalog?.years ?? {})) {
@@ -51,8 +53,12 @@ export function createLineColorLookup(catalog, evidence) {
     const lineRefs = new Map();
     const labels = new Map();
     const operators = new Map();
+    const yearEvidence = evidence?.years?.[year];
+    const foreignAgencies = new Set(Object.entries(yearEvidence?.foreign_operators ?? {}).flatMap(([id, info]) => (
+      info.atlas_sboid ? [id, info.atlas_sboid.split(':').at(-1)] : [id]
+    )));
 
-    for (const [agency, name] of Object.entries(evidence?.years?.[year]?.operators ?? {})) {
+    for (const [agency, name] of Object.entries(yearEvidence?.operators ?? {})) {
       const key = normalize(name);
       operators.set(key, operators.has(key) ? null : agency);
     }
@@ -68,7 +74,7 @@ export function createLineColorLookup(catalog, evidence) {
         }
       }
     }
-    years.set(year, { routes, lineRefs, labels, operators });
+    years.set(year, { routes, lineRefs, labels, operators, foreignAgencies });
   }
 
   return (departure, label, vehicle) => {
@@ -77,15 +83,18 @@ export function createLineColorLookup(catalog, evidence) {
       ?? (match ? `${match[1]}-j${match[2]}-1` : '');
     const routeYear = /-j(\d{2})-\d+$/.exec(routeId)?.[1];
     const index = years.get(routeYear ? `20${routeYear}` : timetableYear(departure));
+    const operator = normalize(departure.operator);
+    const agency = String(departure.agency_id ?? departure.agencyId
+      ?? operatorAliases[operator] ?? index?.operators.get(operator) ?? '');
+    if (index?.foreignAgencies.has(agency)) return neutral;
+    if (vehicle === 'Seilbahn' && aerialLift?.colors) return aerialLift.colors;
+    if (postAuto?.colors && postAutoAgencies.has(agency)) return postAuto.colors;
     if (!index) return defaults;
     if (routeId) return index.routes.get(routeId) ?? defaults;
 
     const colors = index.lineRefs.get(ojpLineReference(departure.lineRef));
     if (colors) return colors;
 
-    const operator = normalize(departure.operator);
-    const agency = departure.agency_id ?? departure.agencyId
-      ?? operatorAliases[operator] ?? index.operators.get(operator);
     const mode = { Bus: '700', Tram: '900', Metro: '401', Zug: '100', 'S-Bahn': '100',
       Schiff: '1000', Fähre: '1000', Standseilbahn: '1400', Seilbahn: '1300' }[vehicle];
     return index.labels.get([agency, mode, normalize(label)].join('/')) ?? defaults;

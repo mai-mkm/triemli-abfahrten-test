@@ -65,3 +65,26 @@ test('matches the original board colors for OJP line references in both timetabl
     }
   }
 });
+
+test('applies the fixed PostAuto and aerial lift colors before a route lookup', () => {
+  const item = { line: '23', colors: ['#008DC5', '#FFFFFF'] };
+  const sampleCatalog = {
+    displayPolicies: {
+      postAuto: { agencyIds: ['765', '801', '100602'], colors: ['#FFCC00', '#000000'] },
+      aerialLift: { colors: neutral },
+    },
+    years: { 2027: { 849: { 1400: { '93-23-A-j27-1': item } } } },
+  };
+  const evidence = { years: { 2027: { foreign_operators: { 805: { country: 'LI' } } } } };
+  for (const createLookup of [createLineColorLookup, createOjpLineColorLookup]) {
+    const lookup = createLookup(sampleCatalog, evidence);
+    const unknownRoute = { route_id: 'missing-j27-1' };
+    assert.deepEqual(lookup({ ...unknownRoute, operator: 'CarPostal' }, '21', 'Bus'), ['#FFCC00', '#000000']);
+    assert.deepEqual(lookup({ ...unknownRoute, agency_id: '765' }, '21', 'Bus'), ['#FFCC00', '#000000']);
+    assert.deepEqual(lookup({ ...unknownRoute, agency_id: '100602' }, '21', 'Bus'), ['#FFCC00', '#000000']);
+    assert.deepEqual(lookup({ ...unknownRoute, agency_id: '805', operator: 'PostAuto' }, '21', 'Bus'), neutral);
+    const cableRoute = { route_id: '93-23-A-j27-1' };
+    assert.deepEqual(lookup(cableRoute, '23', 'Seilbahn'), neutral);
+    assert.deepEqual(lookup(cableRoute, '23', 'Standseilbahn'), item.colors);
+  }
+});
