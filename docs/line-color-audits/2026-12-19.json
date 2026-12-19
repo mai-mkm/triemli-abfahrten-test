@@ -1,0 +1,900 @@
+{
+  "checked_at": "2026-12-19T01:07:52+01:00",
+  "published_baseline_commit": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "scope": "Abgleich ausserhalb des Freitagsfensters. Korrektur vorbereitet und für die gemeinsame Veröffentlichung vorgemerkt.",
+  "inventories": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+      "comparison": {
+        "agency.txt": {
+          "previous": "e132c0ce",
+          "current": "e132c0ce",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "9eaf9b87",
+          "current": "9eaf9b87",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "100fecf0",
+          "current": "100fecf0",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "6538699b",
+          "current": "6538699b",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "a8b95da6",
+          "current": "a8b95da6",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "comparison": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "source_checks": {
+    "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/sbb-s-bahn-ostschweiz-2027.pdf": {
+      "result": "same",
+      "sha256": "bdefaa62d857fd71220434c397ce034927ef2a74523a923ea71728fe898ddde9",
+      "previous_sha256": "bdefaa62d857fd71220434c397ce034927ef2a74523a923ea71728fe898ddde9"
+    },
+    "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-vereinfacht.pdf": {
+      "result": "same",
+      "sha256": "a1564f66c697511493171ec6a35a9f2b38d53b9f62f7d5599e006f2ec500d4f4",
+      "previous_sha256": "a1564f66c697511493171ec6a35a9f2b38d53b9f62f7d5599e006f2ec500d4f4"
+    },
+    "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-.pdf": {
+      "result": "same",
+      "sha256": "986d80308ed82bdb6e10d4d622441349e9b7f301698c4f56487ee7b50243c9a1",
+      "previous_sha256": "986d80308ed82bdb6e10d4d622441349e9b7f301698c4f56487ee7b50243c9a1"
+    },
+    "https://passepartout.ch/wp-content/uploads/2026/12/Liniennetz_und_Tarifzonen_Detailliert_Passepartout_A0_26-print-ohne-EZ.pdf": {
+      "result": "same",
+      "sha256": "8a81419563c01ab64d59edb8b726260d3218bb5d1c0d5a79dcdd86b21a24a93d",
+      "previous_sha256": "8a81419563c01ab64d59edb8b726260d3218bb5d1c0d5a79dcdd86b21a24a93d"
+    },
+    "https://passepartout.ch/wp-content/uploads/2026/12/Agglo_Luzern_A4_quer_26-web-4.pdf": {
+      "result": "same",
+      "sha256": "1c20fd579bdf806b0a6b091a49b1698ab59455e429116e37c6968ea6a77229c8",
+      "previous_sha256": "1c20fd579bdf806b0a6b091a49b1698ab59455e429116e37c6968ea6a77229c8"
+    },
+    "https://passepartout.ch/wp-content/uploads/2026/12/Nachtnetz_gesamt_A4_26-web.pdf": {
+      "result": "same",
+      "sha256": "b0c0e69a479c7a33bd287570d5d3d75c70baa7b07da2c8c88d8458ca6c369f0f",
+      "previous_sha256": "b0c0e69a479c7a33bd287570d5d3d75c70baa7b07da2c8c88d8458ca6c369f0f"
+    },
+    "https://www.sob.ch/fileadmin/images/pdf/dienstleistungen/infrastruktur/Liniennetz-SOB-2027_A-Format-quer-RGB.pdf": {
+      "result": "same",
+      "sha256": "7f317930569df721d5d19cf6f16fef7cbd21f04e0941846040d51a8b3e3929f4",
+      "previous_sha256": "7f317930569df721d5d19cf6f16fef7cbd21f04e0941846040d51a8b3e3929f4"
+    },
+    "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf": {
+      "result": "same",
+      "sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb",
+      "previous_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+    },
+    "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs.pdf": {
+      "result": "same",
+      "sha256": "377e85fd6b23d6d871e2145196f8d0cc8755fba5acc73346694295f5960c4dda",
+      "previous_sha256": "377e85fd6b23d6d871e2145196f8d0cc8755fba5acc73346694295f5960c4dda"
+    },
+    "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf": {
+      "result": "same",
+      "sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86",
+      "previous_sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86"
+    },
+    "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Walensee.pdf": {
+      "result": "same",
+      "sha256": "4f298271d8a268c96f791807c4168fa3ae784c3a8d5f72121f69390cd5fc8309",
+      "previous_sha256": "4f298271d8a268c96f791807c4168fa3ae784c3a8d5f72121f69390cd5fc8309"
+    },
+    "https://www.aremo-mobil.ch/sites/default/files/2026/AREMO-Liniennetz-2027-Solothurn.pdf": {
+      "result": "same",
+      "sha256": "805a38ac573d8056305abd07ac3591d75efd5842da227a94054e4c89a2584464",
+      "previous_sha256": "805a38ac573d8056305abd07ac3591d75efd5842da227a94054e4c89a2584464"
+    },
+    "https://www.aremo-mobil.ch/sites/default/files/2026/AREMO-Liniennetz-2027-Grenchen.pdf": {
+      "result": "same",
+      "sha256": "1a3ddaf40150a8ee1408eeae5869821dfb58c107264a0a15642776e123063050",
+      "previous_sha256": "1a3ddaf40150a8ee1408eeae5869821dfb58c107264a0a15642776e123063050"
+    },
+    "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png": {
+      "result": "same",
+      "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+      "previous_sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb"
+    },
+    "https://www.tmrsa.ch/wp-content/uploads/2026/12/R85-fiches-horaires-13.12.2026-02.05.2027.pdf": {
+      "result": "same",
+      "sha256": "3b4c222de58acb65457df0010c9338830d1d4dddfe2054fbb663a91127e2d967",
+      "previous_sha256": "3b4c222de58acb65457df0010c9338830d1d4dddfe2054fbb663a91127e2d967"
+    },
+    "https://www.tmrsa.ch/wp-content/uploads/2026/12/Mobility-2026-hiver-WEB.pdf": {
+      "result": "same",
+      "sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326",
+      "previous_sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326"
+    },
+    "https://fahrplanwechsel2.postauto.ch/-/media/post-maxisites/fahrplanwechsel/pdf/zentralschweiz/Liniennetz-Region-Luzern-Ost-27.pdf": {
+      "result": "same",
+      "sha256": "3fa91266c02bb92ee87f3f3fe15380dfccee88608f4171e5e3dfe5686f71491d",
+      "previous_sha256": "3fa91266c02bb92ee87f3f3fe15380dfccee88608f4171e5e3dfe5686f71491d"
+    },
+    "https://www.rtb.ch/fileadmin/rtb/reisen/liniennetzplaene/Liniennetzplan_Goldach.pdf": {
+      "result": "same",
+      "sha256": "1fcec3d25486a681d3f039fda2bd862c1bd6dc1b03f1268283194d726d5e24d3",
+      "previous_sha256": "1fcec3d25486a681d3f039fda2bd862c1bd6dc1b03f1268283194d726d5e24d3"
+    },
+    "https://www.mylibero.ch/sites/default/files/2026-12/LNP-Lenk-2027.pdf": {
+      "result": "same",
+      "sha256": "36e8e3e8e33b962cfe680504819ce45857e0c098b98f5341963400863700454d",
+      "previous_sha256": "36e8e3e8e33b962cfe680504819ce45857e0c098b98f5341963400863700454d"
+    },
+    "https://www.tpg.ch/sites/default/files/2026-11/Geneve%20TPG%20Plan%20Schematique%2020261213.pdf": {
+      "result": "same",
+      "sha256": "672d3bf78b6f43b592363fb910f24f39b4e0551894d0e2163590f20765b02ca3",
+      "previous_sha256": "672d3bf78b6f43b592363fb910f24f39b4e0551894d0e2163590f20765b02ca3"
+    },
+    "https://www.rtb.ch/fileadmin/rtb/reisen/liniennetzplaene/Liniennetzplan_Unteres_Rheintal.pdf": {
+      "result": "same",
+      "sha256": "9339a16f3852d8d3a1c4316deacae409b79d3024e77c9baea53ba020cccc923a",
+      "previous_sha256": "9339a16f3852d8d3a1c4316deacae409b79d3024e77c9baea53ba020cccc923a"
+    },
+    "https://www.rtb.ch/fileadmin/rtb/reisen/liniennetzplaene/Liniennetzplan_Region_Altstaetten.pdf": {
+      "result": "same",
+      "sha256": "70f7db7fed201264358e562d668e62ebc026c24817699e0239795d50f8d6727a",
+      "previous_sha256": "70f7db7fed201264358e562d668e62ebc026c24817699e0239795d50f8d6727a"
+    },
+    "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf": {
+      "result": "same",
+      "sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042",
+      "previous_sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042"
+    },
+    "https://www.tvsz.ch/fileadmin/Files/Documents/3250-Tarifzonenplan-TVSZ-A4quer-detailiert-26.pdf": {
+      "result": "same",
+      "sha256": "effbd48c33df70ae1713343e02fd8af0808507aa2b9380b8e2e049d1d2b40dcd",
+      "previous_sha256": "effbd48c33df70ae1713343e02fd8af0808507aa2b9380b8e2e049d1d2b40dcd"
+    },
+    "https://www.aags.ch/fileadmin/Files/Haltestellen_20_21/509/Schul-_und_Ortsbus_Weggis/afp_101101_60_509.pdf": {
+      "result": "same",
+      "sha256": "a9c22b43a469638899c3bb898a54590006db5a1101d5a3e447828267184ad5ea",
+      "previous_sha256": "a9c22b43a469638899c3bb898a54590006db5a1101d5a3e447828267184ad5ea"
+    },
+    "https://www.aags.ch/fileadmin/Files/Haltestellen_20_21/510/Dorfplatz_-_Hertenstein/afp_228602_60_510.pdf": {
+      "result": "same",
+      "sha256": "6d59cd8b23f8281fe6426bbc025fae70a07d39f07691bd5d151023888c46d315",
+      "previous_sha256": "6d59cd8b23f8281fe6426bbc025fae70a07d39f07691bd5d151023888c46d315"
+    },
+    "https://www.aags.ch/fileadmin/Files/Haltestellen_20_21/541/Sisikon-Riemenstalden/afp_119101_60_541.pdf": {
+      "result": "same",
+      "sha256": "15f4cf27e4b0d2f10981167f43dff117e26b056a18735b09568cb1a9bd2ca24a",
+      "previous_sha256": "15f4cf27e4b0d2f10981167f43dff117e26b056a18735b09568cb1a9bd2ca24a"
+    },
+    "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Liniennetzplan_Wil_Quer.pdf": {
+      "result": "same",
+      "sha256": "b31a90f3e9417f0a581c42356b1829c23dda1f492de170198e3999d379841709",
+      "previous_sha256": "b31a90f3e9417f0a581c42356b1829c23dda1f492de170198e3999d379841709"
+    },
+    "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf": {
+      "result": "same",
+      "sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+      "previous_sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294"
+    },
+    "https://www.tpg.ch/sites/default/files/2026-12/2026_Aerobus_flyer_20261213.pdf": {
+      "result": "same",
+      "sha256": "f0e04f438be9cbb37aaa0612551a1830bfe2f15df2beb98424a65d5bcaf76447",
+      "previous_sha256": "f0e04f438be9cbb37aaa0612551a1830bfe2f15df2beb98424a65d5bcaf76447"
+    },
+    "https://www.moonliner.ch/fileadmin/user_upload/sitepackage/dokumente/zonen/2027/lay_81_moonliner-gesamtnetz_quer_2027_V2_GzA.pdf": {
+      "result": "same",
+      "sha256": "bb2fd7c24d8f5c87323b7ee8990fa759c533291d09d245eb28eaaf66510946ae",
+      "previous_sha256": "bb2fd7c24d8f5c87323b7ee8990fa759c533291d09d245eb28eaaf66510946ae"
+    },
+    "https://www.moonliner.ch/fileadmin/user_upload/sitepackage/dokumente/zonen/2027/lay_82_moonliner_bern_DINA3quer_2027_V5_GzA.pdf": {
+      "result": "same",
+      "sha256": "230227ac3dae58b8c20f9dc162919493a5ebd3be21bb8b40899a4df6b5e7b125",
+      "previous_sha256": "230227ac3dae58b8c20f9dc162919493a5ebd3be21bb8b40899a4df6b5e7b125"
+    }
+  },
+  "farbquellen": {
+    "same": 32
+  },
+  "cases": {
+    "new_verified_color_assignments": 0,
+    "new_color_values": 0,
+    "remaining_line_groups": 359,
+    "replacement_routes_pending_official_operational_evidence": 16
+  },
+  "atlas": {
+    "official_documentation": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "official_documentation_sha256": "fa33594bf09e34d94c5f561ed549884f168d277c9de21d1aa42b9d6dbac1663b",
+    "integration_csv": "Kein lesbarer V3-Integrations-CSV auf der amtlichen Dokumentations- oder Datensatzsuche nachgewiesen.",
+    "production_csv": "Kein lesbarer V3-Produktionsexport nachgewiesen. Die Dokumentation nennt Mitte Januar 2027.",
+    "public_catalog_checks": {
+      "atlas-search-public": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/?q=line-v3",
+        "status": 200
+      },
+      "atlas-search-integration": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/?q=SLNID+Integration&res_format=CSV",
+        "status": 200
+      },
+      "atlas-line-v2": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/line-v2",
+        "status": 200
+      },
+      "atlas-subline-v2": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/subline-v2",
+        "status": 200
+      },
+      "atlas-line-v3": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/line-v3",
+        "status": "HTTP Error 404: Not Found"
+      },
+      "atlas-integration-platform": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/line-v3-integration",
+        "status": "HTTP Error 404: Not Found"
+      }
+    },
+    "v2_download_checks": {
+      "lines": {
+        "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/17688b7c-dbba-4784-a826-3df779d4a472/download/actual-date-line.csv",
+        "error": "HTTPError"
+      },
+      "sublines": {
+        "url": "https://data.opentransportdata.swiss/dataset/5605951a-0d40-44a6-b31a-730a2f503160/resource/472b0a01-8ea8-494a-a89c-6c0b4dc3666a/download/actual-date-subline.csv",
+        "error": "HTTPError"
+      }
+    },
+    "v2_updates_end": "2027-03-01",
+    "v2_service_ends": "2027-08-31",
+    "vbz_next_comparison": "Stabile SLNID und deren bisherige Haupt- und Teillinienbeziehung abgleichen. Gültigkeit und Betreiber über die aktuellen nationalen und Zürcher Reisen sowie OJP-Referenzen verifizieren, da der Verweis auf ein Transportrecht eine andere Funktion hat."
+  },
+  "short_replacement_research": {
+    "public_dataset": "https://data.opentransportdata.swiss/de/dataset/siri-sx",
+    "access": "Die Dokumentation verlangt einen API-Schlüssel. Für diesen Lauf steht kein Schlüssel zur Verfügung.",
+    "acceptance": "Betriebliche Meldung oder eindeutige strukturierte Echtzeitangabe mit Strecke, Fahrten, Gültigkeitsfenster und belegter Kurzfristigkeit."
+  },
+  "pending_catalog_status_corrections": [
+    {
+      "route_id": "92-A01-0-j27-1",
+      "operator": "7250",
+      "mode": "700",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-03-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "St. Moritz, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-A01-7-j27-1",
+      "operator": "7250",
+      "mode": "700",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-03-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Pontresina, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-A02-T-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-06-20"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-06-20",
+        "last_service_date": "2027-06-20",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Chur, Gürtelstrasse/Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-A08-U-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-03-29",
+          "2027-03-30"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-03-30",
+        "scheduled_service_days": 2,
+        "destinations": [
+          "Niederweningen, Bahnhof",
+          "Oberglatt ZH, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-A09-N-j27-1",
+      "operator": "7230",
+      "mode": "700",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-26",
+          "2027-01-27"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-01-19",
+        "last_service_date": "2027-01-27",
+        "scheduled_service_days": 8,
+        "destinations": [
+          "Brig, Bahnhof",
+          "Visp, Bahnhof Süd"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-A0A-6-j27-1",
+      "operator": "7252",
+      "mode": "700",
+      "line": "EV15",
+      "before": {
+        "line": "EV15",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV15",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-01-18"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-01-18",
+        "last_service_date": "2027-01-18",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Frauenfeld, Bahnhof",
+          "Frauenfeld, Marktplatz"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-A0B-1-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-31",
+          "2027-02-01",
+          "2027-02-02",
+          "2027-02-03",
+          "2027-02-04"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-01-25",
+        "last_service_date": "2027-02-04",
+        "scheduled_service_days": 9,
+        "destinations": [
+          "Hindelbank, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV-K-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV",
+      "before": {
+        "line": "EV",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-02-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Biel/Bienne, Bahnhof/Gare",
+          "Grenchen Süd, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV-N-j27-1",
+      "operator": "7000",
+      "mode": "700",
+      "line": "EV",
+      "before": {
+        "line": "EV",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-02-28",
+        "last_service_date": "2027-03-02",
+        "scheduled_service_days": 3,
+        "destinations": [
+          "Lustenau, Bahnhof",
+          "St. Margrethen SG, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV1-O-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-02-28",
+        "last_service_date": "2027-03-02",
+        "scheduled_service_days": 3,
+        "destinations": [
+          "Au SG, Bahnhof",
+          "Heerbrugg, Bahnhof",
+          "Rorschach, Bahnhofplatz",
+          "St. Gallen, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV2-W-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-04-16"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-04-16",
+        "last_service_date": "2027-04-16",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Zwingen, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV3-N-j27-1",
+      "operator": "7250",
+      "mode": "700",
+      "line": "EV3",
+      "before": {
+        "line": "EV3",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV3",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-03-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Pontresina, Bahnhof",
+          "Samedan, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV4-H-j27-1",
+      "operator": "7250",
+      "mode": "700",
+      "line": "EV4",
+      "before": {
+        "line": "EV4",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV4",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-03-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Pontresina, Bahnhof",
+          "St. Moritz, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV4-Z-j27-1",
+      "operator": "7230",
+      "mode": "700",
+      "line": "EV4",
+      "before": {
+        "line": "EV4",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV4",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-02-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Bern Europaplatz, Bahnhof",
+          "Bern Weissenbühl, Bahnhof",
+          "Köniz, Zentrum"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV5-C-j27-1",
+      "operator": "7230",
+      "mode": "700",
+      "line": "EV5",
+      "before": {
+        "line": "EV5",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV5",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2027-02-14"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Bern Weissenbühl, Bahnhof",
+          "Bern, Bahnhof"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    },
+    {
+      "route_id": "92-EV9-A-j27-1",
+      "operator": "7231",
+      "mode": "700",
+      "line": "EV9",
+      "before": {
+        "line": "EV9",
+        "status": "temporary_replacement_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV9",
+        "status": "default"
+      },
+      "prior_evidence": {
+        "type": "short_replacement_schedule",
+        "source": "Swiss GTFS calendar.txt und calendar_dates.txt",
+        "date_limit_inclusive_days": 14,
+        "operating_dates": [
+          "2026-12-19"
+        ],
+        "rule": "Zeitlich begrenzter Ersatzverkehr erhält weissen Hintergrund und schwarze Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "national_routes_crc32": "9eaf9b87",
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2026-12-19",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Coppet, gare",
+          "Gland, gare nord"
+        ]
+      },
+      "reason": "Die statischen Verkehrstage belegen Dauer und Strecke. Ein Beleg für die kurzfristige Einrichtung fehlt."
+    }
+  ]
+}

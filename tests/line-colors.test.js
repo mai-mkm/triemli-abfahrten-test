@@ -93,3 +93,49 @@ test('applies the fixed PostAuto and aerial lift colors before a route lookup', 
     assert.deepEqual(funicularLookup(unknownRoute, '23', 'Standseilbahn'), neutral);
   }
 });
+
+test('verifies the published catalogs for all fixed line colors in both apps', () => {
+  const catalogFile = 'national-line-colors.json';
+  const evidenceFile = 'national-line-color-evidence.json';
+  for (const file of [catalogFile, evidenceFile]) {
+    assert.deepEqual(
+      readFileSync(new URL(`../data/${file}`, import.meta.url)),
+      readFileSync(new URL(`../ojp/data/${file}`, import.meta.url)),
+    );
+  }
+
+  const evidence = JSON.parse(readFileSync(new URL(`../data/${evidenceFile}`, import.meta.url)));
+  const yellow = ['#FFCC00', '#000000'];
+  const postAutoIds = catalog.displayPolicies.postAuto.agencyIds;
+  const transportRules = {
+    13: ['cableway_standard', neutral],
+    14: ['funicular_standard', neutral],
+  };
+  const resolveColors = [createLineColorLookup(catalog, evidence), createOjpLineColorLookup(catalog, evidence)];
+  for (const [year, agencies] of Object.entries(catalog.years)) {
+    const foreignOperators = evidence.years[year].foreign_operators;
+    for (const [agency, modes] of Object.entries(agencies)) {
+      for (const [mode, entries] of Object.entries(modes)) {
+        let fixedRule = transportRules[Math.floor(Number(mode) / 100)];
+        if (postAutoIds.includes(agency)) fixedRule = ['postauto_standard', yellow];
+        if (Object.hasOwn(foreignOperators, agency)) fixedRule = ['foreign_operator', neutral];
+        if (!fixedRule) continue;
+        const [status, colors] = fixedRule;
+        for (const [routeId, entry] of Object.entries(entries)) {
+          assert.equal(entry.status, status, routeId);
+          assert.deepEqual(entry.colors, colors, routeId);
+          for (const resolve of resolveColors) {
+            assert.deepEqual(resolve({ route_id: routeId, agency_id: agency }, entry.line), colors, routeId);
+          }
+        }
+      }
+    }
+
+    const unknownRoute = { route_id: 'missing-route', trip: { date: `${year}-04-01` } };
+    for (const agency of postAutoIds) {
+      for (const resolve of resolveColors) {
+        assert.deepEqual(resolve({ ...unknownRoute, agency_id: agency }, '21', 'Bus'), yellow, agency);
+      }
+    }
+  }
+});
