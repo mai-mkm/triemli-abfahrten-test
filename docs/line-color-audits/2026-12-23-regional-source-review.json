@@ -1,0 +1,2012 @@
+{
+  "checked_at": "2026-12-23T19:16:17+01:00",
+  "started_at": "2026-12-23T19:04:41+01:00",
+  "elapsed_seconds_through_catalog_staging": 697,
+  "timetable_year": 2027,
+  "review_baseline": "a81d6e0af03027f741223e6f14fac6a55ab96859",
+  "summary": {
+    "cases_checked": 9,
+    "new_confirmed_palettes": 2,
+    "current_week_confirmed": 209,
+    "weekly_goal": 200,
+    "estimated_routes_updated": 5,
+    "checked_routes_still_neutral": 2,
+    "visible_color_changes": 7,
+    "open_cases_after": 152,
+    "open_route_variants_after": 170,
+    "public_timetable_responses_with_matches": 28,
+    "previous_source_refresh": {
+      "same": 56
+    }
+  },
+  "research_scope": "Ausschliesslich öffentlich zugängliche Quellen und öffentliche Fahrplanauskünfte.",
+  "previous_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3": {
+    "source": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "result": "Bei der öffentlichen Prüfung wurde kein lesbarer V3-Export gefunden."
+  },
+  "route_changes": {
+    "91-5-N-j27-1": {
+      "identity": [
+        "151",
+        "900",
+        "5"
+      ],
+      "before": {
+        "line": "5",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#E30613"
+        ]
+      },
+      "after": {
+        "line": "5",
+        "status": "official_badge",
+        "colors": [
+          "#53AADF",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": {
+        "components": [
+          "reviewed_source",
+          "reviewed_source"
+        ],
+        "reviewed_sources": [
+          "tl-lausanne-renens-tram-project-map"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://www.mobilis-vaud.ch/download/plan-mobilis-lausanne/?wpdmdl=12624",
+        "document_sha256": "b89289500cd66aec5c72db4ce98aade42111704511255fc37c996abadb3d668a",
+        "type": "official_current_mobilis_line_badge",
+        "source_index": {
+          "url": "https://www.mobilis-vaud.ch/plan/",
+          "document_sha256": "8e96bce5482e9a412b185f7a87856a37f51cfc57cbb8abb65b01d69ec291ab5a"
+        },
+        "plan_valid_from": "2026-12-13",
+        "samples": [
+          {
+            "page": 1,
+            "bbox_points": [
+              306,
+              289,
+              320,
+              299
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#53AADF": 1218,
+              "#FFFFFF": 749
+            }
+          },
+          {
+            "page": 1,
+            "bbox_points": [
+              36.3,
+              729.5,
+              47,
+              740
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#53AADF": 906,
+              "#FFFFFF": 81
+            }
+          }
+        ],
+        "method": "Der gültige Mobilis-Netzplan zeigt die 5 im hellblauen Tramzeichen an der Strecke Lausanne-Flon–Renens und in der Legende. Die weisse Ziffer ist in beiden Ausschnitten sichtbar. Die öffentliche Fahrplanauskunft bestätigt TL, die Liniennummer und die Strecke.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 363,
+        "matched_gtfs_stops": [
+          "Lausanne, Flon",
+          "Lausanne, Port-Franc",
+          "Renens VD, Perrelet",
+          "Renens VD, gare"
+        ],
+        "gtfs_destinations": [
+          "Croisée/Tilleuls",
+          "Lausanne, Flon",
+          "Renens VD, gare",
+          "Renens, Perrelet"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Lausanne, Flon",
+            "trip": ".ojp-91-5-N.1.TA.899.j27",
+            "course": "5216",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lausanne%2C+Flon&datetime=2026-12-23+19%3A20&limit=28",
+            "response_sha256": "798cc0ed603887a51e661c2e196cd4f2be33384f3094c3a34ae0b9bb7a715381",
+            "observation": {
+              "name": "005216",
+              "category": "T",
+              "number": "5",
+              "operator": "TL",
+              "to": "Renens VD, gare",
+              "time": "2026-12-23T19:23:00+0100"
+            }
+          },
+          {
+            "station": "Renens VD, gare",
+            "trip": ".ojp-91-5-N.1.TA.512.j27",
+            "course": "5095",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Renens+VD%2C+gare&datetime=2026-12-23+19%3A21&limit=28",
+            "response_sha256": "f594c983e6dcd129c0069d848cc30cf40b28b317a81cf75e9d90156cd28ae31a",
+            "observation": {
+              "name": "005095",
+              "category": "T",
+              "number": "5",
+              "operator": "TL",
+              "to": "Lausanne, Flon",
+              "time": "2026-12-23T19:24:00+0100"
+            }
+          },
+          {
+            "station": "Lausanne, Flon",
+            "trip": ".ojp-91-5-N.1.TA.532.j27",
+            "course": "5248",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lausanne%2C+Flon&datetime=2026-12-23+20%3A36&limit=28",
+            "response_sha256": "0d452657b1ecf74fd087d107f16e82fadebde2c1cbc0c873c33a5744e2ca1208",
+            "observation": {
+              "name": "005248",
+              "category": "T",
+              "number": "5",
+              "operator": "TL",
+              "to": "Renens, Perrelet",
+              "time": "2026-12-23T20:39:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-601-j27-1": {
+      "identity": [
+        "895",
+        "700",
+        "601"
+      ],
+      "before": {
+        "line": "601",
+        "status": "default"
+      },
+      "after": {
+        "line": "601",
+        "status": "official_badge",
+        "colors": [
+          "#E30513",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.mobilis-vaud.ch/download/plan-mobilis-yverdon/?wpdmdl=12635",
+        "document_sha256": "5fca015c430ca5cfd37412264c703ba0bf7f038602dcdc571a8a4e227da30e58",
+        "type": "official_current_mobilis_line_badge",
+        "source_index": {
+          "url": "https://www.mobilis-vaud.ch/plan/",
+          "document_sha256": "8e96bce5482e9a412b185f7a87856a37f51cfc57cbb8abb65b01d69ec291ab5a"
+        },
+        "timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/10.601.pdf",
+          "document_sha256": "57a85471b7caf65ac7c73d830fc00d4c9e949189390daa828b4100911d1df8ff"
+        },
+        "samples": [
+          {
+            "page": 1,
+            "bbox_points": [
+              520,
+              56.6,
+              545,
+              71
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#E30513": 3690,
+              "#FFFFFF": 1047
+            }
+          },
+          {
+            "page": 1,
+            "bbox_points": [
+              754,
+              396,
+              778,
+              410.5
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#E30513": 3556,
+              "#FFFFFF": 1097
+            }
+          }
+        ],
+        "method": "Der aktuell verlinkte Mobilis-Netzplan zeigt 601 rot mit weisser Nummer und nennt Gare–Gymnase in der Legende. Fahrplanfeld 10.601 und die öffentliche Auskunft belegen denselben Verlauf und TRAVYS für 2026/27. Der Netzplan trägt kein ausdrückliches Gültigkeitsdatum.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Yverdon-les-Bains, gare",
+          "Yverdon-les-Bains, Clendy",
+          "Yverdon-les-Bains, HEIG-VD",
+          "Cheseaux-N., gymnase d'Yverdon"
+        ],
+        "gtfs_destinations": [
+          "Cheseaux-N., gymnase d'Yverdon",
+          "Yverdon-les-Bains, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Yverdon-les-Bains, gare",
+            "trip": ".ojp-92-601.1.TA.314.j27",
+            "course": "61737",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Yverdon-les-Bains%2C+gare&datetime=2026-12-23+19%3A21&limit=28",
+            "response_sha256": "617859ca3607a4577cc56b110ff4903e71d8c45c59a275e2e6c04c21c006df3f",
+            "observation": {
+              "name": "061737",
+              "category": "B",
+              "number": "601",
+              "operator": "TRAVYSAu",
+              "to": "Cheseaux-N., gymnase d'Yverdon",
+              "time": "2026-12-23T19:24:00+0100"
+            }
+          },
+          {
+            "station": "Cheseaux-N., gymnase d'Yverdon",
+            "trip": ".ojp-92-601.1.TA.1146.j27",
+            "course": "61738",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Cheseaux-N.%2C+gymnase+d%27Yverdon&datetime=2026-12-23+19%3A31&limit=28",
+            "response_sha256": "ce336b863c39f96b6cd3e5212388b42690b6771ca63dcd123a8490223b83c39e",
+            "observation": {
+              "name": "061738",
+              "category": "B",
+              "number": "601",
+              "operator": "TRAVYSAu",
+              "to": "Yverdon-les-Bains, gare",
+              "time": "2026-12-23T19:34:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "before": {
+        "line": "700",
+        "status": "default"
+      },
+      "after": {
+        "line": "700",
+        "status": "estimated",
+        "colors": [
+          "#272A27",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+        "document_sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+        "type": "current_named_on_demand_service_palette_estimate",
+        "plan_valid_from": "2026-12-13",
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            287,
+            183,
+            536,
+            206
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#272A27": 76894,
+            "#FFFFFF": 8918
+          }
+        },
+        "method": "Im aktuellen Wilmobil-Nachtnetz steht das On-Demand-Angebot der Zone 916 weiss auf Anthrazit. Acht Abfragen an Halten des Gebiets führen den Rufbus 700 von Bus Ostschweiz. Das Angebotsfeld trägt keine Nummer. Deshalb bleibt die Zuordnung der Farben zur 700 eine Schätzung.",
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 312,
+        "matched_gtfs_stops": [
+          "Wil SG, Bahnhof",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Gruben",
+          "Rossrüti, Altersheim",
+          "Bronschhofen, Gemeindehaus"
+        ],
+        "gtfs_destinations": [
+          "Bronschhofen, Himmelrich",
+          "Rossrüti, Altersheim",
+          "Wil SG, Bahnhof",
+          "Wil SG, Gruben",
+          "Wil SG, Neulanden",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Wilerwald",
+          "Wilen bei Wil, Gemeindezentrum"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Wil SG, Neulanden",
+            "trip": ".ojp-92-700.1.TA.2079.j27",
+            "course": "71129",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Neulanden&datetime=2026-12-23+20%3A08&limit=28",
+            "response_sha256": "aee945e7c909b9a0cbe0ec8299fa77557cea7905ffe4089d5bda743d0b3c09b4",
+            "observation": {
+              "name": "071129",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Bahnhof",
+              "time": "2026-12-23T20:11:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.1036.j27",
+            "course": "771128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "771128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Gruben",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.17.j27",
+            "course": "772329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Reuttistrasse",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.283.j27",
+            "course": "772128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Wilerwald",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.319.j27",
+            "course": "773329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wilen bei Wil, Gemeindezentrum",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.517.j27",
+            "course": "773128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Neulanden",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.710.j27",
+            "course": "774128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "774128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Rossrüti, Altersheim",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.810.j27",
+            "course": "775128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "775128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Bronschhofen, Himmelrich",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-170-B-j27-1": {
+      "identity": [
+        "7062",
+        "700",
+        "170"
+      ],
+      "before": {
+        "line": "170",
+        "status": "default"
+      },
+      "after": {
+        "line": "170",
+        "status": "estimated",
+        "colors": [
+          "#E1EEF7",
+          "#000000"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.170.pdf",
+          "document_sha256": "323f219824811e7aac29bcd8147b7db68050af49a1c1360ddea124d02c55d9cb"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            380,
+            299,
+            516
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#E1EEF7": 35258
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 170 eine eigene Fahrplantabelle in Hellblau mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Tobogganing Park",
+          "Leysin, Central Résidence"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Tobogganing Park",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.8.j27",
+            "course": "17001",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+07%3A33&limit=28",
+            "response_sha256": "a8c84085b282e09d522db60ced65a1bdef173fd6e2de8bdccddebcf21ab6c70d",
+            "observation": {
+              "name": "017001",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, Tobogganing Park",
+              "time": "2026-12-24T07:36:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Tobogganing Park",
+            "trip": ".ojp-92-170-B.1.TA.28.j27",
+            "course": "17021",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Tobogganing+Park&datetime=2026-12-24+07%3A43&limit=28",
+            "response_sha256": "aa60d6aac826bf40fa6eb2b0c264dcebbc43b58362c14c4d7d57daebef0c025d",
+            "observation": {
+              "name": "017021",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T07:46:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.2.j27",
+            "course": "17015",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+09%3A20&limit=28",
+            "response_sha256": "e1b7dd9c69c2e653c701b5376ff5c0cb6e03981c09b0882dc5a3f8fd55b0b052",
+            "observation": {
+              "name": "017015",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T09:23:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-171-A-j27-1": {
+      "identity": [
+        "7062",
+        "700",
+        "171"
+      ],
+      "before": {
+        "line": "171",
+        "status": "default"
+      },
+      "after": {
+        "line": "171",
+        "status": "estimated",
+        "colors": [
+          "#FBCFDE",
+          "#000000"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.171.pdf",
+          "document_sha256": "20c0d7ab55bf8cecb7d539c1e70281f07ebf6017f6aaa188374ee130d8a84278"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            628,
+            299,
+            711
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#FBCFDE": 10491
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 171 eine eigene Fahrplantabelle in Rosa mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Fabiola",
+          "Leysin, Esplanade-Kumon"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Grand Hôtel (virage)",
+          "Leysin, Les Esserts-Fontaine",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.6.j27",
+            "course": "17101",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A24&limit=28",
+            "response_sha256": "f06c0f72fd9f0ad5552d8a00362532a1685c1ebfe77f5d223689d505c6f3f562",
+            "observation": {
+              "name": "017101",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, Les Esserts-Fontaine",
+              "time": "2026-12-24T08:27:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Les Esserts-Fontaine",
+            "trip": ".ojp-92-171-A.1.TA.19.j27",
+            "course": "17121",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Les+Esserts-Fontaine&datetime=2026-12-24+08%3A36&limit=28",
+            "response_sha256": "c5c2ae41ba27d07604aa0b85e3d9eafedab5790db909121aaaa8ec95a7d1c04e",
+            "observation": {
+              "name": "017121",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T08:39:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.3.j27",
+            "course": "17115",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A48&limit=28",
+            "response_sha256": "725e43a7315bbfbcee8c87cf2c73d6c16dacba7bdbf7eaca15b3c29ce3c0e758",
+            "observation": {
+              "name": "017115",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T08:51:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "before": {
+        "line": "393",
+        "status": "default"
+      },
+      "after": {
+        "line": "393",
+        "status": "estimated",
+        "colors": [
+          "#E3001B",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "L'Eterpey",
+            "Larzine",
+            "Som De Pro",
+            "Télécabine"
+          ]
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.393.pdf",
+          "document_sha256": "04b9de1872ec81fae21341df6a5c7d1834fab8826e3b8bea85f2a52cc51954e5"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, Larzine",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, La Maya",
+          "La Tzoumaz, Les Ravires",
+          "La Tzoumaz, Prés Laurent",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, Som de Proz",
+            "trip": ".ojp-92-393-A.1.TA.30.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Som+de+Proz&datetime=2026-12-24+08%3A07&limit=28",
+            "response_sha256": "036990e1fe2a78a25da8c8f55039627567bbbba433ba640739a73b4bde9dbd9c",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:10:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.27.j27",
+            "course": "22",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A02&limit=28",
+            "response_sha256": "ce3a79c569419a01e9e78d5aec916f5a605ee3bd0b812d92b548d10d4b57101f",
+            "observation": {
+              "name": "000022",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, La Maya",
+              "time": "2026-12-24T10:05:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.2.j27",
+            "course": "28",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A27&limit=28",
+            "response_sha256": "05547796de8b4ecbe1f90724a7621e925f571c48dcef3e5fd176093d044aa51a",
+            "observation": {
+              "name": "000028",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, L'Eterpey",
+              "time": "2026-12-24T10:30:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "before": {
+        "line": "394",
+        "status": "default"
+      },
+      "after": {
+        "line": "394",
+        "status": "estimated",
+        "colors": [
+          "#E3001B",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "Les Portes",
+            "Vouatère",
+            "Taillay",
+            "Télécabine"
+          ]
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.394.pdf",
+          "document_sha256": "90b1f70b33ed54bf332d8cf0f1820322a2c4c4e00f07ec7a2dd586fbf2a186db"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, Vouatère",
+          "La Tzoumaz, Taillay",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-394-A.1.TA.27.j27",
+            "course": "1",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+08%3A27&limit=28",
+            "response_sha256": "c5a42eacec468d595c77ba458bec4d8d296cd831e3c497d1f82a7ef72a9151f2",
+            "observation": {
+              "name": "000001",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, Les Portes",
+              "time": "2026-12-24T08:30:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, Les Portes",
+            "trip": ".ojp-92-394-A.1.TA.80.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Les+Portes&datetime=2026-12-24+08%3A37&limit=28",
+            "response_sha256": "883ecad3999636f539d239cb24287529163e8b0781e9fa762e84fb072026bc35",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:40:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    }
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "151",
+        "900",
+        "5"
+      ],
+      "operator": "Transports Publics de la Région Lausannoise sa",
+      "route_id": "91-5-N-j27-1",
+      "outcome": "official_badge",
+      "colors": [
+        "#53AADF",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://www.mobilis-vaud.ch/download/plan-mobilis-lausanne/?wpdmdl=12624",
+        "document_sha256": "b89289500cd66aec5c72db4ce98aade42111704511255fc37c996abadb3d668a",
+        "type": "official_current_mobilis_line_badge",
+        "source_index": {
+          "url": "https://www.mobilis-vaud.ch/plan/",
+          "document_sha256": "8e96bce5482e9a412b185f7a87856a37f51cfc57cbb8abb65b01d69ec291ab5a"
+        },
+        "plan_valid_from": "2026-12-13",
+        "samples": [
+          {
+            "page": 1,
+            "bbox_points": [
+              306,
+              289,
+              320,
+              299
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#53AADF": 1218,
+              "#FFFFFF": 749
+            }
+          },
+          {
+            "page": 1,
+            "bbox_points": [
+              36.3,
+              729.5,
+              47,
+              740
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#53AADF": 906,
+              "#FFFFFF": 81
+            }
+          }
+        ],
+        "method": "Der gültige Mobilis-Netzplan zeigt die 5 im hellblauen Tramzeichen an der Strecke Lausanne-Flon–Renens und in der Legende. Die weisse Ziffer ist in beiden Ausschnitten sichtbar. Die öffentliche Fahrplanauskunft bestätigt TL, die Liniennummer und die Strecke.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 363,
+        "matched_gtfs_stops": [
+          "Lausanne, Flon",
+          "Lausanne, Port-Franc",
+          "Renens VD, Perrelet",
+          "Renens VD, gare"
+        ],
+        "gtfs_destinations": [
+          "Croisée/Tilleuls",
+          "Lausanne, Flon",
+          "Renens VD, gare",
+          "Renens, Perrelet"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Lausanne, Flon",
+            "trip": ".ojp-91-5-N.1.TA.899.j27",
+            "course": "5216",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lausanne%2C+Flon&datetime=2026-12-23+19%3A20&limit=28",
+            "response_sha256": "798cc0ed603887a51e661c2e196cd4f2be33384f3094c3a34ae0b9bb7a715381",
+            "observation": {
+              "name": "005216",
+              "category": "T",
+              "number": "5",
+              "operator": "TL",
+              "to": "Renens VD, gare",
+              "time": "2026-12-23T19:23:00+0100"
+            }
+          },
+          {
+            "station": "Renens VD, gare",
+            "trip": ".ojp-91-5-N.1.TA.512.j27",
+            "course": "5095",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Renens+VD%2C+gare&datetime=2026-12-23+19%3A21&limit=28",
+            "response_sha256": "f594c983e6dcd129c0069d848cc30cf40b28b317a81cf75e9d90156cd28ae31a",
+            "observation": {
+              "name": "005095",
+              "category": "T",
+              "number": "5",
+              "operator": "TL",
+              "to": "Lausanne, Flon",
+              "time": "2026-12-23T19:24:00+0100"
+            }
+          },
+          {
+            "station": "Lausanne, Flon",
+            "trip": ".ojp-91-5-N.1.TA.532.j27",
+            "course": "5248",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lausanne%2C+Flon&datetime=2026-12-23+20%3A36&limit=28",
+            "response_sha256": "0d452657b1ecf74fd087d107f16e82fadebde2c1cbc0c873c33a5744e2ca1208",
+            "observation": {
+              "name": "005248",
+              "category": "T",
+              "number": "5",
+              "operator": "TL",
+              "to": "Renens, Perrelet",
+              "time": "2026-12-23T20:39:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "895",
+        "700",
+        "601"
+      ],
+      "operator": "Transports Vallée de Joux-Yverdon-Ste-Croix",
+      "route_id": "92-601-j27-1",
+      "outcome": "official_badge",
+      "colors": [
+        "#E30513",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://www.mobilis-vaud.ch/download/plan-mobilis-yverdon/?wpdmdl=12635",
+        "document_sha256": "5fca015c430ca5cfd37412264c703ba0bf7f038602dcdc571a8a4e227da30e58",
+        "type": "official_current_mobilis_line_badge",
+        "source_index": {
+          "url": "https://www.mobilis-vaud.ch/plan/",
+          "document_sha256": "8e96bce5482e9a412b185f7a87856a37f51cfc57cbb8abb65b01d69ec291ab5a"
+        },
+        "timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/10.601.pdf",
+          "document_sha256": "57a85471b7caf65ac7c73d830fc00d4c9e949189390daa828b4100911d1df8ff"
+        },
+        "samples": [
+          {
+            "page": 1,
+            "bbox_points": [
+              520,
+              56.6,
+              545,
+              71
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#E30513": 3690,
+              "#FFFFFF": 1047
+            }
+          },
+          {
+            "page": 1,
+            "bbox_points": [
+              754,
+              396,
+              778,
+              410.5
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#E30513": 3556,
+              "#FFFFFF": 1097
+            }
+          }
+        ],
+        "method": "Der aktuell verlinkte Mobilis-Netzplan zeigt 601 rot mit weisser Nummer und nennt Gare–Gymnase in der Legende. Fahrplanfeld 10.601 und die öffentliche Auskunft belegen denselben Verlauf und TRAVYS für 2026/27. Der Netzplan trägt kein ausdrückliches Gültigkeitsdatum.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Yverdon-les-Bains, gare",
+          "Yverdon-les-Bains, Clendy",
+          "Yverdon-les-Bains, HEIG-VD",
+          "Cheseaux-N., gymnase d'Yverdon"
+        ],
+        "gtfs_destinations": [
+          "Cheseaux-N., gymnase d'Yverdon",
+          "Yverdon-les-Bains, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Yverdon-les-Bains, gare",
+            "trip": ".ojp-92-601.1.TA.314.j27",
+            "course": "61737",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Yverdon-les-Bains%2C+gare&datetime=2026-12-23+19%3A21&limit=28",
+            "response_sha256": "617859ca3607a4577cc56b110ff4903e71d8c45c59a275e2e6c04c21c006df3f",
+            "observation": {
+              "name": "061737",
+              "category": "B",
+              "number": "601",
+              "operator": "TRAVYSAu",
+              "to": "Cheseaux-N., gymnase d'Yverdon",
+              "time": "2026-12-23T19:24:00+0100"
+            }
+          },
+          {
+            "station": "Cheseaux-N., gymnase d'Yverdon",
+            "trip": ".ojp-92-601.1.TA.1146.j27",
+            "course": "61738",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Cheseaux-N.%2C+gymnase+d%27Yverdon&datetime=2026-12-23+19%3A31&limit=28",
+            "response_sha256": "ce336b863c39f96b6cd3e5212388b42690b6771ca63dcd123a8490223b83c39e",
+            "observation": {
+              "name": "061738",
+              "category": "B",
+              "number": "601",
+              "operator": "TRAVYSAu",
+              "to": "Yverdon-les-Bains, gare",
+              "time": "2026-12-23T19:34:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "operator": "Bus Ostschweiz",
+      "route_id": "92-700-j27-1",
+      "outcome": "estimated",
+      "colors": [
+        "#272A27",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+        "document_sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+        "type": "current_named_on_demand_service_palette_estimate",
+        "plan_valid_from": "2026-12-13",
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            287,
+            183,
+            536,
+            206
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#272A27": 76894,
+            "#FFFFFF": 8918
+          }
+        },
+        "method": "Im aktuellen Wilmobil-Nachtnetz steht das On-Demand-Angebot der Zone 916 weiss auf Anthrazit. Acht Abfragen an Halten des Gebiets führen den Rufbus 700 von Bus Ostschweiz. Das Angebotsfeld trägt keine Nummer. Deshalb bleibt die Zuordnung der Farben zur 700 eine Schätzung.",
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 312,
+        "matched_gtfs_stops": [
+          "Wil SG, Bahnhof",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Gruben",
+          "Rossrüti, Altersheim",
+          "Bronschhofen, Gemeindehaus"
+        ],
+        "gtfs_destinations": [
+          "Bronschhofen, Himmelrich",
+          "Rossrüti, Altersheim",
+          "Wil SG, Bahnhof",
+          "Wil SG, Gruben",
+          "Wil SG, Neulanden",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Wilerwald",
+          "Wilen bei Wil, Gemeindezentrum"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Wil SG, Neulanden",
+            "trip": ".ojp-92-700.1.TA.2079.j27",
+            "course": "71129",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Neulanden&datetime=2026-12-23+20%3A08&limit=28",
+            "response_sha256": "aee945e7c909b9a0cbe0ec8299fa77557cea7905ffe4089d5bda743d0b3c09b4",
+            "observation": {
+              "name": "071129",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Bahnhof",
+              "time": "2026-12-23T20:11:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.1036.j27",
+            "course": "771128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "771128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Gruben",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.17.j27",
+            "course": "772329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Reuttistrasse",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.283.j27",
+            "course": "772128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Wilerwald",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.319.j27",
+            "course": "773329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wilen bei Wil, Gemeindezentrum",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.517.j27",
+            "course": "773128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Neulanden",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.710.j27",
+            "course": "774128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "774128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Rossrüti, Altersheim",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.810.j27",
+            "course": "775128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "775128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Bronschhofen, Himmelrich",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7062",
+        "700",
+        "170"
+      ],
+      "operator": "Office du tourisme de Leysin",
+      "route_id": "92-170-B-j27-1",
+      "outcome": "estimated",
+      "colors": [
+        "#E1EEF7",
+        "#000000"
+      ],
+      "evidence": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.170.pdf",
+          "document_sha256": "323f219824811e7aac29bcd8147b7db68050af49a1c1360ddea124d02c55d9cb"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            380,
+            299,
+            516
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#E1EEF7": 35258
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 170 eine eigene Fahrplantabelle in Hellblau mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Tobogganing Park",
+          "Leysin, Central Résidence"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Tobogganing Park",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.8.j27",
+            "course": "17001",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+07%3A33&limit=28",
+            "response_sha256": "a8c84085b282e09d522db60ced65a1bdef173fd6e2de8bdccddebcf21ab6c70d",
+            "observation": {
+              "name": "017001",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, Tobogganing Park",
+              "time": "2026-12-24T07:36:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Tobogganing Park",
+            "trip": ".ojp-92-170-B.1.TA.28.j27",
+            "course": "17021",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Tobogganing+Park&datetime=2026-12-24+07%3A43&limit=28",
+            "response_sha256": "aa60d6aac826bf40fa6eb2b0c264dcebbc43b58362c14c4d7d57daebef0c025d",
+            "observation": {
+              "name": "017021",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T07:46:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.2.j27",
+            "course": "17015",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+09%3A20&limit=28",
+            "response_sha256": "e1b7dd9c69c2e653c701b5376ff5c0cb6e03981c09b0882dc5a3f8fd55b0b052",
+            "observation": {
+              "name": "017015",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T09:23:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7062",
+        "700",
+        "171"
+      ],
+      "operator": "Office du tourisme de Leysin",
+      "route_id": "92-171-A-j27-1",
+      "outcome": "estimated",
+      "colors": [
+        "#FBCFDE",
+        "#000000"
+      ],
+      "evidence": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.171.pdf",
+          "document_sha256": "20c0d7ab55bf8cecb7d539c1e70281f07ebf6017f6aaa188374ee130d8a84278"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            628,
+            299,
+            711
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#FBCFDE": 10491
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 171 eine eigene Fahrplantabelle in Rosa mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Fabiola",
+          "Leysin, Esplanade-Kumon"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Grand Hôtel (virage)",
+          "Leysin, Les Esserts-Fontaine",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.6.j27",
+            "course": "17101",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A24&limit=28",
+            "response_sha256": "f06c0f72fd9f0ad5552d8a00362532a1685c1ebfe77f5d223689d505c6f3f562",
+            "observation": {
+              "name": "017101",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, Les Esserts-Fontaine",
+              "time": "2026-12-24T08:27:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Les Esserts-Fontaine",
+            "trip": ".ojp-92-171-A.1.TA.19.j27",
+            "course": "17121",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Les+Esserts-Fontaine&datetime=2026-12-24+08%3A36&limit=28",
+            "response_sha256": "c5c2ae41ba27d07604aa0b85e3d9eafedab5790db909121aaaa8ec95a7d1c04e",
+            "observation": {
+              "name": "017121",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T08:39:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.3.j27",
+            "course": "17115",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A48&limit=28",
+            "response_sha256": "725e43a7315bbfbcee8c87cf2c73d6c16dacba7bdbf7eaca15b3c29ce3c0e758",
+            "observation": {
+              "name": "017115",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T08:51:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "operator": "Bus de la commune de Riddes",
+      "route_id": "92-393-A-j27-1",
+      "outcome": "estimated",
+      "colors": [
+        "#E3001B",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "L'Eterpey",
+            "Larzine",
+            "Som De Pro",
+            "Télécabine"
+          ]
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.393.pdf",
+          "document_sha256": "04b9de1872ec81fae21341df6a5c7d1834fab8826e3b8bea85f2a52cc51954e5"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, Larzine",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, La Maya",
+          "La Tzoumaz, Les Ravires",
+          "La Tzoumaz, Prés Laurent",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, Som de Proz",
+            "trip": ".ojp-92-393-A.1.TA.30.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Som+de+Proz&datetime=2026-12-24+08%3A07&limit=28",
+            "response_sha256": "036990e1fe2a78a25da8c8f55039627567bbbba433ba640739a73b4bde9dbd9c",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:10:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.27.j27",
+            "course": "22",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A02&limit=28",
+            "response_sha256": "ce3a79c569419a01e9e78d5aec916f5a605ee3bd0b812d92b548d10d4b57101f",
+            "observation": {
+              "name": "000022",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, La Maya",
+              "time": "2026-12-24T10:05:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.2.j27",
+            "course": "28",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A27&limit=28",
+            "response_sha256": "05547796de8b4ecbe1f90724a7621e925f571c48dcef3e5fd176093d044aa51a",
+            "observation": {
+              "name": "000028",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, L'Eterpey",
+              "time": "2026-12-24T10:30:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "operator": "Bus de la commune de Riddes",
+      "route_id": "92-394-A-j27-1",
+      "outcome": "estimated",
+      "colors": [
+        "#E3001B",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "Les Portes",
+            "Vouatère",
+            "Taillay",
+            "Télécabine"
+          ]
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.394.pdf",
+          "document_sha256": "90b1f70b33ed54bf332d8cf0f1820322a2c4c4e00f07ec7a2dd586fbf2a186db"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, Vouatère",
+          "La Tzoumaz, Taillay",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-394-A.1.TA.27.j27",
+            "course": "1",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+08%3A27&limit=28",
+            "response_sha256": "c5a42eacec468d595c77ba458bec4d8d296cd831e3c497d1f82a7ef72a9151f2",
+            "observation": {
+              "name": "000001",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, Les Portes",
+              "time": "2026-12-24T08:30:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, Les Portes",
+            "trip": ".ojp-92-394-A.1.TA.80.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Les+Portes&datetime=2026-12-24+08%3A37&limit=28",
+            "response_sha256": "883ecad3999636f539d239cb24287529163e8b0781e9fa762e84fb072026bc35",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:40:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "9028",
+        "700",
+        "614"
+      ],
+      "operator": "Gemeinde Celerina/Schlarigna",
+      "route_id": "92-614-A-j27-1",
+      "outcome": "open",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.614.pdf",
+        "document_sha256": "a149fd658e0aee1e75a0dac8aa64302495a49d09dd1ccddb6c69878ce7341a32",
+        "type": "current_timetable_without_passenger_palette",
+        "regional_tourism_checked": {
+          "url": "https://www.engadin.ch/de/guide/engadin-ferienorte/celerina",
+          "document_sha256": "b19a23e4066ed79b0230ddfd40a4ca118bcd2fab68415f07d7a5f8577a33b2ae"
+        },
+        "engadin_mobil_checked": {
+          "url": "https://invia.ch/DE/engadinmobil.html",
+          "document_sha256": "c023819ffbb4c85d1d363af5f9030ea6fc224fef3f910b1e081d08e60267c2db"
+        },
+        "municipal_page": {
+          "url": "https://www.celerina.ch/de/",
+          "result": "HTTPS Not Available"
+        },
+        "method": "Das amtliche Jahresfahrplanfeld und die Auskunft bestätigen die Strecke. Die geprüften regionalen Seiten und Fahrpläne lieferten kein zugeordnetes Farbpaar. Weiss mit Schwarz bleibt der Rückfallwert.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-03-29",
+        "scheduled_service_days": 107,
+        "matched_gtfs_stops": [
+          "Celerina, Rosatsch",
+          "Celerina, Vietta Saluver",
+          "Celerina, Talstation"
+        ],
+        "gtfs_destinations": [
+          "Celerina, Buogl",
+          "Celerina, Talstation"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Celerina, Buogl",
+            "trip": ".ojp-92-614-A.1.TA.1.j27",
+            "course": "1",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Celerina%2C+Buogl&datetime=2026-12-24+07%3A57&limit=28",
+            "response_sha256": "e617a2f1222bf8f507c4a14fff9d4eb291b30e50873ea67d25163540f863415d",
+            "observation": {
+              "name": "000001",
+              "category": "B",
+              "number": "614",
+              "operator": "GCS",
+              "to": "Celerina, Talstation",
+              "time": "2026-12-24T08:00:00+0100"
+            }
+          },
+          {
+            "station": "Celerina, Talstation",
+            "trip": ".ojp-92-614-A.1.TA.14.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Celerina%2C+Talstation&datetime=2026-12-24+14%3A27&limit=28",
+            "response_sha256": "bf30d35b62feb5ffd9b514790328f7cc59e34199f4d6304f809c84bcb035fbfb",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "614",
+              "operator": "GCS",
+              "to": "Celerina, Buogl",
+              "time": "2026-12-24T14:30:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "9028",
+        "700",
+        "615"
+      ],
+      "operator": "Gemeinde Celerina/Schlarigna",
+      "route_id": "92-615-B-j27-1",
+      "outcome": "open",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.615.pdf",
+        "document_sha256": "22ac3c8945c2c297f90bee45ebb76e158d5149b87e5e00a5d6501ea84ec5b9c5",
+        "type": "current_timetable_without_passenger_palette",
+        "regional_tourism_checked": {
+          "url": "https://www.engadin.ch/de/guide/engadin-ferienorte/celerina",
+          "document_sha256": "b19a23e4066ed79b0230ddfd40a4ca118bcd2fab68415f07d7a5f8577a33b2ae"
+        },
+        "engadin_mobil_checked": {
+          "url": "https://invia.ch/DE/engadinmobil.html",
+          "document_sha256": "c023819ffbb4c85d1d363af5f9030ea6fc224fef3f910b1e081d08e60267c2db"
+        },
+        "municipal_page": {
+          "url": "https://www.celerina.ch/de/",
+          "result": "HTTPS Not Available"
+        },
+        "method": "Das amtliche Jahresfahrplanfeld und die Auskunft bestätigen die Strecke. Die geprüften regionalen Seiten und Fahrpläne lieferten kein zugeordnetes Farbpaar. Weiss mit Schwarz bleibt der Rückfallwert.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-03-29",
+        "scheduled_service_days": 107,
+        "matched_gtfs_stops": [
+          "Celerina, Cresta Run",
+          "Celerina, Panorama",
+          "Celerina, Talstation"
+        ],
+        "gtfs_destinations": [
+          "Celerina, Punt Schlattain",
+          "Celerina, Talstation"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Celerina, Cresta Run",
+            "trip": ".ojp-92-615-B.1.TA.4.j27",
+            "course": "1",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Celerina%2C+Cresta+Run&datetime=2026-12-24+08%3A12&limit=28",
+            "response_sha256": "9a9d5a5b5d449eafac0b1edc9fd99ecdf441dc722bb0ee580052ccd4e788b496",
+            "observation": {
+              "name": "000001",
+              "category": "B",
+              "number": "615",
+              "operator": "GCS",
+              "to": "Celerina, Talstation",
+              "time": "2026-12-24T08:15:00+0100"
+            }
+          },
+          {
+            "station": "Celerina, Talstation",
+            "trip": ".ojp-92-615-B.1.TA.17.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Celerina%2C+Talstation&datetime=2026-12-24+14%3A27&limit=28",
+            "response_sha256": "bf30d35b62feb5ffd9b514790328f7cc59e34199f4d6304f809c84bcb035fbfb",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "615",
+              "operator": "GCS",
+              "to": "Celerina, Punt Schlattain",
+              "time": "2026-12-24T14:30:00+0100"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
