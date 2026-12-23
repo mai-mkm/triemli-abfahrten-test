@@ -1,0 +1,2858 @@
+{
+  "started_at": "2026-12-23T23:25:02+01:00",
+  "checked_at": "2026-12-23T23:35:12+01:00",
+  "elapsed_seconds_through_catalog_preparation": 610,
+  "review_baseline": "998b0557d72a95bd528572f74616b846072817e1",
+  "published_baseline": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "prior_basis": "docs/line-color-audits/2026-12-23-regional-source-review.json",
+  "timetable_year": 2027,
+  "summary": {
+    "cases_checked": 12,
+    "new_confirmed_palettes": 11,
+    "visible_color_changes": 10,
+    "checked_still_open": 1,
+    "week_total": 220,
+    "week_goal": 200,
+    "open_cases": 141,
+    "open_route_variants": 159,
+    "matched_public_departures": 24,
+    "previous_source_refresh": {
+      "same": 56
+    }
+  },
+  "research_scope": "Aktuell gültige, öffentliche Linien- und Ortspläne, Fahrgastfahrpläne und Online-Linienansichten.",
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Bei der öffentlichen Prüfung kein lesbares V3-CSV gefunden."
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "708",
+        "700",
+        "571"
+      ],
+      "route_id": "92-571-j27-1",
+      "operator": "Elektrobus Zermatt",
+      "outcome": "official_badge",
+      "colors": [
+        "#00702A",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://zermatt.a.bigcontent.io/v1/static/Ortsplan_Village-map_Zermatt_2027",
+        "document_sha256": "df4fded6005213f13c193b1488a6ef4d1963ea33404330a20458799016c4a70c",
+        "type": "official_current_line_map_and_timetable",
+        "published_line_label": "Bergbahnen",
+        "public_map_index": {
+          "url": "https://zermatt.swiss/info/prospekte",
+          "document_sha256": "b88827fc31ac5c67581090dddf67b7f13e67b3df5b18bddb6883aef629419faa"
+        },
+        "map_edition": 2027,
+        "background": {
+          "map_samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                59,
+                938.2,
+                70,
+                940.7
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#00702A": 2376
+              }
+            },
+            {
+              "page": 2,
+              "bbox_points": [
+                42,
+                152.9,
+                47.2,
+                158.1
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#00702A": 2209
+              }
+            }
+          ]
+        },
+        "foreground": {
+          "line_specific_timetable": {
+            "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_gr_ne_linie_winter_2026_2027_b051d26bcd.pdf",
+            "document_sha256": "d61313e2bb123a1f4907335648f6b7275a92da321c77c310a7147f0f99cd75ec"
+          },
+          "printed_heading": "Busbetrieb Linie Bergbahnen (grüne Linie) Linie 12.571",
+          "sample": {
+            "page": 1,
+            "bbox_points": [
+              14.16,
+              96.846,
+              279.149,
+              107.952
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 52821
+            }
+          }
+        },
+        "method": "Der offizielle Ortsplan 2027 weist der konkret benannten E-Bus-Strecke in zwei Kartenlegenden denselben Farbton zu. Die weisse Schrift stammt aus dem getrennt veröffentlichten aktuellen Linienfahrplan. Öffentliche Kursnummern und die Haltestellen verbinden beide Quellen mit derselben GTFS-Route.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Zermatt, Matterhorn Talstation",
+          "Zermatt, Spiss",
+          "Zermatt, Untere Matten",
+          "Zermatt, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Zermatt, Matterhorn Talstation",
+          "Zermatt, Spiss"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Matterhorn+Talstation&datetime=2026-12-24+07%3A03&limit=28",
+            "response_sha256": "cd0d0ab67a8828650b22e0a0349144bec916e26b57f5e3003cdf63a54d5db88b",
+            "station": "Zermatt, Matterhorn Talstation",
+            "gtfs_trip_id": ".ojp-92-571.1.TA.25.j27",
+            "course": "71001",
+            "display": {
+              "name": "071001",
+              "category": "B",
+              "number": "571",
+              "operator": "EBZ",
+              "to": "Zermatt, Spiss",
+              "time": "2026-12-24T07:06:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Spiss&datetime=2026-12-24+07%3A12&limit=28",
+            "response_sha256": "8b81238af9042f4d1e2e2329999c5dfc45c8e3d4233288e1d227c892fb6dc1f8",
+            "station": "Zermatt, Spiss",
+            "gtfs_trip_id": ".ojp-92-571.1.TA.129.j27",
+            "course": "71002",
+            "display": {
+              "name": "071002",
+              "category": "B",
+              "number": "571",
+              "operator": "EBZ",
+              "to": "Zermatt, Matterhorn Talstation",
+              "time": "2026-12-24T07:15:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "708",
+        "700",
+        "572"
+      ],
+      "route_id": "92-572-j27-1",
+      "operator": "Elektrobus Zermatt",
+      "outcome": "official_badge",
+      "colors": [
+        "#E30313",
+        "#FFFFFF"
+      ],
+      "evidence": {
+        "url": "https://zermatt.a.bigcontent.io/v1/static/Ortsplan_Village-map_Zermatt_2027",
+        "document_sha256": "df4fded6005213f13c193b1488a6ef4d1963ea33404330a20458799016c4a70c",
+        "type": "official_current_line_map_and_timetable",
+        "published_line_label": "Winkelmatten",
+        "public_map_index": {
+          "url": "https://zermatt.swiss/info/prospekte",
+          "document_sha256": "b88827fc31ac5c67581090dddf67b7f13e67b3df5b18bddb6883aef629419faa"
+        },
+        "map_edition": 2027,
+        "background": {
+          "map_samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                165.7,
+                938.1,
+                177.6,
+                940.7
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#E30313": 2592
+              }
+            },
+            {
+              "page": 2,
+              "bbox_points": [
+                42,
+                140.6,
+                47.2,
+                145.9
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#E30313": 2303
+              }
+            }
+          ]
+        },
+        "foreground": {
+          "line_specific_timetable": {
+            "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_rote_linie_winter_2026_2027_f417b94c4b.pdf",
+            "document_sha256": "5519b86762db8595dab4837c95cee8015e757638a4fbf5d3b34543a69c47b7ab"
+          },
+          "printed_heading": "Busbetrieb Linie Winkelmatten (rote Linie) Linie 12.572",
+          "sample": {
+            "page": 1,
+            "bbox_points": [
+              14.16,
+              96.846,
+              276.869,
+              107.952
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 52468
+            }
+          }
+        },
+        "method": "Der offizielle Ortsplan 2027 weist der konkret benannten E-Bus-Strecke in zwei Kartenlegenden denselben Farbton zu. Die weisse Schrift stammt aus dem getrennt veröffentlichten aktuellen Linienfahrplan. Öffentliche Kursnummern und die Haltestellen verbinden beide Quellen mit derselben GTFS-Route.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 138,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Zermatt, Kapelle Winkelmatten",
+          "Zermatt, Luchre",
+          "Zermatt, Wichje",
+          "Zermatt, Getwingbrücke"
+        ],
+        "gtfs_destinations": [
+          "Zermatt, Bahnhof",
+          "Zermatt, Brücke zum Steg",
+          "Zermatt, Getwingbrücke",
+          "Zermatt, Kapelle Winkelmatten"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Vispa&datetime=2026-12-24+07%3A17&limit=28",
+            "response_sha256": "6df10af57d6abd1025be75076999a8bf3ca527436d3655fb84f2707ebec9c617",
+            "station": "Zermatt, Vispa",
+            "gtfs_trip_id": ".ojp-92-572.1.TA.38.j27",
+            "course": "72001",
+            "display": {
+              "name": "072001",
+              "category": "B",
+              "number": "572",
+              "operator": "EBZ",
+              "to": "Zermatt, Kapelle Winkelmatten",
+              "time": "2026-12-24T07:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Kapelle+Winkelmatten&datetime=2026-12-24+07%3A27&limit=28",
+            "response_sha256": "7c52ac46e37818188111904f57f510577d833c5240f775e9107fe94a91680704",
+            "station": "Zermatt, Kapelle Winkelmatten",
+            "gtfs_trip_id": ".ojp-92-572.1.TA.93.j27",
+            "course": "72002",
+            "display": {
+              "name": "072002",
+              "category": "B",
+              "number": "572",
+              "operator": "EBZ",
+              "to": "Zermatt, Getwingbrücke",
+              "time": "2026-12-24T07:30:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "9031",
+        "700",
+        "436"
+      ],
+      "route_id": "92-436-B-j27-1",
+      "operator": "Ortsbus Vals",
+      "outcome": "official_badge",
+      "colors": [
+        "#FFFFFF",
+        "#4A5B58"
+      ],
+      "evidence": {
+        "url": "https://vals.ch/files/2026/12/Tschifera_Winter2027_web.pdf",
+        "document_sha256": "5b6875648e0585e1776b2afcae11844ad70385528ef7680f9d7130f38792fe47",
+        "type": "official_current_seasonal_printed_line_designation",
+        "public_media_index": {
+          "url": "https://vals.ch/wp-json/wp/v2/media?search=Winter2027&per_page=50",
+          "document_sha256": "230a6afde004a6af766c489d803c9106dcbd377f49e685371905f1acc1c099fa"
+        },
+        "source_service_periods": [
+          [
+            "2026-12-19",
+            "2027-04-04"
+          ]
+        ],
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.436.pdf",
+          "document_sha256": "29cdebe7404c98f124799d166d9d449a986891b7b1f584190195ce5f2c82c29d"
+        },
+        "printed_page_number": 83,
+        "published_line_label": "LINIE THERME – AB CAMP",
+        "sample": {
+          "page": 85,
+          "bbox_points": [
+            161,
+            42,
+            232,
+            53
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 46867,
+            "#4A5B58": 13866
+          }
+        },
+        "method": "Der aktuelle Visit-Vals-Winterplan stellt beide Linien in eigenen bezeichneten Fahrplantabellen dar. Die Linienüberschrift erscheint dunkelgraugrün auf Weiss. Das Farbpaar wurde im PDF gerendert. Die amtlichen Fahrplanfelder und zwei fahrtscharfe Abfragen ordnen die Halte und Zeiten der bezeichneten Linie zu. Die Fahrgastdarstellung ist eine gesetzte Linienüberschrift.",
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 79,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Vals, Camp",
+          "Vals, Post",
+          "Vals, Talstation"
+        ],
+        "gtfs_destinations": [
+          "Vals, Camp",
+          "Vals, Talstation",
+          "Vals, Tiefbauamt"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Camp&datetime=2026-12-24+08%3A57&limit=28",
+            "response_sha256": "6a2b2c94b4d6df208a761b86df5b54b2827e15d14ae0e60659a43a981402c96b",
+            "station": "Vals, Camp",
+            "gtfs_trip_id": ".ojp-92-436-B.1.TA.38.j27",
+            "course": "1",
+            "display": {
+              "name": "000001",
+              "category": "B",
+              "number": "436",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Talstation",
+              "time": "2026-12-24T09:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Talstation&datetime=2026-12-24+09%3A07&limit=28",
+            "response_sha256": "4fdac03ca5cba9185329df3c3b7bfdda6c403151fc8fd692ff3d136e74d47406",
+            "station": "Vals, Talstation",
+            "gtfs_trip_id": ".ojp-92-436-B.1.TA.74.j27",
+            "course": "2",
+            "display": {
+              "name": "000002",
+              "category": "B",
+              "number": "436",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Camp",
+              "time": "2026-12-24T09:10:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "9031",
+        "700",
+        "437"
+      ],
+      "route_id": "92-437-j27-1",
+      "operator": "Ortsbus Vals",
+      "outcome": "official_badge",
+      "colors": [
+        "#FFFFFF",
+        "#4A5B58"
+      ],
+      "evidence": {
+        "url": "https://vals.ch/files/2026/12/Tschifera_Winter2027_web.pdf",
+        "document_sha256": "5b6875648e0585e1776b2afcae11844ad70385528ef7680f9d7130f38792fe47",
+        "type": "official_current_seasonal_printed_line_designation",
+        "public_media_index": {
+          "url": "https://vals.ch/wp-json/wp/v2/media?search=Winter2027&per_page=50",
+          "document_sha256": "230a6afde004a6af766c489d803c9106dcbd377f49e685371905f1acc1c099fa"
+        },
+        "source_service_periods": [
+          [
+            "2026-12-26",
+            "2027-01-10"
+          ],
+          [
+            "2027-01-30",
+            "2027-03-07"
+          ]
+        ],
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.437.pdf",
+          "document_sha256": "33ab1231051a9c5fa7c98daffdbac2f21a10f2ace69d152cf1653471164d6b90"
+        },
+        "printed_page_number": 83,
+        "published_line_label": "LINIE DORF – AB DORFPLATZ VIA MURA",
+        "sample": {
+          "page": 85,
+          "bbox_points": [
+            280,
+            42,
+            341,
+            53
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 41568,
+            "#4A5B58": 10762
+          }
+        },
+        "method": "Der aktuelle Visit-Vals-Winterplan stellt beide Linien in eigenen bezeichneten Fahrplantabellen dar. Die Linienüberschrift erscheint dunkelgraugrün auf Weiss. Das Farbpaar wurde im PDF gerendert. Die amtlichen Fahrplanfelder und zwei fahrtscharfe Abfragen ordnen die Halte und Zeiten der bezeichneten Linie zu. Die Fahrgastdarstellung ist eine gesetzte Linienüberschrift.",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 53,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Vals, Platz",
+          "Vals, Mura",
+          "Vals, Talstation"
+        ],
+        "gtfs_destinations": [
+          "Vals, Platz",
+          "Vals, Talstation"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Platz&datetime=2026-12-26+09%3A07&limit=28",
+            "response_sha256": "7e4c354c8976699c520ad64fcc254120ec203bc196ebbff1a418fcb0f0b1ff32",
+            "station": "Vals, Platz",
+            "gtfs_trip_id": ".ojp-92-437.1.TA.7.j27",
+            "course": "1",
+            "display": {
+              "name": "000001",
+              "category": "B",
+              "number": "437",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Talstation",
+              "time": "2026-12-26T09:10:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Talstation&datetime=2026-12-26+09%3A17&limit=28",
+            "response_sha256": "c417caef0521d4057924dc857ebff7db601a9cc3024b79adac4ef220533bdf0a",
+            "station": "Vals, Talstation",
+            "gtfs_trip_id": ".ojp-92-437.1.TA.24.j27",
+            "course": "2",
+            "display": {
+              "name": "000002",
+              "category": "B",
+              "number": "437",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Platz",
+              "time": "2026-12-26T09:20:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "838",
+        "715",
+        "878"
+      ],
+      "route_id": "92-878-j27-1",
+      "operator": "Verkehrsbetriebe Zürichsee und Oberland",
+      "outcome": "official_badge",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "evidence": {
+        "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines/000838%3BRUB%3B878.html?q=%22878%22",
+        "type": "official_online_line_badge_visual_check",
+        "reverse_direction_url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines/000838%3BRUB%3B878.html?q=%22878%22&directionId=N-H",
+        "public_line_id": "000838;RUB;878",
+        "rendered_label": "878 Buxi",
+        "verified_directions": [
+          "Rüti ZH, Bahnhof",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "operator_change": {
+          "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+          "document_sha256": "7900ba2c46a796f349bb27bc5180c33161886951f646ea9a31774def0cef0cdf"
+        },
+        "change_effective_date": "2026-12-13",
+        "method": "Die offizielle ZVV-Linienseite zeigt in beiden Richtungen das weisse Zeichen mit schwarzer Aufschrift 878 Buxi. Alle Halte stimmen mit der GTFS-Route überein. Liniennummer, Betreiber und Busangebot wurden zusätzlich über die öffentliche Stationsauskunft bestätigt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Rüti ZH, Bahnhof",
+          "Tann, Härtiplatz",
+          "Tann, Sonnenberg",
+          "Tann, Nauen",
+          "Dürnten, Kirche",
+          "Dürnten, Oberdürnten",
+          "Dürnten, Langacher",
+          "Dürnten, Breitenmattstrasse",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "gtfs_destinations": [
+          "Dürnten, J.-C.-Heerstrasse",
+          "Rüti ZH, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=R%C3%BCti+ZH%2C+Bahnhof&datetime=2026-12-23+23%3A40&limit=28",
+            "response_sha256": "abb37a7a8e0910bca8abf704be16243377e967569160d404a6647e8c7d55b698",
+            "station": "Rüti ZH, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.8.j27",
+            "course": "87011",
+            "display": {
+              "name": "087011",
+              "category": "RUB",
+              "number": "878",
+              "operator": "VZO",
+              "to": "Dürnten, J.-C.-Heerstrasse",
+              "time": "2026-12-23T23:43:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=D%C3%BCrnten%2C+J.-C.-Heerstrasse&datetime=2026-12-23+23%3A59&limit=28",
+            "response_sha256": "6e495b1e582362fb09b6d5734a399320faafcbd5a8f3ac125aeeabaa12a7ba95",
+            "station": "Dürnten, J.-C.-Heerstrasse",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.20.j27",
+            "course": "87016",
+            "display": {
+              "name": "087016",
+              "category": "RUB",
+              "number": "878",
+              "operator": "VZO",
+              "to": "Rüti ZH, Bahnhof",
+              "time": "2026-12-24T00:02:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "471"
+      ],
+      "route_id": "92-471-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "official_badge",
+      "colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "471",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Leukerbad.pdf",
+          "document_sha256": "77acfc10642957657fe93e7f0e1b09ed08edd6396d308896fff65a73b296ac97"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            681.704,
+            399.943,
+            690.264,
+            405.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2999,
+            "#221E1F": 904
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Inden, Dorf",
+          "Leukerbad, Busterminal"
+        ],
+        "gtfs_destinations": [
+          "Leuk, Bahnhof",
+          "Leukerbad, Busterminal"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+05%3A17&limit=28",
+            "response_sha256": "120ef22bac9abef96fe417ea7955117d256b965e35fe1d5025901ce6b8facd78",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-471.1.TA.117.j27",
+            "course": "100",
+            "display": {
+              "name": "000100",
+              "category": "B",
+              "number": "471",
+              "operator": "LLB",
+              "to": "Leukerbad, Busterminal",
+              "time": "2026-12-24T05:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-24+05%3A51&limit=28",
+            "response_sha256": "5401d6c2d17e02fe2ae5554ff3eb072dd2fce29a3e10d9d77e9bdab241e3d2d5",
+            "station": "Leukerbad, Busterminal",
+            "gtfs_trip_id": ".ojp-92-471.1.TA.258.j27",
+            "course": "101",
+            "display": {
+              "name": "000101",
+              "category": "B",
+              "number": "471",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T05:54:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "472"
+      ],
+      "route_id": "92-472-A-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "official_badge",
+      "colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "472",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Albinen.pdf",
+          "document_sha256": "a6a651dab03f372c87cd7027073ddcac842ceb5e9a5250e9832a4409523060d1"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            696.704,
+            429.943,
+            705.264,
+            435.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2875,
+            "#221E1F": 988
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Albinen, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Albinen, Dorf",
+          "Leuk, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Albinen%2C+Dorf&datetime=2026-12-24+06%3A29&limit=28",
+            "response_sha256": "3be11d656d6c7761b75db87c6557b9165135bad29e6b86a6669b8585e20f021f",
+            "station": "Albinen, Dorf",
+            "gtfs_trip_id": ".ojp-92-472-A.1.TA.75.j27",
+            "course": "201",
+            "display": {
+              "name": "000201",
+              "category": "B",
+              "number": "472",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T06:32:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+07%3A00&limit=28",
+            "response_sha256": "c8e33aa9aa965421c87943270e101403d1f1c9db58031b36c46f58b5e8dacb5a",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-472-A.1.TA.51.j27",
+            "course": "202",
+            "display": {
+              "name": "000202",
+              "category": "B",
+              "number": "472",
+              "operator": "LLB",
+              "to": "Albinen, Dorf",
+              "time": "2026-12-24T07:03:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "473"
+      ],
+      "route_id": "92-473-A-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "official_badge",
+      "colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "473",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Feschel-Guttet.pdf",
+          "document_sha256": "a38778c7fe3a362dd1409c30b203c1c26f6cae7565a6d3f26e2c2e4d7235eced"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            711.704,
+            417.943,
+            720.264,
+            423.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2836,
+            "#221E1F": 994
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Feschel, Dorf",
+          "Guttet, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Guttet, Dorf",
+          "Leuk, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Guttet%2C+Dorf&datetime=2026-12-24+06%3A17&limit=28",
+            "response_sha256": "6c3a42d1f8329c17fbac2b3a5dc881dc2167478e4d75db1d9aeeff8eb4f1cdb2",
+            "station": "Guttet, Dorf",
+            "gtfs_trip_id": ".ojp-92-473-A.1.TA.84.j27",
+            "course": "301",
+            "display": {
+              "name": "000301",
+              "category": "B",
+              "number": "473",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T06:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+06%3A58&limit=28",
+            "response_sha256": "c8e33aa9aa965421c87943270e101403d1f1c9db58031b36c46f58b5e8dacb5a",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-473-A.1.TA.6.j27",
+            "course": "302",
+            "display": {
+              "name": "000302",
+              "category": "B",
+              "number": "473",
+              "operator": "LLB",
+              "to": "Guttet, Dorf",
+              "time": "2026-12-24T07:01:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "474"
+      ],
+      "route_id": "92-474-A-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "official_badge",
+      "colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "474",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Erschmatt.pdf",
+          "document_sha256": "db2a21270b71b47e12c6efe90caac8ebee7395945104c476c786cc0d7a8591a0"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            702.704,
+            451.443,
+            711.264,
+            457.483
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2900,
+            "#221E1F": 1024
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Bratsch, Dorf",
+          "Erschmatt, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Erschmatt, Dorf",
+          "Leuk, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Erschmatt%2C+Dorf&datetime=2026-12-24+06%3A27&limit=28",
+            "response_sha256": "37c4dad1f5ad20b89581c3927abe21cf16ce60b1f1fc2564de2d8cc924b546c8",
+            "station": "Erschmatt, Dorf",
+            "gtfs_trip_id": ".ojp-92-474-A.1.TA.108.j27",
+            "course": "401",
+            "display": {
+              "name": "000401",
+              "category": "B",
+              "number": "474",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T06:30:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+07%3A00&limit=28",
+            "response_sha256": "c8e33aa9aa965421c87943270e101403d1f1c9db58031b36c46f58b5e8dacb5a",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-474-A.1.TA.58.j27",
+            "course": "402",
+            "display": {
+              "name": "000402",
+              "category": "B",
+              "number": "474",
+              "operator": "LLB",
+              "to": "Erschmatt, Dorf",
+              "time": "2026-12-24T07:03:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "475"
+      ],
+      "route_id": "92-475-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "official_badge",
+      "colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "475",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Varen-Leuk-Agarn.pdf",
+          "document_sha256": "647a2c2c4c7e9ebbbfee414f7be5c01abc31a4fa2498cbf1f3147e23687ec1c3"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            670.722,
+            472.943,
+            679.282,
+            478.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2841,
+            "#221E1F": 993
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Varen, Frayen",
+          "Leuk, Bahnhof",
+          "Agarn, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Agarn, Dorf",
+          "Leuk, Bahnhof",
+          "Leuk, Stadt",
+          "Varen, Frayen"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Varen%2C+Frayen&datetime=2026-12-24+05%3A45&limit=28",
+            "response_sha256": "68ceba2ca59c27172078ac8b1a0fa1fce0f0a04b92c85c2a1b55563004ae47fb",
+            "station": "Varen, Frayen",
+            "gtfs_trip_id": ".ojp-92-475.1.TA.243.j27",
+            "course": "501",
+            "display": {
+              "name": "000501",
+              "category": "B",
+              "number": "475",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T05:48:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+06%3A00&limit=28",
+            "response_sha256": "69d4c90b7103067b695c409c6517a7a0bce1d2d3290f22b24ac52227e67935f6",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-475.1.TA.332.j27",
+            "course": "503",
+            "display": {
+              "name": "000503",
+              "category": "B",
+              "number": "475",
+              "operator": "LLB",
+              "to": "Agarn, Dorf",
+              "time": "2026-12-24T06:03:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "476"
+      ],
+      "route_id": "92-476-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "official_badge",
+      "colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "476",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leukerbad-Albinen.pdf",
+          "document_sha256": "59daed6a40e0ead3edb008a265036f0575f2f88b4c5825f56e76643994e90dba"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            696.704,
+            399.943,
+            705.264,
+            405.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2770,
+            "#221E1F": 1054
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leukerbad, Busterminal",
+          "Albinenleitern, Flaschen",
+          "Albinen, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Albinen, Tschäss",
+          "Leukerbad, Busterminal"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Albinen%2C+Tsch%C3%A4ss&datetime=2026-12-24+07%3A12&limit=28",
+            "response_sha256": "d9114224ab19836e7d41871962996ced6b561d0f54e92ae6e000afc60d1246af",
+            "station": "Albinen, Tschäss",
+            "gtfs_trip_id": ".ojp-92-476.1.TA.75.j27",
+            "course": "601",
+            "display": {
+              "name": "000601",
+              "category": "B",
+              "number": "476",
+              "operator": "LLB",
+              "to": "Leukerbad, Busterminal",
+              "time": "2026-12-24T07:15:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-24+07%3A42&limit=28",
+            "response_sha256": "fe9e8c23653e26816cae34766182f738ac03e868dac3b67c9cb35eb92a1959cd",
+            "station": "Leukerbad, Busterminal",
+            "gtfs_trip_id": ".ojp-92-476.1.TA.155.j27",
+            "course": "602",
+            "display": {
+              "name": "000602",
+              "category": "B",
+              "number": "476",
+              "operator": "LLB",
+              "to": "Albinen, Tschäss",
+              "time": "2026-12-24T07:45:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "route_id": "92-481-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "open",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "evidence": {
+        "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+        "document_sha256": "330483e5dcf4d6ef213bda87a6f1db22e868bc19e683af149eb04720d16b5e3c",
+        "type": "ringjet_timetable_without_individual_palette",
+        "tourism_index": {
+          "url": "https://leukerbad.ch/anreise",
+          "document_sha256": "558e1bc2e676d92655410f42a3150ba7ba8707e014ceba25c5e91d5af8701e65"
+        },
+        "checked_cantonal_network": {
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce"
+        },
+        "checked_municipal_map": {
+          "url": "https://www.leukerbad.org/ortsplan/a/3954",
+          "document_sha256": "076d641640c9c2cbad96f078b12b7af20c67ca0f464d9248f529c1165e1db2b5"
+        },
+        "checked_smc_map": {
+          "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+          "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+        },
+        "method": "Das gültige Fahrplanfeld und zwei öffentliche Abfahrten belegen den Ortsbus Ringjet 481 von Auto Leuk–Leukerbad. Im Kantonsnetzplan fehlt die 481. Der Gemeindeortsplan und der benachbarte SMC-Netzplan liefern kein eindeutig zugeordnetes Linienzeichen. Der gedruckte Ringjet-Fahrplan verwendet den allgemeinen Jahresfahrplanstil. Weiss mit Schwarz bleibt der Rückfallwert.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leukerbad, Busterminal",
+          "Leukerbad, Schulen",
+          "Leukerbad, Obere Maressen"
+        ],
+        "gtfs_destinations": [
+          "Leukerbad, Busterminal",
+          "Leukerbad, Obere Maressen"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-24+08%3A17&limit=28",
+            "response_sha256": "b7dd28eb5325ea1dda61fb477cdfb11bd39b999687bb6dad52540f77734646a2",
+            "station": "Leukerbad, Busterminal",
+            "gtfs_trip_id": ".ojp-92-481.1.TA.138.j27",
+            "course": "48101",
+            "display": {
+              "name": "048101",
+              "category": "B",
+              "number": "481",
+              "operator": "LLB",
+              "to": "Leukerbad, Obere Maressen",
+              "time": "2026-12-24T08:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Obere+Maressen&datetime=2026-12-24+08%3A27&limit=28",
+            "response_sha256": "3200d8db01fd313489002ca6d0b0def5884e15ed8bf5272c14ef29d6652684e1",
+            "station": "Leukerbad, Obere Maressen",
+            "gtfs_trip_id": ".ojp-92-481.1.TA.466.j27",
+            "course": "48102",
+            "display": {
+              "name": "048102",
+              "category": "B",
+              "number": "481",
+              "operator": "LLB",
+              "to": "Leukerbad, Busterminal",
+              "time": "2026-12-24T08:30:00+0100"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "route_changes": {
+    "92-571-j27-1": {
+      "identity": [
+        "708",
+        "700",
+        "571"
+      ],
+      "before": {
+        "line": "571",
+        "status": "estimated",
+        "colors": [
+          "#68C29F",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "571",
+        "status": "official_badge",
+        "colors": [
+          "#00702A",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": {
+        "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_gr_ne_linie_winter_2026_2027_b051d26bcd.pdf",
+        "document_sha256": "d61313e2bb123a1f4907335648f6b7275a92da321c77c310a7147f0f99cd75ec",
+        "type": "official_color_name_estimate",
+        "reference_url": "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus",
+        "reference_sha256": "761c43f45c2353787f669f3744836d59ba71619e925b48bcbb9294f3a1ae7488",
+        "published_label": "12.571",
+        "matched_places": [
+          "Zermatt, Spiss",
+          "Zermatt, Matterhorn Talstation"
+        ],
+        "effective_source_period": {
+          "from": "2026-11-29",
+          "to": "2027-04-18"
+        },
+        "recheck_before_next_season": true,
+        "method": "Die Gemeinde bezeichnet diese Linie als grüne Linie. Das Schild im Gemeindefoto zeigt weisse Schrift auf Grün. Der Hintergrund ist der Median einer beleuchteten Farbfläche im JPEG und daher geschätzt.",
+        "photo": {
+          "url": "https://cms.ewg-zermatt.ch/api/media/file/ebus_mobilitaet_verkehr_31_82b1130793.jpg",
+          "document_sha256": "9f3ef4654ebad7698739d2ff2d62711d2529d6f16d55a5871cb3244a066bf8f0"
+        },
+        "photo_sample_bbox_px": [
+          749,
+          1100,
+          770,
+          1115
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Zermatt, Matterhorn Talstation",
+          "Zermatt, Spiss"
+        ]
+      },
+      "old_estimate": {
+        "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_gr_ne_linie_winter_2026_2027_b051d26bcd.pdf",
+        "document_sha256": "d61313e2bb123a1f4907335648f6b7275a92da321c77c310a7147f0f99cd75ec",
+        "type": "official_color_name_estimate",
+        "reference_url": "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus",
+        "reference_sha256": "761c43f45c2353787f669f3744836d59ba71619e925b48bcbb9294f3a1ae7488",
+        "published_label": "12.571",
+        "matched_places": [
+          "Zermatt, Spiss",
+          "Zermatt, Matterhorn Talstation"
+        ],
+        "effective_source_period": {
+          "from": "2026-11-29",
+          "to": "2027-04-18"
+        },
+        "recheck_before_next_season": true,
+        "method": "Die Gemeinde bezeichnet diese Linie als grüne Linie. Das Schild im Gemeindefoto zeigt weisse Schrift auf Grün. Der Hintergrund ist der Median einer beleuchteten Farbfläche im JPEG und daher geschätzt.",
+        "photo": {
+          "url": "https://cms.ewg-zermatt.ch/api/media/file/ebus_mobilitaet_verkehr_31_82b1130793.jpg",
+          "document_sha256": "9f3ef4654ebad7698739d2ff2d62711d2529d6f16d55a5871cb3244a066bf8f0"
+        },
+        "photo_sample_bbox_px": [
+          749,
+          1100,
+          770,
+          1115
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Zermatt, Matterhorn Talstation",
+          "Zermatt, Spiss"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://zermatt.a.bigcontent.io/v1/static/Ortsplan_Village-map_Zermatt_2027",
+        "document_sha256": "df4fded6005213f13c193b1488a6ef4d1963ea33404330a20458799016c4a70c",
+        "type": "official_current_line_map_and_timetable",
+        "published_line_label": "Bergbahnen",
+        "public_map_index": {
+          "url": "https://zermatt.swiss/info/prospekte",
+          "document_sha256": "b88827fc31ac5c67581090dddf67b7f13e67b3df5b18bddb6883aef629419faa"
+        },
+        "map_edition": 2027,
+        "background": {
+          "map_samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                59,
+                938.2,
+                70,
+                940.7
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#00702A": 2376
+              }
+            },
+            {
+              "page": 2,
+              "bbox_points": [
+                42,
+                152.9,
+                47.2,
+                158.1
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#00702A": 2209
+              }
+            }
+          ]
+        },
+        "foreground": {
+          "line_specific_timetable": {
+            "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_gr_ne_linie_winter_2026_2027_b051d26bcd.pdf",
+            "document_sha256": "d61313e2bb123a1f4907335648f6b7275a92da321c77c310a7147f0f99cd75ec"
+          },
+          "printed_heading": "Busbetrieb Linie Bergbahnen (grüne Linie) Linie 12.571",
+          "sample": {
+            "page": 1,
+            "bbox_points": [
+              14.16,
+              96.846,
+              279.149,
+              107.952
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 52821
+            }
+          }
+        },
+        "method": "Der offizielle Ortsplan 2027 weist der konkret benannten E-Bus-Strecke in zwei Kartenlegenden denselben Farbton zu. Die weisse Schrift stammt aus dem getrennt veröffentlichten aktuellen Linienfahrplan. Öffentliche Kursnummern und die Haltestellen verbinden beide Quellen mit derselben GTFS-Route.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Zermatt, Matterhorn Talstation",
+          "Zermatt, Spiss",
+          "Zermatt, Untere Matten",
+          "Zermatt, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Zermatt, Matterhorn Talstation",
+          "Zermatt, Spiss"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Matterhorn+Talstation&datetime=2026-12-24+07%3A03&limit=28",
+            "response_sha256": "cd0d0ab67a8828650b22e0a0349144bec916e26b57f5e3003cdf63a54d5db88b",
+            "station": "Zermatt, Matterhorn Talstation",
+            "gtfs_trip_id": ".ojp-92-571.1.TA.25.j27",
+            "course": "71001",
+            "display": {
+              "name": "071001",
+              "category": "B",
+              "number": "571",
+              "operator": "EBZ",
+              "to": "Zermatt, Spiss",
+              "time": "2026-12-24T07:06:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Spiss&datetime=2026-12-24+07%3A12&limit=28",
+            "response_sha256": "8b81238af9042f4d1e2e2329999c5dfc45c8e3d4233288e1d227c892fb6dc1f8",
+            "station": "Zermatt, Spiss",
+            "gtfs_trip_id": ".ojp-92-571.1.TA.129.j27",
+            "course": "71002",
+            "display": {
+              "name": "071002",
+              "category": "B",
+              "number": "571",
+              "operator": "EBZ",
+              "to": "Zermatt, Matterhorn Talstation",
+              "time": "2026-12-24T07:15:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-572-j27-1": {
+      "identity": [
+        "708",
+        "700",
+        "572"
+      ],
+      "before": {
+        "line": "572",
+        "status": "estimated",
+        "colors": [
+          "#C62828",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "572",
+        "status": "official_badge",
+        "colors": [
+          "#E30313",
+          "#FFFFFF"
+        ]
+      },
+      "old_evidence": {
+        "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_rote_linie_winter_2026_2027_f417b94c4b.pdf",
+        "document_sha256": "5519b86762db8595dab4837c95cee8015e757638a4fbf5d3b34543a69c47b7ab",
+        "type": "official_color_name_estimate",
+        "reference_url": "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus",
+        "reference_sha256": "761c43f45c2353787f669f3744836d59ba71619e925b48bcbb9294f3a1ae7488",
+        "published_label": "12.572",
+        "matched_places": [
+          "Zermatt, Bahnhof",
+          "Zermatt, Kapelle Winkelmatten"
+        ],
+        "effective_source_period": {
+          "from": "2026-11-29",
+          "to": "2027-04-18"
+        },
+        "recheck_before_next_season": true,
+        "method": "Die Gemeinde bezeichnet diese Linie als rote Linie. Der Rotton ist eine Näherung. Der Winterfahrplan zeigt die Linienbezeichnung in weisser Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 138,
+        "destinations": [
+          "Zermatt, Bahnhof",
+          "Zermatt, Brücke zum Steg",
+          "Zermatt, Getwingbrücke",
+          "Zermatt, Kapelle Winkelmatten"
+        ]
+      },
+      "old_estimate": {
+        "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_rote_linie_winter_2026_2027_f417b94c4b.pdf",
+        "document_sha256": "5519b86762db8595dab4837c95cee8015e757638a4fbf5d3b34543a69c47b7ab",
+        "type": "official_color_name_estimate",
+        "reference_url": "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus",
+        "reference_sha256": "761c43f45c2353787f669f3744836d59ba71619e925b48bcbb9294f3a1ae7488",
+        "published_label": "12.572",
+        "matched_places": [
+          "Zermatt, Bahnhof",
+          "Zermatt, Kapelle Winkelmatten"
+        ],
+        "effective_source_period": {
+          "from": "2026-11-29",
+          "to": "2027-04-18"
+        },
+        "recheck_before_next_season": true,
+        "method": "Die Gemeinde bezeichnet diese Linie als rote Linie. Der Rotton ist eine Näherung. Der Winterfahrplan zeigt die Linienbezeichnung in weisser Schrift.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 138,
+        "destinations": [
+          "Zermatt, Bahnhof",
+          "Zermatt, Brücke zum Steg",
+          "Zermatt, Getwingbrücke",
+          "Zermatt, Kapelle Winkelmatten"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://zermatt.a.bigcontent.io/v1/static/Ortsplan_Village-map_Zermatt_2027",
+        "document_sha256": "df4fded6005213f13c193b1488a6ef4d1963ea33404330a20458799016c4a70c",
+        "type": "official_current_line_map_and_timetable",
+        "published_line_label": "Winkelmatten",
+        "public_map_index": {
+          "url": "https://zermatt.swiss/info/prospekte",
+          "document_sha256": "b88827fc31ac5c67581090dddf67b7f13e67b3df5b18bddb6883aef629419faa"
+        },
+        "map_edition": 2027,
+        "background": {
+          "map_samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                165.7,
+                938.1,
+                177.6,
+                940.7
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#E30313": 2592
+              }
+            },
+            {
+              "page": 2,
+              "bbox_points": [
+                42,
+                140.6,
+                47.2,
+                145.9
+              ],
+              "pixels_per_point": 9,
+              "rendered_palette_pixels": {
+                "#E30313": 2303
+              }
+            }
+          ]
+        },
+        "foreground": {
+          "line_specific_timetable": {
+            "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_rote_linie_winter_2026_2027_f417b94c4b.pdf",
+            "document_sha256": "5519b86762db8595dab4837c95cee8015e757638a4fbf5d3b34543a69c47b7ab"
+          },
+          "printed_heading": "Busbetrieb Linie Winkelmatten (rote Linie) Linie 12.572",
+          "sample": {
+            "page": 1,
+            "bbox_points": [
+              14.16,
+              96.846,
+              276.869,
+              107.952
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 52468
+            }
+          }
+        },
+        "method": "Der offizielle Ortsplan 2027 weist der konkret benannten E-Bus-Strecke in zwei Kartenlegenden denselben Farbton zu. Die weisse Schrift stammt aus dem getrennt veröffentlichten aktuellen Linienfahrplan. Öffentliche Kursnummern und die Haltestellen verbinden beide Quellen mit derselben GTFS-Route.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 138,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Zermatt, Kapelle Winkelmatten",
+          "Zermatt, Luchre",
+          "Zermatt, Wichje",
+          "Zermatt, Getwingbrücke"
+        ],
+        "gtfs_destinations": [
+          "Zermatt, Bahnhof",
+          "Zermatt, Brücke zum Steg",
+          "Zermatt, Getwingbrücke",
+          "Zermatt, Kapelle Winkelmatten"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Vispa&datetime=2026-12-24+07%3A17&limit=28",
+            "response_sha256": "6df10af57d6abd1025be75076999a8bf3ca527436d3655fb84f2707ebec9c617",
+            "station": "Zermatt, Vispa",
+            "gtfs_trip_id": ".ojp-92-572.1.TA.38.j27",
+            "course": "72001",
+            "display": {
+              "name": "072001",
+              "category": "B",
+              "number": "572",
+              "operator": "EBZ",
+              "to": "Zermatt, Kapelle Winkelmatten",
+              "time": "2026-12-24T07:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Zermatt%2C+Kapelle+Winkelmatten&datetime=2026-12-24+07%3A27&limit=28",
+            "response_sha256": "7c52ac46e37818188111904f57f510577d833c5240f775e9107fe94a91680704",
+            "station": "Zermatt, Kapelle Winkelmatten",
+            "gtfs_trip_id": ".ojp-92-572.1.TA.93.j27",
+            "course": "72002",
+            "display": {
+              "name": "072002",
+              "category": "B",
+              "number": "572",
+              "operator": "EBZ",
+              "to": "Zermatt, Getwingbrücke",
+              "time": "2026-12-24T07:30:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-436-B-j27-1": {
+      "identity": [
+        "9031",
+        "700",
+        "436"
+      ],
+      "before": {
+        "line": "436",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#455A57"
+        ]
+      },
+      "after": {
+        "line": "436",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#4A5B58"
+        ]
+      },
+      "old_evidence": {
+        "type": "historic_operator_line_title_estimate",
+        "url": "https://vals.ch/download/8320/?tmstv=1798012358",
+        "sha256": "d47d6aa7902d10173a4cc87a6732c7e63b6283e51028aafb54163843c36f4738",
+        "reference": {
+          "url": "https://vals.ch/erleben/wintersport/skibus/",
+          "sha256": "341298e435ce94918760d8cb1b7611917554fa1a5296de845ad57842dcdbde00"
+        },
+        "document_season": "2025/26",
+        "page": 1,
+        "label": "LINIE THERME",
+        "bbox_points": [
+          161.57,
+          41.62,
+          228.83,
+          53.59
+        ],
+        "matched_stops": [
+          "Vals, Camp",
+          "Vals, Therme",
+          "Vals, Talstation"
+        ],
+        "method": "Die Tourismusorganisation verlinkt den Vorjahresflyer weiterhin. Die explizite Linienüberschrift steht weiss hinterlegt in dunklem Graugrün. Die Halte und die Liniennummer der aktuellen Auskunft ordnen das Angebot derselben Strecke zu. Das genaue aktuelle Linienzeichen bleibt offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 79,
+        "destinations": [
+          "Vals, Camp",
+          "Vals, Talstation",
+          "Vals, Tiefbauamt"
+        ]
+      },
+      "old_estimate": {
+        "type": "historic_operator_line_title_estimate",
+        "url": "https://vals.ch/download/8320/?tmstv=1798012358",
+        "sha256": "d47d6aa7902d10173a4cc87a6732c7e63b6283e51028aafb54163843c36f4738",
+        "reference": {
+          "url": "https://vals.ch/erleben/wintersport/skibus/",
+          "sha256": "341298e435ce94918760d8cb1b7611917554fa1a5296de845ad57842dcdbde00"
+        },
+        "document_season": "2025/26",
+        "page": 1,
+        "label": "LINIE THERME",
+        "bbox_points": [
+          161.57,
+          41.62,
+          228.83,
+          53.59
+        ],
+        "matched_stops": [
+          "Vals, Camp",
+          "Vals, Therme",
+          "Vals, Talstation"
+        ],
+        "method": "Die Tourismusorganisation verlinkt den Vorjahresflyer weiterhin. Die explizite Linienüberschrift steht weiss hinterlegt in dunklem Graugrün. Die Halte und die Liniennummer der aktuellen Auskunft ordnen das Angebot derselben Strecke zu. Das genaue aktuelle Linienzeichen bleibt offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 79,
+        "destinations": [
+          "Vals, Camp",
+          "Vals, Talstation",
+          "Vals, Tiefbauamt"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://vals.ch/files/2026/12/Tschifera_Winter2027_web.pdf",
+        "document_sha256": "5b6875648e0585e1776b2afcae11844ad70385528ef7680f9d7130f38792fe47",
+        "type": "official_current_seasonal_printed_line_designation",
+        "public_media_index": {
+          "url": "https://vals.ch/wp-json/wp/v2/media?search=Winter2027&per_page=50",
+          "document_sha256": "230a6afde004a6af766c489d803c9106dcbd377f49e685371905f1acc1c099fa"
+        },
+        "source_service_periods": [
+          [
+            "2026-12-19",
+            "2027-04-04"
+          ]
+        ],
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.436.pdf",
+          "document_sha256": "29cdebe7404c98f124799d166d9d449a986891b7b1f584190195ce5f2c82c29d"
+        },
+        "printed_page_number": 83,
+        "published_line_label": "LINIE THERME – AB CAMP",
+        "sample": {
+          "page": 85,
+          "bbox_points": [
+            161,
+            42,
+            232,
+            53
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 46867,
+            "#4A5B58": 13866
+          }
+        },
+        "method": "Der aktuelle Visit-Vals-Winterplan stellt beide Linien in eigenen bezeichneten Fahrplantabellen dar. Die Linienüberschrift erscheint dunkelgraugrün auf Weiss. Das Farbpaar wurde im PDF gerendert. Die amtlichen Fahrplanfelder und zwei fahrtscharfe Abfragen ordnen die Halte und Zeiten der bezeichneten Linie zu. Die Fahrgastdarstellung ist eine gesetzte Linienüberschrift.",
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 79,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Vals, Camp",
+          "Vals, Post",
+          "Vals, Talstation"
+        ],
+        "gtfs_destinations": [
+          "Vals, Camp",
+          "Vals, Talstation",
+          "Vals, Tiefbauamt"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Camp&datetime=2026-12-24+08%3A57&limit=28",
+            "response_sha256": "6a2b2c94b4d6df208a761b86df5b54b2827e15d14ae0e60659a43a981402c96b",
+            "station": "Vals, Camp",
+            "gtfs_trip_id": ".ojp-92-436-B.1.TA.38.j27",
+            "course": "1",
+            "display": {
+              "name": "000001",
+              "category": "B",
+              "number": "436",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Talstation",
+              "time": "2026-12-24T09:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Talstation&datetime=2026-12-24+09%3A07&limit=28",
+            "response_sha256": "4fdac03ca5cba9185329df3c3b7bfdda6c403151fc8fd692ff3d136e74d47406",
+            "station": "Vals, Talstation",
+            "gtfs_trip_id": ".ojp-92-436-B.1.TA.74.j27",
+            "course": "2",
+            "display": {
+              "name": "000002",
+              "category": "B",
+              "number": "436",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Camp",
+              "time": "2026-12-24T09:10:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-437-j27-1": {
+      "identity": [
+        "9031",
+        "700",
+        "437"
+      ],
+      "before": {
+        "line": "437",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#455A57"
+        ]
+      },
+      "after": {
+        "line": "437",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#4A5B58"
+        ]
+      },
+      "old_evidence": {
+        "type": "historic_operator_line_title_estimate",
+        "url": "https://vals.ch/download/8320/?tmstv=1798012358",
+        "sha256": "d47d6aa7902d10173a4cc87a6732c7e63b6283e51028aafb54163843c36f4738",
+        "reference": {
+          "url": "https://vals.ch/erleben/wintersport/skibus/",
+          "sha256": "341298e435ce94918760d8cb1b7611917554fa1a5296de845ad57842dcdbde00"
+        },
+        "document_season": "2025/26",
+        "page": 1,
+        "label": "LINIE DORF",
+        "bbox_points": [
+          280.63,
+          41.62,
+          338.06,
+          53.59
+        ],
+        "matched_stops": [
+          "Vals, Platz",
+          "Vals, Mura",
+          "Vals, Talstation"
+        ],
+        "method": "Die Tourismusorganisation verlinkt den Vorjahresflyer weiterhin. Die explizite Linienüberschrift steht weiss hinterlegt in dunklem Graugrün. Die Halte und die Liniennummer der aktuellen Auskunft ordnen das Angebot derselben Strecke zu. Das genaue aktuelle Linienzeichen bleibt offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 53,
+        "destinations": [
+          "Vals, Platz",
+          "Vals, Talstation"
+        ]
+      },
+      "old_estimate": {
+        "type": "historic_operator_line_title_estimate",
+        "url": "https://vals.ch/download/8320/?tmstv=1798012358",
+        "sha256": "d47d6aa7902d10173a4cc87a6732c7e63b6283e51028aafb54163843c36f4738",
+        "reference": {
+          "url": "https://vals.ch/erleben/wintersport/skibus/",
+          "sha256": "341298e435ce94918760d8cb1b7611917554fa1a5296de845ad57842dcdbde00"
+        },
+        "document_season": "2025/26",
+        "page": 1,
+        "label": "LINIE DORF",
+        "bbox_points": [
+          280.63,
+          41.62,
+          338.06,
+          53.59
+        ],
+        "matched_stops": [
+          "Vals, Platz",
+          "Vals, Mura",
+          "Vals, Talstation"
+        ],
+        "method": "Die Tourismusorganisation verlinkt den Vorjahresflyer weiterhin. Die explizite Linienüberschrift steht weiss hinterlegt in dunklem Graugrün. Die Halte und die Liniennummer der aktuellen Auskunft ordnen das Angebot derselben Strecke zu. Das genaue aktuelle Linienzeichen bleibt offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 53,
+        "destinations": [
+          "Vals, Platz",
+          "Vals, Talstation"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://vals.ch/files/2026/12/Tschifera_Winter2027_web.pdf",
+        "document_sha256": "5b6875648e0585e1776b2afcae11844ad70385528ef7680f9d7130f38792fe47",
+        "type": "official_current_seasonal_printed_line_designation",
+        "public_media_index": {
+          "url": "https://vals.ch/wp-json/wp/v2/media?search=Winter2027&per_page=50",
+          "document_sha256": "230a6afde004a6af766c489d803c9106dcbd377f49e685371905f1acc1c099fa"
+        },
+        "source_service_periods": [
+          [
+            "2026-12-26",
+            "2027-01-10"
+          ],
+          [
+            "2027-01-30",
+            "2027-03-07"
+          ]
+        ],
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.437.pdf",
+          "document_sha256": "33ab1231051a9c5fa7c98daffdbac2f21a10f2ace69d152cf1653471164d6b90"
+        },
+        "printed_page_number": 83,
+        "published_line_label": "LINIE DORF – AB DORFPLATZ VIA MURA",
+        "sample": {
+          "page": 85,
+          "bbox_points": [
+            280,
+            42,
+            341,
+            53
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 41568,
+            "#4A5B58": 10762
+          }
+        },
+        "method": "Der aktuelle Visit-Vals-Winterplan stellt beide Linien in eigenen bezeichneten Fahrplantabellen dar. Die Linienüberschrift erscheint dunkelgraugrün auf Weiss. Das Farbpaar wurde im PDF gerendert. Die amtlichen Fahrplanfelder und zwei fahrtscharfe Abfragen ordnen die Halte und Zeiten der bezeichneten Linie zu. Die Fahrgastdarstellung ist eine gesetzte Linienüberschrift.",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-03-07",
+        "scheduled_service_days": 53,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Vals, Platz",
+          "Vals, Mura",
+          "Vals, Talstation"
+        ],
+        "gtfs_destinations": [
+          "Vals, Platz",
+          "Vals, Talstation"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Platz&datetime=2026-12-26+09%3A07&limit=28",
+            "response_sha256": "7e4c354c8976699c520ad64fcc254120ec203bc196ebbff1a418fcb0f0b1ff32",
+            "station": "Vals, Platz",
+            "gtfs_trip_id": ".ojp-92-437.1.TA.7.j27",
+            "course": "1",
+            "display": {
+              "name": "000001",
+              "category": "B",
+              "number": "437",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Talstation",
+              "time": "2026-12-26T09:10:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Talstation&datetime=2026-12-26+09%3A17&limit=28",
+            "response_sha256": "c417caef0521d4057924dc857ebff7db601a9cc3024b79adac4ef220533bdf0a",
+            "station": "Vals, Talstation",
+            "gtfs_trip_id": ".ojp-92-437.1.TA.24.j27",
+            "course": "2",
+            "display": {
+              "name": "000002",
+              "category": "B",
+              "number": "437",
+              "operator": "Ortsbus Vals",
+              "to": "Vals, Platz",
+              "time": "2026-12-26T09:20:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-878-j27-1": {
+      "identity": [
+        "838",
+        "715",
+        "878"
+      ],
+      "before": {
+        "line": "878",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "878",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "old_evidence": {
+        "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+        "document_sha256": "346d8717ac1f368254dadda612d9ef1d8de2a54692d818ab7fb14f6fce79fd18",
+        "type": "operator_and_local_service_group_palette_estimate",
+        "reference_routes": [
+          "92-871-A-j27-1",
+          "92-879-j27-1"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=R%C3%BCti+ZH%2C+Bahnhof&datetime=2026-12-23+21%3A40&limit=28",
+            "response_sha256": "6f4687e6c1eeed9f8bc937f97070a4ae3fedf31cc317b0ef5cff9957ca06016e",
+            "course": "87007",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.7.j27",
+            "station": "Rüti ZH, Bahnhof",
+            "observations": [
+              {
+                "operator": "VZO",
+                "number": "878",
+                "category": "RUB",
+                "destination": "Dürnten, J.-C.-Heerstrasse",
+                "departure": "2026-12-23T21:43:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=D%C3%BCrnten%2C+J.-C.-Heerstrasse&datetime=2026-12-23+21%3A59&limit=28",
+            "response_sha256": "6d976e33edc309fb84ec5e2661571a5b1fce00eda30a79df7b52552e9ec803f4",
+            "course": "87012",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.14.j27",
+            "station": "Dürnten, J.-C.-Heerstrasse",
+            "observations": [
+              {
+                "operator": "VZO",
+                "number": "878",
+                "category": "RUB",
+                "destination": "Rüti ZH, Bahnhof",
+                "departure": "2026-12-23T22:02:00+0100"
+              }
+            ]
+          }
+        ],
+        "matched_stops": [
+          "Rüti ZH, Bahnhof",
+          "Dürnten, Breitenmattstrasse",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "method": "Der Betreiber beschreibt Linie 878 auf derselben Strecke und als Kleinbus mit festem Fahrplan seit dem Fahrplanwechsel. Die Schweizer Fahrplanauskunft führt sie weiterhin als RUB. Weiss mit Schwarz entspricht beiden anderen belegten VZO-Routen desselben GTFS-Verkehrstyps. Das eigene Linienzeichen von 878 bleibt zu bestätigen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Dürnten, J.-C.-Heerstrasse",
+          "Rüti ZH, Bahnhof"
+        ]
+      },
+      "old_estimate": {
+        "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+        "document_sha256": "346d8717ac1f368254dadda612d9ef1d8de2a54692d818ab7fb14f6fce79fd18",
+        "type": "operator_and_local_service_group_palette_estimate",
+        "reference_routes": [
+          "92-871-A-j27-1",
+          "92-879-j27-1"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=R%C3%BCti+ZH%2C+Bahnhof&datetime=2026-12-23+21%3A40&limit=28",
+            "response_sha256": "6f4687e6c1eeed9f8bc937f97070a4ae3fedf31cc317b0ef5cff9957ca06016e",
+            "course": "87007",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.7.j27",
+            "station": "Rüti ZH, Bahnhof",
+            "observations": [
+              {
+                "operator": "VZO",
+                "number": "878",
+                "category": "RUB",
+                "destination": "Dürnten, J.-C.-Heerstrasse",
+                "departure": "2026-12-23T21:43:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=D%C3%BCrnten%2C+J.-C.-Heerstrasse&datetime=2026-12-23+21%3A59&limit=28",
+            "response_sha256": "6d976e33edc309fb84ec5e2661571a5b1fce00eda30a79df7b52552e9ec803f4",
+            "course": "87012",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.14.j27",
+            "station": "Dürnten, J.-C.-Heerstrasse",
+            "observations": [
+              {
+                "operator": "VZO",
+                "number": "878",
+                "category": "RUB",
+                "destination": "Rüti ZH, Bahnhof",
+                "departure": "2026-12-23T22:02:00+0100"
+              }
+            ]
+          }
+        ],
+        "matched_stops": [
+          "Rüti ZH, Bahnhof",
+          "Dürnten, Breitenmattstrasse",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "method": "Der Betreiber beschreibt Linie 878 auf derselben Strecke und als Kleinbus mit festem Fahrplan seit dem Fahrplanwechsel. Die Schweizer Fahrplanauskunft führt sie weiterhin als RUB. Weiss mit Schwarz entspricht beiden anderen belegten VZO-Routen desselben GTFS-Verkehrstyps. Das eigene Linienzeichen von 878 bleibt zu bestätigen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Dürnten, J.-C.-Heerstrasse",
+          "Rüti ZH, Bahnhof"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines/000838%3BRUB%3B878.html?q=%22878%22",
+        "type": "official_online_line_badge_visual_check",
+        "reverse_direction_url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines/000838%3BRUB%3B878.html?q=%22878%22&directionId=N-H",
+        "public_line_id": "000838;RUB;878",
+        "rendered_label": "878 Buxi",
+        "verified_directions": [
+          "Rüti ZH, Bahnhof",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "operator_change": {
+          "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+          "document_sha256": "7900ba2c46a796f349bb27bc5180c33161886951f646ea9a31774def0cef0cdf"
+        },
+        "change_effective_date": "2026-12-13",
+        "method": "Die offizielle ZVV-Linienseite zeigt in beiden Richtungen das weisse Zeichen mit schwarzer Aufschrift 878 Buxi. Alle Halte stimmen mit der GTFS-Route überein. Liniennummer, Betreiber und Busangebot wurden zusätzlich über die öffentliche Stationsauskunft bestätigt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Rüti ZH, Bahnhof",
+          "Tann, Härtiplatz",
+          "Tann, Sonnenberg",
+          "Tann, Nauen",
+          "Dürnten, Kirche",
+          "Dürnten, Oberdürnten",
+          "Dürnten, Langacher",
+          "Dürnten, Breitenmattstrasse",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "gtfs_destinations": [
+          "Dürnten, J.-C.-Heerstrasse",
+          "Rüti ZH, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=R%C3%BCti+ZH%2C+Bahnhof&datetime=2026-12-23+23%3A40&limit=28",
+            "response_sha256": "abb37a7a8e0910bca8abf704be16243377e967569160d404a6647e8c7d55b698",
+            "station": "Rüti ZH, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.8.j27",
+            "course": "87011",
+            "display": {
+              "name": "087011",
+              "category": "RUB",
+              "number": "878",
+              "operator": "VZO",
+              "to": "Dürnten, J.-C.-Heerstrasse",
+              "time": "2026-12-23T23:43:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=D%C3%BCrnten%2C+J.-C.-Heerstrasse&datetime=2026-12-23+23%3A59&limit=28",
+            "response_sha256": "6e495b1e582362fb09b6d5734a399320faafcbd5a8f3ac125aeeabaa12a7ba95",
+            "station": "Dürnten, J.-C.-Heerstrasse",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.20.j27",
+            "course": "87016",
+            "display": {
+              "name": "087016",
+              "category": "RUB",
+              "number": "878",
+              "operator": "VZO",
+              "to": "Rüti ZH, Bahnhof",
+              "time": "2026-12-24T00:02:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": false
+    },
+    "92-471-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "471"
+      ],
+      "before": {
+        "line": "471",
+        "status": "default"
+      },
+      "after": {
+        "line": "471",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "471",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Leukerbad.pdf",
+          "document_sha256": "77acfc10642957657fe93e7f0e1b09ed08edd6396d308896fff65a73b296ac97"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            681.704,
+            399.943,
+            690.264,
+            405.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2999,
+            "#221E1F": 904
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Inden, Dorf",
+          "Leukerbad, Busterminal"
+        ],
+        "gtfs_destinations": [
+          "Leuk, Bahnhof",
+          "Leukerbad, Busterminal"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+05%3A17&limit=28",
+            "response_sha256": "120ef22bac9abef96fe417ea7955117d256b965e35fe1d5025901ce6b8facd78",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-471.1.TA.117.j27",
+            "course": "100",
+            "display": {
+              "name": "000100",
+              "category": "B",
+              "number": "471",
+              "operator": "LLB",
+              "to": "Leukerbad, Busterminal",
+              "time": "2026-12-24T05:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-24+05%3A51&limit=28",
+            "response_sha256": "5401d6c2d17e02fe2ae5554ff3eb072dd2fce29a3e10d9d77e9bdab241e3d2d5",
+            "station": "Leukerbad, Busterminal",
+            "gtfs_trip_id": ".ojp-92-471.1.TA.258.j27",
+            "course": "101",
+            "display": {
+              "name": "000101",
+              "category": "B",
+              "number": "471",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T05:54:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-472-A-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "472"
+      ],
+      "before": {
+        "line": "472",
+        "status": "default"
+      },
+      "after": {
+        "line": "472",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "472",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Albinen.pdf",
+          "document_sha256": "a6a651dab03f372c87cd7027073ddcac842ceb5e9a5250e9832a4409523060d1"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            696.704,
+            429.943,
+            705.264,
+            435.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2875,
+            "#221E1F": 988
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Albinen, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Albinen, Dorf",
+          "Leuk, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Albinen%2C+Dorf&datetime=2026-12-24+06%3A29&limit=28",
+            "response_sha256": "3be11d656d6c7761b75db87c6557b9165135bad29e6b86a6669b8585e20f021f",
+            "station": "Albinen, Dorf",
+            "gtfs_trip_id": ".ojp-92-472-A.1.TA.75.j27",
+            "course": "201",
+            "display": {
+              "name": "000201",
+              "category": "B",
+              "number": "472",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T06:32:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+07%3A00&limit=28",
+            "response_sha256": "c8e33aa9aa965421c87943270e101403d1f1c9db58031b36c46f58b5e8dacb5a",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-472-A.1.TA.51.j27",
+            "course": "202",
+            "display": {
+              "name": "000202",
+              "category": "B",
+              "number": "472",
+              "operator": "LLB",
+              "to": "Albinen, Dorf",
+              "time": "2026-12-24T07:03:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-473-A-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "473"
+      ],
+      "before": {
+        "line": "473",
+        "status": "default"
+      },
+      "after": {
+        "line": "473",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "473",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Feschel-Guttet.pdf",
+          "document_sha256": "a38778c7fe3a362dd1409c30b203c1c26f6cae7565a6d3f26e2c2e4d7235eced"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            711.704,
+            417.943,
+            720.264,
+            423.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2836,
+            "#221E1F": 994
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Feschel, Dorf",
+          "Guttet, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Guttet, Dorf",
+          "Leuk, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Guttet%2C+Dorf&datetime=2026-12-24+06%3A17&limit=28",
+            "response_sha256": "6c3a42d1f8329c17fbac2b3a5dc881dc2167478e4d75db1d9aeeff8eb4f1cdb2",
+            "station": "Guttet, Dorf",
+            "gtfs_trip_id": ".ojp-92-473-A.1.TA.84.j27",
+            "course": "301",
+            "display": {
+              "name": "000301",
+              "category": "B",
+              "number": "473",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T06:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+06%3A58&limit=28",
+            "response_sha256": "c8e33aa9aa965421c87943270e101403d1f1c9db58031b36c46f58b5e8dacb5a",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-473-A.1.TA.6.j27",
+            "course": "302",
+            "display": {
+              "name": "000302",
+              "category": "B",
+              "number": "473",
+              "operator": "LLB",
+              "to": "Guttet, Dorf",
+              "time": "2026-12-24T07:01:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-474-A-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "474"
+      ],
+      "before": {
+        "line": "474",
+        "status": "default"
+      },
+      "after": {
+        "line": "474",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "474",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leuk-SBB-Erschmatt.pdf",
+          "document_sha256": "db2a21270b71b47e12c6efe90caac8ebee7395945104c476c786cc0d7a8591a0"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            702.704,
+            451.443,
+            711.264,
+            457.483
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2900,
+            "#221E1F": 1024
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leuk, Bahnhof",
+          "Bratsch, Dorf",
+          "Erschmatt, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Erschmatt, Dorf",
+          "Leuk, Bahnhof"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Erschmatt%2C+Dorf&datetime=2026-12-24+06%3A27&limit=28",
+            "response_sha256": "37c4dad1f5ad20b89581c3927abe21cf16ce60b1f1fc2564de2d8cc924b546c8",
+            "station": "Erschmatt, Dorf",
+            "gtfs_trip_id": ".ojp-92-474-A.1.TA.108.j27",
+            "course": "401",
+            "display": {
+              "name": "000401",
+              "category": "B",
+              "number": "474",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T06:30:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+07%3A00&limit=28",
+            "response_sha256": "c8e33aa9aa965421c87943270e101403d1f1c9db58031b36c46f58b5e8dacb5a",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-474-A.1.TA.58.j27",
+            "course": "402",
+            "display": {
+              "name": "000402",
+              "category": "B",
+              "number": "474",
+              "operator": "LLB",
+              "to": "Erschmatt, Dorf",
+              "time": "2026-12-24T07:03:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-475-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "475"
+      ],
+      "before": {
+        "line": "475",
+        "status": "default"
+      },
+      "after": {
+        "line": "475",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "475",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Varen-Leuk-Agarn.pdf",
+          "document_sha256": "647a2c2c4c7e9ebbbfee414f7be5c01abc31a4fa2498cbf1f3147e23687ec1c3"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            670.722,
+            472.943,
+            679.282,
+            478.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2841,
+            "#221E1F": 993
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Varen, Frayen",
+          "Leuk, Bahnhof",
+          "Agarn, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Agarn, Dorf",
+          "Leuk, Bahnhof",
+          "Leuk, Stadt",
+          "Varen, Frayen"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Varen%2C+Frayen&datetime=2026-12-24+05%3A45&limit=28",
+            "response_sha256": "68ceba2ca59c27172078ac8b1a0fa1fce0f0a04b92c85c2a1b55563004ae47fb",
+            "station": "Varen, Frayen",
+            "gtfs_trip_id": ".ojp-92-475.1.TA.243.j27",
+            "course": "501",
+            "display": {
+              "name": "000501",
+              "category": "B",
+              "number": "475",
+              "operator": "LLB",
+              "to": "Leuk, Bahnhof",
+              "time": "2026-12-24T05:48:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leuk%2C+Bahnhof&datetime=2026-12-24+06%3A00&limit=28",
+            "response_sha256": "69d4c90b7103067b695c409c6517a7a0bce1d2d3290f22b24ac52227e67935f6",
+            "station": "Leuk, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-475.1.TA.332.j27",
+            "course": "503",
+            "display": {
+              "name": "000503",
+              "category": "B",
+              "number": "475",
+              "operator": "LLB",
+              "to": "Agarn, Dorf",
+              "time": "2026-12-24T06:03:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    },
+    "92-476-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "476"
+      ],
+      "before": {
+        "line": "476",
+        "status": "default"
+      },
+      "after": {
+        "line": "476",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_evidence": null,
+      "old_estimate": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "type": "official_current_cantonal_network_map_line_badge",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "7b5109e91f66f896182e14753ca9e08a7f9004ce83ed3834ec83fb4490ed5c46"
+        },
+        "plan_valid_from": "2026-12-13",
+        "country": "CH",
+        "public_line_label": "476",
+        "operator_timetable": {
+          "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Leukerbad-Albinen.pdf",
+          "document_sha256": "59daed6a40e0ead3edb008a265036f0575f2f88b4c5825f56e76643994e90dba"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            696.704,
+            399.943,
+            705.264,
+            405.983
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2770,
+            "#221E1F": 1054
+          }
+        },
+        "method": "Der öffentliche Walliser Kantonsnetzplan zeigt für diese Nummer ein gelbes Linienzeichen mit dunkler Schrift. Die Farbe der nummerierten Plakette ist im Original gerendert. Amtliches Fahrplanfeld, öffentlich angezeigter Betreiber und Halte belegen den konkreten Fahrweg von Auto Leuk–Leukerbad.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "matched_gtfs_stops": [
+          "Leukerbad, Busterminal",
+          "Albinenleitern, Flaschen",
+          "Albinen, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Albinen, Tschäss",
+          "Leukerbad, Busterminal"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Albinen%2C+Tsch%C3%A4ss&datetime=2026-12-24+07%3A12&limit=28",
+            "response_sha256": "d9114224ab19836e7d41871962996ced6b561d0f54e92ae6e000afc60d1246af",
+            "station": "Albinen, Tschäss",
+            "gtfs_trip_id": ".ojp-92-476.1.TA.75.j27",
+            "course": "601",
+            "display": {
+              "name": "000601",
+              "category": "B",
+              "number": "476",
+              "operator": "LLB",
+              "to": "Leukerbad, Busterminal",
+              "time": "2026-12-24T07:15:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-24+07%3A42&limit=28",
+            "response_sha256": "fe9e8c23653e26816cae34766182f738ac03e868dac3b67c9cb35eb92a1959cd",
+            "station": "Leukerbad, Busterminal",
+            "gtfs_trip_id": ".ojp-92-476.1.TA.155.j27",
+            "course": "602",
+            "display": {
+              "name": "000602",
+              "category": "B",
+              "number": "476",
+              "operator": "LLB",
+              "to": "Albinen, Tschäss",
+              "time": "2026-12-24T07:45:00+0100"
+            }
+          }
+        ]
+      },
+      "visible_change": true
+    }
+  },
+  "followup_candidates_from_same_cantonal_map": [
+    {
+      "line": "483",
+      "note": "Eigenes Farbzeichen bei Turtmann im Plan sichtbar. Strecke und Betriebseinheit der offenen Variante separat abgleichen."
+    },
+    {
+      "line": "529",
+      "note": "Im Plan im Raum Turtmann–Unterems dargestellt. Fahrweg, Betriebseinheit und Gültigkeitsfenster mit der offenen Variante Unterbäch–Eischoll–Ergisch abgleichen."
+    }
+  ],
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_run_check": "passed",
+    "catalog_and_evidence_copies": "byte_identical_in_both_test_apps",
+    "queue_totals_and_scope": "passed",
+    "public_pages": "previous_main_baseline_verified_before_branch_update"
+  }
+}
