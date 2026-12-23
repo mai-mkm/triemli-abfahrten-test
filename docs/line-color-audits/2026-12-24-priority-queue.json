@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-23T15:30:27+01:00",
+  "generated_at": "2026-12-23T16:19:39+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "1b7929bef1ba2b1e88b9634ba2f02e108c054279",
-  "basis": "docs/line-color-audits/2026-12-23-manual-review.json",
+  "based_on_review_commit": "6f24e79316c561b117b0727c7154875eed8425c0",
+  "basis": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 207,
   "required_new_confirmations_at_next_run": 0,
@@ -310,7 +310,7 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
@@ -347,7 +347,7 @@
       ],
       "rank": 2,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -384,7 +384,7 @@
       ],
       "rank": 3,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -400,7 +400,7 @@
       "new_this_run": false,
       "operator_name": "Verkehrsbetriebe Zürichsee und Oberland",
       "status_by_route": {
-        "92-878-j27-1": "default"
+        "92-878-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "RUB"
@@ -421,7 +421,7 @@
       ],
       "rank": 4,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -458,7 +458,7 @@
       ],
       "rank": 5,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -495,7 +495,7 @@
       ],
       "rank": 6,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -532,7 +532,7 @@
       ],
       "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -569,7 +569,7 @@
       ],
       "rank": 8,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -606,7 +606,7 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -643,7 +643,7 @@
       ],
       "rank": 10,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -680,7 +680,7 @@
       ],
       "rank": 11,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1161,7 +1161,7 @@
       ],
       "rank": 24,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1198,7 +1198,7 @@
       ],
       "rank": 25,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1235,7 +1235,7 @@
       ],
       "rank": 26,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1632,7 +1632,7 @@
       "rank": 37,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2138,7 +2138,7 @@
       ],
       "rank": 51,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3267,7 +3267,7 @@
       "rank": 83,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3283,7 +3283,7 @@
       "new_this_run": false,
       "operator_name": "Bus alpin Lombachalp",
       "status_by_route": {
-        "92-107-D-j27-1": "default"
+        "92-107-D-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -3303,7 +3303,7 @@
       ],
       "rank": 84,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-26"
@@ -3447,7 +3447,7 @@
       ],
       "rank": 88,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3483,7 +3483,7 @@
       ],
       "rank": 89,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3519,7 +3519,7 @@
       ],
       "rank": 90,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3660,7 +3660,7 @@
       ],
       "rank": 94,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-25"
@@ -3853,7 +3853,7 @@
       "new_this_run": false,
       "operator_name": "Autobetrieb Sernftal",
       "status_by_route": {
-        "92-554-A-j27-1": "default"
+        "92-554-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "RUB"
@@ -3873,7 +3873,7 @@
       ],
       "rank": 100,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-27"
@@ -4070,7 +4070,7 @@
       "new_this_run": false,
       "operator_name": "Rhätische Bahn",
       "status_by_route": {
-        "91-38-C-j27-1": "missing"
+        "91-38-C-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EXT"
@@ -4095,7 +4095,7 @@
       ],
       "rank": 106,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-25"
@@ -4552,7 +4552,7 @@
       "priority_score": 0,
       "rank": 119,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-26"
@@ -4860,7 +4860,7 @@
       "documented_obstacle": "Die ZVV-Auskunft belegt Zürich HB/ETH Hönggerberg. Effretikon–Oberkempttal ist eine weitere Route mit derselben Angabe, die die verlinkten ZVV-Richtungen nicht zeigen.",
       "rank": 127,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -5241,7 +5241,7 @@
       "priority_score": -4,
       "rank": 136,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"

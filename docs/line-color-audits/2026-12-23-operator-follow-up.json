@@ -1,0 +1,2462 @@
+{
+  "checked_at": "2026-12-23T16:19:39+01:00",
+  "started_at": "2026-12-23T16:08:17+01:00",
+  "elapsed_seconds_through_catalog_staging": 682,
+  "timetable_year": 2027,
+  "review_baseline": "6f24e79316c561b117b0727c7154875eed8425c0",
+  "summary": {
+    "cases_checked": 27,
+    "upcoming_cases_checked": 6,
+    "new_confirmed_palettes": 0,
+    "estimated_routes_updated": 5,
+    "visible_color_changes": 4,
+    "open_cases": 154,
+    "cases_with_estimate": 28,
+    "confirmed_this_week": 207,
+    "weekly_goal": 200,
+    "previous_source_refresh": {
+      "same": 56
+    },
+    "distinct_source_urls": 80,
+    "public_timetable_responses_with_matches": 28
+  },
+  "atlas_v3_public_export": "Kein lesbarer neuer Export gefunden",
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "route_changes": {
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "before": {
+        "line": "554",
+        "status": "default"
+      },
+      "after": {
+        "line": "554",
+        "status": "estimated",
+        "colors": [
+          "#91B7D4",
+          "#1A1A18"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-glarnerland-27.pdf?vs=13",
+        "document_sha256": "7199e920b24eb380b1423984d4faeb232884410e7600e130bffda54fed76d35d",
+        "type": "same_operator_same_section_palette_estimate",
+        "reference_line": "544",
+        "reference_route": "92-544-A-j27-1",
+        "matched_stops": [
+          "Schwanden GL, Bahnhof",
+          "Haslen GL, Tannenberg",
+          "Schwanden GL, Fryberg",
+          "Kies (Niederental)"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Schwanden+GL%2C+Bahnhof&datetime=2026-12-27+08%3A25&limit=28",
+            "response_sha256": "019642032bee92de7a9bc34ed0a4c1fa3c703aa9020171332782970f2fca645c",
+            "course": "901",
+            "gtfs_trip_id": ".ojp-92-554-A.1.TA.25.j27",
+            "station": "Schwanden GL, Bahnhof",
+            "observations": [
+              {
+                "operator": "AS",
+                "number": "554",
+                "category": "RUB",
+                "destination": "Kies (Niederental)",
+                "departure": "2026-12-27T08:28:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Kies+%28Niederental%29&datetime=2026-12-27+09%3A10&limit=28",
+            "response_sha256": "62c7d0efa27df5f114861f3ebb0d08eee60fc9422cec110cae1ebf4bae3bf57d",
+            "course": "902",
+            "gtfs_trip_id": ".ojp-92-554-A.1.TA.115.j27",
+            "station": "Kies (Niederental)",
+            "observations": [
+              {
+                "operator": "AS",
+                "number": "554",
+                "category": "RUB",
+                "destination": "Schwanden GL, Bahnhof",
+                "departure": "2026-12-27T09:13:00+0100"
+              }
+            ]
+          }
+        ],
+        "timetable_reference": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/72.554.pdf",
+          "document_sha256": "2d0360cc7481b5acbbf2e85e37c025812e06c7e32da5d0d9963b103f2957ad2b"
+        },
+        "method": "Die Auskunft bestätigt den Rufbus 554 des Autobetriebs Sernftal in beiden Richtungen. Der aktuelle Netzplan belegt den Abschnitt bis Kies für die Linie 544. Die sechs belegten Sernftal-Linien im gleichen Plan verwenden dasselbe Hellblau mit dunkler Schrift. Dieser Farbwert bleibt für 554 eine Schätzung.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-27",
+        "last_service_date": "2027-03-28",
+        "scheduled_service_days": 44,
+        "destinations": [
+          "Kies (Niederental)",
+          "Schwanden GL, Bahnhof"
+        ]
+      },
+      "visible_change": true
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "before": {
+        "line": "107",
+        "status": "default"
+      },
+      "after": {
+        "line": "107",
+        "status": "estimated",
+        "colors": [
+          "#3A4654",
+          "#FFFFFF"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/7525_Winterprospekt_display.pdf",
+        "document_sha256": "3a09469c412cad7a4d10693dcd039ee56b48ad181e5e73245a7ee3a8d442fc0e",
+        "type": "older_operator_named_service_colors_estimate",
+        "document_period": "2025/26",
+        "current_service_reference": {
+          "url": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+          "document_sha256": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348"
+        },
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.107.pdf",
+          "document_sha256": "876c66e9350d1a47a83d2bfe05b00726142096b4472e1271337815cb9f8d76f4"
+        },
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2C+Z%C3%A4undli&datetime=2026-12-26+09%3A27&limit=28",
+            "response_sha256": "7f3aa0d339eaad304cec6155feb8dfc6e7920ff8108ed1a6b36e85b0f62e5ed8",
+            "course": "10703",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.4.j27",
+            "station": "Habkern, Zäundli",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern,Lombachalp-Roteschwand",
+                "departure": "2026-12-26T09:30:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2CLombachalp-Roteschwand&datetime=2026-12-26+09%3A57&limit=28",
+            "response_sha256": "8e4c7b36b8e49d6f690c96a0f3142d15b1891cad70c248ddb61061a7da220350",
+            "course": "10704",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.9.j27",
+            "station": "Habkern,Lombachalp-Roteschwand",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern, Zäundli",
+                "departure": "2026-12-26T10:00:00+0100"
+              }
+            ]
+          }
+        ],
+        "matched_stops": [
+          "Habkern, Zäundli",
+          "Habkern,Lombachalp-Roteschwand"
+        ],
+        "label": "Bus alpin Habkern",
+        "page": 2,
+        "bbox_points": [
+          10,
+          540,
+          103,
+          565
+        ],
+        "rendered_palette_pixels": {
+          "#3A4654": 31733,
+          "#FFFFFF": 3001
+        },
+        "method": "Der offizielle Bus-alpin-Auftritt verlinkt weiter den Winterprospekt 2025/26. Der ausdrücklich benannte Angebotsabschnitt steht dort weiss auf Schiefergrau. Betreiber, Halte und die öffentlich sichtbare Nummer 107 sind für 2026/27 bestätigt. Die Farben des aktuellen Linienzeichens bleiben offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-09-26",
+        "scheduled_service_days": 162,
+        "destinations": [
+          "Habkern, Zäundli",
+          "Habkern,Lombachalp-Roteschwand"
+        ]
+      },
+      "visible_change": true
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "before": null,
+      "after": {
+        "line": "38",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ext.svg",
+        "document_sha256": "70d186f907ab1cf4b67029298bc4f99abbbce35d4b8441654655783fb8c2d959",
+        "type": "published_extra_train_palette_estimate",
+        "registry": {
+          "url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+          "document_sha256": "41fadb181332260d98626ff16cb3c5a89aa100ed01e38af4dcd8ab78d33de8f7"
+        },
+        "rhb_network": {
+          "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/5KPMxhHde0uzbKKefpS2kI/f8cbe4d776827079456e32d256e4dc4d/261013_neu_rhb_linienplan_2026-27_quer_A4.pdf",
+          "document_sha256": "8994dc3d100df79c2e714c495e192070a83f2ecc660b87766c4b804fedc5266c"
+        },
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+14%3A14&limit=28",
+            "response_sha256": "580be36e4e436f6929e7d1068a4ec809a4d44e6d498cbaa179ad9cddf67f9186",
+            "course": "2141",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.1.j27",
+            "station": "Samedan",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2026-12-25T14:17:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+14%3A33&limit=28",
+            "response_sha256": "c375203723d05c02082833cd1e10d5aa53f8649d058b2064f0035d0c9c0a4e94",
+            "course": "2150",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.9.j27",
+            "station": "St. Moritz",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "Samedan",
+                "departure": "2026-12-25T14:36:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+15%3A14&limit=28",
+            "response_sha256": "f265e56be073c7349af2c3373eb25c903e1f597af00438a794613248130689ad",
+            "course": "2145",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.3.j27",
+            "station": "Samedan",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2026-12-25T15:17:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+15%3A33&limit=28",
+            "response_sha256": "b8443128597d6c84bf6d920d5e540a19caafc74ed86f979b48296c13b110a825",
+            "course": "2154",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.11.j27",
+            "station": "St. Moritz",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "Samedan",
+                "departure": "2026-12-25T15:36:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+16%3A14&limit=28",
+            "response_sha256": "96dfd8b44e4f8762fe2a7bff3d4fa06131c4c4a968f59c31ddb91502b812ce88",
+            "course": "2149",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.2.j27",
+            "station": "Samedan",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2026-12-25T16:17:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+16%3A33&limit=28",
+            "response_sha256": "41d538f3cf5b913155218da644f1afc6326870510b4f443b449015233f2d4c15",
+            "course": "2158",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.10.j27",
+            "station": "St. Moritz",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "Samedan",
+                "departure": "2026-12-25T16:36:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+17%3A14&limit=28",
+            "response_sha256": "618cc8f460863eb76ddfa6284805336e9777827e2687f3ebaa389f9dfa262b98",
+            "course": "2153",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.4.j27",
+            "station": "Samedan",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2026-12-25T17:17:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+17%3A33&limit=28",
+            "response_sha256": "625cdba69d22ee01835b4b702589fdb71ea609ece086ad88f5d7df4ff2af6be3",
+            "course": "2162",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.8.j27",
+            "station": "St. Moritz",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "Samedan",
+                "departure": "2026-12-25T17:36:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+18%3A14&limit=28",
+            "response_sha256": "18c76c62c365fd95e75ff4b057f7822c1857ef3bbd5f059f22ac936fcab14521",
+            "course": "2157",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.5.j27",
+            "station": "Samedan",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2026-12-25T18:17:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+18%3A33&limit=28",
+            "response_sha256": "dbe0b993b0a0d9e4987c3bd4cd1f8f26140f333f428f13dd6c9719e7a08f0203",
+            "course": "2166",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.12.j27",
+            "station": "St. Moritz",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "Samedan",
+                "departure": "2026-12-25T18:36:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+19%3A14&limit=28",
+            "response_sha256": "ffe359a64512eeee425d26b0f90e3fa63849a188e303b881d4b9826b28cabfc2",
+            "course": "2161",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.6.j27",
+            "station": "Samedan",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2026-12-25T19:17:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Landquart&datetime=2027-03-14+04%3A22&limit=28",
+            "response_sha256": "76d53ec40a398fe21d32dead5ab58652ed30a2e755a7d8d08bf48a9d86cdf548",
+            "course": "2103",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.7.j27",
+            "station": "Landquart",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "St. Moritz",
+                "departure": "2027-03-14T04:25:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2027-03-14+16%3A36&limit=28",
+            "response_sha256": "0bdfdf54298fd9946970eabb0b6bd9b5992dc53eae2b05ff75c4ce6f1a98dea8",
+            "course": "2156",
+            "gtfs_trip_id": ".ojp-91-38-C.1.TA.14.j27",
+            "station": "St. Moritz",
+            "observations": [
+              {
+                "operator": "RhB",
+                "number": "38",
+                "category": "EXT",
+                "destination": "Chur",
+                "departure": "2027-03-14T16:39:00+0100"
+              }
+            ]
+          }
+        ],
+        "gtfs_course_count": 13,
+        "rendered_palette_pixels": {
+          "#EB0000": 15725,
+          "#FFFFFF": 2353
+        },
+        "method": "Die öffentliche Fahrplanauskunft führt sämtliche 13 Kursnummern dieser GTFS-Route als EXT 38. Das offizielle digitale EXT-Grundzeichen ist rot mit weisser Schrift. Der RhB-Netzplan verwendet Orange für die reguläre Linie IR 38 auf demselben Korridor. Für EXT 38 fehlt ein eigenes Farbzeichen. Rot und Weiss bleiben die Schätzung anhand der angezeigten Kategorie.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-25",
+        "last_service_date": "2027-03-14",
+        "scheduled_service_days": 11,
+        "destinations": [
+          "Chur",
+          "Samedan",
+          "St. Moritz"
+        ]
+      },
+      "visible_change": true
+    },
+    "91-1A-Y-j27-1": {
+      "identity": [
+        "72",
+        "109",
+        "S"
+      ],
+      "before": {
+        "line": "S",
+        "status": "estimated",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "S",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "old_estimate": {
+        "components": [
+          "reviewed_source",
+          "reviewed_source"
+        ],
+        "reviewed_sources": [
+          "rhb-departure-board-chur-west-2026"
+        ]
+      },
+      "old_evidence": null,
+      "new_evidence": {
+        "type": "probable_rail_category_without_line_number",
+        "url": "https://icons.app.sbb.ch/icons/s.svg",
+        "document_sha256": "59b86b47e059c59b0b3190b6829fb8150e300d805de90cc9b5d497beb2a59634",
+        "method": "Acht von neun verschiedenen Kursnummern sind öffentlich als S ohne eigene Liniennummer belegt. Im Nummernfeld steht jeweils dieselbe Kursnummer. Weiss mit Schwarz wird gemäss Katalogregel als wahrscheinlichste Darstellung angewandt. Der ab dem 29. März verkehrende Kurs 2590 bleibt zu prüfen.",
+        "observed_courses": [
+          {
+            "course": "1590",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-23+22%3A30&limit=28",
+            "response_sha256": "70e50b23be469ba4da9dadbc282b6fb2408bf296f30798de413f69ff0c0bd7ad",
+            "local_departure": "2026-12-23T22:33:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1589",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-23+23%3A58&limit=28",
+            "response_sha256": "437af161ce353c5064933e70fc7f8319dd206c275806f95d638b7abb65b40230",
+            "local_departure": "2026-12-24T00:01:00+01:00",
+            "station": "Chur"
+          },
+          {
+            "course": "1594",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+00%3A35&limit=28",
+            "response_sha256": "8e010c5bc18191a2040a4c6791a8879d3deb352875a367ca7e1636f450f654de",
+            "local_departure": "2026-12-24T00:38:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1573",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-24+04%3A56&limit=28",
+            "response_sha256": "c01976a58c81cbce1ca60f9df8e8181ee77bb18626123e9a2c6ff8e4c98bb73b",
+            "local_departure": "2026-12-24T04:59:00+01:00",
+            "station": "Chur"
+          },
+          {
+            "course": "1574",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+05%3A06&limit=28",
+            "response_sha256": "2e8644220aad75225a077374177a2745fa9e6a420c303f59d16bd2f94feb9242",
+            "local_departure": "2026-12-24T05:09:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1576",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+06%3A11&limit=28",
+            "response_sha256": "11a1fabd152414697d6b029a147e73c3bbf9ae273fa2cbaac89d953090470f13",
+            "local_departure": "2026-12-24T06:14:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1580",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+07%3A25&limit=28",
+            "response_sha256": "d05746fdd6f2cfae7f06f124b187bf96f2a80612ca8aec22b9fdde3f9f1c2b2c",
+            "local_departure": "2026-12-24T07:28:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1578",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2027-01-02+05%3A47&limit=28",
+            "response_sha256": "90a480a3fae0729a5981a41b49e8d140003b967f66508eff54be6969dfae1d4f",
+            "local_departure": "2027-01-02T05:50:00+01:00",
+            "station": "Chur"
+          }
+        ],
+        "published_timetable_fields": [
+          {
+            "field": "940",
+            "page": 1,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 7,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 8,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 10,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "941",
+            "page": 1,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 7,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 8,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 9,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 14,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 15,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          }
+        ],
+        "unchecked_course": "2590",
+        "recheck_date": "2027-03-29",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Chur",
+          "Landquart",
+          "Schiers",
+          "Thusis"
+        ]
+      },
+      "visible_change": true
+    },
+    "92-878-j27-1": {
+      "identity": [
+        "838",
+        "715",
+        "878"
+      ],
+      "before": {
+        "line": "878",
+        "status": "default"
+      },
+      "after": {
+        "line": "878",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+        "document_sha256": "346d8717ac1f368254dadda612d9ef1d8de2a54692d818ab7fb14f6fce79fd18",
+        "type": "operator_and_local_service_group_palette_estimate",
+        "reference_routes": [
+          "92-871-A-j27-1",
+          "92-879-j27-1"
+        ],
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=R%C3%BCti+ZH%2C+Bahnhof&datetime=2026-12-23+21%3A40&limit=28",
+            "response_sha256": "6f4687e6c1eeed9f8bc937f97070a4ae3fedf31cc317b0ef5cff9957ca06016e",
+            "course": "87007",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.7.j27",
+            "station": "Rüti ZH, Bahnhof",
+            "observations": [
+              {
+                "operator": "VZO",
+                "number": "878",
+                "category": "RUB",
+                "destination": "Dürnten, J.-C.-Heerstrasse",
+                "departure": "2026-12-23T21:43:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=D%C3%BCrnten%2C+J.-C.-Heerstrasse&datetime=2026-12-23+21%3A59&limit=28",
+            "response_sha256": "6d976e33edc309fb84ec5e2661571a5b1fce00eda30a79df7b52552e9ec803f4",
+            "course": "87012",
+            "gtfs_trip_id": ".ojp-92-878.1.TA.14.j27",
+            "station": "Dürnten, J.-C.-Heerstrasse",
+            "observations": [
+              {
+                "operator": "VZO",
+                "number": "878",
+                "category": "RUB",
+                "destination": "Rüti ZH, Bahnhof",
+                "departure": "2026-12-23T22:02:00+0100"
+              }
+            ]
+          }
+        ],
+        "matched_stops": [
+          "Rüti ZH, Bahnhof",
+          "Dürnten, Breitenmattstrasse",
+          "Dürnten, J.-C.-Heerstrasse"
+        ],
+        "method": "Der Betreiber beschreibt Linie 878 auf derselben Strecke und als Kleinbus mit festem Fahrplan seit dem Fahrplanwechsel. Die Schweizer Fahrplanauskunft führt sie weiterhin als RUB. Weiss mit Schwarz entspricht beiden anderen belegten VZO-Routen desselben GTFS-Verkehrstyps. Das eigene Linienzeichen von 878 bleibt zu bestätigen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Dürnten, J.-C.-Heerstrasse",
+          "Rüti ZH, Bahnhof"
+        ]
+      },
+      "visible_change": false
+    }
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "72",
+        "109",
+        "S"
+      ],
+      "operator": "Rhätische Bahn",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "91-1A-Y-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Chur",
+            "Landquart",
+            "Schiers",
+            "Thusis"
+          ],
+          "source_checks": [
+            {
+              "url": "https://icons.app.sbb.ch/icons/s.svg",
+              "document_sha256": "59b86b47e059c59b0b3190b6829fb8150e300d805de90cc9b5d497beb2a59634"
+            }
+          ],
+          "outcome": "Eine ausstehende Kurszuordnung bleibt separat dokumentiert.",
+          "estimate_revised": true
+        }
+      ]
+    },
+    {
+      "identity": [
+        "814",
+        "700",
+        "483"
+      ],
+      "operator": "RegionAlps Bus",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-483-C-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Ergisch, Dorf",
+            "Turtmann, Bahnhof",
+            "Turtmann, Seilbahn LTUO"
+          ],
+          "source_checks": [
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.483.pdf",
+              "document_sha256": "e13693cb1a3d33c1d3fee2e31cab5a445ba5702d995fcc3719e3a43377e4a96d"
+            },
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.494.pdf",
+              "document_sha256": "372e39dd4a2d3c3dc0443ca3c3dc046fb54599ff6054b0c00dab209e119d0133"
+            },
+            {
+              "url": "https://www.regionalps.ch/train-valais/lignes-1663.html",
+              "document_sha256": "f8c3313cc348ec795e0e1cfce3deeac6045b355ce9562790af71ff5ecfcce3f0"
+            }
+          ],
+          "outcome": "Die aktuellen Jahresfahrpläne und die Stationsauskunft bestätigen die Fahrwege und den Betreiber. Die Netzseite des Betreibers stellt die Bahnlinien dar. Für die beiden Buslinien fehlen eigene Farbzeichen.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Ergisch%2C+Dorf&datetime=2026-12-23+16%3A36&limit=28",
+              "response_sha256": "9f93d36853ae1e8ce220601ac20541979c2b2a6fb6a5ba615e90087b8c735d15",
+              "course": "817",
+              "gtfs_trip_id": ".ojp-92-483-C.1.TA.26.j27",
+              "station": "Ergisch, Dorf",
+              "observations": [
+                {
+                  "operator": "RA/bus",
+                  "number": "483",
+                  "category": "B",
+                  "destination": "Turtmann, Seilbahn LTUO",
+                  "departure": "2026-12-23T16:39:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Seilbahn+LTUO&datetime=2026-12-23+17%3A13&limit=28",
+              "response_sha256": "6995132b5314e3879bdc61e0d5bdb700a1676f73825ac3524de7322ca9b38397",
+              "course": "818",
+              "gtfs_trip_id": ".ojp-92-483-C.1.TA.13.j27",
+              "station": "Turtmann, Seilbahn LTUO",
+              "observations": [
+                {
+                  "operator": "RA/bus",
+                  "number": "483",
+                  "category": "B",
+                  "destination": "Ergisch, Dorf",
+                  "departure": "2026-12-23T17:16:00+0100"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "identity": [
+        "814",
+        "700",
+        "494"
+      ],
+      "operator": "RegionAlps Bus",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-494-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Gampel-Steg, Bahnhof",
+            "Niedergesteln, Industrie",
+            "Raron, Bahnhof",
+            "Raron, Schulhaus",
+            "St. German, Dorfplatz",
+            "Steg VS, Kirche"
+          ],
+          "source_checks": [
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.483.pdf",
+              "document_sha256": "e13693cb1a3d33c1d3fee2e31cab5a445ba5702d995fcc3719e3a43377e4a96d"
+            },
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.494.pdf",
+              "document_sha256": "372e39dd4a2d3c3dc0443ca3c3dc046fb54599ff6054b0c00dab209e119d0133"
+            },
+            {
+              "url": "https://www.regionalps.ch/train-valais/lignes-1663.html",
+              "document_sha256": "f8c3313cc348ec795e0e1cfce3deeac6045b355ce9562790af71ff5ecfcce3f0"
+            }
+          ],
+          "outcome": "Die aktuellen Jahresfahrpläne und die Stationsauskunft bestätigen die Fahrwege und den Betreiber. Die Netzseite des Betreibers stellt die Bahnlinien dar. Für die beiden Buslinien fehlen eigene Farbzeichen.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Gampel-Steg%2C+Bahnhof&datetime=2026-12-23+16%3A21&limit=28",
+              "response_sha256": "2181cfd635c4b1067d1b8083e897cb8b4f6363f5c6108a6d109125ca5b30b929",
+              "course": "82428",
+              "gtfs_trip_id": ".ojp-92-494.1.TA.38.j27",
+              "station": "Gampel-Steg, Bahnhof",
+              "observations": [
+                {
+                  "operator": "RA/bus",
+                  "number": "494",
+                  "category": "B",
+                  "destination": "Gampel-Steg, Bahnhof",
+                  "departure": "2026-12-23T16:24:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Gampel-Steg%2C+Bahnhof&datetime=2026-12-23+16%3A37&limit=28",
+              "response_sha256": "79285d38a461e42ac720d6d3bc8d9530d3c9aa403727f8dad94612921498bed8",
+              "course": "82433",
+              "gtfs_trip_id": ".ojp-92-494.1.TA.21.j27",
+              "station": "Gampel-Steg, Bahnhof",
+              "observations": [
+                {
+                  "operator": "RA/bus",
+                  "number": "494",
+                  "category": "B",
+                  "destination": "St. German, Dorfplatz",
+                  "departure": "2026-12-23T16:40:00+0100"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "identity": [
+        "838",
+        "715",
+        "878"
+      ],
+      "operator": "Verkehrsbetriebe Zürichsee und Oberland",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-878-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Dürnten, J.-C.-Heerstrasse",
+            "Rüti ZH, Bahnhof"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.vzo.ch/fahrplanwechsel-2026",
+              "document_sha256": "346d8717ac1f368254dadda612d9ef1d8de2a54692d818ab7fb14f6fce79fd18"
+            }
+          ],
+          "outcome": "Der Betreiber nennt die genaue Variante. Das feste Angebot und die GTFS-Kategorie RUB weichen in der Beschreibung ab. Das eigene Linienzeichen fehlt.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=R%C3%BCti+ZH%2C+Bahnhof&datetime=2026-12-23+21%3A40&limit=28",
+              "response_sha256": "6f4687e6c1eeed9f8bc937f97070a4ae3fedf31cc317b0ef5cff9957ca06016e",
+              "course": "87007",
+              "gtfs_trip_id": ".ojp-92-878.1.TA.7.j27",
+              "station": "Rüti ZH, Bahnhof",
+              "observations": [
+                {
+                  "operator": "VZO",
+                  "number": "878",
+                  "category": "RUB",
+                  "destination": "Dürnten, J.-C.-Heerstrasse",
+                  "departure": "2026-12-23T21:43:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=D%C3%BCrnten%2C+J.-C.-Heerstrasse&datetime=2026-12-23+21%3A59&limit=28",
+              "response_sha256": "6d976e33edc309fb84ec5e2661571a5b1fce00eda30a79df7b52552e9ec803f4",
+              "course": "87012",
+              "gtfs_trip_id": ".ojp-92-878.1.TA.14.j27",
+              "station": "Dürnten, J.-C.-Heerstrasse",
+              "observations": [
+                {
+                  "operator": "VZO",
+                  "number": "878",
+                  "category": "RUB",
+                  "destination": "Rüti ZH, Bahnhof",
+                  "departure": "2026-12-23T22:02:00+0100"
+                }
+              ]
+            }
+          ],
+          "estimate_revised": true
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "471"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-471-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Leuk, Bahnhof",
+            "Leukerbad, Busterminal"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "472"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-472-A-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Albinen, Dorf",
+            "Leuk, Bahnhof"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "473"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-473-A-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Guttet, Dorf",
+            "Leuk, Bahnhof"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "474"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-474-A-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Erschmatt, Dorf",
+            "Leuk, Bahnhof"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "475"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-475-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Agarn, Dorf",
+            "Leuk, Bahnhof",
+            "Leuk, Stadt",
+            "Varen, Frayen"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "476"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-476-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Albinen, Tschäss",
+            "Leukerbad, Busterminal"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "operator": "Auto Leuk-Leukerbad",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-481-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Leukerbad, Busterminal",
+            "Leukerbad, Obere Maressen"
+          ],
+          "source_checks": [
+            {
+              "url": "https://albinen.ch/",
+              "document_sha256": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275"
+            },
+            {
+              "url": "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf",
+              "document_sha256": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb"
+            },
+            {
+              "url": "https://leukerbad.ch/guestcard",
+              "document_sha256": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1"
+            }
+          ],
+          "outcome": "Die Gemeinde Albinen nennt 471 und 472 ausdrücklich. Der SMC-Netzplan bestätigt bei LLB nur die bereits geklärte 461. Die übrigen veröffentlichten Fahrpläne belegen die Fahrtstrecken und liefern weiterhin kein Farbpaar."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "682",
+        "700",
+        "793"
+      ],
+      "operator": "Gemeinde Wildhaus-Alt St. Johann",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-793-j27-1",
+          "validity": {
+            "first": "20261219",
+            "last": "20270329",
+            "active_days": 101
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Wildhaus, Bergbahnen",
+            "Wildhaus, Feriendorf",
+            "Wildhaus, Schönenboden"
+          ],
+          "source_checks": [
+            {
+              "url": "https://wildhaus.ch/de/fahrplan-winter.html",
+              "document_sha256": "7ef831ec05c8faf6dbb8b751b05549d836f76e6f46293feefd1262530ab9d05d"
+            },
+            {
+              "url": "https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html",
+              "document_sha256": "2f7caf06e364b2f7508130e0ccc4d357dd6c9193a874cabe473957e798eea686"
+            },
+            {
+              "url": "https://www.wildhaus-altstjohann.ch/",
+              "document_sha256": "42c51f120671c2574b67fa30c2d845301d9e86c2f573c8fa1a85c07832c16c41"
+            }
+          ],
+          "outcome": "Die Betreiber- und Tourismusauftritte wurden auf einen Skibus-Fahrgastplan geprüft. Die gültigen amtlichen Fahrplanfelder 793 bis 795 liefern die Fahrwege, aber keine individuellen Zeichen."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "682",
+        "700",
+        "794"
+      ],
+      "operator": "Gemeinde Wildhaus-Alt St. Johann",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-794-j27-1",
+          "validity": {
+            "first": "20261219",
+            "last": "20270228",
+            "active_days": 46
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Wildhaus, Bergbahnen",
+            "Wildhaus, Feriendorf",
+            "Wildhaus, Plattenholz",
+            "Wildhaus, Schönenboden"
+          ],
+          "source_checks": [
+            {
+              "url": "https://wildhaus.ch/de/fahrplan-winter.html",
+              "document_sha256": "7ef831ec05c8faf6dbb8b751b05549d836f76e6f46293feefd1262530ab9d05d"
+            },
+            {
+              "url": "https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html",
+              "document_sha256": "2f7caf06e364b2f7508130e0ccc4d357dd6c9193a874cabe473957e798eea686"
+            },
+            {
+              "url": "https://www.wildhaus-altstjohann.ch/",
+              "document_sha256": "42c51f120671c2574b67fa30c2d845301d9e86c2f573c8fa1a85c07832c16c41"
+            }
+          ],
+          "outcome": "Die Betreiber- und Tourismusauftritte wurden auf einen Skibus-Fahrgastplan geprüft. Die gültigen amtlichen Fahrplanfelder 793 bis 795 liefern die Fahrwege, aber keine individuellen Zeichen."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "682",
+        "700",
+        "795"
+      ],
+      "operator": "Gemeinde Wildhaus-Alt St. Johann",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-795-B-j27-1",
+          "validity": {
+            "first": "20261219",
+            "last": "20270228",
+            "active_days": 46
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Wildhaus, Befang",
+            "Wildhaus, Bergbahnen",
+            "Wildhaus, Dusi"
+          ],
+          "source_checks": [
+            {
+              "url": "https://wildhaus.ch/de/fahrplan-winter.html",
+              "document_sha256": "7ef831ec05c8faf6dbb8b751b05549d836f76e6f46293feefd1262530ab9d05d"
+            },
+            {
+              "url": "https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html",
+              "document_sha256": "2f7caf06e364b2f7508130e0ccc4d357dd6c9193a874cabe473957e798eea686"
+            },
+            {
+              "url": "https://www.wildhaus-altstjohann.ch/",
+              "document_sha256": "42c51f120671c2574b67fa30c2d845301d9e86c2f573c8fa1a85c07832c16c41"
+            }
+          ],
+          "outcome": "Die Betreiber- und Tourismusauftritte wurden auf einen Skibus-Fahrgastplan geprüft. Die gültigen amtlichen Fahrplanfelder 793 bis 795 liefern die Fahrwege, aber keine individuellen Zeichen."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "708",
+        "700",
+        "571"
+      ],
+      "operator": "Elektrobus Zermatt",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-571-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 364
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Zermatt, Matterhorn Talstation",
+            "Zermatt, Spiss"
+          ],
+          "source_checks": [
+            {
+              "url": "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus",
+              "document_sha256": "60de5efe33e49ccef48cd7648db3ed9de7ebce2d7ee7fcaf5f80acbfe19c583f"
+            },
+            {
+              "url": "https://zermatt.swiss/planen-buchen/anreise",
+              "document_sha256": "dbcf03f965a9686231596fc84a370150c530b1b8a6613426407cb9fd83f07c92"
+            },
+            {
+              "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_gr_ne_linie_winter_2026_2027_b051d26bcd.pdf",
+              "document_sha256": "d61313e2bb123a1f4907335648f6b7275a92da321c77c310a7147f0f99cd75ec"
+            },
+            {
+              "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_rote_linie_winter_2026_2027_f417b94c4b.pdf",
+              "document_sha256": "5519b86762db8595dab4837c95cee8015e757638a4fbf5d3b34543a69c47b7ab"
+            }
+          ],
+          "outcome": "Die touristisch verlinkte E-Bus-Seite führt zu den Gemeindefahrplänen. 571 ist Grün und 572 Rot. Der gemeinsame graue PDF-Kopf belegt keinen individuellen Farbton. Die bisherigen Schätzungen bleiben gültig."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "211",
+        "715",
+        "529"
+      ],
+      "operator": "Raron-Unterbäch",
+      "priority": "within_seven_days",
+      "routes": [
+        {
+          "route_id": "92-529-A-j27-1",
+          "validity": {
+            "first": "20261230",
+            "last": "20271006",
+            "active_days": 24
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Eischoll (Bergstation)",
+            "Ergisch, Dorf",
+            "Unterbäch (Bergstation)"
+          ],
+          "source_checks": [
+            {
+              "url": "https://unterbaech.ch/unterbaech/winter/skibus/",
+              "document_sha256": "5eb6a87cb70142afd5eeee8b83713e048ab7e42980b92f7847d593441eb63f7b"
+            },
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.529.pdf",
+              "document_sha256": "99a9341612b2c97900199391731f6e48aebfadc32bca807a63930214e1b6eb11"
+            }
+          ],
+          "outcome": "Der lokale Tourismusauftritt bestätigt die Fahrtage ab 30. Dezember und die Auskunft bestätigt den konkreten Kurs 3 als 529. Die öffentlich verwendete Farbplakette ist weiterhin offen.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Unterb%C3%A4ch+%28Bergstation%29&datetime=2026-12-30+09%3A57&limit=28",
+              "response_sha256": "702874956e01201dd91cd463a1c909802541fc2a804aeb1dcd88e718debe66f3",
+              "course": "3",
+              "gtfs_trip_id": ".ojp-92-529-A.1.TA.3.j27",
+              "station": "Unterbäch (Bergstation)",
+              "observations": [
+                {
+                  "operator": "LRU",
+                  "number": "529",
+                  "category": "RUB",
+                  "destination": "Eischoll (Bergstation)",
+                  "departure": "2026-12-30T10:00:00+0100"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "identity": [
+        "708",
+        "700",
+        "572"
+      ],
+      "operator": "Elektrobus Zermatt",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-572-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20271211",
+            "active_days": 138
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Zermatt, Bahnhof",
+            "Zermatt, Brücke zum Steg",
+            "Zermatt, Getwingbrücke",
+            "Zermatt, Kapelle Winkelmatten"
+          ],
+          "source_checks": [
+            {
+              "url": "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus",
+              "document_sha256": "60de5efe33e49ccef48cd7648db3ed9de7ebce2d7ee7fcaf5f80acbfe19c583f"
+            },
+            {
+              "url": "https://zermatt.swiss/planen-buchen/anreise",
+              "document_sha256": "dbcf03f965a9686231596fc84a370150c530b1b8a6613426407cb9fd83f07c92"
+            },
+            {
+              "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_gr_ne_linie_winter_2026_2027_b051d26bcd.pdf",
+              "document_sha256": "d61313e2bb123a1f4907335648f6b7275a92da321c77c310a7147f0f99cd75ec"
+            },
+            {
+              "url": "https://cms.ewg-zermatt.ch/api/media/file/fahrplan_rote_linie_winter_2026_2027_f417b94c4b.pdf",
+              "document_sha256": "5519b86762db8595dab4837c95cee8015e757638a4fbf5d3b34543a69c47b7ab"
+            }
+          ],
+          "outcome": "Die touristisch verlinkte E-Bus-Seite führt zu den Gemeindefahrplänen. 571 ist Grün und 572 Rot. Der gemeinsame graue PDF-Kopf belegt keinen individuellen Farbton. Die bisherigen Schätzungen bleiben gültig."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "operator": "Bus alpin Lombachalp",
+      "priority": "within_seven_days",
+      "routes": [
+        {
+          "route_id": "92-107-D-j27-1",
+          "validity": {
+            "first": "20261226",
+            "last": "20270926",
+            "active_days": 162
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Habkern, Zäundli",
+            "Habkern,Lombachalp-Roteschwand"
+          ],
+          "source_checks": [
+            {
+              "url": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+              "document_sha256": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348"
+            },
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.107.pdf",
+              "document_sha256": "876c66e9350d1a47a83d2bfe05b00726142096b4472e1271337815cb9f8d76f4"
+            },
+            {
+              "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/7525_Winterprospekt_display.pdf",
+              "document_sha256": "3a09469c412cad7a4d10693dcd039ee56b48ad181e5e73245a7ee3a8d442fc0e"
+            }
+          ],
+          "outcome": "Strecke und Nummer sind zeitlich bestätigt. Farbübernahme aus der weiter verlinkten Angebotsbroschüre als Schätzung.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2C+Z%C3%A4undli&datetime=2026-12-26+09%3A27&limit=28",
+              "response_sha256": "7f3aa0d339eaad304cec6155feb8dfc6e7920ff8108ed1a6b36e85b0f62e5ed8",
+              "course": "10703",
+              "gtfs_trip_id": ".ojp-92-107-D.1.TA.4.j27",
+              "station": "Habkern, Zäundli",
+              "observations": [
+                {
+                  "operator": "BALA",
+                  "number": "107",
+                  "category": "B",
+                  "destination": "Habkern,Lombachalp-Roteschwand",
+                  "departure": "2026-12-26T09:30:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2CLombachalp-Roteschwand&datetime=2026-12-26+09%3A57&limit=28",
+              "response_sha256": "8e4c7b36b8e49d6f690c96a0f3142d15b1891cad70c248ddb61061a7da220350",
+              "course": "10704",
+              "gtfs_trip_id": ".ojp-92-107-D.1.TA.9.j27",
+              "station": "Habkern,Lombachalp-Roteschwand",
+              "observations": [
+                {
+                  "operator": "BALA",
+                  "number": "107",
+                  "category": "B",
+                  "destination": "Habkern, Zäundli",
+                  "departure": "2026-12-26T10:00:00+0100"
+                }
+              ]
+            }
+          ],
+          "estimate_revised": true
+        }
+      ]
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "operator": "Ortsbus Andermatt",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-421-D-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20270404",
+            "active_days": 113
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Andermatt, Bahnhof",
+            "Andermatt, Gemsstockbahn",
+            "Andermatt, Poststrasse"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.andermatt-sedrun-disentis.ch/de/stories/schnellbus",
+              "document_sha256": "95c5061609331b663a6e9fa1ed77ac5fc52c0ca0e0395c625f12107ec54c35ce"
+            },
+            {
+              "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/",
+              "document_sha256": "80ae02cf262302a73a44c39868b8a518c8779734af1e4bbbd9bb4f4ea994919a"
+            }
+          ],
+          "outcome": "Die offiziellen Angebotsseiten nennen den Schnellbus 410. Für die drei separaten Ortsbusse 421 bis 423 liegen die aktuellen amtlichen Fahrplanfelder vor. Eine Zuordnung aus dem Schnellbusprospekt wäre nicht belegt."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "operator": "Ortsbus Andermatt",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-422-D-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20270404",
+            "active_days": 113
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Andermatt, Bahnhofplatz",
+            "Hospental, Jugendherberge"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.andermatt-sedrun-disentis.ch/de/stories/schnellbus",
+              "document_sha256": "95c5061609331b663a6e9fa1ed77ac5fc52c0ca0e0395c625f12107ec54c35ce"
+            },
+            {
+              "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/",
+              "document_sha256": "80ae02cf262302a73a44c39868b8a518c8779734af1e4bbbd9bb4f4ea994919a"
+            }
+          ],
+          "outcome": "Die offiziellen Angebotsseiten nennen den Schnellbus 410. Für die drei separaten Ortsbusse 421 bis 423 liegen die aktuellen amtlichen Fahrplanfelder vor. Eine Zuordnung aus dem Schnellbusprospekt wäre nicht belegt."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "operator": "Ortsbus Andermatt",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-423-B-j27-1",
+          "validity": {
+            "first": "20261213",
+            "last": "20270404",
+            "active_days": 113
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Andermatt, Bahnhofplatz",
+            "Andermatt, Konzerthalle",
+            "Andermatt, The Nordic House"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.andermatt-sedrun-disentis.ch/de/stories/schnellbus",
+              "document_sha256": "95c5061609331b663a6e9fa1ed77ac5fc52c0ca0e0395c625f12107ec54c35ce"
+            },
+            {
+              "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/",
+              "document_sha256": "80ae02cf262302a73a44c39868b8a518c8779734af1e4bbbd9bb4f4ea994919a"
+            }
+          ],
+          "outcome": "Die offiziellen Angebotsseiten nennen den Schnellbus 410. Für die drei separaten Ortsbusse 421 bis 423 liegen die aktuellen amtlichen Fahrplanfelder vor. Eine Zuordnung aus dem Schnellbusprospekt wäre nicht belegt."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "816",
+        "700",
+        "410"
+      ],
+      "operator": "Auto AG Uri",
+      "priority": "within_seven_days",
+      "routes": [
+        {
+          "route_id": "92-410-A-j27-1",
+          "validity": {
+            "first": "20261225",
+            "last": "20270329",
+            "active_days": 51
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Altdorf UR, Bahnhof Ost",
+            "Andermatt, Gemsstockbahn"
+          ],
+          "source_checks": [
+            {
+              "url": "https://aagu.ch/angebot/unterwegs/saisonale-linien#andermatt",
+              "document_sha256": "7c53c6ee18fa2a5cd14436cb244d70557ecfd726f8c833ac93152370406731ee"
+            },
+            {
+              "url": "https://aagu.ch/files/PDF/A65_Faltprospekt_Schnellbus_Andermatt_2026-2027_web.pdf",
+              "document_sha256": "a553e4f2c61fd70f3db9b471acc79f069e5ef0629e1ac4298c93f6cf235f11c4"
+            },
+            {
+              "url": "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf",
+              "document_sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042"
+            }
+          ],
+          "outcome": "Der neue Betreiberprospekt bestätigt Strecke, Verkehrstage und Fahrten. Orange gehört im Prospekt zu Ticket- und Preiswerbung. Die Strecke ist im offiziellen Liniennetzplan ohne 410-Zeichen. Der weisse Standard bleibt.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Altdorf+UR%2C+Bahnhof+Ost&datetime=2026-12-25+07%3A57&limit=28",
+              "response_sha256": "4651068c70da5016edcbfe452a008c024ffd98a2b4ccb74a347b33bc48754dd6",
+              "course": "600",
+              "gtfs_trip_id": ".ojp-92-410-A.1.TA.2.j27",
+              "station": "Altdorf UR, Bahnhof Ost",
+              "observations": [
+                {
+                  "operator": "AAGU",
+                  "number": "410",
+                  "category": "B",
+                  "destination": "Andermatt, Gemsstockbahn",
+                  "departure": "2026-12-25T08:00:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Gemsstockbahn&datetime=2026-12-25+16%3A27&limit=28",
+              "response_sha256": "429083892a4e530d22dd2df30addd048ce8db57129e8d6fd9b90530087e392c2",
+              "course": "601",
+              "gtfs_trip_id": ".ojp-92-410-A.1.TA.1.j27",
+              "station": "Andermatt, Gemsstockbahn",
+              "observations": [
+                {
+                  "operator": "AAGU",
+                  "number": "410",
+                  "category": "B",
+                  "destination": "Altdorf UR, Bahnhof Ost",
+                  "departure": "2026-12-25T16:30:00+0100"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "operator": "Autobetrieb Sernftal",
+      "priority": "within_seven_days",
+      "routes": [
+        {
+          "route_id": "92-554-A-j27-1",
+          "validity": {
+            "first": "20261227",
+            "last": "20270328",
+            "active_days": 44
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Kies (Niederental)",
+            "Schwanden GL, Bahnhof"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-glarnerland-27.pdf?vs=13",
+              "document_sha256": "7199e920b24eb380b1423984d4faeb232884410e7600e130bffda54fed76d35d"
+            },
+            {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/72.554.pdf",
+              "document_sha256": "2d0360cc7481b5acbbf2e85e37c025812e06c7e32da5d0d9963b103f2957ad2b"
+            }
+          ],
+          "outcome": "Die Rufbusnummer ist bestätigt. Der farblich bezeichnete, gemeinsame Abschnitt im Netzplan gehört zur 544.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Schwanden+GL%2C+Bahnhof&datetime=2026-12-27+08%3A25&limit=28",
+              "response_sha256": "019642032bee92de7a9bc34ed0a4c1fa3c703aa9020171332782970f2fca645c",
+              "course": "901",
+              "gtfs_trip_id": ".ojp-92-554-A.1.TA.25.j27",
+              "station": "Schwanden GL, Bahnhof",
+              "observations": [
+                {
+                  "operator": "AS",
+                  "number": "554",
+                  "category": "RUB",
+                  "destination": "Kies (Niederental)",
+                  "departure": "2026-12-27T08:28:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Kies+%28Niederental%29&datetime=2026-12-27+09%3A10&limit=28",
+              "response_sha256": "62c7d0efa27df5f114861f3ebb0d08eee60fc9422cec110cae1ebf4bae3bf57d",
+              "course": "902",
+              "gtfs_trip_id": ".ojp-92-554-A.1.TA.115.j27",
+              "station": "Kies (Niederental)",
+              "observations": [
+                {
+                  "operator": "AS",
+                  "number": "554",
+                  "category": "RUB",
+                  "destination": "Schwanden GL, Bahnhof",
+                  "departure": "2026-12-27T09:13:00+0100"
+                }
+              ]
+            }
+          ],
+          "estimate_revised": true
+        }
+      ]
+    },
+    {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "operator": "Rhätische Bahn",
+      "priority": "within_seven_days",
+      "routes": [
+        {
+          "route_id": "91-38-C-j27-1",
+          "validity": {
+            "first": "20261225",
+            "last": "20270314",
+            "active_days": 11
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Chur",
+            "Samedan",
+            "St. Moritz"
+          ],
+          "source_checks": [
+            {
+              "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/5KPMxhHde0uzbKKefpS2kI/f8cbe4d776827079456e32d256e4dc4d/261013_neu_rhb_linienplan_2026-27_quer_A4.pdf",
+              "document_sha256": "8994dc3d100df79c2e714c495e192070a83f2ecc660b87766c4b804fedc5266c"
+            },
+            {
+              "url": "https://icons.app.sbb.ch/icons/ext.svg",
+              "document_sha256": "70d186f907ab1cf4b67029298bc4f99abbbce35d4b8441654655783fb8c2d959"
+            }
+          ],
+          "outcome": "13 von 13 verschiedenen Kursnummern sind öffentlich als EXT 38 bestätigt. Das allgemein veröffentlichte Extrazugzeichen dient zur Farbschätzung.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+14%3A14&limit=28",
+              "response_sha256": "580be36e4e436f6929e7d1068a4ec809a4d44e6d498cbaa179ad9cddf67f9186",
+              "course": "2141",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.1.j27",
+              "station": "Samedan",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2026-12-25T14:17:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+14%3A33&limit=28",
+              "response_sha256": "c375203723d05c02082833cd1e10d5aa53f8649d058b2064f0035d0c9c0a4e94",
+              "course": "2150",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.9.j27",
+              "station": "St. Moritz",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "Samedan",
+                  "departure": "2026-12-25T14:36:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+15%3A14&limit=28",
+              "response_sha256": "f265e56be073c7349af2c3373eb25c903e1f597af00438a794613248130689ad",
+              "course": "2145",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.3.j27",
+              "station": "Samedan",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2026-12-25T15:17:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+15%3A33&limit=28",
+              "response_sha256": "b8443128597d6c84bf6d920d5e540a19caafc74ed86f979b48296c13b110a825",
+              "course": "2154",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.11.j27",
+              "station": "St. Moritz",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "Samedan",
+                  "departure": "2026-12-25T15:36:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+16%3A14&limit=28",
+              "response_sha256": "96dfd8b44e4f8762fe2a7bff3d4fa06131c4c4a968f59c31ddb91502b812ce88",
+              "course": "2149",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.2.j27",
+              "station": "Samedan",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2026-12-25T16:17:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+16%3A33&limit=28",
+              "response_sha256": "41d538f3cf5b913155218da644f1afc6326870510b4f443b449015233f2d4c15",
+              "course": "2158",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.10.j27",
+              "station": "St. Moritz",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "Samedan",
+                  "departure": "2026-12-25T16:36:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+17%3A14&limit=28",
+              "response_sha256": "618cc8f460863eb76ddfa6284805336e9777827e2687f3ebaa389f9dfa262b98",
+              "course": "2153",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.4.j27",
+              "station": "Samedan",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2026-12-25T17:17:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+17%3A33&limit=28",
+              "response_sha256": "625cdba69d22ee01835b4b702589fdb71ea609ece086ad88f5d7df4ff2af6be3",
+              "course": "2162",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.8.j27",
+              "station": "St. Moritz",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "Samedan",
+                  "departure": "2026-12-25T17:36:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+18%3A14&limit=28",
+              "response_sha256": "18c76c62c365fd95e75ff4b057f7822c1857ef3bbd5f059f22ac936fcab14521",
+              "course": "2157",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.5.j27",
+              "station": "Samedan",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2026-12-25T18:17:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-25+18%3A33&limit=28",
+              "response_sha256": "dbe0b993b0a0d9e4987c3bd4cd1f8f26140f333f428f13dd6c9719e7a08f0203",
+              "course": "2166",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.12.j27",
+              "station": "St. Moritz",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "Samedan",
+                  "departure": "2026-12-25T18:36:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-25+19%3A14&limit=28",
+              "response_sha256": "ffe359a64512eeee425d26b0f90e3fa63849a188e303b881d4b9826b28cabfc2",
+              "course": "2161",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.6.j27",
+              "station": "Samedan",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2026-12-25T19:17:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Landquart&datetime=2027-03-14+04%3A22&limit=28",
+              "response_sha256": "76d53ec40a398fe21d32dead5ab58652ed30a2e755a7d8d08bf48a9d86cdf548",
+              "course": "2103",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.7.j27",
+              "station": "Landquart",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "St. Moritz",
+                  "departure": "2027-03-14T04:25:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2027-03-14+16%3A36&limit=28",
+              "response_sha256": "0bdfdf54298fd9946970eabb0b6bd9b5992dc53eae2b05ff75c4ce6f1a98dea8",
+              "course": "2156",
+              "gtfs_trip_id": ".ojp-91-38-C.1.TA.14.j27",
+              "station": "St. Moritz",
+              "observations": [
+                {
+                  "operator": "RhB",
+                  "number": "38",
+                  "category": "EXT",
+                  "destination": "Chur",
+                  "departure": "2027-03-14T16:39:00+0100"
+                }
+              ]
+            }
+          ],
+          "estimate_revised": true
+        }
+      ]
+    },
+    {
+      "identity": [
+        "9031",
+        "700",
+        "437"
+      ],
+      "operator": "Ortsbus Vals",
+      "priority": "within_seven_days",
+      "routes": [
+        {
+          "route_id": "92-437-j27-1",
+          "validity": {
+            "first": "20261226",
+            "last": "20270307",
+            "active_days": 53
+          },
+          "current_status": "estimated",
+          "gtfs_destinations": [
+            "Vals, Platz",
+            "Vals, Talstation"
+          ],
+          "source_checks": [
+            {
+              "url": "https://vals.ch/erleben/wintersport/skibus/",
+              "document_sha256": "341298e435ce94918760d8cb1b7611917554fa1a5296de845ad57842dcdbde00"
+            },
+            {
+              "url": "https://gemeinde-vals.ch/aktuelles/",
+              "document_sha256": "1cbed80025a644614b0f94f43b0fcef9b1f7e2bbf97e9d1b8440d9d3ab31d812"
+            },
+            {
+              "url": "https://vals.ch/wp-json/wp/v2/search?search=Skibus&per_page=12",
+              "document_sha256": "323d80c1c21caea53d807e0cd8b53578e7afa373d91642695392cfaa65f69030"
+            }
+          ],
+          "outcome": "Die öffentliche Auskunft bestätigt 437 für beide Fahrtrichtungen mit Beginn am 26. Dezember. Der verlinkte Farbhinweis stammt weiter aus dem Vorjahresprospekt. Ein aktuelles Linienzeichen wurde nicht gefunden.",
+          "public_course_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Platz&datetime=2026-12-26+09%3A07&limit=28",
+              "response_sha256": "7e4c354c8976699c520ad64fcc254120ec203bc196ebbff1a418fcb0f0b1ff32",
+              "course": "1",
+              "gtfs_trip_id": ".ojp-92-437.1.TA.7.j27",
+              "station": "Vals, Platz",
+              "observations": [
+                {
+                  "operator": "Ortsbus Vals",
+                  "number": "437",
+                  "category": "B",
+                  "destination": "Vals, Talstation",
+                  "departure": "2026-12-26T09:10:00+0100"
+                }
+              ]
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Vals%2C+Talstation&datetime=2026-12-26+09%3A17&limit=28",
+              "response_sha256": "c417caef0521d4057924dc857ebff7db601a9cc3024b79adac4ef220533bdf0a",
+              "course": "2",
+              "gtfs_trip_id": ".ojp-92-437.1.TA.24.j27",
+              "station": "Vals, Talstation",
+              "observations": [
+                {
+                  "operator": "Ortsbus Vals",
+                  "number": "437",
+                  "category": "B",
+                  "destination": "Vals, Platz",
+                  "departure": "2026-12-26T09:20:00+0100"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "operator": "Verkehrsbetriebe Glattal",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-E-C-j27-1",
+          "validity": {
+            "first": "20261214",
+            "last": "20271210",
+            "active_days": 254
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Effretikon, Bahnhof",
+            "Effretikon, Oberkempttal"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.vbg.ch/wp-content/uploads/2026/11/VBG-Fahrgast-Info-Kantenplan-Bahnhof-Effretikon-2026.pdf",
+              "document_sha256": "4b7fdf1b5f62309881ddf7c802354f7c0a86af2d964e26d2bc89ffaf879c81ad"
+            },
+            {
+              "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%c3%a4ne/regionalnetzplaene/52-regionalnetz.pdf",
+              "document_sha256": "6a372cf9ce42ceca6594982857ec1f5f78bd86a169794ab68f6730bcb4c9c5e1"
+            }
+          ],
+          "outcome": "Der publizierte Kantenplan zeigt Effretikon. Für Effretikon–Oberkempttal fehlt weiterhin eine eigene Darstellung der Linie E."
+        }
+      ]
+    },
+    {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "operator": "Automobildienst SZU",
+      "priority": "current_service",
+      "routes": [
+        {
+          "route_id": "92-E-K-j27-1",
+          "validity": {
+            "first": "20261214",
+            "last": "20271210",
+            "active_days": 192
+          },
+          "current_status": "default",
+          "gtfs_destinations": [
+            "Horgen, Bahnhof",
+            "Horgen, Heubach",
+            "Wädenswil, Hintere Rüti Ost"
+          ],
+          "source_checks": [
+            {
+              "url": "https://www.szu.ch/de/willkommen/",
+              "document_sha256": "ec90296972a559656a29a3651b5272a1e04057203b0fecab91ebf0ad8be180cf"
+            },
+            {
+              "url": "https://www.zvv.ch/de/fahrplan-und-informationen/liniennetzplaene.html",
+              "document_sha256": "1dadd1f447eb11c33ff6f1478990ab11f7b4eac13e143b78bea3fd710344d7e7"
+            }
+          ],
+          "outcome": "Die Betreiberseite und Netzplanübersicht wurden auf den Schulbus Horgen–Wädenswil geprüft. Der bisherige weisse Rückfallwert bleibt bis zur Zuordnung einer öffentlichen Plakette."
+        }
+      ]
+    }
+  ],
+  "source_checks": {
+    "https://aagu.ch/fahrplan/": "c0611cd447504999fcf638ecd5a043e4d4bcf26981714460e6db9c735d18f3e9",
+    "https://aagu.ch/angebot/unterwegs/saisonale-linien#andermatt": "7c53c6ee18fa2a5cd14436cb244d70557ecfd726f8c833ac93152370406731ee",
+    "https://www.andermatt-sedrun-disentis.ch/andermatt/de/": "80ae02cf262302a73a44c39868b8a518c8779734af1e4bbbd9bb4f4ea994919a",
+    "https://www.myswitzerland.com/de-ch/reiseziele/andermatt/": "e88de717efc023561eedfda58a6cf435e583ad85b21dee08a11180a8244eeae7",
+    "https://www.matterhorngotthardbahn.ch/de/stories/fahrplan-betriebslage": "f3a9a825d9a5b8c76616df4686e81698bb4744caaf8cca941a20a86d4ad21eaa",
+    "https://www.habkern.ch/": "92361302cd94357891585492a5cea8af290890995d6cba5d92f4386354c82be9",
+    "https://www.habkern.ch/tourismus": "579822738ab04030ad2a025e6c778351e24bb5234e46949788b69d52a73e3bc9",
+    "https://www.habkern.ch/lombachalp-startseite": "b069dead5f3df8811b5b3b8d5fce89df90ae0ec93233643d8269d426f1ac416a",
+    "https://www.ergisch.ch/": "6742dc83eee15a5dcc9f786bce6ae22df96928f59ae1bb5d7fad1b29a0132164",
+    "https://www.eischoll.ch/": "714e6ebb5e54bab78fb8b2e381f37e405ef70076be1fb69173b9fd3cb10a3600",
+    "https://unterbaech.ch/unterbaech/winter/skibus/": "5eb6a87cb70142afd5eeee8b83713e048ab7e42980b92f7847d593441eb63f7b",
+    "https://www.rhb.ch/de/streckennetz/": "4487ce5a0b8c376f3bf4191293cbe30eb5199186210eb36600eaaf4fa381d31a",
+    "https://vals.ch/": "d6e6c45973e2989c023b350e2706e4dab090cc2eed0a15dc3c043f2a56fe351b",
+    "https://shop.ostwind.ch/": "076152ce073aec60a6912828efdc5151ce6fb2f98952063ed8da6606c0ff1a4d",
+    "https://wildhaus.ch/de/fahrplan-winter.html": "7ef831ec05c8faf6dbb8b751b05549d836f76e6f46293feefd1262530ab9d05d",
+    "https://www.wildhaus-altstjohann.ch/": "42c51f120671c2574b67fa30c2d845301d9e86c2f573c8fa1a85c07832c16c41",
+    "https://toggenburg.swiss/de/": "1e38e6c2b887aa4af3fb65f668120c5361d6ab11b578a389c9434d1a5073eb4f",
+    "https://gemeinde.zermatt.ch/mobilitaet-und-verkehr/e-bus": "60de5efe33e49ccef48cd7648db3ed9de7ebce2d7ee7fcaf5f80acbfe19c583f",
+    "https://www.leukerbad.org/firmenverzeichnis": "865464f6d29e91945a41c5d0df04446d0a61d84c714c3e5048f92f16667c249a",
+    "https://leukerbad.ch/sitemap.xml": "57cddb901a1e2e890a49dd16852e1484e865d6b0d708f404a9ad57940989d440",
+    "https://albinen.ch/": "d94cb6e7c4cf58c31c764f3c432b5793d6a1bbfd071d1af0fa65e78c411eb275",
+    "https://www.guttet-feschel.ch/": "5af1c1b073037e0b63a78888210e035619ef735a50fc9fdc2d87be06024daa7a",
+    "https://www.erschmatt.ch/": "057d8f6da6e632e614a03850cb3294c72032d8bc73b398bf9b3d29bb376cdfed",
+    "https://turtmanntal.ch/": "d16da893835fb2a3f477b5a1223eb971d5ed19319335afe3199a38487dc94161",
+    "https://www.bing.com/search?q=Andermatt+Ortsbus+421+422+423+Winterfahrplan+Linienplan&format=rss": "75d7a9efd553f064312e3224553362e6556bda6df3e167186778c165dc7b1f31",
+    "https://www.bing.com/search?q=Wildhaus+Skibus+793+794+795+Fahrplan+Netzplan&format=rss": "44ae254349fb4a93bffcd8ab881f41e27498c33a3469adcbc7be0046221ded6a",
+    "https://www.bing.com/search?q=Leukerbad+LLB+Leuk+Bus+471+472+473+Liniennetzplan&format=rss": "0a9e0dc680b5ffc7d604682c5db44eacfb936b0513cf870a8358084fab2236ab",
+    "https://aagu.ch/files/PDF/A65_Faltprospekt_Schnellbus_Andermatt_2026-2027_web.pdf": "a553e4f2c61fd70f3db9b471acc79f069e5ef0629e1ac4298c93f6cf235f11c4",
+    "https://www.andermatt-sedrun-disentis.ch/de/stories/schnellbus": "95c5061609331b663a6e9fa1ed77ac5fc52c0ca0e0395c625f12107ec54c35ce",
+    "https://aagu.ch/files/_1040x832_crop_center-center_82_none_ns/3693/Schnellbus-Andermatt_bearbeitet.webp": "2b87450e6f757a030c178d83d752ae08f9fbb20de41d6e83263096c45e33d3b9",
+    "https://www.habkern.ch/busalpin": "a506281d0ae8ccc029bdbecf8e02d38f611413bdfa0cc1096bfe9c6628bb2cba",
+    "https://www.moosalpregion.ch/unterwegs-mit-dem-alpuschnaager/": "9230c34879e069bfe13b96ecf44abeed3ffe19d90d949981d1f560ecb25f8dae",
+    "https://assets.eu.ctfassets.net/h76myjvzsgnd/5KPMxhHde0uzbKKefpS2kI/f8cbe4d776827079456e32d256e4dc4d/261013_neu_rhb_linienplan_2026-27_quer_A4.pdf": "8994dc3d100df79c2e714c495e192070a83f2ecc660b87766c4b804fedc5266c",
+    "https://www.bing.com/search?q=Zermatt+Elektrobus+Linienplan+gr%C3%BCne+rote+Linie+PDF&format=rss": "b20e582eb795ce3987b2c2440209277dad1061fb8746a308d056c6048dfe100d",
+    "https://www.bing.com/search?q=%22Ringjet%22+Leukerbad+Karte+Ortsbus&format=rss": "60e3c659482755806dbe95fd5e6045d29b8448f4f3004dbb1ab5afa8cfac6536",
+    "https://www.bing.com/search?q=%22Skibus%22+%22Wildhaus%22+%22Dusi%22&format=rss": "a6f122c3501da1f7f493eaeaf8471eec8a7fd1bcfd3542bc661b62422d281182",
+    "https://www.bing.com/search?q=%22Rufbus%22+%22Kies%22+%22Schwanden%22+554&format=rss": "b659bedd2255f38e64fb541ab618fec56c0d0f46cfe1e5dadf479a62487d30d1",
+    "https://leukerbad.ch/sitemap_sections_38_0.xml": "3868e35b86fc1117e99082eed396c310798a4d59dc186dbfe7a2596f036b6a28",
+    "https://leukerbad.ch/sitemap_sections_2_0.xml": "a7959696ba696cd39a7588b523a2bab272ae8ca2a77f3241d1ac2e0297b8651b",
+    "https://leukerbad.ch/sitemap_sections_42_0.xml": "f18f4f6eaa3b5e5381812cef1ac859c879e35b36fdd8ddbc4bc8e2c32a74b2a6",
+    "https://leukerbad.ch/sitemap_sections_5_0.xml": "032f7a850ce0ad2168cc8d8fd2c95568b824a8e42aad02ab817c13607716dcc5",
+    "https://leukerbad.ch/sitemap_sections_4_0.xml": "1ab16b1e8969c59771dc4c6987d8915bd144cc5c333d45e24a0797920ee9c3dc",
+    "https://leukerbad.ch/sitemap_sections_43_0.xml": "b1e55f62037555d60978d6b0c5790a440756359787d1456125ad0f939c3d31fc",
+    "https://leukerbad.ch/sitemap_sections_13_0.xml": "44e0dfbff48426c68fcd3819cd85d741fb39c95a30bd7b15cc8d6095a08c6b7e",
+    "https://leukerbad.ch/sitemap_sections_16_0.xml": "5394d9fe9f93b9fc48b50c4eece81c20299ccb6ca645ea8f4f10d4b8b522f5e8",
+    "https://leukerbad.ch/sitemap_categories_1_0.xml": "aa46e5c888bcda87d4543d7e8777fcb155e4b633275d28d873563c66a9805ab3",
+    "https://leukerbad.ch/sitemap_custom.xml": "2e83cae0ae6e71a41bacf7efbddc80f38761efa89e44f13fbb4aab307a5ee095",
+    "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042",
+    "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/ostschweiz/liniennetzplan-glarnerland-27.pdf?vs=13": "7199e920b24eb380b1423984d4faeb232884410e7600e130bffda54fed76d35d",
+    "https://www.cie-smc.ch/wp-content/uploads/2026/12/PlanReseau-12-2026.pdf": "e1258a77c52128670da64bec27f56f5cfaa1a82dc150979907603ccde184b2eb",
+    "https://www.regionalps.ch/train-valais/recherche-itineraire-43.html": "ed33b3fe42e730da0e662099cec87b8cf876eba45ceafa2aacab702365b8092a",
+    "https://widgets.oev-info.ch/publikation/jahresfpl/12.483.pdf": "e13693cb1a3d33c1d3fee2e31cab5a445ba5702d995fcc3719e3a43377e4a96d",
+    "https://widgets.oev-info.ch/publikation/jahresfpl/12.494.pdf": "372e39dd4a2d3c3dc0443ca3c3dc046fb54599ff6054b0c00dab209e119d0133",
+    "https://www.habkern.ch/winterwandern-schlitteln": "6a3c8864067cb43b5ffc16f7652cf28e1879bc676a3ec9704fb0b28479ded8f0",
+    "https://www.habkern.ch/gaestekarte": "5bf080420d6614d0920dfac08f6b1d957a749b7b9e3c5904d4c9cae05cc3aa31",
+    "https://vals.ch/erleben/wintersport/skibus/": "341298e435ce94918760d8cb1b7611917554fa1a5296de845ad57842dcdbde00",
+    "https://vals.ch/?s=Skibus": "29fe3047b0899e3d8b32a4b370b993a2bcd2e3e485913fbeb4b76c0e142ef787",
+    "https://zermatt.swiss/": "4ad486d8073e211e31a5f1f56d07c0efca1d85bf5294bf083022bc5e78471aa3",
+    "https://www.matterhornparadise.ch/de": "7de385553e981710d255873e1faa16b8db1d76a20fcd6ef7474b2ebe4c16cce8",
+    "https://www.zvv.ch/de/fahrplan-und-informationen/liniennetzplaene.html": "1dadd1f447eb11c33ff6f1478990ab11f7b4eac13e143b78bea3fd710344d7e7",
+    "https://www.vzo.ch/": "92bf6c0b1141ac1ab5682e8d7e02c2cfab31399b74771d9f727c5551a63ed2fd",
+    "https://zermatt.swiss/planen-buchen/anreise": "dbcf03f965a9686231596fc84a370150c530b1b8a6613426407cb9fd83f07c92",
+    "https://zermatt.swiss/sitemap.xml": "c0a8534cd598ccf290663670fa66e480311c8a589bacc9e2e62cb08f4d2ab5d9",
+    "https://gemeinde-vals.ch/": "566a2478cff45ef509d30de045ee882f6a54c7e869c650134e5bcc74be065852",
+    "https://vals.ch/wp-json/wp/v2/search?search=Skibus&per_page=12": "323d80c1c21caea53d807e0cd8b53578e7afa373d91642695392cfaa65f69030",
+    "https://www.regionalps.ch/train-valais/lignes-1663.html": "f8c3313cc348ec795e0e1cfce3deeac6045b355ce9562790af71ff5ecfcce3f0",
+    "https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html": "2f7caf06e364b2f7508130e0ccc4d357dd6c9193a874cabe473957e798eea686",
+    "https://leukerbad.ch/guestcard": "bb876f858f5f7a9309fabe583713bfdba200e6700d984252244213a17374c0f1",
+    "https://leukerbad.ch/torrent": "f884d5ce74d651f0b0190d12b3c68159a7d86e6aff5604b693570340836e200c",
+    "https://www.habkern.ch/dmxDaten/header/bus-alpin.jpg": "20b640ad348de223c48d452f875254e863a7bee0caba5e37345ea47d617c5cba",
+    "https://zermatt.swiss/sitemap/sitemap-de.xml": "a4ec88c6b5c18b3c57ed798b5bd569418833c08d6acfc55a74462db153b838f2",
+    "https://gemeinde-vals.ch/sitemap.xml": "4d3b0c6565771e27a4ce1e77721c1de17414ec3c12b17b3e43ad28b7d401e947",
+    "https://gemeinde-vals.ch/aktuelles/": "1cbed80025a644614b0f94f43b0fcef9b1f7e2bbf97e9d1b8440d9d3ab31d812",
+    "https://gemeinde-vals.ch/mitteilung/verkehrsbehinderungen-valserstrasse-zutrittsverbot-valserrhein/": "36a3cef586d8762304b441aa418f051d364ab36423fe8d9ec090f217f1726cea",
+    "https://www.vzo.ch/fahrplanwechsel-2026": "346d8717ac1f368254dadda612d9ef1d8de2a54692d818ab7fb14f6fce79fd18",
+    "https://www.duernten.ch/": "1cae804cafae683d1e9515295fe470ed41637a87dbf2d3a28d5174a27942162c",
+    "https://www.szu.ch/de/willkommen/": "ec90296972a559656a29a3651b5272a1e04057203b0fecab91ebf0ad8be180cf",
+    "https://zermatt.swiss/planen-buchen/anreise/bahnhoefe": "2e4b67ba632630fa66d83eb82147e63b6a95bcdf1c0418517ca551c372269bc2",
+    "https://busalpin.ch/regionen/habkern-lombachalp/winter": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348",
+    "https://gemeinde-vals.ch/thema/wohnen-leben/": "a198c6481634e0346a1e7cf62725269fef9094ad5805cffab736e0c2895462c3"
+  },
+  "unavailable_relevant_sources": {
+    "https://sernftalbus.ch/fahrplan/": "HTTP Error 403: Forbidden",
+    "https://www.sernftalbus.ch/liniennetz/": "HTTP Error 403: Forbidden",
+    "https://wildhaus.ch/de/planen-buchen/fahrplan.html": "HTTP Error 503: Service Unavailable",
+    "https://www.gemeinde-andermatt.ch/portraet/willkommen.html/8": "HTTP Error 503: Service Unavailable"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T16:20:20+01:00",
+    "elapsed_seconds_through_local_verification": 723,
+    "npm_test": "8 suites passed",
+    "npm_run_check": "passed",
+    "catalogs_and_evidence_byte_identical": true,
+    "catalog_delta_matches_recorded_evidence": true
+  }
+}
