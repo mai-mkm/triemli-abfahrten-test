@@ -1,24 +1,24 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-23T11:05:26+01:00",
+  "generated_at": "2026-12-23T12:58:30+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "526fe59281e2d631b77cafa7451df376d3b5f6bc",
-  "basis": "docs/line-color-audits/2026-12-23-advanced-run.json",
+  "based_on_review_commit": "068a7a875ef668359a36563110a3f723079ebb5e",
+  "basis": "docs/line-color-audits/2026-12-23-weekly-goal-follow-up.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 142,
-  "required_new_confirmations_at_next_run": 58,
-  "open_case_count": 225,
-  "open_route_count": 271,
+  "confirmed_before_next_run": 200,
+  "required_new_confirmations_at_next_run": 0,
+  "open_case_count": 165,
+  "open_route_count": 202,
   "first_wave_cases": 150,
-  "reserve_cases": 75,
-  "existing_official_timetable_field_candidates": 96,
+  "reserve_cases": 15,
+  "existing_official_timetable_field_candidates": 84,
   "gtfs_classification": {
-    "übriger Linienbestand": 172,
+    "übriger Linienbestand": 132,
     "GTFS-Extraverkehr": 18,
-    "GTFS-Ersatzverkehr": 35
+    "GTFS-Ersatzverkehr": 15
   },
   "source_bundles": [
     {
@@ -33,8 +33,8 @@
         "https://www.rhb.ch/de/streckennetz/",
         "https://engadin-skimarathon.ch/"
       ],
-      "open_cases": 16,
-      "cases_without_gtfs_replacement_or_extra_marking": 9
+      "open_cases": 14,
+      "cases_without_gtfs_replacement_or_extra_marking": 7
     },
     {
       "title": "Ostschweizer Bahnlinien",
@@ -50,8 +50,8 @@
         "https://digital.sbb.ch/de/foundation/assets/fpl/",
         "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen"
       ],
-      "open_cases": 11,
-      "cases_without_gtfs_replacement_or_extra_marking": 9
+      "open_cases": 8,
+      "cases_without_gtfs_replacement_or_extra_marking": 6
     },
     {
       "title": "Walliser Busse und RegionAlps",
@@ -72,8 +72,8 @@
         "https://www.tmrsa.ch/info-live/",
         "https://www.regionalps.ch/"
       ],
-      "open_cases": 22,
-      "cases_without_gtfs_replacement_or_extra_marking": 22
+      "open_cases": 17,
+      "cases_without_gtfs_replacement_or_extra_marking": 17
     },
     {
       "title": "Busse Val Surses",
@@ -103,8 +103,8 @@
         "https://www.rtb.ch/reisen/liniennetzplaene",
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/sbb-s-bahn-ostschweiz-2027.pdf"
       ],
-      "open_cases": 9,
-      "cases_without_gtfs_replacement_or_extra_marking": 9
+      "open_cases": 6,
+      "cases_without_gtfs_replacement_or_extra_marking": 6
     },
     {
       "title": "BLS, SBB und Matterhorn Gotthard Bahn",
@@ -121,8 +121,8 @@
         "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen",
         "https://www.matterhorngotthardbahn.ch/de/stories/fahrplan-betriebslage"
       ],
-      "open_cases": 18,
-      "cases_without_gtfs_replacement_or_extra_marking": 12
+      "open_cases": 14,
+      "cases_without_gtfs_replacement_or_extra_marking": 8
     },
     {
       "title": "Regionale Nachweise und Rigi",
@@ -139,15 +139,15 @@
         "https://www.rigi.ch/_Resources/Persistent/45de42c817dbd6a6062ae9e4099a5df2eb6cc6bf/01%20Winter%2C%20Fr%C3%BChling_13.12.2026-21.05.2027-DE.pdf",
         "https://www.rigi.ch/_Resources/Persistent/70350c2faaab16efeca2d994e628cf7b34eae383/02%20Winter%20Goldau_13.12.2026-04.04.2027-DE.pdf"
       ],
-      "open_cases": 5,
-      "cases_without_gtfs_replacement_or_extra_marking": 5
+      "open_cases": 2,
+      "cases_without_gtfs_replacement_or_extra_marking": 2
     }
   ],
   "next_run": [
     "Aktuellen Branch und gültigen Fahrplanbestand prüfen. Wochensumme aus den zuletzt gespeicherten Nachweisen übernehmen und allfällige weitere belegte Fälle vom Bedarf abziehen.",
     "Priorisierte Kandidaten nach Quellen bündeln und jedes Dokument oder strukturierte Verzeichnis einmal für alle betroffenen Linien auswerten. Bekannte Farbausschnitte, Betreiberkennungen und Fahrplandokumente weiterverwenden.",
     "Quellen mit mehreren konkreten Linienzeichen priorisieren. Bei amtlichen Fahrplanfeldern die öffentliche Linienbezeichnung von der Fahrplanfeld- oder Fahrtnummer unterscheiden. Konflikte mit alternativen amtlichen Darstellungen prüfen.",
-    "Falls die ersten 150 Fälle für die Wochensumme noch nicht reichen, die 75 Reservefälle direkt prüfen. Veröffentlichte, gültige Nachweise für Hintergrund und Schriftfarbe bleiben die Grundlage der Zählung.",
+    "Das aktuelle Wochenziel ist erreicht. Die verbliebenen Fälle gemäss Priorität weiter pflegen und für Freitag nur noch neu belegte, geprüfte Änderungen gemeinsam in beiden Test-Apps vorbereiten.",
     "Bei kurzfristigem Ersatz die konkrete betriebliche Meldung mit Fahrt und Zeitraum prüfen. Neutralregeln, Schätzungen und technische Kennungen getrennt ausweisen. Varianten und technische GTFS-Untertypen zählen gemeinsam, es sei denn, die Fahrgastdarstellung ist nachweislich eigenständig.",
     "Vor Abschluss Wochensumme und offenen Rest nachrechnen. Beide Katalogkopien testen und Farbnachweise auf dem Arbeitsbranch sichern. Gemeinsame Veröffentlichung im regulären Freitagsfenster."
   ],
@@ -346,76 +346,6 @@
       "wave": "first"
     },
     {
-      "operator": "9045",
-      "mode": "700",
-      "line": "533",
-      "open_routes": [
-        "92-533-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Intertours ME Sàrl",
-      "status_by_route": {
-        "92-533-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-533-j27-1": {
-          "first": "20261214",
-          "last": "20271211",
-          "active_days": 305
-        }
-      },
-      "priority_score": 10,
-      "official_timetable_fields": [
-        "20.533"
-      ],
-      "earlier_color_sources": [
-        "https://aventibus.ch/data/files/horaires-direction-oleyres/college-boisdechatel.pdf"
-      ],
-      "documented_obstacle": "Die gegenwärtig verlinkte Betreiberbroschüre und die Haltestellenblätter enden ausdrücklich am 12. Dezember 2026. Der amtliche Jahresfahrplan bestätigt die Strecke 2027. Der frühere Farbwert bleibt geschätzt.",
-      "rank": 3,
-      "wave": "first"
-    },
-    {
-      "operator": "72",
-      "mode": "106",
-      "line": "R4",
-      "open_routes": [
-        "91-4-O-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhätische Bahn",
-      "status_by_route": {
-        "91-4-O-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "R"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-4-O-j27-1": {
-          "first": "20270314",
-          "last": "20270314",
-          "active_days": 1
-        }
-      },
-      "priority_score": 9,
-      "source_bundle": "Graubünden und Engadin",
-      "official_timetable_fields": [
-        "90.731"
-      ],
-      "existing_map_candidates": [
-        "https://assets.eu.ctfassets.net/h76myjvzsgnd/7qc9Nnsf0C5Wlp7baUMI7u/4ff09cb45a0e5b8bb48a703092256e7e/Klosters_Platz_Ab26b.pdf"
-      ],
-      "rank": 4,
-      "wave": "first"
-    },
-    {
       "operator": "814",
       "mode": "700",
       "line": "483",
@@ -444,7 +374,7 @@
       "official_timetable_fields": [
         "12.483"
       ],
-      "rank": 5,
+      "rank": 3,
       "wave": "first"
     },
     {
@@ -476,7 +406,7 @@
       "official_timetable_fields": [
         "12.494"
       ],
-      "rank": 6,
+      "rank": 4,
       "wave": "first"
     },
     {
@@ -508,7 +438,7 @@
       "official_timetable_fields": [
         "70.878"
       ],
-      "rank": 7,
+      "rank": 5,
       "wave": "first"
     },
     {
@@ -540,7 +470,7 @@
       "official_timetable_fields": [
         "12.471"
       ],
-      "rank": 8,
+      "rank": 6,
       "wave": "first"
     },
     {
@@ -572,7 +502,7 @@
       "official_timetable_fields": [
         "12.472"
       ],
-      "rank": 9,
+      "rank": 7,
       "wave": "first"
     },
     {
@@ -604,7 +534,7 @@
       "official_timetable_fields": [
         "12.473"
       ],
-      "rank": 10,
+      "rank": 8,
       "wave": "first"
     },
     {
@@ -636,7 +566,7 @@
       "official_timetable_fields": [
         "12.474"
       ],
-      "rank": 11,
+      "rank": 9,
       "wave": "first"
     },
     {
@@ -668,7 +598,7 @@
       "official_timetable_fields": [
         "12.475"
       ],
-      "rank": 12,
+      "rank": 10,
       "wave": "first"
     },
     {
@@ -700,7 +630,7 @@
       "official_timetable_fields": [
         "12.476"
       ],
-      "rank": 13,
+      "rank": 11,
       "wave": "first"
     },
     {
@@ -732,7 +662,7 @@
       "official_timetable_fields": [
         "12.481"
       ],
-      "rank": 14,
+      "rank": 12,
       "wave": "first"
     },
     {
@@ -764,7 +694,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 15,
+      "rank": 13,
       "wave": "first"
     },
     {
@@ -796,39 +726,7 @@
       "earlier_color_sources": [
         "https://digital.sbb.ch/de/foundation/assets/fpl/"
       ],
-      "rank": 16,
-      "wave": "first"
-    },
-    {
-      "operator": "33",
-      "mode": "102",
-      "line": "IC51",
-      "open_routes": [
-        "91-51-E-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS AG (bls)",
-      "status_by_route": {
-        "91-51-E-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "IC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-51-E-j27-1": {
-          "first": "20270305",
-          "last": "20270527",
-          "active_days": 20
-        }
-      },
-      "priority_score": 7,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "earlier_color_sources": [
-        "https://cdn.img.sbb.ch/content/dam/infrastruktur/trafimage/karten/FV-Liniennetzplan-de.pdf?fm=png&w=4096"
-      ],
-      "rank": 17,
+      "rank": 14,
       "wave": "first"
     },
     {
@@ -888,36 +786,7 @@
       "earlier_color_sources": [
         "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires%20et%20plans/Plans%20du%20r%C3%A9seau/2026/Plan%20des%20bus%20r%C3%A9gionaux.pdf"
       ],
-      "rank": 18,
-      "wave": "first"
-    },
-    {
-      "operator": "11",
-      "mode": "106",
-      "line": "27",
-      "open_routes": [
-        "91-27-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Bundesbahnen SBB",
-      "status_by_route": {
-        "91-27-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "RB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-27-C-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 254
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 19,
+      "rank": 15,
       "wave": "first"
     },
     {
@@ -949,96 +818,7 @@
       "existing_map_candidates": [
         "https://passepartout.ch/wp-content/uploads/2026/12/Liniennetz_und_Tarifzonen_Detailliert_Passepartout_A0_26-print-ohne-EZ.pdf"
       ],
-      "rank": 20,
-      "wave": "first"
-    },
-    {
-      "operator": "137",
-      "mode": "116",
-      "line": "R81",
-      "open_routes": [
-        "93-R81-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rigi Bahnen AG",
-      "status_by_route": {
-        "93-R81-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-R81-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 345
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Regionale Nachweise und Rigi",
-      "rank": 21,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
-    },
-    {
-      "operator": "137",
-      "mode": "116",
-      "line": "R82",
-      "open_routes": [
-        "93-R82-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rigi Bahnen AG",
-      "status_by_route": {
-        "93-R82-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-R82-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Regionale Nachweise und Rigi",
-      "rank": 22,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
-    },
-    {
-      "operator": "137",
-      "mode": "116",
-      "line": "R88",
-      "open_routes": [
-        "93-R88-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rigi Bahnen AG",
-      "status_by_route": {
-        "93-R88-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-R88-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Regionale Nachweise und Rigi",
-      "rank": 23,
+      "rank": 16,
       "wave": "first"
     },
     {
@@ -1067,7 +847,7 @@
       },
       "priority_score": 6,
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 24,
+      "rank": 17,
       "wave": "first"
     },
     {
@@ -1099,7 +879,7 @@
         "10.005"
       ],
       "documented_obstacle": "Im Mobilis-Netzplan existiert die Nummer 5, doch die Kennzeichnung steht bei einer anderen Strecke. Das amtliche Fahrplanfeld 10.005 bestätigt die neue Trasse Lausanne–Prilly–Renens, liefert aber kein eigenständiges Farbpaar des Trams.",
-      "rank": 25,
+      "rank": 18,
       "wave": "first"
     },
     {
@@ -1130,7 +910,7 @@
       "official_timetable_fields": [
         "30.540"
       ],
-      "rank": 26,
+      "rank": 19,
       "wave": "first"
     },
     {
@@ -1162,7 +942,7 @@
       "official_timetable_fields": [
         "90.584"
       ],
-      "rank": 27,
+      "rank": 20,
       "wave": "first"
     },
     {
@@ -1194,7 +974,7 @@
       "official_timetable_fields": [
         "90.585"
       ],
-      "rank": 28,
+      "rank": 21,
       "wave": "first"
     },
     {
@@ -1226,7 +1006,7 @@
       "official_timetable_fields": [
         "90.586"
       ],
-      "rank": 29,
+      "rank": 22,
       "wave": "first"
     },
     {
@@ -1258,7 +1038,7 @@
       "official_timetable_fields": [
         "90.588"
       ],
-      "rank": 30,
+      "rank": 23,
       "wave": "first"
     },
     {
@@ -1294,36 +1074,7 @@
       },
       "priority_score": 6,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 31,
-      "wave": "first"
-    },
-    {
-      "operator": "65",
-      "mode": "106",
-      "line": "RE13",
-      "open_routes": [
-        "91-13-F-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "THURBO",
-      "status_by_route": {
-        "91-13-F-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "RE"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-13-F-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 32,
+      "rank": 24,
       "wave": "first"
     },
     {
@@ -1355,7 +1106,7 @@
       "official_timetable_fields": [
         "80.793"
       ],
-      "rank": 33,
+      "rank": 25,
       "wave": "first"
     },
     {
@@ -1387,7 +1138,7 @@
       "official_timetable_fields": [
         "80.794"
       ],
-      "rank": 34,
+      "rank": 26,
       "wave": "first"
     },
     {
@@ -1419,7 +1170,7 @@
       "official_timetable_fields": [
         "80.795"
       ],
-      "rank": 35,
+      "rank": 27,
       "wave": "first"
     },
     {
@@ -1450,7 +1201,7 @@
       "official_timetable_fields": [
         "80.624"
       ],
-      "rank": 36,
+      "rank": 28,
       "wave": "first"
     },
     {
@@ -1481,7 +1232,7 @@
       "official_timetable_fields": [
         "72.551"
       ],
-      "rank": 37,
+      "rank": 29,
       "wave": "first"
     },
     {
@@ -1512,7 +1263,7 @@
       "official_timetable_fields": [
         "31.231"
       ],
-      "rank": 38,
+      "rank": 30,
       "wave": "first"
     },
     {
@@ -1543,7 +1294,7 @@
       "official_timetable_fields": [
         "30.492"
       ],
-      "rank": 39,
+      "rank": 31,
       "wave": "first"
     },
     {
@@ -1574,7 +1325,7 @@
       "official_timetable_fields": [
         "22.079"
       ],
-      "rank": 40,
+      "rank": 32,
       "wave": "first"
     },
     {
@@ -1605,7 +1356,7 @@
       "official_timetable_fields": [
         "12.170"
       ],
-      "rank": 41,
+      "rank": 33,
       "wave": "first"
     },
     {
@@ -1636,7 +1387,7 @@
       "official_timetable_fields": [
         "12.171"
       ],
-      "rank": 42,
+      "rank": 34,
       "wave": "first"
     },
     {
@@ -1667,7 +1418,7 @@
       "official_timetable_fields": [
         "31.159"
       ],
-      "rank": 43,
+      "rank": 35,
       "wave": "first"
     },
     {
@@ -1698,7 +1449,7 @@
       "official_timetable_fields": [
         "90.591"
       ],
-      "rank": 44,
+      "rank": 36,
       "wave": "first"
     },
     {
@@ -1729,7 +1480,7 @@
       "official_timetable_fields": [
         "90.591"
       ],
-      "rank": 45,
+      "rank": 37,
       "wave": "first"
     },
     {
@@ -1760,40 +1511,9 @@
       "official_timetable_fields": [
         "12.571"
       ],
-      "rank": 46,
+      "rank": 38,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
-    },
-    {
-      "operator": "713",
-      "mode": "700",
-      "line": "203",
-      "open_routes": [
-        "92-203-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus urbain de Martigny",
-      "status_by_route": {
-        "92-203-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-203-B-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 254
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "12.203"
-      ],
-      "rank": 47,
-      "wave": "first"
     },
     {
       "operator": "744",
@@ -1821,65 +1541,7 @@
       },
       "priority_score": 6,
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 48,
-      "wave": "first"
-    },
-    {
-      "operator": "744",
-      "mode": "700",
-      "line": "B23",
-      "open_routes": [
-        "92-B23-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Automobildienst Appenzeller Bahnen",
-      "status_by_route": {
-        "92-B23-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-B23-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 359
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 49,
-      "wave": "first"
-    },
-    {
-      "operator": "744",
-      "mode": "700",
-      "line": "B24",
-      "open_routes": [
-        "92-B24-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Automobildienst Appenzeller Bahnen",
-      "status_by_route": {
-        "92-B24-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-B24-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 50,
+      "rank": 39,
       "wave": "first"
     },
     {
@@ -1910,98 +1572,7 @@
       "official_timetable_fields": [
         "60.318"
       ],
-      "rank": 51,
-      "wave": "first"
-    },
-    {
-      "operator": "812",
-      "mode": "700",
-      "line": "381",
-      "open_routes": [
-        "92-381-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Auto AG Rothenburg",
-      "status_by_route": {
-        "92-381-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-381-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "60.381"
-      ],
-      "rank": 52,
-      "wave": "first"
-    },
-    {
-      "operator": "812",
-      "mode": "700",
-      "line": "382",
-      "open_routes": [
-        "92-382-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Auto AG Rothenburg",
-      "status_by_route": {
-        "92-382-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-382-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "60.382"
-      ],
-      "rank": 53,
-      "wave": "first"
-    },
-    {
-      "operator": "82",
-      "mode": "103",
-      "line": "IR17",
-      "open_routes": [
-        "91-17-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Südostbahn (sob)",
-      "status_by_route": {
-        "91-17-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "IR"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-17-C-j27-1": {
-          "first": "20261213",
-          "last": "20271210",
-          "active_days": 308
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 54,
+      "rank": 40,
       "wave": "first"
     },
     {
@@ -2034,7 +1605,7 @@
         "12.258"
       ],
       "documented_obstacle": "Der erreichbare amtliche Aushang 12.258 ist ausdrücklich mit Fahrplanjahr 2026 überschrieben. Die aktive Route 2027 ist im amtlichen Verzeichnis gelistet. Ein aktuell anwendbares Farbpaar ist darin noch nicht nachgewiesen.",
-      "rank": 55,
+      "rank": 41,
       "wave": "first"
     },
     {
@@ -2065,7 +1636,7 @@
       "official_timetable_fields": [
         "60.619"
       ],
-      "rank": 56,
+      "rank": 42,
       "wave": "first"
     },
     {
@@ -2097,7 +1668,7 @@
         "https://passepartout.ch/wp-content/uploads/2026/12/Agglo_Luzern_A4_quer_26-web-4.pdf",
         "https://passepartout.ch/wp-content/uploads/2026/12/Liniennetz_und_Tarifzonen_Detailliert_Passepartout_A0_26-print-ohne-EZ.pdf"
       ],
-      "rank": 57,
+      "rank": 43,
       "wave": "first"
     },
     {
@@ -2129,102 +1700,7 @@
       "official_timetable_fields": [
         "12.365"
       ],
-      "rank": 58,
-      "wave": "first"
-    },
-    {
-      "operator": "853",
-      "mode": "700",
-      "line": "373",
-      "open_routes": [
-        "92-373-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Theytaz Excursions Sion",
-      "status_by_route": {
-        "92-373-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-373-j27-1": {
-          "first": "20261219",
-          "last": "20270411",
-          "active_days": 114
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "official_timetable_fields": [
-        "12.373"
-      ],
-      "rank": 59,
-      "wave": "first"
-    },
-    {
-      "operator": "853",
-      "mode": "700",
-      "line": "374",
-      "open_routes": [
-        "92-374-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Theytaz Excursions Sion",
-      "status_by_route": {
-        "92-374-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-374-j27-1": {
-          "first": "20261226",
-          "last": "20270411",
-          "active_days": 107
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "official_timetable_fields": [
-        "12.374"
-      ],
-      "rank": 60,
-      "wave": "first"
-    },
-    {
-      "operator": "86",
-      "mode": "106",
-      "line": "RE",
-      "open_routes": [
-        "91-F-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Zentralbahn",
-      "status_by_route": {
-        "91-F-Y-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "RE"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-F-Y-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "480"
-      ],
-      "rank": 61,
+      "rank": 44,
       "wave": "first"
     },
     {
@@ -2257,7 +1733,7 @@
         "https://assets.eu.ctfassets.net/h76myjvzsgnd/7qc9Nnsf0C5Wlp7baUMI7u/4ff09cb45a0e5b8bb48a703092256e7e/Klosters_Platz_Ab26b.pdf",
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/sbb-bahn-ostschweiz-2027.pdf"
       ],
-      "rank": 62,
+      "rank": 45,
       "wave": "first"
     },
     {
@@ -2289,7 +1765,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 63,
+      "rank": 46,
       "wave": "first"
     },
     {
@@ -2321,7 +1797,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 64,
+      "rank": 47,
       "wave": "first"
     },
     {
@@ -2352,7 +1828,7 @@
       "official_timetable_fields": [
         "10.601"
       ],
-      "rank": 65,
+      "rank": 48,
       "wave": "first"
     },
     {
@@ -2381,92 +1857,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 66,
-      "wave": "first"
-    },
-    {
-      "operator": "11",
-      "mode": "106",
-      "line": "R6",
-      "open_routes": [
-        "91-6-R-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Bundesbahnen SBB",
-      "status_by_route": {
-        "91-6-R-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "R"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-6-R-j27-1": {
-          "first": "20270131",
-          "last": "20270131",
-          "active_days": 1
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 67,
-      "wave": "first"
-    },
-    {
-      "operator": "124",
-      "mode": "116",
-      "line": "65",
-      "open_routes": [
-        "93-65-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Jungfraubahn",
-      "status_by_route": {
-        "93-65-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-65-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 3,
-      "rank": 68,
-      "wave": "first"
-    },
-    {
-      "operator": "129",
-      "mode": "116",
-      "line": "R87",
-      "open_routes": [
-        "93-R87-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Ferrovia Monte Generoso",
-      "status_by_route": {
-        "93-R87-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-R87-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 273
-        }
-      },
-      "priority_score": 3,
-      "rank": 69,
+      "rank": 49,
       "wave": "first"
     },
     {
@@ -2495,7 +1886,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 70,
+      "rank": 50,
       "wave": "first"
     },
     {
@@ -2526,35 +1917,7 @@
       "official_timetable_fields": [
         "21.450"
       ],
-      "rank": 71,
-      "wave": "first"
-    },
-    {
-      "operator": "157",
-      "mode": "116",
-      "line": "64",
-      "open_routes": [
-        "93-64-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Wengernalpbahn",
-      "status_by_route": {
-        "93-64-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-64-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 342
-        }
-      },
-      "priority_score": 3,
-      "rank": 72,
+      "rank": 51,
       "wave": "first"
     },
     {
@@ -2585,7 +1948,7 @@
       "official_timetable_fields": [
         "12.529"
       ],
-      "rank": 73,
+      "rank": 52,
       "wave": "first"
     },
     {
@@ -2613,7 +1976,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 74,
+      "rank": 53,
       "wave": "first"
     },
     {
@@ -2644,7 +2007,7 @@
       "official_timetable_fields": [
         "12.641"
       ],
-      "rank": 75,
+      "rank": 54,
       "wave": "first"
     },
     {
@@ -2675,7 +2038,7 @@
       "official_timetable_fields": [
         "90.621"
       ],
-      "rank": 76,
+      "rank": 55,
       "wave": "first"
     },
     {
@@ -2706,7 +2069,7 @@
       "official_timetable_fields": [
         "60.391"
       ],
-      "rank": 77,
+      "rank": 56,
       "wave": "first"
     },
     {
@@ -2737,7 +2100,7 @@
       "official_timetable_fields": [
         "90.593"
       ],
-      "rank": 78,
+      "rank": 57,
       "wave": "first"
     },
     {
@@ -2766,7 +2129,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 79,
+      "rank": 58,
       "wave": "first"
     },
     {
@@ -2795,7 +2158,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 80,
+      "rank": 59,
       "wave": "first"
     },
     {
@@ -2824,7 +2187,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 81,
+      "rank": 60,
       "wave": "first"
     },
     {
@@ -2853,36 +2216,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 82,
-      "wave": "first"
-    },
-    {
-      "operator": "33",
-      "mode": "106",
-      "line": "RE56",
-      "open_routes": [
-        "91-56-D-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS AG (bls)",
-      "status_by_route": {
-        "91-56-D-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "RE"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-56-D-j27-1": {
-          "first": "20270315",
-          "last": "20270319",
-          "active_days": 5
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 83,
+      "rank": 61,
       "wave": "first"
     },
     {
@@ -2914,7 +2248,7 @@
         "115",
         "116"
       ],
-      "rank": 84,
+      "rank": 62,
       "wave": "first"
     },
     {
@@ -2946,7 +2280,7 @@
         "115",
         "116"
       ],
-      "rank": 85,
+      "rank": 63,
       "wave": "first"
     },
     {
@@ -2977,7 +2311,7 @@
       "official_timetable_fields": [
         "31.233"
       ],
-      "rank": 86,
+      "rank": 64,
       "wave": "first"
     },
     {
@@ -3008,69 +2342,7 @@
       "official_timetable_fields": [
         "31.234"
       ],
-      "rank": 87,
-      "wave": "first"
-    },
-    {
-      "operator": "605",
-      "mode": "700",
-      "line": "127",
-      "open_routes": [
-        "92-127-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "STI Bus AG",
-      "status_by_route": {
-        "92-127-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-127-A-j27-1": {
-          "first": "20270529",
-          "last": "20271010",
-          "active_days": 135
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.127"
-      ],
-      "rank": 88,
-      "wave": "first"
-    },
-    {
-      "operator": "605",
-      "mode": "700",
-      "line": "128",
-      "open_routes": [
-        "92-128-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "STI Bus AG",
-      "status_by_route": {
-        "92-128-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-128-j27-1": {
-          "first": "20270515",
-          "last": "20271017",
-          "active_days": 156
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.128"
-      ],
-      "rank": 89,
+      "rank": 65,
       "wave": "first"
     },
     {
@@ -3101,7 +2373,7 @@
       "official_timetable_fields": [
         "90.619"
       ],
-      "rank": 90,
+      "rank": 66,
       "wave": "first"
     },
     {
@@ -3130,7 +2402,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 91,
+      "rank": 67,
       "wave": "first"
     },
     {
@@ -3159,7 +2431,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 92,
+      "rank": 68,
       "wave": "first"
     },
     {
@@ -3188,7 +2460,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 93,
+      "rank": 69,
       "wave": "first"
     },
     {
@@ -3217,7 +2489,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 94,
+      "rank": 70,
       "wave": "first"
     },
     {
@@ -3246,7 +2518,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 95,
+      "rank": 71,
       "wave": "first"
     },
     {
@@ -3277,7 +2549,7 @@
       "official_timetable_fields": [
         "12.188"
       ],
-      "rank": 96,
+      "rank": 72,
       "wave": "first"
     },
     {
@@ -3308,7 +2580,7 @@
       "official_timetable_fields": [
         "12.189"
       ],
-      "rank": 97,
+      "rank": 73,
       "wave": "first"
     },
     {
@@ -3339,7 +2611,7 @@
       "official_timetable_fields": [
         "12.580"
       ],
-      "rank": 98,
+      "rank": 74,
       "wave": "first"
     },
     {
@@ -3370,7 +2642,7 @@
       "official_timetable_fields": [
         "31.240"
       ],
-      "rank": 99,
+      "rank": 75,
       "wave": "first"
     },
     {
@@ -3398,7 +2670,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 100,
+      "rank": 76,
       "wave": "first"
     },
     {
@@ -3429,38 +2701,7 @@
       "official_timetable_fields": [
         "90.475"
       ],
-      "rank": 101,
-      "wave": "first"
-    },
-    {
-      "operator": "7049",
-      "mode": "700",
-      "line": "615",
-      "open_routes": [
-        "92-615-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Förderverein Region Gantrisch",
-      "status_by_route": {
-        "92-615-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-615-A-j27-1": {
-          "first": "20261219",
-          "last": "20270221",
-          "active_days": 22
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "30.615"
-      ],
-      "rank": 102,
+      "rank": 77,
       "wave": "first"
     },
     {
@@ -3491,7 +2732,7 @@
       "official_timetable_fields": [
         "30.616"
       ],
-      "rank": 103,
+      "rank": 78,
       "wave": "first"
     },
     {
@@ -3519,7 +2760,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 104,
+      "rank": 79,
       "wave": "first"
     },
     {
@@ -3547,7 +2788,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 105,
+      "rank": 80,
       "wave": "first"
     },
     {
@@ -3578,7 +2819,7 @@
       "official_timetable_fields": [
         "90.188"
       ],
-      "rank": 106,
+      "rank": 81,
       "wave": "first"
     },
     {
@@ -3609,7 +2850,7 @@
       "official_timetable_fields": [
         "12.393"
       ],
-      "rank": 107,
+      "rank": 82,
       "wave": "first"
     },
     {
@@ -3640,7 +2881,7 @@
       "official_timetable_fields": [
         "12.394"
       ],
-      "rank": 108,
+      "rank": 83,
       "wave": "first"
     },
     {
@@ -3671,7 +2912,7 @@
       "official_timetable_fields": [
         "2246"
       ],
-      "rank": 109,
+      "rank": 84,
       "wave": "first"
     },
     {
@@ -3702,7 +2943,7 @@
       "official_timetable_fields": [
         "90.592"
       ],
-      "rank": 110,
+      "rank": 85,
       "wave": "first"
     },
     {
@@ -3733,7 +2974,7 @@
       "official_timetable_fields": [
         "12.572"
       ],
-      "rank": 111,
+      "rank": 86,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
     },
@@ -3765,7 +3006,7 @@
       "official_timetable_fields": [
         "31.107"
       ],
-      "rank": 112,
+      "rank": 87,
       "wave": "first"
     },
     {
@@ -3796,7 +3037,7 @@
       "official_timetable_fields": [
         "90.553"
       ],
-      "rank": 113,
+      "rank": 88,
       "wave": "first"
     },
     {
@@ -3827,7 +3068,7 @@
       "official_timetable_fields": [
         "90.557"
       ],
-      "rank": 114,
+      "rank": 89,
       "wave": "first"
     },
     {
@@ -3858,7 +3099,7 @@
       "official_timetable_fields": [
         "30.272"
       ],
-      "rank": 115,
+      "rank": 90,
       "wave": "first"
     },
     {
@@ -3889,7 +3130,7 @@
       "official_timetable_fields": [
         "60.421"
       ],
-      "rank": 116,
+      "rank": 91,
       "wave": "first"
     },
     {
@@ -3920,7 +3161,7 @@
       "official_timetable_fields": [
         "60.422"
       ],
-      "rank": 117,
+      "rank": 92,
       "wave": "first"
     },
     {
@@ -3951,63 +3192,7 @@
       "official_timetable_fields": [
         "60.423"
       ],
-      "rank": 118,
-      "wave": "first"
-    },
-    {
-      "operator": "714",
-      "mode": "700",
-      "line": "1",
-      "open_routes": [
-        "92-1-P-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus Sierrois",
-      "status_by_route": {
-        "92-1-P-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-1-P-j27-1": {
-          "first": "20261214",
-          "last": "20271211",
-          "active_days": 305
-        }
-      },
-      "priority_score": 3,
-      "rank": 119,
-      "wave": "first"
-    },
-    {
-      "operator": "714",
-      "mode": "700",
-      "line": "2",
-      "open_routes": [
-        "92-2-M-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus Sierrois",
-      "status_by_route": {
-        "92-2-M-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-2-M-j27-1": {
-          "first": "20261214",
-          "last": "20271211",
-          "active_days": 305
-        }
-      },
-      "priority_score": 3,
-      "rank": 120,
+      "rank": 93,
       "wave": "first"
     },
     {
@@ -4036,65 +3221,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Graubünden und Engadin",
-      "rank": 121,
-      "wave": "first"
-    },
-    {
-      "operator": "72",
-      "mode": "106",
-      "line": "R2",
-      "open_routes": [
-        "91-2-T-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "Rhätische Bahn",
-      "status_by_route": {
-        "91-2-T-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "R"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-2-T-j27-1": {
-          "first": "20270221",
-          "last": "20270415",
-          "active_days": 35
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Graubünden und Engadin",
-      "rank": 122,
-      "wave": "first"
-    },
-    {
-      "operator": "744",
-      "mode": "705",
-      "line": "B21",
-      "open_routes": [
-        "92-B21-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Automobildienst Appenzeller Bahnen",
-      "status_by_route": {
-        "92-B21-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "BN"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-B21-A-j27-1": {
-          "first": "20261218",
-          "last": "20271211",
-          "active_days": 110
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 123,
+      "rank": 94,
       "wave": "first"
     },
     {
@@ -4125,7 +3252,7 @@
       "official_timetable_fields": [
         "79.N40"
       ],
-      "rank": 124,
+      "rank": 95,
       "wave": "first"
     },
     {
@@ -4156,7 +3283,7 @@
       "existing_map_candidates": [
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-vereinfacht.pdf"
       ],
-      "rank": 125,
+      "rank": 96,
       "wave": "first"
     },
     {
@@ -4184,7 +3311,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 126,
+      "rank": 97,
       "wave": "first"
     },
     {
@@ -4215,7 +3342,7 @@
       "official_timetable_fields": [
         "60.410"
       ],
-      "rank": 127,
+      "rank": 98,
       "wave": "first"
     },
     {
@@ -4251,36 +3378,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 128,
-      "wave": "first"
-    },
-    {
-      "operator": "82",
-      "mode": "106",
-      "line": "RE17",
-      "open_routes": [
-        "91-17-G-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Südostbahn (sob)",
-      "status_by_route": {
-        "91-17-G-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "RE"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-17-G-j27-1": {
-          "first": "20270102",
-          "last": "20270328",
-          "active_days": 26
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 129,
+      "rank": 99,
       "wave": "first"
     },
     {
@@ -4310,38 +3408,7 @@
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
       "documented_obstacle": "Die ZVV-Auskunft zeigt S42 für Arth-Goldau. Der offene GTFS-Datensatz bedient Bellinzona/Locarno. Die Farbe der Zürcher Quelle gilt nur für die dort dargestellte Linie.",
-      "rank": 130,
-      "wave": "first"
-    },
-    {
-      "operator": "834",
-      "mode": "700",
-      "line": "237",
-      "open_routes": [
-        "92-237-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TPF",
-      "status_by_route": {
-        "92-237-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-237-A-j27-1": {
-          "first": "20261213",
-          "last": "20270307",
-          "active_days": 40
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "20.237"
-      ],
-      "rank": 131,
+      "rank": 100,
       "wave": "first"
     },
     {
@@ -4370,7 +3437,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 132,
+      "rank": 101,
       "wave": "first"
     },
     {
@@ -4399,94 +3466,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 133,
-      "wave": "first"
-    },
-    {
-      "operator": "835",
-      "mode": "700",
-      "line": "274",
-      "open_routes": [
-        "92-274-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TMR",
-      "status_by_route": {
-        "92-274-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-274-j27-1": {
-          "first": "20261219",
-          "last": "20270331",
-          "active_days": 65
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 134,
-      "wave": "first"
-    },
-    {
-      "operator": "835",
-      "mode": "700",
-      "line": "276",
-      "open_routes": [
-        "92-276-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TMR",
-      "status_by_route": {
-        "92-276-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-276-j27-1": {
-          "first": "20261219",
-          "last": "20270307",
-          "active_days": 46
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 135,
-      "wave": "first"
-    },
-    {
-      "operator": "835",
-      "mode": "700",
-      "line": "277",
-      "open_routes": [
-        "92-277-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TMR",
-      "status_by_route": {
-        "92-277-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-277-j27-1": {
-          "first": "20261219",
-          "last": "20270307",
-          "active_days": 46
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 136,
+      "rank": 102,
       "wave": "first"
     },
     {
@@ -4514,7 +3494,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 137,
+      "rank": 103,
       "wave": "first"
     },
     {
@@ -4545,7 +3525,7 @@
       "official_timetable_fields": [
         "72.554"
       ],
-      "rank": 138,
+      "rank": 104,
       "wave": "first"
     },
     {
@@ -4573,7 +3553,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 139,
+      "rank": 105,
       "wave": "first"
     },
     {
@@ -4604,7 +3584,7 @@
       "official_timetable_fields": [
         "90.614"
       ],
-      "rank": 140,
+      "rank": 106,
       "wave": "first"
     },
     {
@@ -4635,7 +3615,7 @@
       "official_timetable_fields": [
         "90.615"
       ],
-      "rank": 141,
+      "rank": 107,
       "wave": "first"
     },
     {
@@ -4666,7 +3646,7 @@
       "official_timetable_fields": [
         "90.436"
       ],
-      "rank": 142,
+      "rank": 108,
       "wave": "first"
     },
     {
@@ -4694,7 +3674,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 143,
+      "rank": 109,
       "wave": "first"
     },
     {
@@ -4729,7 +3709,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 144,
+      "rank": 110,
       "wave": "first"
     },
     {
@@ -4765,7 +3745,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 145,
+      "rank": 111,
       "wave": "first"
     },
     {
@@ -4800,7 +3780,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 146,
+      "rank": 112,
       "wave": "first"
     },
     {
@@ -4828,7 +3808,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 147,
+      "rank": 113,
       "wave": "first"
     },
     {
@@ -4923,92 +3903,8 @@
       "earlier_color_sources": [
         "https://digital.sbb.ch/de/foundation/assets/fpl/"
       ],
-      "rank": 148,
+      "rank": 114,
       "wave": "first"
-    },
-    {
-      "operator": "140",
-      "mode": "116",
-      "line": "68",
-      "open_routes": [
-        "93-68-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Berner Oberland-Bahnen",
-      "status_by_route": {
-        "93-68-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-68-j27-1": {
-          "first": "20270605",
-          "last": "20271024",
-          "active_days": 142
-        }
-      },
-      "priority_score": 0,
-      "rank": 149,
-      "wave": "first"
-    },
-    {
-      "operator": "150",
-      "mode": "116",
-      "line": "63",
-      "open_routes": [
-        "93-63-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Wengernalpbahn Lauterbrunnen-Wengen",
-      "status_by_route": {
-        "93-63-A-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-63-A-j27-1": {
-          "first": "20270601",
-          "last": "20271211",
-          "active_days": 194
-        }
-      },
-      "priority_score": 0,
-      "rank": 150,
-      "wave": "first"
-    },
-    {
-      "operator": "157",
-      "mode": "116",
-      "line": "63",
-      "open_routes": [
-        "93-63-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Wengernalpbahn",
-      "status_by_route": {
-        "93-63-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "CC"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "93-63-j27-1": {
-          "first": "20261213",
-          "last": "20270531",
-          "active_days": 170
-        }
-      },
-      "priority_score": 0,
-      "rank": 151,
-      "wave": "reserve"
     },
     {
       "operator": "160",
@@ -5035,8 +3931,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 152,
-      "wave": "reserve"
+      "rank": 115,
+      "wave": "first"
     },
     {
       "operator": "222",
@@ -5063,8 +3959,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 153,
-      "wave": "reserve"
+      "rank": 116,
+      "wave": "first"
     },
     {
       "operator": "3042",
@@ -5091,8 +3987,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 154,
-      "wave": "reserve"
+      "rank": 117,
+      "wave": "first"
     },
     {
       "operator": "603",
@@ -5119,8 +4015,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 155,
-      "wave": "reserve"
+      "rank": 118,
+      "wave": "first"
     },
     {
       "operator": "7094",
@@ -5132,7 +4028,7 @@
       "new_this_run": false,
       "operator_name": "Gemeinde Luzein",
       "status_by_route": {
-        "92-226-j27-1": "default"
+        "92-226-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -5147,8 +4043,9 @@
         }
       },
       "priority_score": 0,
-      "rank": 156,
-      "wave": "reserve"
+      "rank": 119,
+      "wave": "first",
+      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
     },
     {
       "operator": "7094",
@@ -5160,7 +4057,7 @@
       "new_this_run": false,
       "operator_name": "Gemeinde Luzein",
       "status_by_route": {
-        "92-227-j27-1": "default"
+        "92-227-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -5175,8 +4072,9 @@
         }
       },
       "priority_score": 0,
-      "rank": 157,
-      "wave": "reserve"
+      "rank": 120,
+      "wave": "first",
+      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
     },
     {
       "operator": "7094",
@@ -5188,7 +4086,7 @@
       "new_this_run": false,
       "operator_name": "Gemeinde Luzein",
       "status_by_route": {
-        "92-228-j27-1": "default"
+        "92-228-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -5203,36 +4101,9 @@
         }
       },
       "priority_score": 0,
-      "rank": 158,
-      "wave": "reserve"
-    },
-    {
-      "operator": "73",
-      "mode": "106",
-      "line": "R26",
-      "open_routes": [
-        "91-26-F-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports Publics Neuchâtelois SA (rvt)",
-      "status_by_route": {
-        "91-26-F-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "R"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-26-F-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 110
-        }
-      },
-      "priority_score": 0,
-      "rank": 159,
-      "wave": "reserve"
+      "rank": 121,
+      "wave": "first",
+      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen."
     },
     {
       "operator": "740",
@@ -5259,8 +4130,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 160,
-      "wave": "reserve"
+      "rank": 122,
+      "wave": "first"
     },
     {
       "operator": "740",
@@ -5287,8 +4158,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 161,
-      "wave": "reserve"
+      "rank": 123,
+      "wave": "first"
     },
     {
       "operator": "792",
@@ -5315,8 +4186,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 162,
-      "wave": "reserve"
+      "rank": 124,
+      "wave": "first"
     },
     {
       "operator": "83",
@@ -5343,36 +4214,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 163,
-      "wave": "reserve"
-    },
-    {
-      "operator": "834",
-      "mode": "700",
-      "line": "267",
-      "open_routes": [
-        "92-267-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TPF",
-      "status_by_route": {
-        "92-267-A-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-267-A-j27-1": {
-          "first": "20261213",
-          "last": "20270329",
-          "active_days": 47
-        }
-      },
-      "priority_score": 0,
-      "rank": 164,
-      "wave": "reserve"
+      "rank": 125,
+      "wave": "first"
     },
     {
       "operator": "9031",
@@ -5399,8 +4242,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 165,
-      "wave": "reserve"
+      "rank": 126,
+      "wave": "first"
     },
     {
       "operator": "908",
@@ -5427,8 +4270,8 @@
         }
       },
       "priority_score": 0,
-      "rank": 166,
-      "wave": "reserve"
+      "rank": 127,
+      "wave": "first"
     },
     {
       "operator": "33",
@@ -5473,8 +4316,8 @@
       "official_timetable_fields": [
         "304"
       ],
-      "rank": 167,
-      "wave": "reserve"
+      "rank": 128,
+      "wave": "first"
     },
     {
       "operator": "48",
@@ -5506,8 +4349,8 @@
         "142",
         "144"
       ],
-      "rank": 168,
-      "wave": "reserve"
+      "rank": 129,
+      "wave": "first"
     },
     {
       "operator": "48",
@@ -5539,8 +4382,8 @@
         "142",
         "144"
       ],
-      "rank": 169,
-      "wave": "reserve"
+      "rank": 130,
+      "wave": "first"
     },
     {
       "operator": "48",
@@ -5572,8 +4415,8 @@
         "142",
         "144"
       ],
-      "rank": 170,
-      "wave": "reserve"
+      "rank": 131,
+      "wave": "first"
     },
     {
       "operator": "72",
@@ -5604,8 +4447,8 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 171,
-      "wave": "reserve"
+      "rank": 132,
+      "wave": "first"
     },
     {
       "operator": "72",
@@ -5636,8 +4479,8 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 172,
-      "wave": "reserve"
+      "rank": 133,
+      "wave": "first"
     },
     {
       "operator": "72",
@@ -5668,8 +4511,8 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 173,
-      "wave": "reserve"
+      "rank": 134,
+      "wave": "first"
     },
     {
       "operator": "72",
@@ -5730,8 +4573,8 @@
         "940",
         "950"
       ],
-      "rank": 174,
-      "wave": "reserve"
+      "rank": 135,
+      "wave": "first"
     },
     {
       "operator": "773",
@@ -5760,8 +4603,8 @@
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
       "documented_obstacle": "Die ZVV-Auskunft belegt Zürich HB/ETH Hönggerberg. Effretikon–Oberkempttal ist eine weitere Route mit derselben Angabe, die die verlinkten ZVV-Richtungen nicht zeigen.",
-      "rank": 175,
-      "wave": "reserve"
+      "rank": 136,
+      "wave": "first"
     },
     {
       "operator": "7231",
@@ -5827,8 +4670,8 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 176,
-      "wave": "reserve"
+      "rank": 137,
+      "wave": "first"
     },
     {
       "operator": "7231",
@@ -5887,8 +4730,8 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 177,
-      "wave": "reserve"
+      "rank": 138,
+      "wave": "first"
     },
     {
       "operator": "11",
@@ -5923,8 +4766,8 @@
       },
       "priority_score": -4,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 178,
-      "wave": "reserve"
+      "rank": 139,
+      "wave": "first"
     },
     {
       "operator": "65",
@@ -5952,8 +4795,8 @@
       },
       "priority_score": -4,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 179,
-      "wave": "reserve"
+      "rank": 140,
+      "wave": "first"
     },
     {
       "operator": "7257",
@@ -5981,8 +4824,8 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 180,
-      "wave": "reserve"
+      "rank": 141,
+      "wave": "first"
     },
     {
       "operator": "7257",
@@ -6010,8 +4853,8 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 181,
-      "wave": "reserve"
+      "rank": 142,
+      "wave": "first"
     },
     {
       "operator": "7257",
@@ -6039,8 +4882,8 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 182,
-      "wave": "reserve"
+      "rank": 143,
+      "wave": "first"
     },
     {
       "operator": "7257",
@@ -6068,64 +4911,8 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 183,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7259",
-      "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A06-M-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Chemins de fer du Jura Ersatzverkehr",
-      "status_by_route": {
-        "92-A06-M-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A06-M-j27-1": {
-          "first": "20261213",
-          "last": "20271024",
-          "active_days": 281
-        }
-      },
-      "priority_score": -4,
-      "rank": 184,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7259",
-      "mode": "700",
-      "line": "EV7",
-      "open_routes": [
-        "92-EV7-W-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Chemins de fer du Jura Ersatzverkehr",
-      "status_by_route": {
-        "92-EV7-W-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV7-W-j27-1": {
-          "first": "20261213",
-          "last": "20271024",
-          "active_days": 281
-        }
-      },
-      "priority_score": -4,
-      "rank": 185,
-      "wave": "reserve"
+      "rank": 144,
+      "wave": "first"
     },
     {
       "operator": "807",
@@ -6152,8 +4939,8 @@
         }
       },
       "priority_score": -4,
-      "rank": 186,
-      "wave": "reserve"
+      "rank": 145,
+      "wave": "first"
     },
     {
       "operator": "82",
@@ -6195,36 +4982,8 @@
       },
       "priority_score": -4,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 187,
-      "wave": "reserve"
-    },
-    {
-      "operator": "823",
-      "mode": "700",
-      "line": "EV21",
-      "open_routes": [
-        "92-EV2-1-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Basler Verkehrsbetriebe",
-      "status_by_route": {
-        "92-EV2-1-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV2-1-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 253
-        }
-      },
-      "priority_score": -4,
-      "rank": 188,
-      "wave": "reserve"
+      "rank": 146,
+      "wave": "first"
     },
     {
       "operator": "86",
@@ -6268,8 +5027,8 @@
       "official_timetable_fields": [
         "480"
       ],
-      "rank": 189,
-      "wave": "reserve"
+      "rank": 147,
+      "wave": "first"
     },
     {
       "operator": "72",
@@ -6297,8 +5056,8 @@
       },
       "priority_score": -5,
       "source_bundle": "Graubünden und Engadin",
-      "rank": 190,
-      "wave": "reserve"
+      "rank": 148,
+      "wave": "first"
     },
     {
       "operator": "82",
@@ -6326,8 +5085,8 @@
       },
       "priority_score": -5,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 191,
-      "wave": "reserve"
+      "rank": 149,
+      "wave": "first"
     },
     {
       "operator": "232",
@@ -6354,8 +5113,8 @@
         }
       },
       "priority_score": -7,
-      "rank": 192,
-      "wave": "reserve"
+      "rank": 150,
+      "wave": "first"
     },
     {
       "operator": "53",
@@ -6382,7 +5141,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 193,
+      "rank": 151,
       "wave": "reserve"
     },
     {
@@ -6410,168 +5169,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 194,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7230",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-A07-Q-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS Netz AG Ersatzverkehr",
-      "status_by_route": {
-        "92-A07-Q-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A07-Q-j27-1": {
-          "first": "20261214",
-          "last": "20270423",
-          "active_days": 58
-        }
-      },
-      "priority_score": -7,
-      "rank": 195,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7230",
-      "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A09-N-j27-1",
-        "92-EV1-J-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS Netz AG Ersatzverkehr",
-      "status_by_route": {
-        "92-A09-N-j27-1": "default",
-        "92-EV1-J-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A09-N-j27-1": {
-          "first": "20270119",
-          "last": "20270127",
-          "active_days": 8
-        },
-        "92-EV1-J-j27-1": {
-          "first": "20270117",
-          "last": "20270603",
-          "active_days": 67
-        }
-      },
-      "priority_score": -7,
-      "rank": 196,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7230",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-EV2-E-j27-1",
-        "92-EV2-H-j27-1",
-        "92-EV2-R-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS Netz AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV2-E-j27-1": "default",
-        "92-EV2-H-j27-1": "default",
-        "92-EV2-R-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV2-E-j27-1": {
-          "first": "20270227",
-          "last": "20270603",
-          "active_days": 11
-        },
-        "92-EV2-H-j27-1": {
-          "first": "20270515",
-          "last": "20271211",
-          "active_days": 211
-        },
-        "92-EV2-R-j27-1": {
-          "first": "20270116",
-          "last": "20270214",
-          "active_days": 3
-        }
-      },
-      "priority_score": -7,
-      "rank": 197,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7230",
-      "mode": "700",
-      "line": "EV4",
-      "open_routes": [
-        "92-EV4-Z-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS Netz AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV4-Z-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV4-Z-j27-1": {
-          "first": "20270214",
-          "last": "20270214",
-          "active_days": 1
-        }
-      },
-      "priority_score": -7,
-      "rank": 198,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7230",
-      "mode": "700",
-      "line": "EV5",
-      "open_routes": [
-        "92-EV5-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS Netz AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV5-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV5-C-j27-1": {
-          "first": "20270214",
-          "last": "20270214",
-          "active_days": 1
-        }
-      },
-      "priority_score": -7,
-      "rank": 199,
+      "rank": 152,
       "wave": "reserve"
     },
     {
@@ -6599,7 +5197,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 200,
+      "rank": 153,
       "wave": "reserve"
     },
     {
@@ -6627,7 +5225,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 201,
+      "rank": 154,
       "wave": "reserve"
     },
     {
@@ -6655,7 +5253,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 202,
+      "rank": 155,
       "wave": "reserve"
     },
     {
@@ -6683,7 +5281,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 203,
+      "rank": 156,
       "wave": "reserve"
     },
     {
@@ -6711,7 +5309,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 204,
+      "rank": 157,
       "wave": "reserve"
     },
     {
@@ -6740,7 +5338,7 @@
       },
       "priority_score": -7,
       "documented_obstacle": "Zwei plausibel belegte Orangevarianten für andere Strecken. Für Moudon–Palézieux–Payerne fehlt eine streckenspezifische aktuelle Linienmarke.",
-      "rank": 205,
+      "rank": 158,
       "wave": "reserve"
     },
     {
@@ -6775,147 +5373,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 206,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7240",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Ferrovie Autolinee Regionali Ticinesi Ersatzverkehr",
-      "status_by_route": {
-        "92-EV-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-j27-1": {
-          "first": "20270308",
-          "last": "20271211",
-          "active_days": 279
-        }
-      },
-      "priority_score": -7,
-      "rank": 207,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7244",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-EV2-V-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Aargau Verkehr AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV2-V-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV2-V-j27-1": {
-          "first": "20270111",
-          "last": "20271210",
-          "active_days": 236
-        }
-      },
-      "priority_score": -7,
-      "rank": 208,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7250",
-      "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A00-X-j27-1",
-        "92-A01-7-j27-1",
-        "92-EV1-X-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhätische Bahn Ersatzverkehr",
-      "status_by_route": {
-        "92-A00-X-j27-1": "missing",
-        "92-A01-7-j27-1": "default",
-        "92-EV1-X-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A00-X-j27-1": {
-          "first": "20270329",
-          "last": "20270415",
-          "active_days": 14
-        },
-        "92-A01-7-j27-1": {
-          "first": "20270314",
-          "last": "20270314",
-          "active_days": 1
-        },
-        "92-EV1-X-j27-1": {
-          "first": "20270221",
-          "last": "20270415",
-          "active_days": 35
-        }
-      },
-      "priority_score": -7,
-      "rank": 209,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7250",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-A01-0-j27-1",
-        "92-EV2-O-j27-1",
-        "92-EV2-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhätische Bahn Ersatzverkehr",
-      "status_by_route": {
-        "92-A01-0-j27-1": "default",
-        "92-EV2-O-j27-1": "missing",
-        "92-EV2-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A01-0-j27-1": {
-          "first": "20270314",
-          "last": "20270314",
-          "active_days": 1
-        },
-        "92-EV2-O-j27-1": {
-          "first": "20270329",
-          "last": "20270415",
-          "active_days": 14
-        },
-        "92-EV2-j27-1": {
-          "first": "20270221",
-          "last": "20270415",
-          "active_days": 35
-        }
-      },
-      "priority_score": -7,
-      "rank": 210,
+      "rank": 159,
       "wave": "reserve"
     },
     {
@@ -6923,14 +5381,12 @@
       "mode": "700",
       "line": "EV3",
       "open_routes": [
-        "92-EV3-K-j27-1",
-        "92-EV3-N-j27-1"
+        "92-EV3-K-j27-1"
       ],
       "new_this_run": false,
       "operator_name": "Rhätische Bahn Ersatzverkehr",
       "status_by_route": {
-        "92-EV3-K-j27-1": "missing",
-        "92-EV3-N-j27-1": "default"
+        "92-EV3-K-j27-1": "missing"
       },
       "gtfs_offering_types": [
         "EV"
@@ -6942,15 +5398,10 @@
           "first": "20270329",
           "last": "20270415",
           "active_days": 14
-        },
-        "92-EV3-N-j27-1": {
-          "first": "20270314",
-          "last": "20270314",
-          "active_days": 1
         }
       },
       "priority_score": -7,
-      "rank": 211,
+      "rank": 160,
       "wave": "reserve"
     },
     {
@@ -6958,14 +5409,12 @@
       "mode": "700",
       "line": "EV4",
       "open_routes": [
-        "92-A00-V-j27-1",
-        "92-EV4-H-j27-1"
+        "92-A00-V-j27-1"
       ],
       "new_this_run": false,
       "operator_name": "Rhätische Bahn Ersatzverkehr",
       "status_by_route": {
-        "92-A00-V-j27-1": "missing",
-        "92-EV4-H-j27-1": "default"
+        "92-A00-V-j27-1": "missing"
       },
       "gtfs_offering_types": [
         "EV"
@@ -6977,15 +5426,10 @@
           "first": "20270329",
           "last": "20270415",
           "active_days": 14
-        },
-        "92-EV4-H-j27-1": {
-          "first": "20270314",
-          "last": "20270314",
-          "active_days": 1
         }
       },
       "priority_score": -7,
-      "rank": 212,
+      "rank": 161,
       "wave": "reserve"
     },
     {
@@ -7013,259 +5457,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 213,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7252",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Appenzeller Bahnen Ersatzverkehr",
-      "status_by_route": {
-        "92-EV-A-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-A-j27-1": {
-          "first": "20270308",
-          "last": "20271211",
-          "active_days": 279
-        }
-      },
-      "priority_score": -7,
-      "rank": 214,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7252",
-      "mode": "700",
-      "line": "EV15",
-      "open_routes": [
-        "92-A0A-6-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Appenzeller Bahnen Ersatzverkehr",
-      "status_by_route": {
-        "92-A0A-6-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A0A-6-j27-1": {
-          "first": "20270118",
-          "last": "20270118",
-          "active_days": 1
-        }
-      },
-      "priority_score": -7,
-      "rank": 215,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7252",
-      "mode": "700",
-      "line": "EV22",
-      "open_routes": [
-        "92-EV2-2-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Appenzeller Bahnen Ersatzverkehr",
-      "status_by_route": {
-        "92-EV2-2-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV2-2-j27-1": {
-          "first": "20261214",
-          "last": "20270325",
-          "active_days": 72
-        }
-      },
-      "priority_score": -7,
-      "rank": 216,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7252",
-      "mode": "700",
-      "line": "EV23",
-      "open_routes": [
-        "92-A06-7-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Appenzeller Bahnen Ersatzverkehr",
-      "status_by_route": {
-        "92-A06-7-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A06-7-j27-1": {
-          "first": "20261214",
-          "last": "20270325",
-          "active_days": 72
-        }
-      },
-      "priority_score": -7,
-      "rank": 217,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7255",
-      "mode": "700",
-      "line": "EV9",
-      "open_routes": [
-        "92-EV9-F-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports Publics Neuchâtelois SA Ersatzverkehr",
-      "status_by_route": {
-        "92-EV9-F-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV9-F-j27-1": {
-          "first": "20261213",
-          "last": "20270307",
-          "active_days": 85
-        }
-      },
-      "priority_score": -7,
-      "rank": 218,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7256",
-      "mode": "700",
-      "line": "33",
-      "open_routes": [
-        "92-33-K-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de la région Morges-Bière-Cossonay Ersatzverkehr",
-      "status_by_route": {
-        "92-33-K-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-33-K-j27-1": {
-          "first": "20270113",
-          "last": "20271208",
-          "active_days": 20
-        }
-      },
-      "priority_score": -7,
-      "rank": 219,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7256",
-      "mode": "700",
-      "line": "56",
-      "open_routes": [
-        "92-56-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de la région Morges-Bière-Cossonay Ersatzverkehr",
-      "status_by_route": {
-        "92-56-B-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-56-B-j27-1": {
-          "first": "20270313",
-          "last": "20271114",
-          "active_days": 93
-        }
-      },
-      "priority_score": -7,
-      "rank": 220,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7256",
-      "mode": "700",
-      "line": "57",
-      "open_routes": [
-        "92-57-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de la région Morges-Bière-Cossonay Ersatzverkehr",
-      "status_by_route": {
-        "92-57-A-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-57-A-j27-1": {
-          "first": "20270313",
-          "last": "20271114",
-          "active_days": 79
-        }
-      },
-      "priority_score": -7,
-      "rank": 221,
-      "wave": "reserve"
-    },
-    {
-      "operator": "7258",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-A06-W-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Chemin de fer Nyon - St-Cergue - Morez Ersatzverkehr",
-      "status_by_route": {
-        "92-A06-W-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A06-W-j27-1": {
-          "first": "20270111",
-          "last": "20270128",
-          "active_days": 14
-        }
-      },
-      "priority_score": -7,
-      "rank": 222,
+      "rank": 162,
       "wave": "reserve"
     },
     {
@@ -7293,7 +5485,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 223,
+      "rank": 163,
       "wave": "reserve"
     },
     {
@@ -7328,7 +5520,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 224,
+      "rank": 164,
       "wave": "reserve"
     },
     {
@@ -7356,7 +5548,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 225,
+      "rank": 165,
       "wave": "reserve"
     }
   ]
