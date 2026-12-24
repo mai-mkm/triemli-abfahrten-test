@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-24T13:06:29+01:00",
+  "generated_at": "2026-12-24T18:17:56+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "727e7495b2dd8cfe92c58ec504a3538ba920980e",
-  "basis": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
+  "based_on_review_commit": "29116b7c9d2b48c556ea24e57b1643784b8122bf",
+  "basis": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 236,
+  "confirmed_before_next_run": 237,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 125,
-  "open_route_count": 143,
-  "first_wave_cases": 125,
+  "open_case_count": 124,
+  "open_route_count": 142,
+  "first_wave_cases": 124,
   "reserve_cases": 0,
-  "existing_official_timetable_field_candidates": 62,
+  "existing_official_timetable_field_candidates": 61,
   "gtfs_classification": {
-    "übriger Linienbestand": 97,
+    "übriger Linienbestand": 96,
     "GTFS-Extraverkehr": 13,
     "GTFS-Ersatzverkehr": 15
   },
@@ -146,6 +146,7 @@
   "next_run": [
     "Aktuellen Branch und gültigen Fahrplanbestand prüfen. Wochensumme aus den zuletzt gespeicherten Nachweisen übernehmen und allfällige weitere belegte Fälle vom Bedarf abziehen.",
     "Priorisierte Kandidaten nach Quellen bündeln und jedes Dokument oder strukturierte Verzeichnis einmal für alle betroffenen Linien auswerten. Bekannte Farbausschnitte, Betreiberkennungen und Fahrplandokumente weiterverwenden.",
+    "Die öffentliche Web-Fahrplanauskunft des Betreibers oder Verbunds gezielt für Gültigkeit und die konkret gezeigte Linienplakette prüfen. Eine generische Nummernanzeige dient dem Identitätsabgleich. Linienbezogene CSS-Farben oder gerenderte Piktogramme gemeinsam mit Quelle und Fahrweg sichern.",
     "Quellen mit mehreren konkreten Linienzeichen priorisieren. Bei amtlichen Fahrplanfeldern die öffentliche Linienbezeichnung von der Fahrplanfeld- oder Fahrtnummer unterscheiden. Konflikte mit alternativen amtlichen Darstellungen prüfen.",
     "Das aktuelle Wochenziel ist erreicht. Die verbliebenen Fälle gemäss Priorität weiter pflegen und für Freitag nur noch neu belegte, geprüfte Änderungen gemeinsam in beiden Test-Apps vorbereiten.",
     "Bei kurzfristigem Ersatz die konkrete betriebliche Meldung mit Fahrt und Zeitraum prüfen. Neutralregeln, Schätzungen und technische Kennungen getrennt ausweisen. Varianten und technische GTFS-Untertypen zählen gemeinsam, es sei denn, die Fahrgastdarstellung ist nachweislich eigenständig.",
@@ -1340,12 +1341,12 @@
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
       "rank": 29,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die öffentliche Abfahrt bestätigt Kurs 30459 als EC 3. Eine eigens für diese Variante veröffentlichte Plakette wurde nicht gefunden. Die bestehende Schätzung bleibt bestehen."
+      "documented_obstacle": "Die öffentliche SBB-Web-Fahrplanauskunft zeigt EC 3 als Kurs 30459. Für das angeforderte Piktogramm blieb die sichtbare Fläche im geprüften Browser leer. Die bestehende rot-weisse Schätzung bleibt bestehen."
     },
     {
       "operator": "138",
@@ -1382,42 +1383,6 @@
       }
     },
     {
-      "operator": "156",
-      "mode": "700",
-      "line": "450",
-      "open_routes": [
-        "92-450-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TRN (vr)",
-      "status_by_route": {
-        "92-450-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-450-j27-1": {
-          "first": "20261218",
-          "last": "20271211",
-          "active_days": 98
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "21.450"
-      ],
-      "rank": 31,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
       "operator": "280",
       "mode": "700",
       "line": "517",
@@ -1442,7 +1407,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 32,
+      "rank": 31,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -1479,7 +1444,7 @@
       "official_timetable_fields": [
         "12.641"
       ],
-      "rank": 33,
+      "rank": 32,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -1516,7 +1481,7 @@
       "official_timetable_fields": [
         "90.621"
       ],
-      "rank": 34,
+      "rank": 33,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1552,7 +1517,7 @@
       "official_timetable_fields": [
         "60.391"
       ],
-      "rank": 35,
+      "rank": 34,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1588,7 +1553,7 @@
       "official_timetable_fields": [
         "90.593"
       ],
-      "rank": 36,
+      "rank": 35,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1622,7 +1587,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 37,
+      "rank": 36,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1656,7 +1621,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 38,
+      "rank": 37,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1690,7 +1655,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 39,
+      "rank": 38,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1727,7 +1692,7 @@
         "115",
         "116"
       ],
-      "rank": 40,
+      "rank": 39,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1764,7 +1729,7 @@
         "115",
         "116"
       ],
-      "rank": 41,
+      "rank": 40,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1800,7 +1765,7 @@
       "official_timetable_fields": [
         "31.233"
       ],
-      "rank": 42,
+      "rank": 41,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1836,7 +1801,7 @@
       "official_timetable_fields": [
         "31.234"
       ],
-      "rank": 43,
+      "rank": 42,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1872,7 +1837,7 @@
       "official_timetable_fields": [
         "90.619"
       ],
-      "rank": 44,
+      "rank": 43,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1906,7 +1871,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 45,
+      "rank": 44,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1940,7 +1905,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 46,
+      "rank": 45,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -1974,7 +1939,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 47,
+      "rank": 46,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2008,7 +1973,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 48,
+      "rank": 47,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
       "next_review": {
@@ -2045,7 +2010,7 @@
       "official_timetable_fields": [
         "12.188"
       ],
-      "rank": 49,
+      "rank": 48,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2081,7 +2046,7 @@
       "official_timetable_fields": [
         "12.189"
       ],
-      "rank": 50,
+      "rank": 49,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2117,7 +2082,7 @@
       "official_timetable_fields": [
         "12.580"
       ],
-      "rank": 51,
+      "rank": 50,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2153,7 +2118,7 @@
       "official_timetable_fields": [
         "31.240"
       ],
-      "rank": 52,
+      "rank": 51,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2186,7 +2151,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 53,
+      "rank": 52,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2222,7 +2187,7 @@
       "official_timetable_fields": [
         "90.475"
       ],
-      "rank": 54,
+      "rank": 53,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2258,7 +2223,7 @@
       "official_timetable_fields": [
         "30.616"
       ],
-      "rank": 55,
+      "rank": 54,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2294,7 +2259,7 @@
       "official_timetable_fields": [
         "90.188"
       ],
-      "rank": 56,
+      "rank": 55,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2330,7 +2295,7 @@
       "official_timetable_fields": [
         "12.393"
       ],
-      "rank": 57,
+      "rank": 56,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -2367,7 +2332,7 @@
       "official_timetable_fields": [
         "12.394"
       ],
-      "rank": 58,
+      "rank": 57,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -2404,7 +2369,7 @@
       "official_timetable_fields": [
         "2246"
       ],
-      "rank": 59,
+      "rank": 58,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -2441,7 +2406,7 @@
       "official_timetable_fields": [
         "90.592"
       ],
-      "rank": 60,
+      "rank": 59,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2477,7 +2442,7 @@
       "official_timetable_fields": [
         "31.107"
       ],
-      "rank": 61,
+      "rank": 60,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
@@ -2513,7 +2478,7 @@
       "official_timetable_fields": [
         "90.553"
       ],
-      "rank": 62,
+      "rank": 61,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2549,7 +2514,7 @@
       "official_timetable_fields": [
         "90.557"
       ],
-      "rank": 63,
+      "rank": 62,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2585,7 +2550,7 @@
       "official_timetable_fields": [
         "30.272"
       ],
-      "rank": 64,
+      "rank": 63,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2621,7 +2586,7 @@
       "official_timetable_fields": [
         "60.421"
       ],
-      "rank": 65,
+      "rank": 64,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
       "next_review": {
@@ -2658,7 +2623,7 @@
       "official_timetable_fields": [
         "60.422"
       ],
-      "rank": 66,
+      "rank": 65,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
       "next_review": {
@@ -2695,7 +2660,7 @@
       "official_timetable_fields": [
         "60.423"
       ],
-      "rank": 67,
+      "rank": 66,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
       "next_review": {
@@ -2732,7 +2697,7 @@
       "existing_map_candidates": [
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-vereinfacht.pdf"
       ],
-      "rank": 68,
+      "rank": 67,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2765,7 +2730,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 69,
+      "rank": 68,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2806,7 +2771,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 70,
+      "rank": 69,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2841,7 +2806,7 @@
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
       "documented_obstacle": "Die ZVV-Auskunft zeigt S42 für Arth-Goldau. Der offene GTFS-Datensatz bedient Bellinzona/Locarno. Die Farbe der Zürcher Quelle gilt nur für die dort dargestellte Linie.",
-      "rank": 71,
+      "rank": 70,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -2875,7 +2840,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 72,
+      "rank": 71,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -2910,7 +2875,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 73,
+      "rank": 72,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
       "next_review": {
@@ -2947,7 +2912,7 @@
       "official_timetable_fields": [
         "72.554"
       ],
-      "rank": 74,
+      "rank": 73,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
@@ -2980,7 +2945,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 75,
+      "rank": 74,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3016,7 +2981,7 @@
       "official_timetable_fields": [
         "90.614"
       ],
-      "rank": 76,
+      "rank": 75,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
       "next_review": {
@@ -3053,7 +3018,7 @@
       "official_timetable_fields": [
         "90.615"
       ],
-      "rank": 77,
+      "rank": 76,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
       "next_review": {
@@ -3094,7 +3059,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 78,
+      "rank": 77,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3135,7 +3100,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 79,
+      "rank": 78,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
       "next_review": {
@@ -3175,7 +3140,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 80,
+      "rank": 79,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3208,7 +3173,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 81,
+      "rank": 80,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3259,7 +3224,7 @@
       "earlier_color_sources": [
         "https://digital.sbb.ch/de/foundation/assets/fpl/"
       ],
-      "rank": 82,
+      "rank": 81,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
       "next_review": {
@@ -3293,7 +3258,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 83,
+      "rank": 82,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3326,7 +3291,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 84,
+      "rank": 83,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3359,7 +3324,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 85,
+      "rank": 84,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3392,7 +3357,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 86,
+      "rank": 85,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3425,7 +3390,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 87,
+      "rank": 86,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
@@ -3459,7 +3424,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 88,
+      "rank": 87,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
@@ -3493,7 +3458,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 89,
+      "rank": 88,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
@@ -3527,14 +3492,14 @@
         }
       },
       "priority_score": 0,
-      "rank": 90,
+      "rank": 89,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Öffentliche Abfahrten bestätigen Linie 16 in beiden Richtungen am Jahreswechsel. Der städtische Noctambus-Fahrplan 2027 zeigt 151 bis 155 für andere Strecken und belegt keine Farbzuordnung für Linie 16."
+      "documented_obstacle": "Die SBB-Web-Fahrplanauskunft zeigt den Silvesterbus als B 16 mit der allgemeinen Busnummerndarstellung. Die transN-Linienübersicht für die regulären Nachtverbindungen führt diese Nummer nicht. Der ähnlich verlaufende NoctamRUN 450 hat andere Kursnummern und Fahrzeiten. Für die Linie 16 bleibt der neutrale Rückfallwert bestehen."
     },
     {
       "operator": "83",
@@ -3561,7 +3526,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 91,
+      "rank": 90,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3594,7 +3559,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 92,
+      "rank": 91,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3632,7 +3597,7 @@
         "142",
         "144"
       ],
-      "rank": 93,
+      "rank": 92,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3670,7 +3635,7 @@
         "142",
         "144"
       ],
-      "rank": 94,
+      "rank": 93,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3707,7 +3672,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 95,
+      "rank": 94,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3744,7 +3709,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 96,
+      "rank": 95,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3781,7 +3746,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 97,
+      "rank": 96,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3834,7 +3799,7 @@
         "940",
         "950"
       ],
-      "rank": 98,
+      "rank": 97,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -3868,10 +3833,10 @@
       },
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
-      "documented_obstacle": "Die ZVV-Auskunft belegt Zürich HB/ETH Hönggerberg. Effretikon–Oberkempttal ist eine weitere Route mit derselben Angabe, die die verlinkten ZVV-Richtungen nicht zeigen.",
-      "rank": 99,
+      "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
+      "rank": 98,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3941,7 +3906,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 100,
+      "rank": 99,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4006,7 +3971,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 101,
+      "rank": 100,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4047,7 +4012,7 @@
       },
       "priority_score": -4,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 102,
+      "rank": 101,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4081,7 +4046,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 103,
+      "rank": 102,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4115,7 +4080,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 104,
+      "rank": 103,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4149,7 +4114,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 105,
+      "rank": 104,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4183,7 +4148,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 106,
+      "rank": 105,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4217,7 +4182,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 107,
+      "rank": 106,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4250,13 +4215,14 @@
         }
       },
       "priority_score": -4,
-      "rank": 108,
+      "rank": 107,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
-      }
+      },
+      "documented_obstacle": "Die offiziellen ZVV-Haltestellentafeln zeigen an den drei passenden SZU-Halten reguläre und Nachtbuslinien. Die Sonderfahrten mit der Kennung E fehlen in den geprüften Haltestellentafeln. Der fallbezogene Farbstatus bleibt offen."
     },
     {
       "operator": "72",
@@ -4284,7 +4250,7 @@
       },
       "priority_score": -5,
       "source_bundle": "Graubünden und Engadin",
-      "rank": 109,
+      "rank": 108,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4317,7 +4283,7 @@
       },
       "priority_score": -5,
       "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 110,
+      "rank": 109,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4349,7 +4315,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 111,
+      "rank": 110,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4382,7 +4348,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 112,
+      "rank": 111,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4415,7 +4381,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 113,
+      "rank": 112,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4448,7 +4414,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 114,
+      "rank": 113,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4481,7 +4447,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 115,
+      "rank": 114,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4514,7 +4480,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 116,
+      "rank": 115,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4547,7 +4513,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 117,
+      "rank": 116,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4580,7 +4546,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 118,
+      "rank": 117,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4614,7 +4580,7 @@
       },
       "priority_score": -7,
       "documented_obstacle": "Zwei plausibel belegte Orangevarianten für andere Strecken. Für Moudon–Palézieux–Payerne fehlt eine streckenspezifische aktuelle Linienmarke.",
-      "rank": 119,
+      "rank": 118,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4654,7 +4620,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 120,
+      "rank": 119,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4687,7 +4653,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 121,
+      "rank": 120,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4720,7 +4686,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 122,
+      "rank": 121,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4753,7 +4719,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 123,
+      "rank": 122,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4786,7 +4752,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 124,
+      "rank": 123,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4826,7 +4792,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 125,
+      "rank": 124,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {

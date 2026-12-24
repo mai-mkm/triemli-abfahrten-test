@@ -1,0 +1,672 @@
+{
+  "started_at": "2026-12-24T18:07:11+01:00",
+  "checked_at": "2026-12-24T18:17:56+01:00",
+  "elapsed_seconds_through_catalog_preparation": 645,
+  "review_baseline": "29116b7c9d2b48c556ea24e57b1643784b8122bf",
+  "published_baseline": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "prior_basis": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
+  "timetable_year": 2027,
+  "summary": {
+    "confirmed_before": 236,
+    "new_confirmed_palettes": 1,
+    "new_estimates": 0,
+    "verified_route_geometry": 1,
+    "week_total": 237,
+    "week_goal": 200,
+    "open_cases": 124,
+    "open_route_variants": 142,
+    "case_assessments": 5
+  },
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "source_revision_status": {
+    "same": 56
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Kein öffentlich lesbarer V3-Export gefunden."
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "156",
+        "700",
+        "450"
+      ],
+      "route_id": "92-450-j27-1",
+      "outcome": "official_badge",
+      "evidence": {
+        "url": "https://www.transn.ch/450/",
+        "document_sha256": "44e6d012de4b2ed5bee34f35d8697f6fa89364cadfcdef97b12960aa77a598d9",
+        "type": "official_operator_web_timetable_badge",
+        "web_observation": {
+          "label": "450",
+          "computed_selector": "#display-line-450::before",
+          "background_rgb": [
+            70,
+            150,
+            210
+          ],
+          "text_rgb": [
+            255,
+            255,
+            255
+          ],
+          "display": "block",
+          "rendered_width_css_px": 79.875
+        },
+        "other_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/21.450.pdf",
+            "document_sha256": "027b92ec83aa878d1bce1ded1161903a82f1d161a52a2b41f8da2672b433d8ca",
+            "field": "21.450",
+            "courses": [
+              "50000",
+              "50001",
+              "50002",
+              "50003"
+            ]
+          },
+          {
+            "url": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-450-complet.pdf?1795621957",
+            "document_sha256": "37e4a1f714685bb06f0fde90a3071e5092a0bd3e31e51ef943ee8d40dcc64f7c"
+          }
+        ],
+        "geometry": {
+          "status": "confirmed",
+          "color": "#2DA8DF",
+          "scope": "route_specific",
+          "drawn_section": "Neuchâtel–La Chaux-de-Fonds–Le Locle",
+          "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/connexions_nuit_2027.pdf",
+          "document_sha256": "fb20f3e39c778fdf88d1b294767a0a43f5ff725c35e09926a0f443c9eb810ed4",
+          "first_map_date": "2026-12-18",
+          "last_map_date": "2027-12-16",
+          "pdf_vector_strokes": [
+            {
+              "color": "#2DA8DF",
+              "bbox_points": [
+                607.71,
+                394.36,
+                752.51,
+                621.97
+              ]
+            },
+            {
+              "color": "#2DA8DF",
+              "bbox_points": [
+                579.91,
+                296.29,
+                752.51,
+                395.81
+              ]
+            },
+            {
+              "color": "#29A8E0",
+              "bbox_points": [
+                387.41,
+                296.23,
+                579.46,
+                296.23
+              ]
+            },
+            {
+              "color": "#2DA8DF",
+              "bbox_points": [
+                647.84,
+                495.0,
+                688.31,
+                621.97
+              ]
+            }
+          ],
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                413,
+                293,
+                426,
+                299
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#28A8E0": 2070
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                646,
+                341,
+                653,
+                365
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#2DA7DF": 3915,
+                "#2BA7DF": 1100
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                648,
+                437,
+                653,
+                451
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#2BA7DF": 2036
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                664,
+                620,
+                681,
+                625
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#2DA7DF": 1696
+              }
+            }
+          ],
+          "alternate_stroke": {
+            "color": "#29A8E0",
+            "drawn_section": "Le Locle–La Chaux-de-Fonds, gare"
+          },
+          "printed_badge_sample": {
+            "page": 1,
+            "bbox_points": [
+              229,
+              779,
+              250,
+              791
+            ],
+            "pixels_per_point": 6,
+            "rendered_palette_pixels": {
+              "#25A9E1": 5335,
+              "#FFFFFF": 1071
+            }
+          }
+        },
+        "matched_gtfs_stops": [
+          "Neuchâtel, gare sud",
+          "Neuchâtel, Place Pury",
+          "La Chaux-de-Fonds, Morgarten",
+          "Le Locle, Technicum"
+        ],
+        "first_service_date": "2026-12-18",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 98,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "method": "Die öffentliche transN-Linienauskunft zeigt die Plakette 450 in Blau mit weisser Schrift. Die vier Kurse im amtlichen Feld 21.450 sichern Beziehung und Betreibereinheit. Die Streckenstriche wurden in der datierten Nachtverkehrskarte separat geprüft. Die digitale Plakette und die Plakette auf der Nachtverkehrskarte verwenden unterschiedliche Blautöne."
+      }
+    },
+    {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "route_id": "91-3-S-j27-1",
+      "outcome": "open",
+      "evidence": {
+        "route_id": "91-3-S-j27-1",
+        "url": "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Basel+SBB_I8500010&day=2027-01-03&time=19_55&moment=dep",
+        "course": "30459",
+        "departure": "2027-01-03T19:59:00+01:00",
+        "destination": "Basel SBB",
+        "public_label": "EC 3",
+        "icon_name": "ec-3",
+        "rendered_icon_dimensions_css_px": [
+          0,
+          0
+        ],
+        "method": "Die öffentliche SBB-Web-Fahrplanauskunft zeigt EC 3 als Kurs 30459. Für das angeforderte Piktogramm blieb die sichtbare Fläche im geprüften Browser leer. Die bestehende rot-weisse Schätzung bleibt bestehen."
+      }
+    },
+    {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "route_id": "92-16-H-j27-1",
+      "outcome": "open",
+      "evidence": {
+        "route_id": "92-16-H-j27-1",
+        "url": "https://www.sbb.ch/de?stops=La+Chaux-de-Fonds%2C+Morgarten_I8579720~Neuch%C3%A2tel%2C+Place+Pury_I8504261&day=2027-01-01&time=00_57&moment=dep",
+        "service_date": "2026-12-31",
+        "displayed_departures": [
+          "2027-01-01T01:00:00+01:00",
+          "2027-01-01T03:00:00+01:00"
+        ],
+        "destination": "Neuchâtel, Place Pury",
+        "public_label": "B 16",
+        "number_style": {
+          "background": "transparent",
+          "text_rgb": [
+            33,
+            33,
+            33
+          ]
+        },
+        "related_operator_source": "https://www.transn.ch/connexions-de-nuit",
+        "method": "Die SBB-Web-Fahrplanauskunft zeigt den Silvesterbus als B 16 mit der allgemeinen Busnummerndarstellung. Die transN-Linienübersicht für die regulären Nachtverbindungen führt diese Nummer nicht. Der ähnlich verlaufende NoctamRUN 450 hat andere Kursnummern und Fahrzeiten. Für die Linie 16 bleibt der neutrale Rückfallwert bestehen."
+      }
+    },
+    {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "route_id": "92-E-C-j27-1",
+      "outcome": "open",
+      "evidence": {
+        "route_id": "92-E-C-j27-1",
+        "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html",
+        "public_line_detail": {
+          "url": "https://app-prod-routing.viadi-zero.ch/v1/departureboard/lineDetails?lineId=000773%3BB%3BE",
+          "sha256": "43d9d1e1ec6d481c9f3dc623f4d84710babec4f178602f1efbfa0b9d45a64c89",
+          "directions": [
+            {
+              "name": "Zürich, ETH Hönggerberg",
+              "directionID": "N-R"
+            },
+            {
+              "name": "Zürich, ETH/Universitätsspital",
+              "directionID": "N-H"
+            }
+          ]
+        },
+        "stop_queries": [
+          {
+            "stop": "Effretikon, Bahnhof",
+            "url": "https://app-prod-routing.viadi-zero.ch/v1/departureboard/stationDetails?stationId=8575918",
+            "sha256": "c30b3624a403eda7403141f2f5a43ad01bbc0333af68712dc15844af3465ab2e",
+            "published_lines": [
+              "000773;B;650",
+              "000773;B;652",
+              "000773;B;653",
+              "000773;B;654",
+              "000773;B;655",
+              "000773;B;657",
+              "000773;B;658",
+              "000773;B;662",
+              "000773;B;720",
+              "000773;B;722",
+              "007231;EV;EV7",
+              "000773;BN;N62",
+              "000773;BN;N70"
+            ]
+          },
+          {
+            "stop": "Effretikon, Oberkempttal",
+            "url": "https://app-prod-routing.viadi-zero.ch/v1/departureboard/stationDetails?stationId=8595082",
+            "error": "HTTP Error 500: Internal Server Error",
+            "published_lines": []
+          }
+        ],
+        "method": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle."
+      }
+    },
+    {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "route_id": "92-E-K-j27-1",
+      "outcome": "open",
+      "evidence": {
+        "route_id": "92-E-K-j27-1",
+        "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html",
+        "stop_queries": [
+          {
+            "stop": "Horgen, Bahnhof",
+            "url": "https://app-prod-routing.viadi-zero.ch/v1/departureboard/stationDetails?stationId=8503855",
+            "sha256": "5fe75fcd255fb073638134b40502fa76c6d7cba0d590ce0d1c71146900d95c46",
+            "published_lines": [
+              "000807;B;121",
+              "000807;B;131",
+              "000807;B;132",
+              "000807;B;133",
+              "000807;B;134",
+              "000807;B;136",
+              "000807;B;137",
+              "000807;B;145",
+              "000807;B;150",
+              "000807;B;155",
+              "000807;BN;N25",
+              "000807;BN;N26"
+            ]
+          },
+          {
+            "stop": "Horgen, Heubach",
+            "url": "https://app-prod-routing.viadi-zero.ch/v1/departureboard/stationDetails?stationId=8588985",
+            "sha256": "ee956231bf6fe30b58591a6aa33ea050d7b3032a497b1bf31de316cfab8acf65",
+            "published_lines": [
+              "000807;B;131",
+              "000807;BN;N26"
+            ]
+          },
+          {
+            "stop": "Wädenswil, Hintere Rüti Ost",
+            "url": "https://app-prod-routing.viadi-zero.ch/v1/departureboard/stationDetails?stationId=8595520",
+            "sha256": "0cf2fed7e868602f7de3282de5391c8e6077198fa5a735112e05f5d6f1408637",
+            "published_lines": [
+              "000807;B;122",
+              "000807;B;126",
+              "000807;B;128",
+              "000807;B;131",
+              "000807;B;150",
+              "000807;B;N28"
+            ]
+          }
+        ],
+        "method": "Die offiziellen ZVV-Haltestellentafeln zeigen an den drei passenden SZU-Halten reguläre und Nachtbuslinien. Die Sonderfahrten mit der Kennung E fehlen in den geprüften Haltestellentafeln. Der fallbezogene Farbstatus bleibt offen."
+      }
+    }
+  ],
+  "route_changes": {
+    "92-450-j27-1": {
+      "identity": [
+        "156",
+        "700",
+        "450"
+      ],
+      "before": {
+        "line": "450",
+        "status": "default"
+      },
+      "after": {
+        "line": "450",
+        "status": "official_badge",
+        "colors": [
+          "#4696D2",
+          "#FFFFFF"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://www.transn.ch/450/",
+        "document_sha256": "44e6d012de4b2ed5bee34f35d8697f6fa89364cadfcdef97b12960aa77a598d9",
+        "type": "official_operator_web_timetable_badge",
+        "web_observation": {
+          "label": "450",
+          "computed_selector": "#display-line-450::before",
+          "background_rgb": [
+            70,
+            150,
+            210
+          ],
+          "text_rgb": [
+            255,
+            255,
+            255
+          ],
+          "display": "block",
+          "rendered_width_css_px": 79.875
+        },
+        "other_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/21.450.pdf",
+            "document_sha256": "027b92ec83aa878d1bce1ded1161903a82f1d161a52a2b41f8da2672b433d8ca",
+            "field": "21.450",
+            "courses": [
+              "50000",
+              "50001",
+              "50002",
+              "50003"
+            ]
+          },
+          {
+            "url": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-450-complet.pdf?1795621957",
+            "document_sha256": "37e4a1f714685bb06f0fde90a3071e5092a0bd3e31e51ef943ee8d40dcc64f7c"
+          }
+        ],
+        "geometry": {
+          "status": "confirmed",
+          "color": "#2DA8DF",
+          "scope": "route_specific",
+          "drawn_section": "Neuchâtel–La Chaux-de-Fonds–Le Locle",
+          "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/connexions_nuit_2027.pdf",
+          "document_sha256": "fb20f3e39c778fdf88d1b294767a0a43f5ff725c35e09926a0f443c9eb810ed4",
+          "first_map_date": "2026-12-18",
+          "last_map_date": "2027-12-16",
+          "pdf_vector_strokes": [
+            {
+              "color": "#2DA8DF",
+              "bbox_points": [
+                607.71,
+                394.36,
+                752.51,
+                621.97
+              ]
+            },
+            {
+              "color": "#2DA8DF",
+              "bbox_points": [
+                579.91,
+                296.29,
+                752.51,
+                395.81
+              ]
+            },
+            {
+              "color": "#29A8E0",
+              "bbox_points": [
+                387.41,
+                296.23,
+                579.46,
+                296.23
+              ]
+            },
+            {
+              "color": "#2DA8DF",
+              "bbox_points": [
+                647.84,
+                495.0,
+                688.31,
+                621.97
+              ]
+            }
+          ],
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                413,
+                293,
+                426,
+                299
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#28A8E0": 2070
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                646,
+                341,
+                653,
+                365
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#2DA7DF": 3915,
+                "#2BA7DF": 1100
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                648,
+                437,
+                653,
+                451
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#2BA7DF": 2036
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                664,
+                620,
+                681,
+                625
+              ],
+              "pixels_per_point": 6,
+              "rendered_palette_pixels": {
+                "#2DA7DF": 1696
+              }
+            }
+          ],
+          "alternate_stroke": {
+            "color": "#29A8E0",
+            "drawn_section": "Le Locle–La Chaux-de-Fonds, gare"
+          },
+          "printed_badge_sample": {
+            "page": 1,
+            "bbox_points": [
+              229,
+              779,
+              250,
+              791
+            ],
+            "pixels_per_point": 6,
+            "rendered_palette_pixels": {
+              "#25A9E1": 5335,
+              "#FFFFFF": 1071
+            }
+          }
+        },
+        "matched_gtfs_stops": [
+          "Neuchâtel, gare sud",
+          "Neuchâtel, Place Pury",
+          "La Chaux-de-Fonds, Morgarten",
+          "Le Locle, Technicum"
+        ],
+        "first_service_date": "2026-12-18",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 98,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "method": "Die öffentliche transN-Linienauskunft zeigt die Plakette 450 in Blau mit weisser Schrift. Die vier Kurse im amtlichen Feld 21.450 sichern Beziehung und Betreibereinheit. Die Streckenstriche wurden in der datierten Nachtverkehrskarte separat geprüft. Die digitale Plakette und die Plakette auf der Nachtverkehrskarte verwenden unterschiedliche Blautöne."
+      },
+      "visible_change": true
+    }
+  },
+  "verification": {
+    "catalog_copies_written_together": true,
+    "publish_target": "next joint weekly publication",
+    "npm_test": {
+      "files_passed": 8,
+      "files_failed": 0
+    },
+    "npm_check": "passed",
+    "identical_catalog_and_evidence_copies": true
+  }
+}
