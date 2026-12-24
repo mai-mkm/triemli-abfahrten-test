@@ -1,0 +1,2909 @@
+{
+  "started_at": "2026-12-24T08:57:44+01:00",
+  "checked_at": "2026-12-24T09:07:16+01:00",
+  "elapsed_seconds_through_catalog_preparation": 573,
+  "review_baseline": "7334d82a4b0d64cf5fd86163f383f7ab01a5b0c2",
+  "published_baseline": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "prior_basis": "docs/line-color-audits/2026-12-23-current-line-maps-review.json",
+  "timetable_year": 2027,
+  "summary": {
+    "cases_checked": 14,
+    "new_confirmed_palettes": 5,
+    "new_estimates": 2,
+    "verified_route_specific_or_cantonal_strokes": 5,
+    "approximate_route_specific_strokes": 1,
+    "open_cases_checked": 9,
+    "enriched_shared_geometry_routes": 2,
+    "week_total": 225,
+    "week_goal": 200,
+    "open_cases": 136,
+    "open_route_variants": 154,
+    "matched_public_departures": 24,
+    "previous_source_refresh": {
+      "same": 56
+    }
+  },
+  "scope": "Öffentliche Netzpläne, Linienfahrpläne und Streckengeometrien im Wallis.",
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Kein öffentlich lesbarer V3-Export gefunden."
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "814",
+        "700",
+        "483"
+      ],
+      "route_id": "92-483-C-j27-1",
+      "operator": "RegionAlps Bus",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FCC212",
+          "#221E1F"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Turtmann–Ergisch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                724,
+                495.6,
+                728,
+                496.4
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 480
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                724,
+                510.62,
+                727,
+                511.27
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 324
+              }
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "483",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.483.pdf",
+          "document_sha256": "e13693cb1a3d33c1d3fee2e31cab5a445ba5702d995fcc3719e3a43377e4a96d"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            731.7,
+            500.03,
+            740.26,
+            506.07
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2585,
+            "#221E1F": 1155
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Turtmann–Ergisch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                724,
+                495.6,
+                728,
+                496.4
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 480
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                724,
+                510.62,
+                727,
+                511.27
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 324
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Das Jahresfahrplanfeld 12.483 nennt dieselben Orte und die Auskunft führt RegionAlps Bus bis Ergisch.",
+        "matched_gtfs_stops": [
+          "Turtmann, Seilbahn LTUO",
+          "Turtmann, Bahnhof",
+          "Ergisch, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Ergisch, Dorf",
+          "Turtmann, Bahnhof",
+          "Turtmann, Seilbahn LTUO"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Seilbahn+LTUO&datetime=2026-12-24+09%3A14&limit=28",
+            "response_sha256": "0d0ea58d9b7a15016c71324345fe923ae136c0eebf3cb09b559c7f413e17dd0e",
+            "station": "Turtmann, Seilbahn LTUO",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.2.j27",
+            "course": "808",
+            "display": {
+              "name": "000808",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Turtmann, Bahnhof",
+              "time": "2026-12-24T09:17:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Bahnhof&datetime=2026-12-24+09%3A33&limit=28",
+            "response_sha256": "eb1c9c55d532000e11a6647e47322a068799259b5a2cff1463d227a4d3b077d4",
+            "station": "Turtmann, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.18.j27",
+            "course": "809",
+            "display": {
+              "name": "000809",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Turtmann, Seilbahn LTUO",
+              "time": "2026-12-24T09:36:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Seilbahn+LTUO&datetime=2026-12-24+11%3A22&limit=28",
+            "response_sha256": "de38ca298fa9b5b76effe3c905146190c51c26c2f26709ee5abaf1a11185982b",
+            "station": "Turtmann, Seilbahn LTUO",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.5.j27",
+            "course": "812",
+            "display": {
+              "name": "000812",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Ergisch, Dorf",
+              "time": "2026-12-24T11:25:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Ergisch%2C+Dorf&datetime=2026-12-24+18%3A02&limit=28",
+            "response_sha256": "4ead87179bac83e4ae228bebe0f0925487497ceb1aef6b080dc6fee513577a0c",
+            "station": "Ergisch, Dorf",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.23.j27",
+            "course": "819",
+            "display": {
+              "name": "000819",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Turtmann, Bahnhof",
+              "time": "2026-12-24T18:05:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      }
+    },
+    {
+      "identity": [
+        "814",
+        "700",
+        "494"
+      ],
+      "route_id": "92-494-j27-1",
+      "operator": "RegionAlps Bus",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FCC212",
+          "#221E1F"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Raron–St. German",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                805.62,
+                457,
+                806.3,
+                461
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 270
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                799.8,
+                465.6,
+                802.3,
+                466.27
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 243
+              }
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "494",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.494.pdf",
+          "document_sha256": "372e39dd4a2d3c3dc0443ca3c3dc046fb54599ff6054b0c00dab209e119d0133"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            791.7,
+            462.98,
+            800.26,
+            469.02
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2686,
+            "#221E1F": 1166
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Raron–St. German",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                805.62,
+                457,
+                806.3,
+                461
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 270
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                799.8,
+                465.6,
+                802.3,
+                466.27
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 243
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Fahrplanfeld 12.494 und die öffentliche Auskunft bestätigen RegionAlps Bus auf dem Korridor Gampel-Steg–Raron–St. German.",
+        "matched_gtfs_stops": [
+          "Gampel-Steg, Bahnhof",
+          "Raron, Bahnhof",
+          "St. German, Dorfplatz",
+          "Niedergesteln, Industrie"
+        ],
+        "gtfs_destinations": [
+          "Gampel-Steg, Bahnhof",
+          "Niedergesteln, Industrie",
+          "Raron, Bahnhof",
+          "Raron, Schulhaus",
+          "St. German, Dorfplatz",
+          "Steg VS, Kirche"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Raron%2C+Bahnhof&datetime=2026-12-24+11%3A17&limit=28",
+            "response_sha256": "ed7c6747f61acb72b7789dad634d81666025f16293c494896f17491e0feb0535",
+            "station": "Raron, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-494.1.TA.1.j27",
+            "course": "82417",
+            "display": {
+              "name": "082417",
+              "category": "B",
+              "number": "494",
+              "operator": "RA/bus",
+              "to": "St. German, Dorfplatz",
+              "time": "2026-12-24T11:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+German%2C+Dorfplatz&datetime=2026-12-24+11%3A27&limit=28",
+            "response_sha256": "a22f19a225e1e8f59b561c4c7a26194c15480fb6502fab4ada962d9202747aea",
+            "station": "St. German, Dorfplatz",
+            "gtfs_trip_id": ".ojp-92-494.1.TA.39.j27",
+            "course": "82416",
+            "display": {
+              "name": "082416",
+              "category": "B",
+              "number": "494",
+              "operator": "RA/bus",
+              "to": "Steg VS, Kirche",
+              "time": "2026-12-24T11:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      }
+    },
+    {
+      "identity": [
+        "211",
+        "715",
+        "529"
+      ],
+      "route_id": "92-529-A-j27-1",
+      "operator": "Raron-Unterbäch",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FCC212",
+          "#221E1F"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Eischoll–Unterbäch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                755,
+                510.3,
+                758,
+                511.6
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 170
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                772,
+                510.3,
+                775,
+                511.6
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 572
+              }
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "529",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.529.pdf",
+          "document_sha256": "99a9341612b2c97900199391731f6e48aebfadc32bca807a63930214e1b6eb11"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            761.59,
+            507.67,
+            770.15,
+            513.71
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2688,
+            "#221E1F": 1101
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Eischoll–Unterbäch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                755,
+                510.3,
+                758,
+                511.6
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 170
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                772,
+                510.3,
+                775,
+                511.6
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 572
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Der aktuelle Unterbächer Winterfahrplan und die zwei Kurse 3 und 7 am 30. Dezember bestätigen die Rufbuslinie von Raron-Unterbäch. Das Fahrplanfeld des Vorjahres stützt die Streckenkontinuität.",
+        "current_local_winter_timetable": {
+          "url": "https://unterbaech.ch/unterbaech/winter/skibus/",
+          "document_sha256": "43d57002fdbfeb2af85817a5c5d9acf37ce06dc2a65d65dddcae99737af69239"
+        },
+        "official_timetable_field_edition": 2026,
+        "cross_check_window": [
+          "2026-12-30",
+          "2027-03-10"
+        ],
+        "matched_gtfs_stops": [
+          "Unterbäch (Bergstation)",
+          "Eischoll (Bergstation)",
+          "Bürchen, Ronalp",
+          "Ergisch, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Eischoll (Bergstation)",
+          "Ergisch, Dorf",
+          "Unterbäch (Bergstation)"
+        ],
+        "first_service_date": "2026-12-30",
+        "last_service_date": "2027-10-06",
+        "scheduled_service_days": 24,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unterb%C3%A4ch+%28Bergstation%29&datetime=2026-12-30+09%3A57&limit=28",
+            "response_sha256": "702874956e01201dd91cd463a1c909802541fc2a804aeb1dcd88e718debe66f3",
+            "station": "Unterbäch (Bergstation)",
+            "gtfs_trip_id": ".ojp-92-529-A.1.TA.3.j27",
+            "course": "3",
+            "display": {
+              "name": "000003",
+              "category": "RUB",
+              "number": "529",
+              "operator": "LRU",
+              "to": "Eischoll (Bergstation)",
+              "time": "2026-12-30T10:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unterb%C3%A4ch+%28Bergstation%29&datetime=2026-12-30+16%3A17&limit=28",
+            "response_sha256": "4b002169038b12b75869c5ee0c6532aa486b55cae47bef930b5941ae612b76df",
+            "station": "Unterbäch (Bergstation)",
+            "gtfs_trip_id": ".ojp-92-529-A.1.TA.4.j27",
+            "course": "7",
+            "display": {
+              "name": "000007",
+              "category": "RUB",
+              "number": "529",
+              "operator": "LRU",
+              "to": "Eischoll (Bergstation)",
+              "time": "2026-12-30T16:20:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      }
+    },
+    {
+      "identity": [
+        "851",
+        "700",
+        "142"
+      ],
+      "route_id": "92-142-A-j27-1",
+      "operator": "Automobildienst Matterhorn Gotthard Bahn (fo auto)",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FCC212",
+          "#221E1F"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Buskorridor Brig Richtung Fiesch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                962,
+                470.57,
+                966,
+                471.34
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 528
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                998,
+                453.6,
+                1001,
+                455.85
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 558
+              }
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "142",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/142.pdf",
+          "document_sha256": "c9bbede814ae9198e80d01afc4b7dca0c590b1a775f76bfcd04b10afeb7d41c8"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            966.71,
+            467.94,
+            975.24,
+            473.98
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2894,
+            "#221E1F": 982
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Buskorridor Brig Richtung Fiesch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                962,
+                470.57,
+                966,
+                471.34
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 528
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                998,
+                453.6,
+                1001,
+                455.85
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 558
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Die Auskunft bestätigt den durchgehenden Kurs 509502 Brig–Fiesch und den Teilkurs 509506 Brig–Naters als Bus 142 von MGB/Auto. Das gleichlautende Fahrplanfeld dokumentiert den Bahn- und Buskorridor. Andere Kartenplaketten mit der Nummer 142 wurden über die geografische Lage abgegrenzt.",
+        "matched_gtfs_stops": [
+          "Brig, Bahnhof",
+          "Naters, Massegga",
+          "Bitsch, Bahnhof",
+          "Fiesch, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Brig, Bahnhof",
+          "Fiesch, Bahnhof",
+          "Naters, Massegga"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Brig%2C+Bahnhof&datetime=2026-12-24+16%3A50&limit=28",
+            "response_sha256": "3c23febd0294ed82f7c62980feb6651796a9c22333c577cd182e297c2ff14f5b",
+            "station": "Brig, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-142-A.1.TA.9.j27",
+            "course": "509506",
+            "display": {
+              "name": "509506",
+              "category": "B",
+              "number": "142",
+              "operator": "MGB/Auto",
+              "to": "Naters, Massegga",
+              "time": "2026-12-24T16:53:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Fiesch%2C+Bahnhof&datetime=2026-12-25+03%3A52&limit=28",
+            "response_sha256": "5afce115239489ffaff98fb8a49534e0df88ba363f96eb9f15a29bdcfa811d2f",
+            "station": "Fiesch, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-142-A.1.TA.3.j27",
+            "course": "509501",
+            "display": {
+              "name": "509501",
+              "category": "B",
+              "number": "142",
+              "operator": "MGB/Auto",
+              "to": "Brig, Bahnhof",
+              "time": "2026-12-25T03:55:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Brig%2C+Bahnhof&datetime=2026-12-25+05%3A22&limit=28",
+            "response_sha256": "8ea18f295f142df16d87c8584a458284e0cf1d7632250379d5672c1368a7ab32",
+            "station": "Brig, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-142-A.1.TA.19.j27",
+            "course": "509502",
+            "display": {
+              "name": "509502",
+              "category": "B",
+              "number": "142",
+              "operator": "MGB/Auto",
+              "to": "Fiesch, Bahnhof",
+              "time": "2026-12-25T05:25:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      }
+    },
+    {
+      "identity": [
+        "853",
+        "700",
+        "365"
+      ],
+      "route_id": "92-365-j27-1",
+      "operator": "Theytaz Excursions Sion",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#092E41"
+        ],
+        "line_geometry": {
+          "url": "https://static.mycity.travel/manage/uploads/9/67/299073/2/plan-skibus.pdf",
+          "document_sha256": "c075e2cde2665f1b0a43c022cbed4f7d63f8017044a557912f19dea68a00e82c",
+          "scope": "route_specific",
+          "status": "raster_approximation",
+          "color": "#E10E2E",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                408,
+                346.5,
+                434,
+                356
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 3597,
+              "median_rgb": [
+                226,
+                14,
+                42
+              ],
+              "median_color": "#E20E2A"
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                552,
+                319,
+                566,
+                337
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 2646,
+              "median_rgb": [
+                222,
+                14,
+                46
+              ],
+              "median_color": "#DE0E2E"
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                282,
+                238,
+                312,
+                249
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 4711,
+              "median_rgb": [
+                225,
+                16,
+                52
+              ],
+              "median_color": "#E11034"
+            }
+          ],
+          "drawn_section": "Parking Magrappé–Télécabine–Bif. Clèbes und Ortsrundfahrt"
+        }
+      },
+      "evidence": {
+        "url": "https://static.mycity.travel/manage/uploads/9/67/299072/8/horaires-skibus-2026-2027.pdf",
+        "document_sha256": "21fbc7036787f24b11d8f8714fe779f0590ce23114f7a0060325e70520f31927",
+        "official_service_page": {
+          "url": "https://www.veysonnaz.ch/fr/P76190/skibus-de-veysonnaz",
+          "document_sha256": "d28f8fc9a1e822ac559a8ebd867ab07291c07cd25c3448df01e4f9ecdff0fc8b"
+        },
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.365.pdf",
+          "document_sha256": "1595e6b82d66eed929933a89d043581b9b27f9f4199d1932f80a776c9f6617b8"
+        },
+        "published_name": "SKIBUS VEYSONNAZ",
+        "timetable_validity": [
+          "2026-12-19",
+          "2027-04-11"
+        ],
+        "badge_basis": "published_named_line_heading",
+        "heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            309,
+            35.5,
+            542,
+            63
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 380378,
+            "#092E41": 129039
+          }
+        },
+        "geometry": {
+          "url": "https://static.mycity.travel/manage/uploads/9/67/299073/2/plan-skibus.pdf",
+          "document_sha256": "c075e2cde2665f1b0a43c022cbed4f7d63f8017044a557912f19dea68a00e82c",
+          "scope": "route_specific",
+          "status": "raster_approximation",
+          "color": "#E10E2E",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                408,
+                346.5,
+                434,
+                356
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 3597,
+              "median_rgb": [
+                226,
+                14,
+                42
+              ],
+              "median_color": "#E20E2A"
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                552,
+                319,
+                566,
+                337
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 2646,
+              "median_rgb": [
+                222,
+                14,
+                46
+              ],
+              "median_color": "#DE0E2E"
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                282,
+                238,
+                312,
+                249
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 4711,
+              "median_rgb": [
+                225,
+                16,
+                52
+              ],
+              "median_color": "#E11034"
+            }
+          ],
+          "drawn_section": "Parking Magrappé–Télécabine–Bif. Clèbes und Ortsrundfahrt"
+        },
+        "method": "Der gültige Skibusfahrplan bezeichnet das konkrete Angebot in dunkelblauer Schrift auf Weiss. Das amtliche Feld 12.365 und die Auskunft bestätigen Fahrtzeiten, Linie und Theytaz. Die offiziell verlinkte Rasterkarte zeigt den Fahrweg in Rot. Der Rotton ist eine Näherung der sichtbaren Strecke.",
+        "matched_gtfs_stops": [
+          "Veysonnaz, parking Magrappé",
+          "Veysonnaz, télécabine",
+          "Veysonnaz, bif. Clèbes",
+          "Veysonnaz, ch. de Pra",
+          "Veysonnaz, Greppon Blanc"
+        ],
+        "gtfs_destinations": [
+          "Veysonnaz, bif. Clèbes",
+          "Veysonnaz, parking Magrappé",
+          "Veysonnaz, station"
+        ],
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2027-04-11",
+        "scheduled_service_days": 114,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Veysonnaz%2C+parking+Magrapp%C3%A9&datetime=2026-12-24+09%3A17&limit=28",
+            "response_sha256": "09fc0b83eb4b1110350a9d73f1553203dfec6a6bc03541b3fc65d2bcb852828c",
+            "station": "Veysonnaz, parking Magrappé",
+            "gtfs_trip_id": ".ojp-92-365.1.TA.14.j27",
+            "course": "6504",
+            "display": {
+              "name": "006504",
+              "category": "B",
+              "number": "365",
+              "operator": "TSD-asdt",
+              "to": "Veysonnaz, station",
+              "time": "2026-12-24T09:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Veysonnaz%2C+l%27Arge&datetime=2026-12-24+09%3A29&limit=28",
+            "response_sha256": "588e9c055d369160955fe2124da58b8f992906a7f9dab388855455409e3da9d6",
+            "station": "Veysonnaz, l'Arge",
+            "gtfs_trip_id": ".ojp-92-365.1.TA.1.j27",
+            "course": "6505",
+            "display": {
+              "name": "006505",
+              "category": "B",
+              "number": "365",
+              "operator": "TSD-asdt",
+              "to": "Veysonnaz, parking Magrappé",
+              "time": "2026-12-24T09:32:00+0100"
+            }
+          }
+        ],
+        "type": "official_current_named_line_heading_and_route_geometry"
+      }
+    },
+    {
+      "identity": [
+        "835",
+        "700",
+        "226"
+      ],
+      "route_id": "92-226-B-j27-1",
+      "operator": "Service d'automobiles TMR",
+      "outcome": "estimated",
+      "appearance": {
+        "effective_badge": [
+          "#F5821F",
+          "#231F20"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "color": "#F5821F",
+          "scope": "route_specific",
+          "drawn_section": "Salvan–Les Granges–Les Marécottes Télécabine",
+          "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+          "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                294,
+                60.24,
+                304.7,
+                60.64
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 774
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                175,
+                89,
+                186,
+                90
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 1557
+              }
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+        "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+        "operator_or_partner_index": {
+          "url": "https://www.verticalp-lesmarecottes.ch/fr/navette-gratuite-gare-parking-telecabine-fp101018",
+          "document_sha256": "4f3c46be12ccae189abab44822c632cb780f3f18a36432c721be99eb0c43b83d"
+        },
+        "winter_operating_window": [
+          "2026-12-24",
+          "2027-03-28"
+        ],
+        "geometry": {
+          "status": "confirmed",
+          "color": "#F5821F",
+          "scope": "route_specific",
+          "drawn_section": "Salvan–Les Granges–Les Marécottes Télécabine",
+          "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+          "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                294,
+                60.24,
+                304.7,
+                60.64
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 774
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                175,
+                89,
+                186,
+                90
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 1557
+              }
+            }
+          ]
+        },
+        "printed_heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            76,
+            209,
+            160,
+            217
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#E7E8E8": 39482,
+            "#DF771C": 8633
+          }
+        },
+        "method": "Der Wintersaisonplan zeigt den einzelnen Fahrweg Salvan–Les Granges–Télécabine in Orange. Die Legende und die Fahrplantabellen stimmen mit den öffentlich sichtbaren Kursen der 226 überein. Orange dient als geschätzter Plakettenhintergrund. Dunkle, kontrastreiche Schrift folgt der Beschriftung im Fahrplan. Eine eigene Nummernplakette fehlt.",
+        "matched_gtfs_stops": [
+          "Salvan, Le Tinderet",
+          "Salvan, Le Carre",
+          "Les Granges (Salvan), bif.",
+          "Les Marécottes, télécabine"
+        ],
+        "gtfs_destinations": [
+          "Les Marécottes, télécabine",
+          "Salvan, Le Carre",
+          "Salvan, Le Tinderet"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-03-28",
+        "scheduled_service_days": 98,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Les+Mar%C3%A9cottes%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+09%3A15&limit=28",
+            "response_sha256": "7c86a73550f4f144086be3e290618010e8f0df96bb8b56437fe552febeead534",
+            "station": "Les Marécottes, télécabine",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.33.j27",
+            "course": "22602",
+            "display": {
+              "name": "022602",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Salvan, Le Tinderet",
+              "time": "2026-12-24T09:18:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Salvan%2C+Le+Tinderet&datetime=2026-12-24+09%3A27&limit=28",
+            "response_sha256": "8228fdc4e42c6b97f7307be37bfeff43db2dd30967cc0d9c2e8264746a8f60df",
+            "station": "Salvan, Le Tinderet",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.26.j27",
+            "course": "22603",
+            "display": {
+              "name": "022603",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Les Marécottes, télécabine",
+              "time": "2026-12-24T09:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_route_stroke_with_estimated_badge"
+      }
+    },
+    {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "route_id": "92-641-j27-1",
+      "operator": "Aletsch-Express Riederalp-Bettmeralp",
+      "outcome": "estimated",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#4C4C4E"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://damstorage.destination.one/4B0C947A318B07E29358C3DD4D41AEF9BA1E78A443796FF26A108C963A862E66.pdf",
+        "document_sha256": "4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66",
+        "public_index": {
+          "url": "https://www.aletscharena.ch/planen-buchen/angebote-erlebnisse/aletsch-express",
+          "document_sha256": "2a32b547eeb94d49ac3a9116d15781c6419233d0184043b9467822b6a08444b7"
+        },
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.641.pdf",
+          "document_sha256": "1f91f48b6721bbba7755e6bba59a6d328e218ac45ab26f2f3539eb145cf4fe24"
+        },
+        "source_season": "2026-Sommer",
+        "historical_heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            57,
+            73,
+            475,
+            128
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 1111372,
+            "#4C4C4E": 730525
+          }
+        },
+        "method": "Der weiterhin offiziell verlinkte Sommerfahrplan benennt den Aletsch Express in dunkelgrauer Schrift auf Weiss. Das amtliche Fahrplanfeld 12.641 belegt dasselbe Busangebot zwischen Riederalp und Bettmeralp im Jahr 2027. Die bisherigen Farben des Liniennamens dienen als Schätzung bis zur neuen Saisondarstellung.",
+        "matched_gtfs_stops": [
+          "Bettmeralp",
+          "Riederalp West"
+        ],
+        "gtfs_destinations": [
+          "Bettmeralp",
+          "Riederalp West"
+        ],
+        "first_service_date": "2027-06-05",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 142,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "older_official_named_route_heading_estimate"
+      }
+    },
+    {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "route_id": "92-393-A-j27-1",
+      "operator": "Bus de la commune de Riddes",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#E3001B",
+          "#FFFFFF"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        }
+      },
+      "evidence": {
+        "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+        "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.393.pdf",
+          "document_sha256": "04b9de1872ec81fae21341df6a5c7d1834fab8826e3b8bea85f2a52cc51954e5"
+        },
+        "local_index": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "geometry": {
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        },
+        "method": "Die aktuelle Betreiberkarte weist dem gemeinsamen Layer beider Skibusstrecken Rot zu. Die gerichteten Farbfelder der Saisonfahrpläne bezeichnen Fahrtziele. Für eine separate Nummernplakette bleibt Rot mit Weiss eine Schätzung.",
+        "matched_gtfs_stops": [
+          "La Tzoumaz, télécabine",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, Larzine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, La Maya",
+          "La Tzoumaz, Les Ravires",
+          "La Tzoumaz, Prés Laurent",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+09%3A22&limit=28",
+            "response_sha256": "97a58967576bc1befe8c86dc9585cc98cc490f842261c8672e63336f8fd1f3b2",
+            "station": "La Tzoumaz, télécabine",
+            "gtfs_trip_id": ".ojp-92-393-A.1.TA.38.j27",
+            "course": "12",
+            "display": {
+              "name": "000012",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T09:25:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A02&limit=28",
+            "response_sha256": "ce3a79c569419a01e9e78d5aec916f5a605ee3bd0b812d92b548d10d4b57101f",
+            "station": "La Tzoumaz, télécabine",
+            "gtfs_trip_id": ".ojp-92-393-A.1.TA.27.j27",
+            "course": "22",
+            "display": {
+              "name": "000022",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, La Maya",
+              "time": "2026-12-24T10:05:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "route_id": "92-394-A-j27-1",
+      "operator": "Bus de la commune de Riddes",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#E3001B",
+          "#FFFFFF"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        }
+      },
+      "evidence": {
+        "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+        "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.394.pdf",
+          "document_sha256": "90b1f70b33ed54bf332d8cf0f1820322a2c4c4e00f07ec7a2dd586fbf2a186db"
+        },
+        "local_index": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "geometry": {
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        },
+        "method": "Die aktuelle Betreiberkarte weist dem gemeinsamen Layer beider Skibusstrecken Rot zu. Die gerichteten Farbfelder der Saisonfahrpläne bezeichnen Fahrtziele. Für eine separate Nummernplakette bleibt Rot mit Weiss eine Schätzung.",
+        "matched_gtfs_stops": [
+          "La Tzoumaz, télécabine",
+          "La Tzoumaz, Vouatère",
+          "La Tzoumaz, Les Portes"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, télécabine"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+09%3A07&limit=28",
+            "response_sha256": "f8f2eafe2e471b12e2497b950cfe57cca42dfaaf663a89a41247c079cfba9415",
+            "station": "La Tzoumaz, télécabine",
+            "gtfs_trip_id": ".ojp-92-394-A.1.TA.15.j27",
+            "course": "5",
+            "display": {
+              "name": "000005",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, Les Portes",
+              "time": "2026-12-24T09:10:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Les+Portes&datetime=2026-12-24+09%3A17&limit=28",
+            "response_sha256": "3df98733aa41ae9066dfba77068c98d06b002d31e8e4b0886e003115079c387d",
+            "station": "La Tzoumaz, Les Portes",
+            "gtfs_trip_id": ".ojp-92-394-A.1.TA.79.j27",
+            "course": "6",
+            "display": {
+              "name": "000006",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T09:20:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "route_id": "92-258-A-j27-1",
+      "operator": "Service d'automobiles TMR",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/Mobility-2026-hiver-WEB.pdf",
+        "document_sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326",
+        "related_sources": [
+          {
+            "url": "https://www.tmrsa.ch/bus-navettes-verbier/",
+            "document_sha256": "6076b74661aa02eb2af0fdb4df591a74e7b99b0b0f71c77a06b7c08b61b7a27c"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.258.pdf",
+            "document_sha256": "124ff6f7c74065dcca1c3e3523ea09aff53a5ea20ba74e814e9cce43bbe886e8"
+          }
+        ],
+        "named_heading_sample": {
+          "page": 2,
+          "bbox_points": [
+            841,
+            527,
+            1006,
+            544
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 183684,
+            "#1C1C1B": 35695
+          }
+        },
+        "method": "Der aktuelle Winterfahrplan zeigt den Lunabus Val de Bagnes um 00.45 Uhr ab Verbier und um 01.45 Uhr ab Le Châble unter seinem Namen. Die öffentliche Auskunft bestätigt 258. Die farbigen Linienzeichen 11 und 251 im selben Prospekt gelten für separat belegte Angebote. Ein eigenes Nummernzeichen oder ein eindeutig zugeordneter Streckenstrich der 258 fehlt.",
+        "matched_gtfs_stops": [
+          "Verbier, station poste",
+          "Le Châble VS, gare",
+          "Lourtier, village"
+        ],
+        "gtfs_destinations": [
+          "Lourtier, village",
+          "Verbier, station poste"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 135,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-25+00%3A42&limit=28",
+            "response_sha256": "34b697471972fc4805b645d926214d89ee8e7003dfb769e4fa3ded59faf698d7",
+            "station": "Verbier, station poste",
+            "gtfs_trip_id": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "display": {
+              "name": "025801",
+              "category": "B",
+              "number": "258",
+              "operator": "TMR Auto",
+              "to": "Lourtier, village",
+              "time": "2026-12-25T00:45:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Le+Ch%C3%A2ble+VS%2C+gare&datetime=2026-12-25+01%3A42&limit=28",
+            "response_sha256": "d20809d8aae262e27f66f366e7898b32177d56b0c74dd413102b0402d057f4b7",
+            "station": "Le Châble VS, gare",
+            "gtfs_trip_id": ".ojp-92-258-A.1.TA.2.j27",
+            "course": "25802",
+            "display": {
+              "name": "025802",
+              "category": "B",
+              "number": "258",
+              "operator": "TMR Auto",
+              "to": "Verbier, station poste",
+              "time": "2026-12-25T01:45:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "route_id": "92-481-j27-1",
+      "operator": "Auto Leuk-Leukerbad",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+        "document_sha256": "330483e5dcf4d6ef213bda87a6f1db22e868bc19e683af149eb04720d16b5e3c",
+        "related_sources": [
+          {
+            "url": "https://leukerbad.ch/anreise",
+            "document_sha256": "65d8d7f5f196a2671dbacf9031a78a49d96865e41cea0a43b6bff7df6f10441c"
+          },
+          {
+            "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+            "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce"
+          }
+        ],
+        "method": "Die aktuellen Fahrplandaten bestätigen den Ortsbus Ringjet 481. Das amtliche Fahrplanblatt verwendet das allgemeine Layout. Der Kantonsnetzplan zeigt die Nummer 481 nicht. Weiss mit Schwarz bleibt der Rückfallwert.",
+        "matched_gtfs_stops": [
+          "Leukerbad, Busterminal",
+          "Leukerbad, Schulen",
+          "Leukerbad, Obere Maressen"
+        ],
+        "gtfs_destinations": [
+          "Leukerbad, Busterminal",
+          "Leukerbad, Obere Maressen"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-24+09%3A07&limit=28",
+            "response_sha256": "054f8ff45fdedd7da052d349aba2a5819e551833118ef3296ce92d22e4412771",
+            "station": "Leukerbad, Busterminal",
+            "gtfs_trip_id": ".ojp-92-481.1.TA.217.j27",
+            "course": "48405",
+            "display": {
+              "name": "048405",
+              "category": "B",
+              "number": "481",
+              "operator": "LLB",
+              "to": "Leukerbad, Obere Maressen",
+              "time": "2026-12-24T09:10:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Obere+Maressen&datetime=2026-12-24+09%3A07&limit=28",
+            "response_sha256": "9371e4cc5e4c2d4d7a98fe945042ac7a25db23c92cc37188ae6544036482012c",
+            "station": "Leukerbad, Obere Maressen",
+            "gtfs_trip_id": ".ojp-92-481.1.TA.432.j27",
+            "course": "48106",
+            "display": {
+              "name": "048106",
+              "category": "B",
+              "number": "481",
+              "operator": "LLB",
+              "to": "Leukerbad, Busterminal",
+              "time": "2026-12-24T09:10:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "route_id": "92-517-A-j27-1",
+      "operator": "Stalden-Gspon",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf",
+        "document_sha256": "2d9140783c808c6a568d716942282407c7fafa5faa6a46faa8fecb30354123bd",
+        "related_sources": [
+          {
+            "url": "https://staldenried.ch/fahrplanwechsel-am-sonntag-13-dezember-2026/",
+            "document_sha256": "20919742aec8f351c264b48b02833deb5c44781ea6beeff17862247918549b63"
+          },
+          {
+            "url": "https://d1oh1gq3c6bbc1.cloudfront.net/public/media/47cd717c9bfa50a3e6c2be8dab245984e437d6bcd0c07236acfbfa01d19a59e8-321340.pdf",
+            "document_sha256": "47cd717c9bfa50a3e6c2be8dab245984e437d6bcd0c07236acfbfa01d19a59e8"
+          },
+          {
+            "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+            "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce"
+          }
+        ],
+        "method": "Amtlicher Fahrplan und öffentliche Auskunft belegen den Rufbus von Stalden-Gspon. Der kommunal veröffentlichte Fahrplan betrifft die Luftseilbahn und liefert für den Rufbus keine Farbzuordnung. Weiss mit Schwarz bleibt der Rückfallwert.",
+        "matched_gtfs_stops": [
+          "Staldenried, Z'Furrersch Hüs",
+          "Staldenried, Bätzia",
+          "Staldenried, Räbwier"
+        ],
+        "gtfs_destinations": [
+          "Staldenried, Räbwier"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Staldenried%2C+Z%27Furrersch+H%C3%BCs&datetime=2026-12-25+06%3A49&limit=28",
+            "response_sha256": "316b844e98256582c7b38cddd0891cd81cacb6e5aefd831272f5ef6086014426",
+            "station": "Staldenried, Z'Furrersch Hüs",
+            "gtfs_trip_id": ".ojp-92-517-A.1.TA.1.j27",
+            "course": "101",
+            "display": {
+              "name": "000101",
+              "category": "B",
+              "number": "517",
+              "operator": "LSG",
+              "to": "Staldenried, Räbwier",
+              "time": "2026-12-25T06:52:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "route_id": "92-224-6-j27-1",
+      "operator": "Busbetrieb Oberems-Gruben",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/2246.pdf",
+        "document_sha256": "ec72254497c7e6eec42c648fe62a63f50bc07e5f0a50fdad3aa86c2750229af8",
+        "related_sources": [
+          {
+            "url": "https://alplift.ch/horaire-fahrplan",
+            "document_sha256": "7c935c1b1eef422862a29af50299fe1f6174539e9ba2ff9d4b6bbcaaaa6c2b96"
+          },
+          {
+            "url": "https://www.oberems.ch/",
+            "document_sha256": "0227b74f298960291b8894bc97ea056953ae94652d9ea5f9b30ff643cbeaf1ee"
+          },
+          {
+            "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+            "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce"
+          }
+        ],
+        "method": "Das amtliche Feld 2246 belegt den saisonalen Busbetrieb Oberems–Gruben. Das Betreiberangebot führt den Bus im Fahrplan auf. Ein eigenes Farbpaar für den Sommerbus ist noch offen. Das Fahrplanfeld benennt die Betriebseinheit ALPLIFT AG LTUO.",
+        "matched_gtfs_stops": [
+          "Oberems, Seilbahn",
+          "Gruben VS"
+        ],
+        "gtfs_destinations": [
+          "Gruben VS",
+          "Oberems, Seilbahn"
+        ],
+        "first_service_date": "2027-06-12",
+        "last_service_date": "2027-09-12",
+        "scheduled_service_days": 93,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": []
+      }
+    },
+    {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "route_id": "92-256-j27-1",
+      "operator": "Service d'automobiles TMR",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://www.tmrsa.ch/navettes-cabane-de-brunet/",
+        "document_sha256": "73f0d564dad68a24721deee9d0fd8ca9f9410a1f3838075ecf0641b9c6157961",
+        "related_sources": [
+          {
+            "url": "https://www.tmrsa.ch/bus-entremont/",
+            "document_sha256": "a3f56bcf6452e23a30fc29a131eb7d8a661b84e867bd0c6d132346a470dd1ff1"
+          },
+          {
+            "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+            "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce"
+          }
+        ],
+        "method": "TMR bestätigt die saisonale Brunet-Navette. Der aktuelle GTFS enthält die Variante über Lourtier und Fionnay. Für die konkrete Liniennummer und den Streckenstrich fehlt die verknüpfte Fahrgastdarstellung der Sommersaison 2027.",
+        "matched_gtfs_stops": [
+          "Lourtier, Cabane Brunet",
+          "Lourtier, La Barmasse",
+          "Fionnay",
+          "Bonatchiesse"
+        ],
+        "gtfs_destinations": [
+          "Bonatchiesse",
+          "Fionnay",
+          "Lourtier, Cabane Brunet",
+          "Lourtier, La Barmasse"
+        ],
+        "first_service_date": "2027-06-12",
+        "last_service_date": "2027-09-20",
+        "scheduled_service_days": 59,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": []
+      }
+    }
+  ],
+  "route_changes": {
+    "92-483-C-j27-1": {
+      "identity": [
+        "814",
+        "700",
+        "483"
+      ],
+      "before": {
+        "line": "483",
+        "status": "default"
+      },
+      "after": {
+        "line": "483",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "483",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.483.pdf",
+          "document_sha256": "e13693cb1a3d33c1d3fee2e31cab5a445ba5702d995fcc3719e3a43377e4a96d"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            731.7,
+            500.03,
+            740.26,
+            506.07
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2585,
+            "#221E1F": 1155
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Turtmann–Ergisch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                724,
+                495.6,
+                728,
+                496.4
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 480
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                724,
+                510.62,
+                727,
+                511.27
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 324
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Das Jahresfahrplanfeld 12.483 nennt dieselben Orte und die Auskunft führt RegionAlps Bus bis Ergisch.",
+        "matched_gtfs_stops": [
+          "Turtmann, Seilbahn LTUO",
+          "Turtmann, Bahnhof",
+          "Ergisch, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Ergisch, Dorf",
+          "Turtmann, Bahnhof",
+          "Turtmann, Seilbahn LTUO"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Seilbahn+LTUO&datetime=2026-12-24+09%3A14&limit=28",
+            "response_sha256": "0d0ea58d9b7a15016c71324345fe923ae136c0eebf3cb09b559c7f413e17dd0e",
+            "station": "Turtmann, Seilbahn LTUO",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.2.j27",
+            "course": "808",
+            "display": {
+              "name": "000808",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Turtmann, Bahnhof",
+              "time": "2026-12-24T09:17:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Bahnhof&datetime=2026-12-24+09%3A33&limit=28",
+            "response_sha256": "eb1c9c55d532000e11a6647e47322a068799259b5a2cff1463d227a4d3b077d4",
+            "station": "Turtmann, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.18.j27",
+            "course": "809",
+            "display": {
+              "name": "000809",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Turtmann, Seilbahn LTUO",
+              "time": "2026-12-24T09:36:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Turtmann%2C+Seilbahn+LTUO&datetime=2026-12-24+11%3A22&limit=28",
+            "response_sha256": "de38ca298fa9b5b76effe3c905146190c51c26c2f26709ee5abaf1a11185982b",
+            "station": "Turtmann, Seilbahn LTUO",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.5.j27",
+            "course": "812",
+            "display": {
+              "name": "000812",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Ergisch, Dorf",
+              "time": "2026-12-24T11:25:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Ergisch%2C+Dorf&datetime=2026-12-24+18%3A02&limit=28",
+            "response_sha256": "4ead87179bac83e4ae228bebe0f0925487497ceb1aef6b080dc6fee513577a0c",
+            "station": "Ergisch, Dorf",
+            "gtfs_trip_id": ".ojp-92-483-C.1.TA.23.j27",
+            "course": "819",
+            "display": {
+              "name": "000819",
+              "category": "B",
+              "number": "483",
+              "operator": "RA/bus",
+              "to": "Turtmann, Bahnhof",
+              "time": "2026-12-24T18:05:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      },
+      "visible_change": true
+    },
+    "92-494-j27-1": {
+      "identity": [
+        "814",
+        "700",
+        "494"
+      ],
+      "before": {
+        "line": "494",
+        "status": "default"
+      },
+      "after": {
+        "line": "494",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "494",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.494.pdf",
+          "document_sha256": "372e39dd4a2d3c3dc0443ca3c3dc046fb54599ff6054b0c00dab209e119d0133"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            791.7,
+            462.98,
+            800.26,
+            469.02
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2686,
+            "#221E1F": 1166
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Raron–St. German",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                805.62,
+                457,
+                806.3,
+                461
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 270
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                799.8,
+                465.6,
+                802.3,
+                466.27
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 243
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Fahrplanfeld 12.494 und die öffentliche Auskunft bestätigen RegionAlps Bus auf dem Korridor Gampel-Steg–Raron–St. German.",
+        "matched_gtfs_stops": [
+          "Gampel-Steg, Bahnhof",
+          "Raron, Bahnhof",
+          "St. German, Dorfplatz",
+          "Niedergesteln, Industrie"
+        ],
+        "gtfs_destinations": [
+          "Gampel-Steg, Bahnhof",
+          "Niedergesteln, Industrie",
+          "Raron, Bahnhof",
+          "Raron, Schulhaus",
+          "St. German, Dorfplatz",
+          "Steg VS, Kirche"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Raron%2C+Bahnhof&datetime=2026-12-24+11%3A17&limit=28",
+            "response_sha256": "ed7c6747f61acb72b7789dad634d81666025f16293c494896f17491e0feb0535",
+            "station": "Raron, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-494.1.TA.1.j27",
+            "course": "82417",
+            "display": {
+              "name": "082417",
+              "category": "B",
+              "number": "494",
+              "operator": "RA/bus",
+              "to": "St. German, Dorfplatz",
+              "time": "2026-12-24T11:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+German%2C+Dorfplatz&datetime=2026-12-24+11%3A27&limit=28",
+            "response_sha256": "a22f19a225e1e8f59b561c4c7a26194c15480fb6502fab4ada962d9202747aea",
+            "station": "St. German, Dorfplatz",
+            "gtfs_trip_id": ".ojp-92-494.1.TA.39.j27",
+            "course": "82416",
+            "display": {
+              "name": "082416",
+              "category": "B",
+              "number": "494",
+              "operator": "RA/bus",
+              "to": "Steg VS, Kirche",
+              "time": "2026-12-24T11:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      },
+      "visible_change": true
+    },
+    "92-529-A-j27-1": {
+      "identity": [
+        "211",
+        "715",
+        "529"
+      ],
+      "before": {
+        "line": "529",
+        "status": "default"
+      },
+      "after": {
+        "line": "529",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "529",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.529.pdf",
+          "document_sha256": "99a9341612b2c97900199391731f6e48aebfadc32bca807a63930214e1b6eb11"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            761.59,
+            507.67,
+            770.15,
+            513.71
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2688,
+            "#221E1F": 1101
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Eischoll–Unterbäch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                755,
+                510.3,
+                758,
+                511.6
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 170
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                772,
+                510.3,
+                775,
+                511.6
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 572
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Der aktuelle Unterbächer Winterfahrplan und die zwei Kurse 3 und 7 am 30. Dezember bestätigen die Rufbuslinie von Raron-Unterbäch. Das Fahrplanfeld des Vorjahres stützt die Streckenkontinuität.",
+        "current_local_winter_timetable": {
+          "url": "https://unterbaech.ch/unterbaech/winter/skibus/",
+          "document_sha256": "43d57002fdbfeb2af85817a5c5d9acf37ce06dc2a65d65dddcae99737af69239"
+        },
+        "official_timetable_field_edition": 2026,
+        "cross_check_window": [
+          "2026-12-30",
+          "2027-03-10"
+        ],
+        "matched_gtfs_stops": [
+          "Unterbäch (Bergstation)",
+          "Eischoll (Bergstation)",
+          "Bürchen, Ronalp",
+          "Ergisch, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Eischoll (Bergstation)",
+          "Ergisch, Dorf",
+          "Unterbäch (Bergstation)"
+        ],
+        "first_service_date": "2026-12-30",
+        "last_service_date": "2027-10-06",
+        "scheduled_service_days": 24,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unterb%C3%A4ch+%28Bergstation%29&datetime=2026-12-30+09%3A57&limit=28",
+            "response_sha256": "702874956e01201dd91cd463a1c909802541fc2a804aeb1dcd88e718debe66f3",
+            "station": "Unterbäch (Bergstation)",
+            "gtfs_trip_id": ".ojp-92-529-A.1.TA.3.j27",
+            "course": "3",
+            "display": {
+              "name": "000003",
+              "category": "RUB",
+              "number": "529",
+              "operator": "LRU",
+              "to": "Eischoll (Bergstation)",
+              "time": "2026-12-30T10:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unterb%C3%A4ch+%28Bergstation%29&datetime=2026-12-30+16%3A17&limit=28",
+            "response_sha256": "4b002169038b12b75869c5ee0c6532aa486b55cae47bef930b5941ae612b76df",
+            "station": "Unterbäch (Bergstation)",
+            "gtfs_trip_id": ".ojp-92-529-A.1.TA.4.j27",
+            "course": "7",
+            "display": {
+              "name": "000007",
+              "category": "RUB",
+              "number": "529",
+              "operator": "LRU",
+              "to": "Eischoll (Bergstation)",
+              "time": "2026-12-30T16:20:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      },
+      "visible_change": true
+    },
+    "92-142-A-j27-1": {
+      "identity": [
+        "851",
+        "700",
+        "142"
+      ],
+      "before": {
+        "line": "142",
+        "status": "default"
+      },
+      "after": {
+        "line": "142",
+        "status": "official_badge",
+        "colors": [
+          "#FCC212",
+          "#221E1F"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+        "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+        "plan_valid_from": "2026-12-13",
+        "source_index": {
+          "url": "https://www.vs.ch/de/web/sdm/verkehr",
+          "document_sha256": "6dd257dff0e02c0638cd103f44fc3d86235e452452c6527f78e30efd2f6980f8"
+        },
+        "printed_line_number": "142",
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/142.pdf",
+          "document_sha256": "c9bbede814ae9198e80d01afc4b7dca0c590b1a775f76bfcd04b10afeb7d41c8"
+        },
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            966.71,
+            467.94,
+            975.24,
+            473.98
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FCC212": 2894,
+            "#221E1F": 982
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FCC212",
+          "scope": "cantonal_bus_map_style",
+          "drawn_section": "Buskorridor Brig Richtung Fiesch",
+          "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+          "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                962,
+                470.57,
+                966,
+                471.34
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 528
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                998,
+                453.6,
+                1001,
+                455.85
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FCC212": 558
+              }
+            }
+          ]
+        },
+        "method": "Die nummerierte Plakette und der getrennt gemessene Streckenstrich liegen im Walliser Kantonsnetzplan am passenden Korridor. Die Auskunft bestätigt den durchgehenden Kurs 509502 Brig–Fiesch und den Teilkurs 509506 Brig–Naters als Bus 142 von MGB/Auto. Das gleichlautende Fahrplanfeld dokumentiert den Bahn- und Buskorridor. Andere Kartenplaketten mit der Nummer 142 wurden über die geografische Lage abgegrenzt.",
+        "matched_gtfs_stops": [
+          "Brig, Bahnhof",
+          "Naters, Massegga",
+          "Bitsch, Bahnhof",
+          "Fiesch, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Brig, Bahnhof",
+          "Fiesch, Bahnhof",
+          "Naters, Massegga"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Brig%2C+Bahnhof&datetime=2026-12-24+16%3A50&limit=28",
+            "response_sha256": "3c23febd0294ed82f7c62980feb6651796a9c22333c577cd182e297c2ff14f5b",
+            "station": "Brig, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-142-A.1.TA.9.j27",
+            "course": "509506",
+            "display": {
+              "name": "509506",
+              "category": "B",
+              "number": "142",
+              "operator": "MGB/Auto",
+              "to": "Naters, Massegga",
+              "time": "2026-12-24T16:53:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Fiesch%2C+Bahnhof&datetime=2026-12-25+03%3A52&limit=28",
+            "response_sha256": "5afce115239489ffaff98fb8a49534e0df88ba363f96eb9f15a29bdcfa811d2f",
+            "station": "Fiesch, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-142-A.1.TA.3.j27",
+            "course": "509501",
+            "display": {
+              "name": "509501",
+              "category": "B",
+              "number": "142",
+              "operator": "MGB/Auto",
+              "to": "Brig, Bahnhof",
+              "time": "2026-12-25T03:55:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Brig%2C+Bahnhof&datetime=2026-12-25+05%3A22&limit=28",
+            "response_sha256": "8ea18f295f142df16d87c8584a458284e0cf1d7632250379d5672c1368a7ab32",
+            "station": "Brig, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-142-A.1.TA.19.j27",
+            "course": "509502",
+            "display": {
+              "name": "509502",
+              "category": "B",
+              "number": "142",
+              "operator": "MGB/Auto",
+              "to": "Fiesch, Bahnhof",
+              "time": "2026-12-25T05:25:00+0100"
+            }
+          }
+        ],
+        "type": "official_cantonal_badge_and_route_geometry"
+      },
+      "visible_change": true
+    },
+    "92-365-j27-1": {
+      "identity": [
+        "853",
+        "700",
+        "365"
+      ],
+      "before": {
+        "line": "365",
+        "status": "default"
+      },
+      "after": {
+        "line": "365",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#092E41"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://static.mycity.travel/manage/uploads/9/67/299072/8/horaires-skibus-2026-2027.pdf",
+        "document_sha256": "21fbc7036787f24b11d8f8714fe779f0590ce23114f7a0060325e70520f31927",
+        "official_service_page": {
+          "url": "https://www.veysonnaz.ch/fr/P76190/skibus-de-veysonnaz",
+          "document_sha256": "d28f8fc9a1e822ac559a8ebd867ab07291c07cd25c3448df01e4f9ecdff0fc8b"
+        },
+        "official_timetable_field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.365.pdf",
+          "document_sha256": "1595e6b82d66eed929933a89d043581b9b27f9f4199d1932f80a776c9f6617b8"
+        },
+        "published_name": "SKIBUS VEYSONNAZ",
+        "timetable_validity": [
+          "2026-12-19",
+          "2027-04-11"
+        ],
+        "badge_basis": "published_named_line_heading",
+        "heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            309,
+            35.5,
+            542,
+            63
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 380378,
+            "#092E41": 129039
+          }
+        },
+        "geometry": {
+          "url": "https://static.mycity.travel/manage/uploads/9/67/299073/2/plan-skibus.pdf",
+          "document_sha256": "c075e2cde2665f1b0a43c022cbed4f7d63f8017044a557912f19dea68a00e82c",
+          "scope": "route_specific",
+          "status": "raster_approximation",
+          "color": "#E10E2E",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                408,
+                346.5,
+                434,
+                356
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 3597,
+              "median_rgb": [
+                226,
+                14,
+                42
+              ],
+              "median_color": "#E20E2A"
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                552,
+                319,
+                566,
+                337
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 2646,
+              "median_rgb": [
+                222,
+                14,
+                46
+              ],
+              "median_color": "#DE0E2E"
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                282,
+                238,
+                312,
+                249
+              ],
+              "pixels_per_point": 8,
+              "selected_red_pixels": 4711,
+              "median_rgb": [
+                225,
+                16,
+                52
+              ],
+              "median_color": "#E11034"
+            }
+          ],
+          "drawn_section": "Parking Magrappé–Télécabine–Bif. Clèbes und Ortsrundfahrt"
+        },
+        "method": "Der gültige Skibusfahrplan bezeichnet das konkrete Angebot in dunkelblauer Schrift auf Weiss. Das amtliche Feld 12.365 und die Auskunft bestätigen Fahrtzeiten, Linie und Theytaz. Die offiziell verlinkte Rasterkarte zeigt den Fahrweg in Rot. Der Rotton ist eine Näherung der sichtbaren Strecke.",
+        "matched_gtfs_stops": [
+          "Veysonnaz, parking Magrappé",
+          "Veysonnaz, télécabine",
+          "Veysonnaz, bif. Clèbes",
+          "Veysonnaz, ch. de Pra",
+          "Veysonnaz, Greppon Blanc"
+        ],
+        "gtfs_destinations": [
+          "Veysonnaz, bif. Clèbes",
+          "Veysonnaz, parking Magrappé",
+          "Veysonnaz, station"
+        ],
+        "first_service_date": "2026-12-19",
+        "last_service_date": "2027-04-11",
+        "scheduled_service_days": 114,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Veysonnaz%2C+parking+Magrapp%C3%A9&datetime=2026-12-24+09%3A17&limit=28",
+            "response_sha256": "09fc0b83eb4b1110350a9d73f1553203dfec6a6bc03541b3fc65d2bcb852828c",
+            "station": "Veysonnaz, parking Magrappé",
+            "gtfs_trip_id": ".ojp-92-365.1.TA.14.j27",
+            "course": "6504",
+            "display": {
+              "name": "006504",
+              "category": "B",
+              "number": "365",
+              "operator": "TSD-asdt",
+              "to": "Veysonnaz, station",
+              "time": "2026-12-24T09:20:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Veysonnaz%2C+l%27Arge&datetime=2026-12-24+09%3A29&limit=28",
+            "response_sha256": "588e9c055d369160955fe2124da58b8f992906a7f9dab388855455409e3da9d6",
+            "station": "Veysonnaz, l'Arge",
+            "gtfs_trip_id": ".ojp-92-365.1.TA.1.j27",
+            "course": "6505",
+            "display": {
+              "name": "006505",
+              "category": "B",
+              "number": "365",
+              "operator": "TSD-asdt",
+              "to": "Veysonnaz, parking Magrappé",
+              "time": "2026-12-24T09:32:00+0100"
+            }
+          }
+        ],
+        "type": "official_current_named_line_heading_and_route_geometry"
+      },
+      "visible_change": true
+    },
+    "92-226-B-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "226"
+      ],
+      "before": {
+        "line": "226",
+        "status": "default"
+      },
+      "after": {
+        "line": "226",
+        "status": "estimated",
+        "colors": [
+          "#F5821F",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+        "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+        "operator_or_partner_index": {
+          "url": "https://www.verticalp-lesmarecottes.ch/fr/navette-gratuite-gare-parking-telecabine-fp101018",
+          "document_sha256": "4f3c46be12ccae189abab44822c632cb780f3f18a36432c721be99eb0c43b83d"
+        },
+        "winter_operating_window": [
+          "2026-12-24",
+          "2027-03-28"
+        ],
+        "geometry": {
+          "status": "confirmed",
+          "color": "#F5821F",
+          "scope": "route_specific",
+          "drawn_section": "Salvan–Les Granges–Les Marécottes Télécabine",
+          "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+          "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                294,
+                60.24,
+                304.7,
+                60.64
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 774
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                175,
+                89,
+                186,
+                90
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 1557
+              }
+            }
+          ]
+        },
+        "printed_heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            76,
+            209,
+            160,
+            217
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#E7E8E8": 39482,
+            "#DF771C": 8633
+          }
+        },
+        "method": "Der Wintersaisonplan zeigt den einzelnen Fahrweg Salvan–Les Granges–Télécabine in Orange. Die Legende und die Fahrplantabellen stimmen mit den öffentlich sichtbaren Kursen der 226 überein. Orange dient als geschätzter Plakettenhintergrund. Dunkle, kontrastreiche Schrift folgt der Beschriftung im Fahrplan. Eine eigene Nummernplakette fehlt.",
+        "matched_gtfs_stops": [
+          "Salvan, Le Tinderet",
+          "Salvan, Le Carre",
+          "Les Granges (Salvan), bif.",
+          "Les Marécottes, télécabine"
+        ],
+        "gtfs_destinations": [
+          "Les Marécottes, télécabine",
+          "Salvan, Le Carre",
+          "Salvan, Le Tinderet"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-03-28",
+        "scheduled_service_days": 98,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Les+Mar%C3%A9cottes%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+09%3A15&limit=28",
+            "response_sha256": "7c86a73550f4f144086be3e290618010e8f0df96bb8b56437fe552febeead534",
+            "station": "Les Marécottes, télécabine",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.33.j27",
+            "course": "22602",
+            "display": {
+              "name": "022602",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Salvan, Le Tinderet",
+              "time": "2026-12-24T09:18:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Salvan%2C+Le+Tinderet&datetime=2026-12-24+09%3A27&limit=28",
+            "response_sha256": "8228fdc4e42c6b97f7307be37bfeff43db2dd30967cc0d9c2e8264746a8f60df",
+            "station": "Salvan, Le Tinderet",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.26.j27",
+            "course": "22603",
+            "display": {
+              "name": "022603",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Les Marécottes, télécabine",
+              "time": "2026-12-24T09:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_route_stroke_with_estimated_badge"
+      },
+      "visible_change": true
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "before": {
+        "line": "641",
+        "status": "default"
+      },
+      "after": {
+        "line": "641",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#4C4C4E"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://damstorage.destination.one/4B0C947A318B07E29358C3DD4D41AEF9BA1E78A443796FF26A108C963A862E66.pdf",
+        "document_sha256": "4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66",
+        "public_index": {
+          "url": "https://www.aletscharena.ch/planen-buchen/angebote-erlebnisse/aletsch-express",
+          "document_sha256": "2a32b547eeb94d49ac3a9116d15781c6419233d0184043b9467822b6a08444b7"
+        },
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.641.pdf",
+          "document_sha256": "1f91f48b6721bbba7755e6bba59a6d328e218ac45ab26f2f3539eb145cf4fe24"
+        },
+        "source_season": "2026-Sommer",
+        "historical_heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            57,
+            73,
+            475,
+            128
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 1111372,
+            "#4C4C4E": 730525
+          }
+        },
+        "method": "Der weiterhin offiziell verlinkte Sommerfahrplan benennt den Aletsch Express in dunkelgrauer Schrift auf Weiss. Das amtliche Fahrplanfeld 12.641 belegt dasselbe Busangebot zwischen Riederalp und Bettmeralp im Jahr 2027. Die bisherigen Farben des Liniennamens dienen als Schätzung bis zur neuen Saisondarstellung.",
+        "matched_gtfs_stops": [
+          "Bettmeralp",
+          "Riederalp West"
+        ],
+        "gtfs_destinations": [
+          "Bettmeralp",
+          "Riederalp West"
+        ],
+        "first_service_date": "2027-06-05",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 142,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "older_official_named_route_heading_estimate"
+      },
+      "visible_change": true
+    }
+  },
+  "geometry_evidence_updates": {
+    "92-393-A-j27-1": {
+      "before_geometry": {
+        "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+        "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+        "matched_placemarks": [
+          "L'Eterpey",
+          "Larzine",
+          "Som De Pro",
+          "Télécabine"
+        ]
+      },
+      "after_geometry": {
+        "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+        "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+        "matched_placemarks": [
+          "L'Eterpey",
+          "Larzine",
+          "Som De Pro",
+          "Télécabine"
+        ],
+        "status": "confirmed",
+        "scope": "shared_service_layer",
+        "color": "#E3001B",
+        "stroke_opacity": 0.8,
+        "style": {
+          "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+          "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+        },
+        "overlay_paths": [
+          "Ligne A",
+          "Ligne B"
+        ],
+        "source": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+        }
+      }
+    },
+    "92-394-A-j27-1": {
+      "before_geometry": {
+        "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+        "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+        "matched_placemarks": [
+          "Les Portes",
+          "Vouatère",
+          "Taillay",
+          "Télécabine"
+        ]
+      },
+      "after_geometry": {
+        "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+        "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+        "matched_placemarks": [
+          "Les Portes",
+          "Vouatère",
+          "Taillay",
+          "Télécabine"
+        ],
+        "status": "confirmed",
+        "scope": "shared_service_layer",
+        "color": "#E3001B",
+        "stroke_opacity": 0.8,
+        "style": {
+          "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+          "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+        },
+        "overlay_paths": [
+          "Ligne A",
+          "Ligne B"
+        ],
+        "source": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+        }
+      }
+    }
+  },
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_run_check": "passed",
+    "test_app_catalog_and_evidence_copies": "byte_identical",
+    "review_scope_and_queue_totals": "passed",
+    "published_pages": "previous_main_baseline_verified_before_branch_update"
+  }
+}
