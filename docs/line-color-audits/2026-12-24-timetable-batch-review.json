@@ -1,0 +1,1909 @@
+{
+  "started_at": "2026-12-24T12:53:51+01:00",
+  "checked_at": "2026-12-24T13:06:29+01:00",
+  "elapsed_seconds_through_catalog_preparation": 758,
+  "review_baseline": "727e7495b2dd8cfe92c58ec504a3538ba920980e",
+  "published_baseline": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "prior_basis": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
+  "timetable_year": 2027,
+  "summary": {
+    "cases_documented": 9,
+    "new_confirmed_palettes": 5,
+    "new_estimates": 1,
+    "separately_verified_strokes": 0,
+    "week_total": 236,
+    "week_goal": 200,
+    "open_cases": 125,
+    "open_route_variants": 143,
+    "open_route_status": {
+      "estimated": 41,
+      "default": 78,
+      "missing": 24
+    },
+    "matched_public_departures": 4,
+    "previous_source_refresh": {
+      "same": 56
+    }
+  },
+  "scope": "Sammelprüfung aktueller öffentlicher Linienfahrpläne und gezielte Prüfung eindeutiger Plaketten bzw. Kursüberschriften.",
+  "screening": {
+    "cached_pdf_count": 293,
+    "page_count": 2529,
+    "seconds": 8.58,
+    "route_token_matches": 7,
+    "method": "Wiederverwendete Fahrplanlayouts parallel zu GTFS-Kursen durchsuchen. Kurs, Betreiber und Strecke vor Übernahme abgleichen, nur die entscheidenden Ausschnitte rendern. Treffer sind Kandidaten. Farben für Plakette und Netzliniengeometrie werden eigenständig beurteilt."
+  },
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Kein öffentlich lesbarer V3-Export gefunden."
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "908",
+        "117",
+        "EXT"
+      ],
+      "route_id": "91-A7-Y-j27-1",
+      "operator": "Dampfbahn-Verein Zürcher Oberland",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/742.pdf",
+        "document_sha256": "fcbf19e505c05abe33a2adc4f0f61e86ac4e9c3c1d47224ab8dd1ef37dbd92d7",
+        "field": "742",
+        "other_sources": [
+          {
+            "url": "https://dvzo.ch/dampfzuege/",
+            "document_sha256": "722f4df5f3b4557e639f5b35a72793168021e7c69ade5f0668036aec0467d426"
+          }
+        ],
+        "verified_courses": [
+          "31128",
+          "31131",
+          "31140",
+          "31143",
+          "31150",
+          "31153",
+          "31156",
+          "31159",
+          "31160",
+          "31163",
+          "31166",
+          "31168",
+          "31169",
+          "31170",
+          "31171",
+          "31172",
+          "31173",
+          "31174",
+          "31175",
+          "31176",
+          "31177",
+          "31178",
+          "31179"
+        ],
+        "samples": [
+          {
+            "course": "31128",
+            "page": 1,
+            "bbox_points": [
+              148.92,
+              78.239,
+              160.736,
+              87.339
+            ],
+            "pixels_per_point": 8,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5073,
+              "#231F20": 1491
+            }
+          },
+          {
+            "course": "31168",
+            "page": 1,
+            "bbox_points": [
+              260.87,
+              406.04,
+              272.686,
+              415.14
+            ],
+            "pixels_per_point": 8,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5147,
+              "#231F20": 1491
+            }
+          },
+          {
+            "course": "31179",
+            "page": 1,
+            "bbox_points": [
+              298.188,
+              559.621,
+              310.004,
+              568.721
+            ],
+            "pixels_per_point": 8,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5147,
+              "#231F20": 1491
+            }
+          }
+        ],
+        "method": "Das amtliche Fahrplanfeld 742 stellt EXT in allen 23 GTFS-Kursspalten der Dampfbahn auf Weiss in Dunkelgrau dar. Grundlage ist die gedruckte Darstellung für Bauma–Bäretswil–Hinwil einschliesslich der belegten Teilstrecken.",
+        "matched_gtfs_stops": [
+          "Bauma",
+          "Bäretswil",
+          "Neuthal",
+          "Hinwil"
+        ],
+        "gtfs_destinations": [
+          "Bauma",
+          "Bäretswil",
+          "Hinwil",
+          "Neuthal"
+        ],
+        "first_service_date": "2027-05-02",
+        "last_service_date": "2027-10-31",
+        "scheduled_service_days": 26,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_timetable_number_heading"
+      }
+    },
+    {
+      "identity": [
+        "11",
+        "107",
+        "22"
+      ],
+      "route_id": "91-22-I-j27-1",
+      "operator": "Schweizerische Bundesbahnen SBB",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://icons.app.sbb.ch/icons/pe-22.svg",
+        "document_sha256": "52d0fa35d19875883e4e0d0d8f023fe81dbd963132379eb93fbed517e3621348",
+        "rendered_palette_pixels": {
+          "#EB0000": 92980,
+          "#FFFFFF": 22201
+        },
+        "other_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/631.pdf",
+            "document_sha256": "c16a404feb3cceb27c100cd88d38096a197e37d243d9b6804f4f3885a278b99b",
+            "field": "631",
+            "matched_headers": [
+              {
+                "page": 11,
+                "course": "3093",
+                "public_label": "PE22",
+                "operator_printed": "FFS"
+              },
+              {
+                "page": 24,
+                "course": "3092",
+                "public_label": "PE22",
+                "operator_printed": "FFS"
+              }
+            ]
+          },
+          {
+            "url": "https://www.gotthard-panorama-express.ch/de/",
+            "document_sha256": "92c0f7f662d17d8d2e789bd4fb9e55bf488c09874ce25e3e9d4af7595891f6d8"
+          }
+        ],
+        "verified_courses": [
+          "3092",
+          "3093"
+        ],
+        "method": "Im gültigen Fahrplanfeld steht PE22 über den beiden vollständigen GTFS-Kursnummern des Gotthard Panorama Express. Die gerenderte offizielle SBB-Plakette PE22 belegt Hintergrund und Schrift.",
+        "matched_gtfs_stops": [
+          "Arth-Goldau",
+          "Flüelen",
+          "Bellinzona",
+          "Lugano"
+        ],
+        "gtfs_destinations": [
+          "Arth-Goldau",
+          "Lugano"
+        ],
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-10-17",
+        "scheduled_service_days": 184,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_sbb_pictogram_and_current_timetable"
+      }
+    },
+    {
+      "identity": [
+        "744",
+        "700",
+        "841"
+      ],
+      "route_id": "92-841-j27-1",
+      "operator": "Automobildienst Appenzeller Bahnen",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/80.841.pdf",
+        "document_sha256": "5cdfcb717190d33844790169f05c86148c309a35d61041104834f3a84a50e073",
+        "field": "80.841",
+        "matched_headers": [
+          {
+            "page": 1,
+            "course": "97069",
+            "public_label": "841",
+            "operator_printed": null
+          }
+        ],
+        "verified_courses": [
+          "97069"
+        ],
+        "samples": [
+          {
+            "page": 1,
+            "course": "97069",
+            "bbox_points": [
+              155.405,
+              78.239,
+              166.745,
+              87.339
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7460,
+              "#231F20": 2396,
+              "#565353": 62,
+              "#AEACAD": 41
+            },
+            "column": [
+              [
+                109.9,
+                "07"
+              ],
+              [
+                109.9,
+                "00"
+              ],
+              [
+                120.1,
+                "07"
+              ],
+              [
+                120.1,
+                "02"
+              ],
+              [
+                130.3,
+                "07"
+              ],
+              [
+                130.3,
+                "04"
+              ],
+              [
+                140.6,
+                "07"
+              ],
+              [
+                140.6,
+                "06"
+              ],
+              [
+                150.8,
+                "07"
+              ],
+              [
+                150.8,
+                "08"
+              ],
+              [
+                161.0,
+                "07"
+              ],
+              [
+                161.0,
+                "13"
+              ],
+              [
+                171.3,
+                "07"
+              ],
+              [
+                171.3,
+                "25"
+              ],
+              [
+                252.0,
+                "1.1.,"
+              ],
+              [
+                252.0,
+                "2.1.,"
+              ]
+            ]
+          }
+        ],
+        "method": "Einziger GTFS-Kurs 97069, Bus 841. Amtliches Fahrplanfeld 80.841 mit ausdrücklicher Betreiberangabe Automobildienst Appenzeller Bahnen, identische Haltestellen, Kursnummer und Abfahrtszeit. Das geprüfte Linienzeichen im Fahrplan steht dunkelgrau auf Weiss.",
+        "matched_gtfs_stops": [
+          "Münchwilen TG, Bahnhof Süd",
+          "Wängi, Froheggstrasse",
+          "Frauenfeld, Kantonsschule"
+        ],
+        "gtfs_destinations": [
+          "Frauenfeld, Kantonsschule"
+        ],
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-10",
+        "scheduled_service_days": 191,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=M%C3%BCnchwilen+TG%2C+Bahnhof+S%C3%BCd&datetime=2027-01-04+06%3A57&limit=28",
+            "response_sha256": "22e7909e9610baa665d7fd1277111ad251a8f87f1696b72b6c2433210bfd2c9c",
+            "station": "Münchwilen TG, Bahnhof Süd",
+            "gtfs_trip_id": ".ojp-92-841.1.TA.2.j27",
+            "course": "97069",
+            "display": {
+              "name": "097069",
+              "category": "B",
+              "number": "841",
+              "operator": "AB Auto",
+              "to": "Frauenfeld, Kantonsschule",
+              "time": "2027-01-04T07:00:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_heading"
+      }
+    },
+    {
+      "identity": [
+        "865",
+        "700",
+        "BEX"
+      ],
+      "route_id": "92-BEX-B-j27-1",
+      "operator": "Autoverkehr RhB",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/950.pdf",
+        "document_sha256": "caa606d369344b18043ba602ce4a25b667397ad67c9cc1c89fc41868a1aa92ac",
+        "field": "950",
+        "matched_headers": [
+          {
+            "page": 2,
+            "course": "30953",
+            "public_label": "BEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 5,
+            "course": "30954",
+            "public_label": "BEX",
+            "operator_printed": "RhB"
+          }
+        ],
+        "verified_courses": [
+          "30953",
+          "30954"
+        ],
+        "samples": [
+          {
+            "page": 2,
+            "course": "30953",
+            "bbox_points": [
+              294.348,
+              64.436,
+              306.689,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7875,
+              "#231F20": 2834,
+              "#CDCCCC": 97,
+              "#413E3E": 74
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                221.6,
+                "10"
+              ],
+              [
+                221.6,
+                "50"
+              ],
+              [
+                313.7,
+                "11"
+              ],
+              [
+                313.7,
+                "30"
+              ],
+              [
+                364.8,
+                "11"
+              ],
+              [
+                364.8,
+                "45"
+              ],
+              [
+                426.2,
+                "12"
+              ],
+              [
+                426.2,
+                "04"
+              ]
+            ]
+          },
+          {
+            "page": 5,
+            "course": "30954",
+            "bbox_points": [
+              487.613,
+              64.436,
+              499.954,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7875,
+              "#231F20": 2834,
+              "#CDCCCC": 97,
+              "#413E3E": 74
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                146.7,
+                "14"
+              ],
+              [
+                146.7,
+                "40"
+              ],
+              [
+                218.3,
+                "15"
+              ],
+              [
+                218.3,
+                "00"
+              ],
+              [
+                269.4,
+                "15"
+              ],
+              [
+                269.4,
+                "10"
+              ],
+              [
+                351.3,
+                "15"
+              ],
+              [
+                351.3,
+                "55"
+              ]
+            ]
+          }
+        ],
+        "method": "Amtliches Fahrplanfeld 950: Die GTFS-Buskurse stehen vollständig unter BEX beim Betreiber RhB. Die Farben stammen von genau diesen gedruckten Kursüberschriften, mit eigener Zuordnung für Autoverkehr RhB.",
+        "matched_gtfs_stops": [
+          "Bernina Diavolezza, Bahnhof",
+          "Poschiavo, Stazione",
+          "Tirano, Stazione"
+        ],
+        "gtfs_destinations": [
+          "Bernina Diavolezza, Bahnhof",
+          "Tirano, Stazione"
+        ],
+        "first_service_date": "2027-10-04",
+        "last_service_date": "2027-11-26",
+        "scheduled_service_days": 54,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_timetable_number_heading"
+      }
+    },
+    {
+      "identity": [
+        "865",
+        "700",
+        "GEX"
+      ],
+      "route_id": "92-GEX-A-j27-1",
+      "operator": "Autoverkehr RhB",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/920.pdf",
+        "document_sha256": "7f6bd2ddc2862fbbbfb7a83fb957b316061c9b62bce70ddb8349c7a586e4ae3d",
+        "field": "920",
+        "matched_headers": [
+          {
+            "page": 4,
+            "course": "30903",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 5,
+            "course": "30905",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 14,
+            "course": "30920",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 15,
+            "course": "30902",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          }
+        ],
+        "verified_courses": [
+          "30902",
+          "30903",
+          "30905",
+          "30920"
+        ],
+        "samples": [
+          {
+            "page": 4,
+            "course": "30903",
+            "bbox_points": [
+              410.306,
+              64.436,
+              422.955,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8262,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                150.0,
+                "11"
+              ],
+              [
+                150.0,
+                "05"
+              ],
+              [
+                426.2,
+                "12"
+              ],
+              [
+                426.2,
+                "25"
+              ],
+              [
+                732.3,
+                "GLACIER"
+              ]
+            ]
+          },
+          {
+            "page": 5,
+            "course": "30905",
+            "bbox_points": [
+              333.0,
+              64.436,
+              345.649,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8262,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                150.0,
+                "12"
+              ],
+              [
+                150.0,
+                "05"
+              ],
+              [
+                426.2,
+                "13"
+              ],
+              [
+                426.2,
+                "25"
+              ],
+              [
+                732.3,
+                "werden"
+              ]
+            ]
+          },
+          {
+            "page": 14,
+            "course": "30920",
+            "bbox_points": [
+              448.961,
+              64.436,
+              461.61,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8354,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                395.5,
+                "12"
+              ],
+              [
+                395.5,
+                "05"
+              ],
+              [
+                671.6,
+                "13"
+              ],
+              [
+                671.6,
+                "25"
+              ]
+            ]
+          },
+          {
+            "page": 15,
+            "course": "30902",
+            "bbox_points": [
+              410.306,
+              64.436,
+              422.955,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8262,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                395.5,
+                "13"
+              ],
+              [
+                395.5,
+                "05"
+              ],
+              [
+                671.6,
+                "14"
+              ],
+              [
+                671.6,
+                "25"
+              ],
+              [
+                732.3,
+                "Hunde"
+              ]
+            ]
+          }
+        ],
+        "method": "Amtliches Fahrplanfeld 920: Die GTFS-Buskurse stehen vollständig unter GEX beim Betreiber RhB. Die Farben stammen von genau diesen gedruckten Kursüberschriften, mit eigener Zuordnung für Autoverkehr RhB.",
+        "matched_gtfs_stops": [
+          "Chur, Gürtelstrasse/Bahnhof",
+          "Disentis/Mustér, staziun/posta"
+        ],
+        "gtfs_destinations": [
+          "Chur, Gürtelstrasse/Bahnhof",
+          "Disentis/Mustér, staziun/posta"
+        ],
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-05-02",
+        "scheduled_service_days": 16,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_timetable_number_heading"
+      }
+    },
+    {
+      "identity": [
+        "65",
+        "103",
+        "IR75"
+      ],
+      "route_id": "91-75-A-j27-1",
+      "operator": "THURBO",
+      "outcome": "estimated",
+      "appearance": {
+        "effective_badge": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ir-75.svg",
+        "document_sha256": "315b6bdf659b0b1eeaf369016d274a59820774c27f28af73c309a6b072313535",
+        "rendered_palette_pixels": {
+          "#EB0000": 90408,
+          "#FFFFFF": 25100
+        },
+        "gtfs_courses": [
+          "30437",
+          "30439"
+        ],
+        "method": "Die veröffentlichte SBB-Plakette IR75 passt zur GTFS-Linienbezeichnung. Die Darstellung für die kurze von THURBO gemeldete Variante Kreuzlingen–Konstanz konnte noch nicht direkt belegt werden.",
+        "matched_gtfs_stops": [
+          "Kreuzlingen",
+          "Konstanz"
+        ],
+        "gtfs_destinations": [
+          "Konstanz"
+        ],
+        "first_service_date": "2027-04-11",
+        "last_service_date": "2027-04-15",
+        "scheduled_service_days": 5,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "estimated_matching_public_sbb_line_badge"
+      }
+    },
+    {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "route_id": "91-3-S-j27-1",
+      "operator": "Schweizerische Bundesbahnen SBB",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "registry": {
+          "url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+          "document_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45"
+        },
+        "method": "Die öffentliche Abfahrt bestätigt Kurs 30459 als EC 3. Eine eigens für diese Variante veröffentlichte Plakette wurde nicht gefunden. Die bestehende Schätzung bleibt bestehen.",
+        "matched_gtfs_stops": [
+          "Zürich HB",
+          "Basel SBB"
+        ],
+        "gtfs_destinations": [
+          "Basel SBB"
+        ],
+        "first_service_date": "2027-01-03",
+        "last_service_date": "2027-01-03",
+        "scheduled_service_days": 1,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-01-03+19%3A56&limit=28",
+            "response_sha256": "5a1766c7626c800a9d08ae95f407028c77b1f7690430f09a2dae04844a97da80",
+            "station": "Zürich HB",
+            "gtfs_trip_id": ".ojp-91-3-S.1.TA.1.j27",
+            "course": "30459",
+            "display": {
+              "name": "030459",
+              "category": "EC",
+              "number": "3",
+              "operator": "SBB",
+              "to": "Basel SBB",
+              "time": "2027-01-03T19:59:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "route_id": "92-16-H-j27-1",
+      "operator": "Transports Publics Neuchâtelois SA (tc)",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://www.neuchatelville.ch/fileadmin/sites/ne_ville/fichiers/Transports_et_deplacements/Noctambus_Horaire_2027.pdf",
+        "document_sha256": "b1b4f4abfa0fa23740151c92e5870301766a336c52d6036902f319f30a35c410",
+        "other_sources": [
+          {
+            "url": "https://www.neuchatelville.ch/medias/actualites/detail/horaires-du-noctambus-2027",
+            "document_sha256": "eb27d0a253121ff1a1a4b1b6d4808cbf6e24be5feaecd5f2e437f49424aa7c83"
+          }
+        ],
+        "method": "Öffentliche Abfahrten bestätigen Linie 16 in beiden Richtungen am Jahreswechsel. Der städtische Noctambus-Fahrplan 2027 zeigt 151 bis 155 für andere Strecken und belegt keine Farbzuordnung für Linie 16.",
+        "matched_gtfs_stops": [
+          "Neuchâtel, Place Pury",
+          "La Chaux-de-Fonds, Morgarten",
+          "Le Locle, gare/centre ville"
+        ],
+        "gtfs_destinations": [
+          "Le Locle, gare/centre ville",
+          "Neuchâtel, Place Pury"
+        ],
+        "first_service_date": "2026-12-31",
+        "last_service_date": "2026-12-31",
+        "scheduled_service_days": 1,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Chaux-de-Fonds%2C+Morgarten&datetime=2027-01-01+00%3A57&limit=28",
+            "response_sha256": "d158820d56572b52f70cda889650ea81e58e9fd9743190371abb096b1ca8bf8b",
+            "station": "La Chaux-de-Fonds, Morgarten",
+            "gtfs_trip_id": ".ojp-92-16-H.1.TA.3.j27",
+            "course": "1",
+            "display": {
+              "name": "000001",
+              "category": "B",
+              "number": "16",
+              "operator": "TRN/tc",
+              "to": "Neuchâtel, Place Pury",
+              "time": "2027-01-01T01:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Neuch%C3%A2tel%2C+Place+Pury&datetime=2027-01-01+01%3A35&limit=28",
+            "response_sha256": "f0c000d77c493a1ca234d5a66193b44cb139d8d22a478c75d67d14ca481ff2e5",
+            "station": "Neuchâtel, Place Pury",
+            "gtfs_trip_id": ".ojp-92-16-H.1.TA.1.j27",
+            "course": "2",
+            "display": {
+              "name": "000002",
+              "category": "B",
+              "number": "16",
+              "operator": "TRN/tc",
+              "to": "Le Locle, gare/centre ville",
+              "time": "2027-01-01T01:38:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "11",
+        "117",
+        "EXT"
+      ],
+      "route_id": "91-5G-Y-j27-1",
+      "operator": "Schweizerische Bundesbahnen SBB",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/742.pdf",
+        "document_sha256": "fcbf19e505c05abe33a2adc4f0f61e86ac4e9c3c1d47224ab8dd1ef37dbd92d7",
+        "method": "Kursnummer 31140 ist auch im DVZO-Fahrplan vorhanden. Dessen anderer Betreiber und Laufweg verbieten die Übertragung auf den SBB-Kurs.",
+        "matched_gtfs_stops": [
+          "Zürich HB",
+          "Dietikon",
+          "SBB Railshow"
+        ],
+        "gtfs_destinations": [
+          "Lugano",
+          "SBB Railshow",
+          "Zürich HB"
+        ],
+        "first_service_date": "2027-05-10",
+        "last_service_date": "2027-07-05",
+        "scheduled_service_days": 19,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": []
+      }
+    }
+  ],
+  "route_changes": {
+    "91-A7-Y-j27-1": {
+      "identity": [
+        "908",
+        "117",
+        "EXT"
+      ],
+      "before": {
+        "line": "EXT",
+        "status": "default"
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/742.pdf",
+        "document_sha256": "fcbf19e505c05abe33a2adc4f0f61e86ac4e9c3c1d47224ab8dd1ef37dbd92d7",
+        "field": "742",
+        "other_sources": [
+          {
+            "url": "https://dvzo.ch/dampfzuege/",
+            "document_sha256": "722f4df5f3b4557e639f5b35a72793168021e7c69ade5f0668036aec0467d426"
+          }
+        ],
+        "verified_courses": [
+          "31128",
+          "31131",
+          "31140",
+          "31143",
+          "31150",
+          "31153",
+          "31156",
+          "31159",
+          "31160",
+          "31163",
+          "31166",
+          "31168",
+          "31169",
+          "31170",
+          "31171",
+          "31172",
+          "31173",
+          "31174",
+          "31175",
+          "31176",
+          "31177",
+          "31178",
+          "31179"
+        ],
+        "samples": [
+          {
+            "course": "31128",
+            "page": 1,
+            "bbox_points": [
+              148.92,
+              78.239,
+              160.736,
+              87.339
+            ],
+            "pixels_per_point": 8,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5073,
+              "#231F20": 1491
+            }
+          },
+          {
+            "course": "31168",
+            "page": 1,
+            "bbox_points": [
+              260.87,
+              406.04,
+              272.686,
+              415.14
+            ],
+            "pixels_per_point": 8,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5147,
+              "#231F20": 1491
+            }
+          },
+          {
+            "course": "31179",
+            "page": 1,
+            "bbox_points": [
+              298.188,
+              559.621,
+              310.004,
+              568.721
+            ],
+            "pixels_per_point": 8,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5147,
+              "#231F20": 1491
+            }
+          }
+        ],
+        "method": "Das amtliche Fahrplanfeld 742 stellt EXT in allen 23 GTFS-Kursspalten der Dampfbahn auf Weiss in Dunkelgrau dar. Grundlage ist die gedruckte Darstellung für Bauma–Bäretswil–Hinwil einschliesslich der belegten Teilstrecken.",
+        "matched_gtfs_stops": [
+          "Bauma",
+          "Bäretswil",
+          "Neuthal",
+          "Hinwil"
+        ],
+        "gtfs_destinations": [
+          "Bauma",
+          "Bäretswil",
+          "Hinwil",
+          "Neuthal"
+        ],
+        "first_service_date": "2027-05-02",
+        "last_service_date": "2027-10-31",
+        "scheduled_service_days": 26,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_timetable_number_heading"
+      },
+      "visible_change": true
+    },
+    "91-22-I-j27-1": {
+      "identity": [
+        "11",
+        "107",
+        "22"
+      ],
+      "before": {
+        "line": "22",
+        "status": "default"
+      },
+      "after": {
+        "line": "22",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/pe-22.svg",
+        "document_sha256": "52d0fa35d19875883e4e0d0d8f023fe81dbd963132379eb93fbed517e3621348",
+        "rendered_palette_pixels": {
+          "#EB0000": 92980,
+          "#FFFFFF": 22201
+        },
+        "other_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/631.pdf",
+            "document_sha256": "c16a404feb3cceb27c100cd88d38096a197e37d243d9b6804f4f3885a278b99b",
+            "field": "631",
+            "matched_headers": [
+              {
+                "page": 11,
+                "course": "3093",
+                "public_label": "PE22",
+                "operator_printed": "FFS"
+              },
+              {
+                "page": 24,
+                "course": "3092",
+                "public_label": "PE22",
+                "operator_printed": "FFS"
+              }
+            ]
+          },
+          {
+            "url": "https://www.gotthard-panorama-express.ch/de/",
+            "document_sha256": "92c0f7f662d17d8d2e789bd4fb9e55bf488c09874ce25e3e9d4af7595891f6d8"
+          }
+        ],
+        "verified_courses": [
+          "3092",
+          "3093"
+        ],
+        "method": "Im gültigen Fahrplanfeld steht PE22 über den beiden vollständigen GTFS-Kursnummern des Gotthard Panorama Express. Die gerenderte offizielle SBB-Plakette PE22 belegt Hintergrund und Schrift.",
+        "matched_gtfs_stops": [
+          "Arth-Goldau",
+          "Flüelen",
+          "Bellinzona",
+          "Lugano"
+        ],
+        "gtfs_destinations": [
+          "Arth-Goldau",
+          "Lugano"
+        ],
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-10-17",
+        "scheduled_service_days": 184,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_sbb_pictogram_and_current_timetable"
+      },
+      "visible_change": true
+    },
+    "92-841-j27-1": {
+      "identity": [
+        "744",
+        "700",
+        "841"
+      ],
+      "before": {
+        "line": "841",
+        "status": "default"
+      },
+      "after": {
+        "line": "841",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/80.841.pdf",
+        "document_sha256": "5cdfcb717190d33844790169f05c86148c309a35d61041104834f3a84a50e073",
+        "field": "80.841",
+        "matched_headers": [
+          {
+            "page": 1,
+            "course": "97069",
+            "public_label": "841",
+            "operator_printed": null
+          }
+        ],
+        "verified_courses": [
+          "97069"
+        ],
+        "samples": [
+          {
+            "page": 1,
+            "course": "97069",
+            "bbox_points": [
+              155.405,
+              78.239,
+              166.745,
+              87.339
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7460,
+              "#231F20": 2396,
+              "#565353": 62,
+              "#AEACAD": 41
+            },
+            "column": [
+              [
+                109.9,
+                "07"
+              ],
+              [
+                109.9,
+                "00"
+              ],
+              [
+                120.1,
+                "07"
+              ],
+              [
+                120.1,
+                "02"
+              ],
+              [
+                130.3,
+                "07"
+              ],
+              [
+                130.3,
+                "04"
+              ],
+              [
+                140.6,
+                "07"
+              ],
+              [
+                140.6,
+                "06"
+              ],
+              [
+                150.8,
+                "07"
+              ],
+              [
+                150.8,
+                "08"
+              ],
+              [
+                161.0,
+                "07"
+              ],
+              [
+                161.0,
+                "13"
+              ],
+              [
+                171.3,
+                "07"
+              ],
+              [
+                171.3,
+                "25"
+              ],
+              [
+                252.0,
+                "1.1.,"
+              ],
+              [
+                252.0,
+                "2.1.,"
+              ]
+            ]
+          }
+        ],
+        "method": "Einziger GTFS-Kurs 97069, Bus 841. Amtliches Fahrplanfeld 80.841 mit ausdrücklicher Betreiberangabe Automobildienst Appenzeller Bahnen, identische Haltestellen, Kursnummer und Abfahrtszeit. Das geprüfte Linienzeichen im Fahrplan steht dunkelgrau auf Weiss.",
+        "matched_gtfs_stops": [
+          "Münchwilen TG, Bahnhof Süd",
+          "Wängi, Froheggstrasse",
+          "Frauenfeld, Kantonsschule"
+        ],
+        "gtfs_destinations": [
+          "Frauenfeld, Kantonsschule"
+        ],
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-10",
+        "scheduled_service_days": 191,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=M%C3%BCnchwilen+TG%2C+Bahnhof+S%C3%BCd&datetime=2027-01-04+06%3A57&limit=28",
+            "response_sha256": "22e7909e9610baa665d7fd1277111ad251a8f87f1696b72b6c2433210bfd2c9c",
+            "station": "Münchwilen TG, Bahnhof Süd",
+            "gtfs_trip_id": ".ojp-92-841.1.TA.2.j27",
+            "course": "97069",
+            "display": {
+              "name": "097069",
+              "category": "B",
+              "number": "841",
+              "operator": "AB Auto",
+              "to": "Frauenfeld, Kantonsschule",
+              "time": "2027-01-04T07:00:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_heading"
+      },
+      "visible_change": true
+    },
+    "92-BEX-B-j27-1": {
+      "identity": [
+        "865",
+        "700",
+        "BEX"
+      ],
+      "before": {
+        "line": "BEX",
+        "status": "default"
+      },
+      "after": {
+        "line": "BEX",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/950.pdf",
+        "document_sha256": "caa606d369344b18043ba602ce4a25b667397ad67c9cc1c89fc41868a1aa92ac",
+        "field": "950",
+        "matched_headers": [
+          {
+            "page": 2,
+            "course": "30953",
+            "public_label": "BEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 5,
+            "course": "30954",
+            "public_label": "BEX",
+            "operator_printed": "RhB"
+          }
+        ],
+        "verified_courses": [
+          "30953",
+          "30954"
+        ],
+        "samples": [
+          {
+            "page": 2,
+            "course": "30953",
+            "bbox_points": [
+              294.348,
+              64.436,
+              306.689,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7875,
+              "#231F20": 2834,
+              "#CDCCCC": 97,
+              "#413E3E": 74
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                221.6,
+                "10"
+              ],
+              [
+                221.6,
+                "50"
+              ],
+              [
+                313.7,
+                "11"
+              ],
+              [
+                313.7,
+                "30"
+              ],
+              [
+                364.8,
+                "11"
+              ],
+              [
+                364.8,
+                "45"
+              ],
+              [
+                426.2,
+                "12"
+              ],
+              [
+                426.2,
+                "04"
+              ]
+            ]
+          },
+          {
+            "page": 5,
+            "course": "30954",
+            "bbox_points": [
+              487.613,
+              64.436,
+              499.954,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7875,
+              "#231F20": 2834,
+              "#CDCCCC": 97,
+              "#413E3E": 74
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                146.7,
+                "14"
+              ],
+              [
+                146.7,
+                "40"
+              ],
+              [
+                218.3,
+                "15"
+              ],
+              [
+                218.3,
+                "00"
+              ],
+              [
+                269.4,
+                "15"
+              ],
+              [
+                269.4,
+                "10"
+              ],
+              [
+                351.3,
+                "15"
+              ],
+              [
+                351.3,
+                "55"
+              ]
+            ]
+          }
+        ],
+        "method": "Amtliches Fahrplanfeld 950: Die GTFS-Buskurse stehen vollständig unter BEX beim Betreiber RhB. Die Farben stammen von genau diesen gedruckten Kursüberschriften, mit eigener Zuordnung für Autoverkehr RhB.",
+        "matched_gtfs_stops": [
+          "Bernina Diavolezza, Bahnhof",
+          "Poschiavo, Stazione",
+          "Tirano, Stazione"
+        ],
+        "gtfs_destinations": [
+          "Bernina Diavolezza, Bahnhof",
+          "Tirano, Stazione"
+        ],
+        "first_service_date": "2027-10-04",
+        "last_service_date": "2027-11-26",
+        "scheduled_service_days": 54,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_timetable_number_heading"
+      },
+      "visible_change": true
+    },
+    "92-GEX-A-j27-1": {
+      "identity": [
+        "865",
+        "700",
+        "GEX"
+      ],
+      "before": {
+        "line": "GEX",
+        "status": "default"
+      },
+      "after": {
+        "line": "GEX",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/920.pdf",
+        "document_sha256": "7f6bd2ddc2862fbbbfb7a83fb957b316061c9b62bce70ddb8349c7a586e4ae3d",
+        "field": "920",
+        "matched_headers": [
+          {
+            "page": 4,
+            "course": "30903",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 5,
+            "course": "30905",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 14,
+            "course": "30920",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          },
+          {
+            "page": 15,
+            "course": "30902",
+            "public_label": "GEX",
+            "operator_printed": "RhB"
+          }
+        ],
+        "verified_courses": [
+          "30902",
+          "30903",
+          "30905",
+          "30920"
+        ],
+        "samples": [
+          {
+            "page": 4,
+            "course": "30903",
+            "bbox_points": [
+              410.306,
+              64.436,
+              422.955,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8262,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                150.0,
+                "11"
+              ],
+              [
+                150.0,
+                "05"
+              ],
+              [
+                426.2,
+                "12"
+              ],
+              [
+                426.2,
+                "25"
+              ],
+              [
+                732.3,
+                "GLACIER"
+              ]
+            ]
+          },
+          {
+            "page": 5,
+            "course": "30905",
+            "bbox_points": [
+              333.0,
+              64.436,
+              345.649,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8262,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                150.0,
+                "12"
+              ],
+              [
+                150.0,
+                "05"
+              ],
+              [
+                426.2,
+                "13"
+              ],
+              [
+                426.2,
+                "25"
+              ],
+              [
+                732.3,
+                "werden"
+              ]
+            ]
+          },
+          {
+            "page": 14,
+            "course": "30920",
+            "bbox_points": [
+              448.961,
+              64.436,
+              461.61,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8354,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                395.5,
+                "12"
+              ],
+              [
+                395.5,
+                "05"
+              ],
+              [
+                671.6,
+                "13"
+              ],
+              [
+                671.6,
+                "25"
+              ]
+            ]
+          },
+          {
+            "page": 15,
+            "course": "30902",
+            "bbox_points": [
+              410.306,
+              64.436,
+              422.955,
+              73.536
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 8262,
+              "#231F20": 2696,
+              "#413E3E": 55,
+              "#CDCCCC": 50
+            },
+            "column": [
+              [
+                79.3,
+                "RhB"
+              ],
+              [
+                395.5,
+                "13"
+              ],
+              [
+                395.5,
+                "05"
+              ],
+              [
+                671.6,
+                "14"
+              ],
+              [
+                671.6,
+                "25"
+              ],
+              [
+                732.3,
+                "Hunde"
+              ]
+            ]
+          }
+        ],
+        "method": "Amtliches Fahrplanfeld 920: Die GTFS-Buskurse stehen vollständig unter GEX beim Betreiber RhB. Die Farben stammen von genau diesen gedruckten Kursüberschriften, mit eigener Zuordnung für Autoverkehr RhB.",
+        "matched_gtfs_stops": [
+          "Chur, Gürtelstrasse/Bahnhof",
+          "Disentis/Mustér, staziun/posta"
+        ],
+        "gtfs_destinations": [
+          "Chur, Gürtelstrasse/Bahnhof",
+          "Disentis/Mustér, staziun/posta"
+        ],
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-05-02",
+        "scheduled_service_days": 16,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "official_timetable_number_heading"
+      },
+      "visible_change": true
+    },
+    "91-75-A-j27-1": {
+      "identity": [
+        "65",
+        "103",
+        "IR75"
+      ],
+      "before": {
+        "line": "IR75",
+        "status": "default"
+      },
+      "after": {
+        "line": "IR75",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ir-75.svg",
+        "document_sha256": "315b6bdf659b0b1eeaf369016d274a59820774c27f28af73c309a6b072313535",
+        "rendered_palette_pixels": {
+          "#EB0000": 90408,
+          "#FFFFFF": 25100
+        },
+        "gtfs_courses": [
+          "30437",
+          "30439"
+        ],
+        "method": "Die veröffentlichte SBB-Plakette IR75 passt zur GTFS-Linienbezeichnung. Die Darstellung für die kurze von THURBO gemeldete Variante Kreuzlingen–Konstanz konnte noch nicht direkt belegt werden.",
+        "matched_gtfs_stops": [
+          "Kreuzlingen",
+          "Konstanz"
+        ],
+        "gtfs_destinations": [
+          "Konstanz"
+        ],
+        "first_service_date": "2027-04-11",
+        "last_service_date": "2027-04-15",
+        "scheduled_service_days": 5,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [],
+        "type": "estimated_matching_public_sbb_line_badge"
+      },
+      "visible_change": true
+    }
+  }
+}
