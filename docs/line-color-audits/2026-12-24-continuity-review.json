@@ -1,0 +1,2414 @@
+{
+  "started_at": "2026-12-24T23:33:47+01:00",
+  "checked_at": "2026-12-24T23:40:31+01:00",
+  "elapsed_seconds_through_catalog_preparation": 404,
+  "prior_basis": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
+  "review_baseline": "813c948b9da7b37884033b378067bd6f84ac673a",
+  "timetable_year": 2027,
+  "summary": {
+    "reviewed_candidate_cases": 20,
+    "reviewed_candidate_routes": 35,
+    "confirmed_palette_routes": 6,
+    "confirmed_palette_cases": 1,
+    "confirmed_neutral_cases": 1,
+    "new_or_updated_estimates": 1,
+    "weekly_goal": 200,
+    "week_total": 238,
+    "open_cases": 122,
+    "open_route_variants": 135
+  },
+  "rule": "Bereits belegte Farben nur bei passender öffentlicher Bezeichnung und eindeutig zugeordneten Fahrten weiterverwenden. Die vollständige Richtungshaltefolge wird auf Haltestellenebene verglichen. Übereinstimmende Kurse und Originalfahrt-IDs bleiben dokumentiert. Abweichende Kategorien und nicht abgedeckte Varianten sind separat zu klären.",
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "previous_source_status": {
+    "same": 56
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Kein öffentlich lesbarer V3-Export gefunden."
+  },
+  "screening": {
+    "91-1A-Y-j27-1": {
+      "identity": [
+        "72",
+        "109",
+        "S"
+      ],
+      "target_patterns": 10,
+      "references": [
+        {
+          "ref": "91-1A-Y-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#000000",
+            "#FFFFFF"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 10,
+          "exact_patterns": 8,
+          "contained_patterns": 9,
+          "common_courses": [
+            "1573",
+            "1574",
+            "1576",
+            "1580",
+            "1589",
+            "1590",
+            "1594"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:100053:01573",
+            "ch:1:sjyid:100053:01574",
+            "ch:1:sjyid:100053:01576",
+            "ch:1:sjyid:100053:01580",
+            "ch:1:sjyid:100053:01589",
+            "ch:1:sjyid:100053:01590",
+            "ch:1:sjyid:100053:01594"
+          ],
+          "current_only_patterns": [
+            [
+              "9189",
+              "9188",
+              "9187",
+              "9186",
+              "9185",
+              "9184",
+              "9183",
+              "9182",
+              "9181",
+              "9050",
+              "9000"
+            ]
+          ]
+        }
+      ],
+      "open_details": null
+    },
+    "91-5-Y-j27-1": {
+      "identity": [
+        "11",
+        "106",
+        "R"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    },
+    "91-4Q-Y-j27-1": {
+      "identity": [
+        "33",
+        "109",
+        "S"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "91-Y-Y-j27-1": {
+      "identity": [
+        "33",
+        "109",
+        "S"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "91-1H-Y-j27-1": {
+      "identity": [
+        "65",
+        "106",
+        "RE"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    },
+    "91-35-D-j27-1": {
+      "identity": [
+        "33",
+        "103",
+        "IR35"
+      ],
+      "target_patterns": 3,
+      "references": [],
+      "open_details": null
+    },
+    "91-1S-Y-j27-1": {
+      "identity": [
+        "11",
+        "117",
+        "EXT"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    },
+    "91-45-Y-j27-1": {
+      "identity": [
+        "11",
+        "117",
+        "EXT"
+      ],
+      "target_patterns": 2,
+      "references": [
+        {
+          "ref": "91-5G-Y-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "31431",
+            "31460"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:100001:31431-001"
+          ],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "91-5G-Y-j27-1": {
+      "identity": [
+        "11",
+        "117",
+        "EXT"
+      ],
+      "target_patterns": 3,
+      "references": [
+        {
+          "ref": "91-5G-Y-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 3,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "31140",
+            "31425"
+          ],
+          "common_original_trip_ids": [],
+          "current_only_patterns": [
+            [
+              "3000",
+              "3508",
+              "2202",
+              "5004",
+              "5213",
+              "5300"
+            ],
+            [
+              "3000",
+              "3508",
+              "3542"
+            ]
+          ]
+        }
+      ],
+      "open_details": "Nur eine von drei heutigen Haltefolgen ist vollständig im Vorjahr belegt. Der gemeinsame Routenstamm genügt für die zusätzlichen Fahrten nicht."
+    },
+    "91-46-Y-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "EXT"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "91-5C-Y-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "EXT"
+      ],
+      "target_patterns": 5,
+      "references": [],
+      "open_details": null
+    },
+    "91-8R-Y-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "EXT"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "target_patterns": 1,
+      "references": [
+        {
+          "ref": "92-A03-1-j27-1",
+          "scope": "peers",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "2395"
+          ],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "92-A02-V-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "target_patterns": 3,
+      "references": [],
+      "open_details": null
+    },
+    "92-A06-N-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "target_patterns": 2,
+      "references": [
+        {
+          "ref": "92-A06-N-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "49900",
+            "49902",
+            "49941",
+            "49943",
+            "49945"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-49900",
+            "ch:1:sjyid:1100021:SKI-49902",
+            "ch:1:sjyid:1100021:SKI-49941",
+            "ch:1:sjyid:1100021:SKI-49943",
+            "ch:1:sjyid:1100021:SKI-49945"
+          ],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "92-A08-U-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "target_patterns": 2,
+      "references": [
+        {
+          "ref": "92-A08-U-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "71521",
+            "71522",
+            "71523",
+            "71524",
+            "71525",
+            "71526",
+            "71527",
+            "71528",
+            "71529",
+            "71530",
+            "71531",
+            "71532",
+            "71534"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-71521",
+            "ch:1:sjyid:1100021:SKI-71522",
+            "ch:1:sjyid:1100021:SKI-71523",
+            "ch:1:sjyid:1100021:SKI-71524",
+            "ch:1:sjyid:1100021:SKI-71525",
+            "ch:1:sjyid:1100021:SKI-71526",
+            "ch:1:sjyid:1100021:SKI-71527",
+            "ch:1:sjyid:1100021:SKI-71528",
+            "ch:1:sjyid:1100021:SKI-71529",
+            "ch:1:sjyid:1100021:SKI-71530",
+            "ch:1:sjyid:1100021:SKI-71531",
+            "ch:1:sjyid:1100021:SKI-71532",
+            "ch:1:sjyid:1100021:SKI-71534"
+          ],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "92-A0B-1-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "target_patterns": 1,
+      "references": [
+        {
+          "ref": "92-A0B-1-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "92-EV1-O-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "target_patterns": 5,
+      "references": [],
+      "open_details": null
+    },
+    "92-A03-4-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "target_patterns": 2,
+      "references": [
+        {
+          "ref": "92-A03-4-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 0,
+          "contained_patterns": 2,
+          "common_courses": [],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": "Die beiden Richtungen sind Teilstrecken des Vorjahres. Kurskennungen und Geltungsfenster unterscheiden sich. Die frühere orange Schätzung bleibt bestehen, bis ein aktuelles Zeichen auf dieser Zürcher Variante belegt ist."
+    },
+    "92-A09-F-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "target_patterns": 2,
+      "references": [
+        {
+          "ref": "92-A09-F-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "40801",
+            "40802",
+            "40803",
+            "40804",
+            "40884",
+            "40886",
+            "40888",
+            "40897",
+            "40899"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-40801",
+            "ch:1:sjyid:1100021:SKI-40802",
+            "ch:1:sjyid:1100021:SKI-40803",
+            "ch:1:sjyid:1100021:SKI-40804",
+            "ch:1:sjyid:1100021:SKI-40884",
+            "ch:1:sjyid:1100021:SKI-40886",
+            "ch:1:sjyid:1100021:SKI-40888",
+            "ch:1:sjyid:1100021:SKI-40897",
+            "ch:1:sjyid:1100021:SKI-40899"
+          ],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "92-EV2-J-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "target_patterns": 5,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV2-S-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "target_patterns": 5,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "target_patterns": 3,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV-K-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "92-A0A-X-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV3"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV4-O-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV4"
+      ],
+      "target_patterns": 1,
+      "references": [
+        {
+          "ref": "92-EV4-O-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "22183"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-22183"
+          ],
+          "current_only_patterns": []
+        }
+      ],
+      "open_details": null
+    },
+    "92-EV5-E-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV5"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV6-D-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV6"
+      ],
+      "target_patterns": 3,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV8-S-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV8"
+      ],
+      "target_patterns": 3,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV9-A-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "target_patterns": 2,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "target_patterns": 7,
+      "references": [],
+      "open_details": null
+    },
+    "92-EV3-K-j27-1": {
+      "identity": [
+        "7250",
+        "700",
+        "EV3"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    },
+    "92-A00-V-j27-1": {
+      "identity": [
+        "7250",
+        "700",
+        "EV4"
+      ],
+      "target_patterns": 1,
+      "references": [],
+      "open_details": null
+    }
+  },
+  "confirmed_palette_cases": [
+    [
+      "7231",
+      "700",
+      "EV4"
+    ]
+  ],
+  "confirmed_neutral_cases": [
+    [
+      "72",
+      "109",
+      "S"
+    ]
+  ],
+  "route_changes": {
+    "92-A06-N-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "rendered_palette_pixels": {
+          "#E84E10": 64782,
+          "#000000": 9285
+        },
+        "type": "verified_badge_continuity_with_exact_gtfs_stop_sequences",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "reference_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45",
+        "published_label": "EV1",
+        "transferred_from": "92-A06-N-j26-1",
+        "historical_gtfs": {
+          "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+          "feed_version": "20261128",
+          "crc32": {
+            "routes.txt": "6d591455",
+            "trips.txt": "960c54ed"
+          }
+        },
+        "current_feed_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e"
+        },
+        "matched_patterns": [
+          {
+            "stops": [
+              "30749",
+              "70084",
+              "79079"
+            ],
+            "trips": 7,
+            "destinations": [
+              "Allaman, gare"
+            ],
+            "courses": [
+              "49900",
+              "49902",
+              "49940",
+              "49942",
+              "49944",
+              "49946",
+              "49948"
+            ]
+          },
+          {
+            "stops": [
+              "79079",
+              "70084",
+              "30749"
+            ],
+            "trips": 4,
+            "destinations": [
+              "Renens VD, gare"
+            ],
+            "courses": [
+              "49939",
+              "49941",
+              "49943",
+              "49945"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A06-N-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "49900",
+            "49902",
+            "49941",
+            "49943",
+            "49945"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-49900",
+            "ch:1:sjyid:1100021:SKI-49902",
+            "ch:1:sjyid:1100021:SKI-49941",
+            "ch:1:sjyid:1100021:SKI-49943",
+            "ch:1:sjyid:1100021:SKI-49945"
+          ],
+          "current_only_patterns": []
+        },
+        "historical_color_proof": {
+          "year": 2026,
+          "agency": "7231",
+          "mode": "700",
+          "route": "92-A06-N-j26-1",
+          "line": "EV1",
+          "source": "sbb-official-replacement-icons",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "checks": [
+            {
+              "asset": "https://raw.githubusercontent.com/sbb-design-systems/sbb-icons/9320df067c14dec710a082149705c173b569dce6/icons/ev-1.svg",
+              "sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+              "transparent_background_on_white": false,
+              "interior_background_pixels": 16077,
+              "solid_glyph_pixels": 4354,
+              "render_scale": 6
+            }
+          ]
+        },
+        "connection": "EV1 Renens–Morges–Allaman",
+        "method": "Das aktuelle offizielle Linienzeichen ist bytegleich mit dem Vorjahresbeleg. Der amtliche Fahrplan bestätigt dieselbe Betreiberkennung, Verkehrsart, Kategorie und öffentliche Bezeichnung. Alle aktuellen Haltefolgen kommen vollständig in der belegten Vorjahresvariante vor. Die aktuellen Betriebstage sind separat abgeglichen.",
+        "first_service_date": "2027-02-20",
+        "last_service_date": "2027-04-03",
+        "scheduled_service_days": 5,
+        "destinations": [
+          "Allaman, gare",
+          "Renens VD, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 22,
+        "published_label": "EV1",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-20",
+        "last_service_date": "2027-04-03",
+        "scheduled_service_days": 5,
+        "destinations": [
+          "Allaman, gare",
+          "Renens VD, gare"
+        ]
+      },
+      "prior_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 22,
+        "published_label": "EV1",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-20",
+        "last_service_date": "2027-04-03",
+        "scheduled_service_days": 5,
+        "destinations": [
+          "Allaman, gare",
+          "Renens VD, gare"
+        ]
+      },
+      "visible_change": false
+    },
+    "92-A08-U-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "rendered_palette_pixels": {
+          "#E84E10": 64782,
+          "#000000": 9285
+        },
+        "type": "verified_badge_continuity_with_exact_gtfs_stop_sequences",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "reference_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45",
+        "published_label": "EV1",
+        "transferred_from": "92-A08-U-j26-1",
+        "historical_gtfs": {
+          "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+          "feed_version": "20261128",
+          "crc32": {
+            "routes.txt": "6d591455",
+            "trips.txt": "960c54ed"
+          }
+        },
+        "current_feed_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e"
+        },
+        "matched_patterns": [
+          {
+            "stops": [
+              "72586",
+              "81673",
+              "87321",
+              "73275",
+              "73277",
+              "90723",
+              "73237"
+            ],
+            "trips": 7,
+            "destinations": [
+              "Oberglatt ZH, Bahnhof"
+            ],
+            "courses": [
+              "71522",
+              "71524",
+              "71526",
+              "71528",
+              "71530",
+              "71532",
+              "71534"
+            ]
+          },
+          {
+            "stops": [
+              "73237",
+              "90723",
+              "73277",
+              "73275",
+              "87321",
+              "81673",
+              "72586"
+            ],
+            "trips": 8,
+            "destinations": [
+              "Niederweningen, Bahnhof"
+            ],
+            "courses": [
+              "71521",
+              "71523",
+              "71525",
+              "71527",
+              "71529",
+              "71531",
+              "71533",
+              "71535"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A08-U-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "71521",
+            "71522",
+            "71523",
+            "71524",
+            "71525",
+            "71526",
+            "71527",
+            "71528",
+            "71529",
+            "71530",
+            "71531",
+            "71532",
+            "71534"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-71521",
+            "ch:1:sjyid:1100021:SKI-71522",
+            "ch:1:sjyid:1100021:SKI-71523",
+            "ch:1:sjyid:1100021:SKI-71524",
+            "ch:1:sjyid:1100021:SKI-71525",
+            "ch:1:sjyid:1100021:SKI-71526",
+            "ch:1:sjyid:1100021:SKI-71527",
+            "ch:1:sjyid:1100021:SKI-71528",
+            "ch:1:sjyid:1100021:SKI-71529",
+            "ch:1:sjyid:1100021:SKI-71530",
+            "ch:1:sjyid:1100021:SKI-71531",
+            "ch:1:sjyid:1100021:SKI-71532",
+            "ch:1:sjyid:1100021:SKI-71534"
+          ],
+          "current_only_patterns": []
+        },
+        "historical_color_proof": {
+          "year": 2026,
+          "agency": "7231",
+          "mode": "700",
+          "route": "92-A08-U-j26-1",
+          "line": "EV1",
+          "source": "sbb-official-replacement-icons",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "checks": [
+            {
+              "asset": "https://raw.githubusercontent.com/sbb-design-systems/sbb-icons/9320df067c14dec710a082149705c173b569dce6/icons/ev-1.svg",
+              "sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+              "transparent_background_on_white": false,
+              "interior_background_pixels": 16077,
+              "solid_glyph_pixels": 4354,
+              "render_scale": 6
+            }
+          ]
+        },
+        "connection": "EV1 Oberglatt–Niederweningen",
+        "method": "Das aktuelle offizielle Linienzeichen ist bytegleich mit dem Vorjahresbeleg. Der amtliche Fahrplan bestätigt dieselbe Betreiberkennung, Verkehrsart, Kategorie und öffentliche Bezeichnung. Alle aktuellen Haltefolgen kommen vollständig in der belegten Vorjahresvariante vor. Die aktuellen Betriebstage sind separat abgeglichen.",
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-03-30",
+        "scheduled_service_days": 2,
+        "destinations": [
+          "Niederweningen, Bahnhof",
+          "Oberglatt ZH, Bahnhof"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 22,
+        "published_label": "EV1",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-03-30",
+        "scheduled_service_days": 2,
+        "destinations": [
+          "Niederweningen, Bahnhof",
+          "Oberglatt ZH, Bahnhof"
+        ]
+      },
+      "prior_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 22,
+        "published_label": "EV1",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-03-30",
+        "scheduled_service_days": 2,
+        "destinations": [
+          "Niederweningen, Bahnhof",
+          "Oberglatt ZH, Bahnhof"
+        ]
+      },
+      "visible_change": false
+    },
+    "92-A0B-1-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "rendered_palette_pixels": {
+          "#E84E10": 64782,
+          "#000000": 9285
+        },
+        "type": "verified_badge_continuity_with_exact_gtfs_stop_sequences",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "reference_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45",
+        "published_label": "EV1",
+        "transferred_from": "92-A0B-1-j26-1",
+        "historical_gtfs": {
+          "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+          "feed_version": "20261128",
+          "crc32": {
+            "routes.txt": "6d591455",
+            "trips.txt": "960c54ed"
+          }
+        },
+        "current_feed_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e"
+        },
+        "matched_patterns": [
+          {
+            "stops": [
+              "71392",
+              "11155",
+              "76446"
+            ],
+            "trips": 2,
+            "destinations": [
+              "Hindelbank, Bahnhof"
+            ],
+            "courses": [
+              "24300",
+              "24302"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A0B-1-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        },
+        "historical_color_proof": {
+          "year": 2026,
+          "agency": "7231",
+          "mode": "700",
+          "route": "92-A0B-1-j26-1",
+          "line": "EV1",
+          "source": "sbb-official-replacement-icons",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "checks": [
+            {
+              "asset": "https://raw.githubusercontent.com/sbb-design-systems/sbb-icons/9320df067c14dec710a082149705c173b569dce6/icons/ev-1.svg",
+              "sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+              "transparent_background_on_white": false,
+              "interior_background_pixels": 16077,
+              "solid_glyph_pixels": 4354,
+              "render_scale": 6
+            }
+          ]
+        },
+        "connection": "EV1 Zollikofen–Hindelbank",
+        "method": "Das aktuelle offizielle Linienzeichen ist bytegleich mit dem Vorjahresbeleg. Der amtliche Fahrplan bestätigt dieselbe Betreiberkennung, Verkehrsart, Kategorie und öffentliche Bezeichnung. Alle aktuellen Haltefolgen kommen vollständig in der belegten Vorjahresvariante vor. Die aktuellen Betriebstage sind separat abgeglichen.",
+        "first_service_date": "2027-01-25",
+        "last_service_date": "2027-02-04",
+        "scheduled_service_days": 9,
+        "destinations": [
+          "Hindelbank, Bahnhof"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 22,
+        "published_label": "EV1",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-01-25",
+        "last_service_date": "2027-02-04",
+        "scheduled_service_days": 9,
+        "destinations": [
+          "Hindelbank, Bahnhof"
+        ]
+      },
+      "prior_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 22,
+        "published_label": "EV1",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-01-25",
+        "last_service_date": "2027-02-04",
+        "scheduled_service_days": 9,
+        "destinations": [
+          "Hindelbank, Bahnhof"
+        ]
+      },
+      "visible_change": false
+    },
+    "92-A09-F-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "before": {
+        "line": "EV2",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-2.svg",
+        "document_sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+        "rendered_palette_pixels": {
+          "#E84E10": 63064,
+          "#000000": 10752
+        },
+        "type": "verified_badge_continuity_with_exact_gtfs_stop_sequences",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "reference_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45",
+        "published_label": "EV2",
+        "transferred_from": "92-A09-F-j26-1",
+        "historical_gtfs": {
+          "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+          "feed_version": "20261128",
+          "crc32": {
+            "routes.txt": "6d591455",
+            "trips.txt": "960c54ed"
+          }
+        },
+        "current_feed_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e"
+        },
+        "matched_patterns": [
+          {
+            "stops": [
+              "30749",
+              "88874",
+              "11344",
+              "88871",
+              "70084",
+              "11342",
+              "77604",
+              "79079"
+            ],
+            "trips": 5,
+            "destinations": [
+              "Allaman, gare"
+            ],
+            "courses": [
+              "40802",
+              "40804",
+              "40884",
+              "40886",
+              "40888"
+            ]
+          },
+          {
+            "stops": [
+              "79079",
+              "77604",
+              "11342",
+              "70084",
+              "88871",
+              "11344",
+              "88874",
+              "30749"
+            ],
+            "trips": 4,
+            "destinations": [
+              "Renens VD, gare"
+            ],
+            "courses": [
+              "40801",
+              "40803",
+              "40897",
+              "40899"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A09-F-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "40801",
+            "40802",
+            "40803",
+            "40804",
+            "40884",
+            "40886",
+            "40888",
+            "40897",
+            "40899"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-40801",
+            "ch:1:sjyid:1100021:SKI-40802",
+            "ch:1:sjyid:1100021:SKI-40803",
+            "ch:1:sjyid:1100021:SKI-40804",
+            "ch:1:sjyid:1100021:SKI-40884",
+            "ch:1:sjyid:1100021:SKI-40886",
+            "ch:1:sjyid:1100021:SKI-40888",
+            "ch:1:sjyid:1100021:SKI-40897",
+            "ch:1:sjyid:1100021:SKI-40899"
+          ],
+          "current_only_patterns": []
+        },
+        "historical_color_proof": {
+          "year": 2026,
+          "agency": "7231",
+          "mode": "700",
+          "route": "92-A09-F-j26-1",
+          "line": "EV2",
+          "source": "sbb-official-replacement-icons",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "checks": [
+            {
+              "asset": "https://raw.githubusercontent.com/sbb-design-systems/sbb-icons/9320df067c14dec710a082149705c173b569dce6/icons/ev-2.svg",
+              "sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+              "transparent_background_on_white": false,
+              "interior_background_pixels": 15137,
+              "solid_glyph_pixels": 5092,
+              "render_scale": 6
+            }
+          ]
+        },
+        "connection": "EV2 Allaman–Renens mit Zwischenhalten",
+        "method": "Das aktuelle offizielle Linienzeichen ist bytegleich mit dem Vorjahresbeleg. Der amtliche Fahrplan bestätigt dieselbe Betreiberkennung, Verkehrsart, Kategorie und öffentliche Bezeichnung. Alle aktuellen Haltefolgen kommen vollständig in der belegten Vorjahresvariante vor. Die aktuellen Betriebstage sind separat abgeglichen.",
+        "first_service_date": "2027-02-20",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 10,
+        "destinations": [
+          "Allaman, gare",
+          "Renens VD, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-2.svg",
+        "document_sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 16,
+        "published_label": "EV2",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-20",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 10,
+        "destinations": [
+          "Allaman, gare",
+          "Renens VD, gare"
+        ]
+      },
+      "prior_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-2.svg",
+        "document_sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 16,
+        "published_label": "EV2",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-20",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 10,
+        "destinations": [
+          "Allaman, gare",
+          "Renens VD, gare"
+        ]
+      },
+      "visible_change": false
+    },
+    "92-EV4-O-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV4"
+      ],
+      "before": {
+        "line": "EV4",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV4",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-4.svg",
+        "document_sha256": "18f0464040a40c9b0b1dd8a050ff05e935a43791dc8e09c3efc2e6afeacc8812",
+        "rendered_palette_pixels": {
+          "#E84E10": 63576,
+          "#000000": 10401
+        },
+        "type": "verified_badge_continuity_with_exact_gtfs_stop_sequences",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "reference_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45",
+        "published_label": "EV4",
+        "transferred_from": "92-EV4-O-j26-1",
+        "historical_gtfs": {
+          "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+          "feed_version": "20261128",
+          "crc32": {
+            "routes.txt": "6d591455",
+            "trips.txt": "960c54ed"
+          }
+        },
+        "current_feed_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e"
+        },
+        "matched_patterns": [
+          {
+            "stops": [
+              "72840",
+              "72829",
+              "8450"
+            ],
+            "trips": 1,
+            "destinations": [
+              "Luzern, Bahnhof"
+            ],
+            "courses": [
+              "22183"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-EV4-O-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "22183"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:1100021:SKI-22183"
+          ],
+          "current_only_patterns": []
+        },
+        "historical_color_proof": {
+          "year": 2026,
+          "agency": "7231",
+          "mode": "700",
+          "route": "92-EV4-O-j26-1",
+          "line": "EV4",
+          "source": "sbb-official-replacement-icons",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "checks": [
+            {
+              "asset": "https://raw.githubusercontent.com/sbb-design-systems/sbb-icons/9320df067c14dec710a082149705c173b569dce6/icons/ev-4.svg",
+              "sha256": "18f0464040a40c9b0b1dd8a050ff05e935a43791dc8e09c3efc2e6afeacc8812",
+              "transparent_background_on_white": false,
+              "interior_background_pixels": 15389,
+              "solid_glyph_pixels": 4914,
+              "render_scale": 6
+            }
+          ]
+        },
+        "connection": "EV4 Wolhusen–Luzern",
+        "method": "Das aktuelle offizielle Linienzeichen ist bytegleich mit dem Vorjahresbeleg. Der amtliche Fahrplan bestätigt dieselbe Betreiberkennung, Verkehrsart, Kategorie und öffentliche Bezeichnung. Alle aktuellen Haltefolgen kommen vollständig in der belegten Vorjahresvariante vor. Die aktuellen Betriebstage sind separat abgeglichen.",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-18",
+        "scheduled_service_days": 5,
+        "destinations": [
+          "Luzern, Bahnhof"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-4.svg",
+        "document_sha256": "18f0464040a40c9b0b1dd8a050ff05e935a43791dc8e09c3efc2e6afeacc8812",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 9,
+        "published_label": "EV4",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-18",
+        "scheduled_service_days": 5,
+        "destinations": [
+          "Luzern, Bahnhof"
+        ]
+      },
+      "prior_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-4.svg",
+        "document_sha256": "18f0464040a40c9b0b1dd8a050ff05e935a43791dc8e09c3efc2e6afeacc8812",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 9,
+        "published_label": "EV4",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-03-14",
+        "last_service_date": "2027-03-18",
+        "scheduled_service_days": 5,
+        "destinations": [
+          "Luzern, Bahnhof"
+        ]
+      },
+      "visible_change": false
+    },
+    "91-45-Y-j27-1": {
+      "identity": [
+        "11",
+        "117",
+        "EXT"
+      ],
+      "before": {
+        "line": "EXT",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ext.svg",
+        "document_sha256": "70d186f907ab1cf4b67029298bc4f99abbbce35d4b8441654655783fb8c2d959",
+        "rendered_palette_pixels": {
+          "#EB0000": 63897,
+          "#FFFFFF": 10034
+        },
+        "type": "verified_badge_continuity_with_exact_gtfs_stop_sequences",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "reference_sha256": "1e7e363ba96a7f48ef67bc794a4b57d3d3374a5223dc65b9392b852ae8184c45",
+        "published_label": "EXT",
+        "transferred_from": "91-5G-Y-j26-1",
+        "historical_gtfs": {
+          "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+          "feed_version": "20261128",
+          "crc32": {
+            "routes.txt": "6d591455",
+            "trips.txt": "960c54ed"
+          }
+        },
+        "current_feed_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e"
+        },
+        "matched_patterns": [
+          {
+            "stops": [
+              "5000",
+              "2202",
+              "5004",
+              "5213",
+              "5401",
+              "5400"
+            ],
+            "trips": 1,
+            "destinations": [
+              "Locarno"
+            ],
+            "courses": [
+              "31431"
+            ]
+          },
+          {
+            "stops": [
+              "5400",
+              "5401",
+              "5213",
+              "5004",
+              "2202",
+              "5000"
+            ],
+            "trips": 1,
+            "destinations": [
+              "Basel SBB"
+            ],
+            "courses": [
+              "31460"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "91-5G-Y-j26-1",
+          "scope": "history",
+          "reference_palette": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 2,
+          "exact_patterns": 2,
+          "contained_patterns": 2,
+          "common_courses": [
+            "31431",
+            "31460"
+          ],
+          "common_original_trip_ids": [
+            "ch:1:sjyid:100001:31431-001"
+          ],
+          "current_only_patterns": []
+        },
+        "historical_color_proof": {
+          "year": 2026,
+          "agency": "11",
+          "mode": "117",
+          "route": "91-5G-Y-j26-1",
+          "line": "EXT",
+          "source": "sbb-official-fpl-icons",
+          "colors": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "checks": [
+            {
+              "asset": "https://icons.app.sbb.ch/icons/ext.svg",
+              "sha256": "70d186f907ab1cf4b67029298bc4f99abbbce35d4b8441654655783fb8c2d959",
+              "transparent_background_on_white": false,
+              "interior_background_pixels": 15659,
+              "solid_glyph_pixels": 4547,
+              "render_scale": 6
+            }
+          ]
+        },
+        "connection": "EXT Luzern–Locarno mit Zielanzeige Basel SBB bzw. Locarno",
+        "method": "Das aktuelle offizielle Linienzeichen ist bytegleich mit dem Vorjahresbeleg. Der amtliche Fahrplan bestätigt dieselbe Betreiberkennung, Verkehrsart, Kategorie und öffentliche Bezeichnung. Alle aktuellen Haltefolgen kommen vollständig in der belegten Vorjahresvariante vor. Die aktuellen Betriebstage sind separat abgeglichen.",
+        "first_service_date": "2027-05-10",
+        "last_service_date": "2027-06-25",
+        "scheduled_service_days": 14,
+        "destinations": [
+          "Basel SBB",
+          "Locarno"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ext.svg",
+        "document_sha256": "70d186f907ab1cf4b67029298bc4f99abbbce35d4b8441654655783fb8c2d959",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "published_label": "EXT",
+        "supporting_catalog_route_count": 14,
+        "method": "Für SBB-Extrazüge mit gleichem Kürzel ist das digitale Standardzeichen mit denselben Farben wie bei den bereits belegten Varianten veröffentlicht. Der konkrete Einsatz auf dieser Strecke ist geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-05-10",
+        "last_service_date": "2027-06-25",
+        "scheduled_service_days": 14,
+        "destinations": [
+          "Basel SBB",
+          "Locarno"
+        ]
+      },
+      "prior_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ext.svg",
+        "document_sha256": "70d186f907ab1cf4b67029298bc4f99abbbce35d4b8441654655783fb8c2d959",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "published_label": "EXT",
+        "supporting_catalog_route_count": 14,
+        "method": "Für SBB-Extrazüge mit gleichem Kürzel ist das digitale Standardzeichen mit denselben Farben wie bei den bereits belegten Varianten veröffentlicht. Der konkrete Einsatz auf dieser Strecke ist geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-05-10",
+        "last_service_date": "2027-06-25",
+        "scheduled_service_days": 14,
+        "destinations": [
+          "Basel SBB",
+          "Locarno"
+        ]
+      },
+      "visible_change": false
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "before": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "rendered_palette_pixels": {
+          "#E84E10": 64782,
+          "#000000": 9285
+        },
+        "type": "estimated_same_course_with_different_gtfs_category",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_patterns": [
+          {
+            "stops": [
+              "74614",
+              "75114",
+              "74563",
+              "74569",
+              "72111"
+            ],
+            "trips": 1,
+            "destinations": [
+              "Chur, Gürtelstrasse/Bahnhof"
+            ],
+            "courses": [
+              "2395"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A03-1-j27-1",
+          "scope": "peers",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "2395"
+          ],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        },
+        "method": "Im selben Fahrplanjahr sind Betreiber, Haltefolge, Bezeichnung und Kurs 2395 identisch. Der bereits belegte Kurs ist als EV geführt, die weitere Variante als B. Die Verwendung der EV1-Plakette bleibt als Schätzung vermerkt.",
+        "first_service_date": "2027-06-20",
+        "last_service_date": "2027-06-20",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Chur, Gürtelstrasse/Bahnhof"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": null,
+      "prior_estimate": null,
+      "visible_change": true
+    },
+    "91-1A-Y-j27-1": {
+      "identity": [
+        "72",
+        "109",
+        "S"
+      ],
+      "before": {
+        "line": "S",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "S",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "new_evidence": {
+        "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/6KiIHZ8jctbhyXYHLSiqQM/9d35fa75e5f321264d1d702e396c8106/Thusis_Ab27.pdf",
+        "document_sha256": "88ce47d77cf3e598c8a732770329d602ed086ca2eff3c9e3e525e952985fb342",
+        "type": "public_rail_category_without_line_number",
+        "operator_index": {
+          "url": "https://www.rhb.ch/de/informationen/bahnhoefe/thusis/",
+          "document_sha256": "82a3dd5ea9714091db939ea1c04827256545729234796214464cb50fe71a47c3"
+        },
+        "additional_station_poster": {
+          "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/1NlDT6YnJsVdT3l2FaMe1k/b9d92ec4cf891d2c531229d7e9cb0f2b/Chur_West_Ab27.pdf",
+          "document_sha256": "9ac663b44a99004921619ab191b940c2f84358c0e713982e46ffc5915c741ac2",
+          "operator_index": {
+            "url": "https://www.rhb.ch/de/informationen/bahnhoefe/chur-west/",
+            "document_sha256": "7249661dad79b7f9dfb1bea260e394b4646cf050931e733cf285f5323a4d87ba"
+          }
+        },
+        "rule_source": "docs/line-color-releases/2026-12-18-funicular-rail-and-boats.json",
+        "public_sample": {
+          "public_label": "S",
+          "destination": "Chur",
+          "station": "Thusis",
+          "departure": "22:33",
+          "gtfs_course": "2590",
+          "gtfs_trip_id": ".ojp-91-1A-Y.1.TA.11.j27",
+          "scheduled_service_date_sample": "2027-03-29",
+          "alternative_course_1590_active_that_day": false,
+          "page": 2,
+          "bbox_points": [
+            947.397,
+            404.261,
+            953.106,
+            415.261
+          ],
+          "rasterized_poster_colors": {
+            "#FECB03": 3002,
+            "#000000": 1825
+          }
+        },
+        "existing_current_public_evidence": {
+          "audit": "docs/line-color-audits/2026-12-23-manual-review.json",
+          "previously_matched_courses": [
+            "1573",
+            "1574",
+            "1576",
+            "1578",
+            "1580",
+            "1589",
+            "1590",
+            "1594"
+          ],
+          "sample_responses": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-23+22%3A30&limit=28",
+              "response_sha256": "70e50b23be469ba4da9dadbc282b6fb2408bf296f30798de413f69ff0c0bd7ad",
+              "course": "1590",
+              "returned_data": true
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-23+23%3A58&limit=28",
+              "response_sha256": "437af161ce353c5064933e70fc7f8319dd206c275806f95d638b7abb65b40230",
+              "course": "1589",
+              "returned_data": true
+            }
+          ]
+        },
+        "source_validity": {
+          "first": "2026-12-13",
+          "last": "2027-12-11"
+        },
+        "method": "Der neu verlinkte RhB-Abfahrtsaushang in Thusis führt die 22:33-Fahrt nach Chur als S ohne Nummer. Der GTFS-Kalender ordnet diese Abfahrt am 29. März dem zuletzt offenen Kurs 2590 zu. Mit den bereits bestätigten übrigen Kursen gilt für diese reine Gattungsbezeichnung die vereinbarte weiss-schwarze Darstellung. Gelb und Schwarz sind separat als Druckfarben des RhB-Aushangs erfasst.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Chur",
+          "Landquart",
+          "Schiers",
+          "Thusis"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "prior_evidence": {
+        "type": "probable_rail_category_without_line_number",
+        "url": "https://icons.app.sbb.ch/icons/s.svg",
+        "document_sha256": "59b86b47e059c59b0b3190b6829fb8150e300d805de90cc9b5d497beb2a59634",
+        "method": "Acht von neun verschiedenen Kursnummern sind öffentlich als S ohne eigene Liniennummer belegt. Im Nummernfeld steht jeweils dieselbe Kursnummer. Weiss mit Schwarz wird gemäss Katalogregel als wahrscheinlichste Darstellung angewandt. Der ab dem 29. März verkehrende Kurs 2590 bleibt zu prüfen.",
+        "observed_courses": [
+          {
+            "course": "1590",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-23+22%3A30&limit=28",
+            "response_sha256": "70e50b23be469ba4da9dadbc282b6fb2408bf296f30798de413f69ff0c0bd7ad",
+            "local_departure": "2026-12-23T22:33:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1589",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-23+23%3A58&limit=28",
+            "response_sha256": "437af161ce353c5064933e70fc7f8319dd206c275806f95d638b7abb65b40230",
+            "local_departure": "2026-12-24T00:01:00+01:00",
+            "station": "Chur"
+          },
+          {
+            "course": "1594",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+00%3A35&limit=28",
+            "response_sha256": "8e010c5bc18191a2040a4c6791a8879d3deb352875a367ca7e1636f450f654de",
+            "local_departure": "2026-12-24T00:38:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1573",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-24+04%3A56&limit=28",
+            "response_sha256": "c01976a58c81cbce1ca60f9df8e8181ee77bb18626123e9a2c6ff8e4c98bb73b",
+            "local_departure": "2026-12-24T04:59:00+01:00",
+            "station": "Chur"
+          },
+          {
+            "course": "1574",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+05%3A06&limit=28",
+            "response_sha256": "2e8644220aad75225a077374177a2745fa9e6a420c303f59d16bd2f94feb9242",
+            "local_departure": "2026-12-24T05:09:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1576",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+06%3A11&limit=28",
+            "response_sha256": "11a1fabd152414697d6b029a147e73c3bbf9ae273fa2cbaac89d953090470f13",
+            "local_departure": "2026-12-24T06:14:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1580",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+07%3A25&limit=28",
+            "response_sha256": "d05746fdd6f2cfae7f06f124b187bf96f2a80612ca8aec22b9fdde3f9f1c2b2c",
+            "local_departure": "2026-12-24T07:28:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1578",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2027-01-02+05%3A47&limit=28",
+            "response_sha256": "90a480a3fae0729a5981a41b49e8d140003b967f66508eff54be6969dfae1d4f",
+            "local_departure": "2027-01-02T05:50:00+01:00",
+            "station": "Chur"
+          }
+        ],
+        "published_timetable_fields": [
+          {
+            "field": "940",
+            "page": 1,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 7,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 8,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 10,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "941",
+            "page": 1,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 7,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 8,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 9,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 14,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 15,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          }
+        ],
+        "unchecked_course": "2590",
+        "recheck_date": "2027-03-29",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Chur",
+          "Landquart",
+          "Schiers",
+          "Thusis"
+        ]
+      },
+      "prior_estimate": {
+        "type": "probable_rail_category_without_line_number",
+        "url": "https://icons.app.sbb.ch/icons/s.svg",
+        "document_sha256": "59b86b47e059c59b0b3190b6829fb8150e300d805de90cc9b5d497beb2a59634",
+        "method": "Acht von neun verschiedenen Kursnummern sind öffentlich als S ohne eigene Liniennummer belegt. Im Nummernfeld steht jeweils dieselbe Kursnummer. Weiss mit Schwarz wird gemäss Katalogregel als wahrscheinlichste Darstellung angewandt. Der ab dem 29. März verkehrende Kurs 2590 bleibt zu prüfen.",
+        "observed_courses": [
+          {
+            "course": "1590",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-23+22%3A30&limit=28",
+            "response_sha256": "70e50b23be469ba4da9dadbc282b6fb2408bf296f30798de413f69ff0c0bd7ad",
+            "local_departure": "2026-12-23T22:33:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1589",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-23+23%3A58&limit=28",
+            "response_sha256": "437af161ce353c5064933e70fc7f8319dd206c275806f95d638b7abb65b40230",
+            "local_departure": "2026-12-24T00:01:00+01:00",
+            "station": "Chur"
+          },
+          {
+            "course": "1594",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+00%3A35&limit=28",
+            "response_sha256": "8e010c5bc18191a2040a4c6791a8879d3deb352875a367ca7e1636f450f654de",
+            "local_departure": "2026-12-24T00:38:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1573",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2026-12-24+04%3A56&limit=28",
+            "response_sha256": "c01976a58c81cbce1ca60f9df8e8181ee77bb18626123e9a2c6ff8e4c98bb73b",
+            "local_departure": "2026-12-24T04:59:00+01:00",
+            "station": "Chur"
+          },
+          {
+            "course": "1574",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+05%3A06&limit=28",
+            "response_sha256": "2e8644220aad75225a077374177a2745fa9e6a420c303f59d16bd2f94feb9242",
+            "local_departure": "2026-12-24T05:09:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1576",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+06%3A11&limit=28",
+            "response_sha256": "11a1fabd152414697d6b029a147e73c3bbf9ae273fa2cbaac89d953090470f13",
+            "local_departure": "2026-12-24T06:14:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1580",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Thusis&datetime=2026-12-24+07%3A25&limit=28",
+            "response_sha256": "d05746fdd6f2cfae7f06f124b187bf96f2a80612ca8aec22b9fdde3f9f1c2b2c",
+            "local_departure": "2026-12-24T07:28:00+01:00",
+            "station": "Thusis"
+          },
+          {
+            "course": "1578",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur&datetime=2027-01-02+05%3A47&limit=28",
+            "response_sha256": "90a480a3fae0729a5981a41b49e8d140003b967f66508eff54be6969dfae1d4f",
+            "local_departure": "2027-01-02T05:50:00+01:00",
+            "station": "Chur"
+          }
+        ],
+        "published_timetable_fields": [
+          {
+            "field": "940",
+            "page": 1,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 7,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 8,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "940",
+            "page": 10,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+              "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a"
+            }
+          },
+          {
+            "field": "941",
+            "page": 1,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 7,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 8,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 9,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 14,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          },
+          {
+            "field": "941",
+            "page": 15,
+            "labels": [
+              "S"
+            ],
+            "source": {
+              "url": "https://widgets.oev-info.ch/publikation/jahresfpl/941.pdf",
+              "sha256": "a684d4b2c54a412db1e0df0ef58b3e3aebe584a93dc272dc1f1c91f4319f43e5"
+            }
+          }
+        ],
+        "unchecked_course": "2590",
+        "recheck_date": "2027-03-29",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "destinations": [
+          "Chur",
+          "Landquart",
+          "Schiers",
+          "Thusis"
+        ]
+      },
+      "visible_change": false
+    }
+  },
+  "verification": {
+    "npm_test": {
+      "passed_files": 8,
+      "failed_files": 0
+    },
+    "npm_check": "passed",
+    "identical_catalog_and_evidence_copies": true,
+    "catalog_changes_verified": 8
+  }
+}
