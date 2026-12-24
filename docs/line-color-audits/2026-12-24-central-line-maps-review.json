@@ -1,0 +1,2298 @@
+{
+  "started_at": "2026-12-24T12:11:09+01:00",
+  "checked_at": "2026-12-24T12:20:18+01:00",
+  "elapsed_seconds_through_catalog_preparation": 549,
+  "review_baseline": "3beddb1ae72f1f2d5b387ed35bf9cbb7d6ec8370",
+  "published_baseline": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "prior_basis": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
+  "timetable_year": 2027,
+  "summary": {
+    "cases_checked": 13,
+    "new_confirmed_palettes": 6,
+    "new_estimates": 0,
+    "open_cases_checked": 7,
+    "separately_verified_strokes": 1,
+    "documented_alternate_badges": 1,
+    "week_total": 231,
+    "week_goal": 200,
+    "open_cases": 130,
+    "open_route_variants": 148,
+    "matched_public_departures": 25,
+    "previous_source_refresh": {
+      "same": 56
+    }
+  },
+  "scope": "Öffentliche Nachtnetzpläne, aktuelle Fahrplanfelder und regionale Angebotsunterlagen der Zentralschweiz und Graubündens.",
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "published_pages_checks": {
+    "/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+    },
+    "ojp/": {
+      "status": 200,
+      "matches": true,
+      "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+    },
+    "data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    },
+    "ojp/data/national-line-colors.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "ee7d448cff7a44182aaa5a1fdcba312d46f18b8c3827b632a651043fa069473f"
+    },
+    "ojp/data/national-line-color-evidence.json": {
+      "status": 200,
+      "matches": true,
+      "sha256": "e76ca3a032c12498baaddb788ec6b19162e340f5826537c1227326fe89bc2a42"
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Kein öffentlich lesbarer V3-Export gefunden."
+  },
+  "case_assessments": [
+    {
+      "identity": [
+        "865",
+        "700",
+        "33"
+      ],
+      "route_id": "92-33-I-j27-1",
+      "operator": "Autoverkehr RhB",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/910.pdf",
+        "document_sha256": "f9ed5b97c03febd19caf91e3b60da521c314c3ab27d0ed91e13f97da391a6351",
+        "official_timetable_field": "910",
+        "edition": 2027,
+        "published_line_label": "33",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "3091",
+            "printed_label": "33",
+            "page": 5,
+            "bbox_points": [
+              448.16,
+              84.2,
+              457.32,
+              94.1
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5646,
+              "#231F20": 1306
+            }
+          },
+          {
+            "course": "3082",
+            "printed_label": "33",
+            "page": 10,
+            "bbox_points": [
+              177.59,
+              552.51,
+              186.75,
+              562.41
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5627,
+              "#231F20": 1316
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "3082",
+          "3091"
+        ],
+        "operator_index": {
+          "url": "https://www.rhb.ch/de/streckennetz/",
+          "document_sha256": "341da27b777293f93ef3e739401fcb81d8aeda0bec9d7370769695de368a26cc"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Landquart, Bahnhof",
+          "Klosters Platz, Bahnhof",
+          "Davos Platz, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Davos Platz, Bahnhof",
+          "Landquart, Bahnhof"
+        ],
+        "first_service_date": "2026-12-18",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 111,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Klosters+Platz%2C+Bahnhof&datetime=2026-12-27+00%3A30&limit=28",
+            "response_sha256": "c33728ea1611cf618d56cb5e42ed1151cc9e59b7406d9431aafd4c1dc9fa1d86",
+            "station": "Klosters Platz, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-33-I.1.TA.2.j27",
+            "course": "3082",
+            "display": {
+              "name": "003082",
+              "category": "B",
+              "number": "33",
+              "operator": "RhB Auto",
+              "to": "Landquart, Bahnhof",
+              "time": "2026-12-27T00:33:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Landquart%2C+Bahnhof&datetime=2026-12-27+01%3A42&limit=28",
+            "response_sha256": "9af66b512ccf5a498d00192d6ad8d4280aedda9b1e17c9ad345211b38b687d5f",
+            "station": "Landquart, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-33-I.1.TA.1.j27",
+            "course": "3091",
+            "display": {
+              "name": "003091",
+              "category": "B",
+              "number": "33",
+              "operator": "RhB Auto",
+              "to": "Davos Platz, Bahnhof",
+              "time": "2026-12-27T01:45:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      }
+    },
+    {
+      "identity": [
+        "865",
+        "700",
+        "40"
+      ],
+      "route_id": "92-40-H-j27-1",
+      "operator": "Autoverkehr RhB",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/930.pdf",
+        "document_sha256": "f685bdda576ce5f004ad54fee0b2267979689b21ea96cea7b3fb8389ea312d40",
+        "official_timetable_field": "930",
+        "edition": 2027,
+        "published_line_label": "40",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "3477",
+            "printed_label": "40",
+            "page": 1,
+            "bbox_points": [
+              138.94,
+              334.42,
+              148.1,
+              344.32
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5437,
+              "#231F20": 1502
+            }
+          },
+          {
+            "course": "3480",
+            "printed_label": "40",
+            "page": 2,
+            "bbox_points": [
+              177.59,
+              416.02,
+              186.75,
+              425.92
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5447,
+              "#231F20": 1515
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "3408",
+          "3477",
+          "3480",
+          "3481",
+          "3484",
+          "3485",
+          "3488"
+        ],
+        "operator_index": {
+          "url": "https://www.rhb.ch/de/streckennetz/",
+          "document_sha256": "341da27b777293f93ef3e739401fcb81d8aeda0bec9d7370769695de368a26cc"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Chur, Bahnhofplatz",
+          "Litzirüti, Arosastrasse/Bhf",
+          "Arosa, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Arosa, Bahnhof",
+          "Chur, Bahnhofplatz"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur%2C+Bahnhofplatz&datetime=2026-12-24+21%3A57&limit=28",
+            "response_sha256": "e801f7c52007fb12a3d0419bdf55d2e4812ab334b3c6f6a538d402daafbd4111",
+            "station": "Chur, Bahnhofplatz",
+            "gtfs_trip_id": ".ojp-92-40-H.1.TA.3.j27",
+            "course": "3477",
+            "display": {
+              "name": "003477",
+              "category": "B",
+              "number": "40",
+              "operator": "RhB Auto",
+              "to": "Arosa, Bahnhof",
+              "time": "2026-12-24T22:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Arosa%2C+Bahnhof&datetime=2026-12-24+23%3A00&limit=28",
+            "response_sha256": "7b0dc99582e46a6c798eca7d9c70ccb86361035df93616a691ae78f3ecc73a06",
+            "station": "Arosa, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-40-H.1.TA.5.j27",
+            "course": "3480",
+            "display": {
+              "name": "003480",
+              "category": "B",
+              "number": "40",
+              "operator": "RhB Auto",
+              "to": "Chur, Bahnhofplatz",
+              "time": "2026-12-24T23:03:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      }
+    },
+    {
+      "identity": [
+        "7050",
+        "700",
+        "470"
+      ],
+      "route_id": "92-470-D-j27-1",
+      "operator": "ZB Bus Fahrplanbedürfnisse",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/470.pdf",
+        "document_sha256": "3f6f1723b0d9c406dac93850450060a2651bbda985d3da70fcd00ffa1141018c",
+        "official_timetable_field": "470",
+        "edition": 2027,
+        "published_line_label": "470",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "21519",
+            "printed_label": "470",
+            "page": 8,
+            "bbox_points": [
+              183.76,
+              64.04,
+              196.7,
+              73.94
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7918,
+              "#231F20": 2037
+            }
+          },
+          {
+            "course": "21525",
+            "printed_label": "470",
+            "page": 8,
+            "bbox_points": [
+              412.34,
+              64.04,
+              425.28,
+              73.94
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7814,
+              "#231F20": 2018
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "21519",
+          "21525"
+        ],
+        "operator_index": {
+          "url": "https://www.zentralbahn.ch/de/planen/betriebslage",
+          "document_sha256": "1a7c923df1eea80fa3ce2155ba44b81f8ab80f1baf39ae49b16217a149c6a72d"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Lungern, Dorfkapelle",
+          "Kaiserstuhl OW, Bahnhof",
+          "Giswil, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Giswil, Bahnhof"
+        ],
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-10",
+        "scheduled_service_days": 254,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lungern%2C+Dorfkapelle&datetime=2026-12-28+05%3A16&limit=28",
+            "response_sha256": "065da42fb34e2f989b1886241ec830c28a70382b0f3104ef2a6930a87a3292dd",
+            "station": "Lungern, Dorfkapelle",
+            "gtfs_trip_id": ".ojp-92-470-D.1.TA.7.j27",
+            "course": "21519",
+            "display": {
+              "name": "021519",
+              "category": "B",
+              "number": "470",
+              "operator": "ZB Bus F",
+              "to": "Giswil, Bahnhof",
+              "time": "2026-12-28T05:19:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      }
+    },
+    {
+      "identity": [
+        "7050",
+        "700",
+        "480"
+      ],
+      "route_id": "92-480-B-j27-1",
+      "operator": "ZB Bus Fahrplanbedürfnisse",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/480.pdf",
+        "document_sha256": "1952076eef9d0be0e9af2cb2cf5ad10729889719bcfbfe5b335dbc19ddef09a6",
+        "official_timetable_field": "480",
+        "edition": 2027,
+        "published_line_label": "480",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "21486",
+            "printed_label": "480",
+            "page": 4,
+            "bbox_points": [
+              177.59,
+              314.19,
+              190.53,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7532,
+              "#231F20": 2249
+            }
+          },
+          {
+            "course": "21490",
+            "printed_label": "480",
+            "page": 4,
+            "bbox_points": [
+              332.2,
+              314.19,
+              345.14,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7609,
+              "#231F20": 2259
+            }
+          },
+          {
+            "course": "21401",
+            "printed_label": "480",
+            "page": 5,
+            "bbox_points": [
+              177.59,
+              64.04,
+              190.53,
+              73.94
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7538,
+              "#231F20": 2249
+            }
+          },
+          {
+            "course": "21493",
+            "printed_label": "480",
+            "page": 8,
+            "bbox_points": [
+              332.2,
+              314.19,
+              345.14,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7608,
+              "#231F20": 2258
+            }
+          },
+          {
+            "course": "21495",
+            "printed_label": "480",
+            "page": 8,
+            "bbox_points": [
+              409.51,
+              314.19,
+              422.45,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7611,
+              "#231F20": 2249
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "21401",
+          "21486",
+          "21490",
+          "21493",
+          "21495"
+        ],
+        "operator_index": {
+          "url": "https://www.zentralbahn.ch/de/planen/betriebslage",
+          "document_sha256": "1a7c923df1eea80fa3ce2155ba44b81f8ab80f1baf39ae49b16217a149c6a72d"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Wolfenschiessen, Bahnhof",
+          "Grafenort, Bahnhof",
+          "Engelberg, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Engelberg, Bahnhof",
+          "Wolfenschiessen, Bahnhof"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wolfenschiessen%2C+Bahnhof&datetime=2026-12-24+22%3A56&limit=28",
+            "response_sha256": "b5ab1b24d9ba4f2c4144eb3bfc03dd56661c109fb7720c237bbe6306e2f22ba8",
+            "station": "Wolfenschiessen, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-480-B.1.TA.8.j27",
+            "course": "21486",
+            "display": {
+              "name": "021486",
+              "category": "B",
+              "number": "480",
+              "operator": "ZB Bus F",
+              "to": "Engelberg, Bahnhof",
+              "time": "2026-12-24T22:59:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Engelberg%2C+Bahnhof&datetime=2026-12-24+23%3A36&limit=28",
+            "response_sha256": "8f5b0d7cf4a5bbe4e7eec9d3f862b968765ea5d1fc79128455bd6790623c9872",
+            "station": "Engelberg, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-480-B.1.TA.24.j27",
+            "course": "21493",
+            "display": {
+              "name": "021493",
+              "category": "B",
+              "number": "480",
+              "operator": "ZB Bus F",
+              "to": "Wolfenschiessen, Bahnhof",
+              "time": "2026-12-24T23:39:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      }
+    },
+    {
+      "identity": [
+        "777",
+        "700",
+        "N40"
+      ],
+      "route_id": "92-N40-j27-1",
+      "operator": "Bamert Bus",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#000000",
+          "#FFED00"
+        ],
+        "line_geometry": {
+          "status": "confirmed",
+          "color": "#FFED00",
+          "scope": "official_night_network_style",
+          "drawn_section": "Richterswil–Schindellegi–Biberbrugg–Einsiedeln",
+          "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%C3%A4ne/nachtnetz.pdf",
+          "document_sha256": "b2bd5eae330b2516b3ed2ca6b9fd6539733541740e51c0c86891970411ce9ae7",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                498,
+                965,
+                499.2,
+                972
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FFED00": 969
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                507.2,
+                1032,
+                509.5,
+                1034.2
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FFED00": 410
+              }
+            }
+          ]
+        }
+      },
+      "evidence": {
+        "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%C3%A4ne/nachtnetz.pdf",
+        "document_sha256": "b2bd5eae330b2516b3ed2ca6b9fd6539733541740e51c0c86891970411ce9ae7",
+        "source_index": {
+          "url": "https://www.zvv.ch/de/fahrplan-und-informationen/nachtnetz.html",
+          "document_sha256": "10475311ed401b8da68faa7a21ecfa1d42bd3a0201276f54478e27e91b049e2c"
+        },
+        "official_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/79.N40.pdf",
+          "document_sha256": "9ffb78d0d1b18ed5fa507bd803b2b6161d3008808a5ef11cd6def0e95def678a"
+        },
+        "plan_valid_from": "2026-12-13",
+        "printed_line_number": "N40",
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            480.5,
+            963.4,
+            495.5,
+            977.4
+          ],
+          "pixels_per_point": 12,
+          "rendered_palette_pixels": {
+            "#000000": 22597,
+            "#FFED00": 5876
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FFED00",
+          "scope": "official_night_network_style",
+          "drawn_section": "Richterswil–Schindellegi–Biberbrugg–Einsiedeln",
+          "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%C3%A4ne/nachtnetz.pdf",
+          "document_sha256": "b2bd5eae330b2516b3ed2ca6b9fd6539733541740e51c0c86891970411ce9ae7",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                498,
+                965,
+                499.2,
+                972
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FFED00": 969
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                507.2,
+                1032,
+                509.5,
+                1034.2
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FFED00": 410
+              }
+            }
+          ]
+        },
+        "alternate_badge": {
+          "url": "https://www.tvsz.ch/fileadmin/Files/Documents/3250-Tarifzonenplan-TVSZ-A4quer-detailiert-26.pdf",
+          "document_sha256": "effbd48c33df70ae1713343e02fd8af0808507aa2b9380b8e2e049d1d2b40dcd",
+          "plan_valid_from": "2026-12-13",
+          "colors": [
+            "#FFED00",
+            "#12120D"
+          ],
+          "sample": {
+            "page": 1,
+            "bbox_points": [
+              488.2,
+              100.3,
+              493.4,
+              108.8
+            ],
+            "pixels_per_point": 12,
+            "rendered_palette_pixels": {
+              "#FFED00": 2033,
+              "#12120D": 733
+            }
+          }
+        },
+        "method": "Der ZVV-Nachtnetzplan zeigt die Plakette N40 mit gelber Schrift auf Schwarz und einen eigenen gelben Fahrweg. Der aktuelle Schwyzer Tarifzonenplan verwendet Gelb als Füllung mit dunkler Schrift. Für die Test-Apps gilt das Linienzeichen des speziell für den Nachtverkehr veröffentlichten ZVV-Plans. Das amtliche Feld und beide öffentlichen Kurse bestätigen Bamert und die Strecke.",
+        "matched_gtfs_stops": [
+          "Richterswil, Bahnhof",
+          "Schindellegi, Sunnestrahl",
+          "Einsiedeln, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Einsiedeln, Bahnhof",
+          "Richterswil, Bahnhof"
+        ],
+        "first_service_date": "2026-12-18",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 109,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Richterswil%2C+Bahnhof&datetime=2026-12-27+01%3A48&limit=28",
+            "response_sha256": "9e52591b4e185d3e6b1df591d4b5edb4b1b4e9a082a709d647629b6be3d12c5d",
+            "station": "Richterswil, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-N40.1.TA.13.j27",
+            "course": "44011",
+            "display": {
+              "name": "044011",
+              "category": "B",
+              "number": "N40",
+              "operator": "Bamert",
+              "to": "Einsiedeln, Bahnhof",
+              "time": "2026-12-27T01:51:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Einsiedeln%2C+Bahnhof&datetime=2026-12-27+02%3A15&limit=28",
+            "response_sha256": "910146f1a53285e076bad54abe54f98ceeaa2474dabb81e48e07d581c134ea0a",
+            "station": "Einsiedeln, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-N40.1.TA.35.j27",
+            "course": "44012",
+            "display": {
+              "name": "044012",
+              "category": "B",
+              "number": "N40",
+              "operator": "Bamert",
+              "to": "Richterswil, Bahnhof",
+              "time": "2026-12-27T02:18:00+0100"
+            }
+          }
+        ],
+        "type": "official_night_network_badge_with_documented_regional_variant"
+      }
+    },
+    {
+      "identity": [
+        "816",
+        "700",
+        "410"
+      ],
+      "route_id": "92-410-A-j27-1",
+      "operator": "Auto AG Uri",
+      "outcome": "official_badge",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#1D1D1B"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://aagu.ch/files/PDF/A65_Faltprospekt_Schnellbus_Andermatt_2026-2027_web.pdf",
+        "document_sha256": "a553e4f2c61fd70f3db9b471acc79f069e5ef0629e1ac4298c93f6cf235f11c4",
+        "official_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.410.pdf",
+          "document_sha256": "4d168b880b40cc4a861c8df913aa3ba60b2e436d9e03d87689955e03a325d921"
+        },
+        "operator_index": {
+          "url": "https://aagu.ch/angebot/unterwegs/saisonale-linien#andermatt",
+          "document_sha256": "7c53c6ee18fa2a5cd14436cb244d70557ecfd726f8c833ac93152370406731ee"
+        },
+        "published_line_label": "Schnellbus Andermatt",
+        "source_season": [
+          "2026-12-25",
+          "2027-03-29"
+        ],
+        "appearance_source": "published_named_line_heading",
+        "heading_sample": {
+          "page": 2,
+          "bbox_points": [
+            18,
+            43,
+            191,
+            65
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 270318,
+            "#1D1D1B": 32330
+          }
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der eigene aktuelle Betreiberprospekt stellt den Schnellbus Andermatt im Fahrplanteil dunkel auf Weiss dar. Das Jahresfahrplanfeld 60.410 und die Abfahrten um 08.00 und 16.30 ordnen diesen Angebotsnamen der 410 zu. Die orange Tarifwerbung wird in der Evidenz getrennt von der publizierten Linienüberschrift behandelt.",
+        "matched_gtfs_stops": [
+          "Altdorf UR, Bahnhof Ost",
+          "Altdorf UR, Telldenkmal",
+          "Schattdorf, Dorf",
+          "Andermatt, Bahnhofplatz",
+          "Andermatt, Gemsstockbahn"
+        ],
+        "gtfs_destinations": [
+          "Altdorf UR, Bahnhof Ost",
+          "Andermatt, Gemsstockbahn"
+        ],
+        "first_service_date": "2026-12-25",
+        "last_service_date": "2027-03-29",
+        "scheduled_service_days": 51,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Altdorf+UR%2C+Bahnhof+Ost&datetime=2026-12-25+07%3A57&limit=28",
+            "response_sha256": "4651068c70da5016edcbfe452a008c024ffd98a2b4ccb74a347b33bc48754dd6",
+            "station": "Altdorf UR, Bahnhof Ost",
+            "gtfs_trip_id": ".ojp-92-410-A.1.TA.2.j27",
+            "course": "600",
+            "display": {
+              "name": "000600",
+              "category": "B",
+              "number": "410",
+              "operator": "AAGU",
+              "to": "Andermatt, Gemsstockbahn",
+              "time": "2026-12-25T08:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Gemsstockbahn&datetime=2026-12-25+16%3A27&limit=28",
+            "response_sha256": "429083892a4e530d22dd2df30addd048ce8db57129e8d6fd9b90530087e392c2",
+            "station": "Andermatt, Gemsstockbahn",
+            "gtfs_trip_id": ".ojp-92-410-A.1.TA.1.j27",
+            "course": "601",
+            "display": {
+              "name": "000601",
+              "category": "B",
+              "number": "410",
+              "operator": "AAGU",
+              "to": "Altdorf UR, Bahnhof Ost",
+              "time": "2026-12-25T16:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_current_named_service_heading"
+      }
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "route_id": "92-421-D-j27-1",
+      "operator": "Ortsbus Andermatt",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.421.pdf",
+        "document_sha256": "3fd70af922d9104648b4d6ea7960fff09df5ec70e3ff4b358f7ce25df9c20b07",
+        "official_area_references": [
+          {
+            "url": "https://www.gemeinde-andermatt.ch/",
+            "document_sha256": "9c17c86b571ba65ac8b8d95ae061f45913ebd5199537521907664fba0af8427c"
+          },
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/pages/anreise-skitag",
+            "document_sha256": "aed5a0f9103222af27ef2b00caf07ccd9911cc8a964d8f094982790c04b3045b"
+          },
+          {
+            "url": "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf",
+            "document_sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042"
+          }
+        ],
+        "operator_assignment": "Ortsbusstrecke Bahnhof–Gemsstockbahn mit Ortsteilen",
+        "method": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot.",
+        "matched_gtfs_stops": [
+          "Andermatt, Bahnhof",
+          "Andermatt, Bodenstrasse 1",
+          "Andermatt, Gemsstockbahn"
+        ],
+        "gtfs_destinations": [
+          "Andermatt, Bahnhof",
+          "Andermatt, Gemsstockbahn",
+          "Andermatt, Poststrasse"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Bahnhof&datetime=2026-12-24+12%3A32&limit=28",
+            "response_sha256": "e852fb4ce8e2c28377a6b61d4e811084738fc22d3d61a62077d8c1a53e3cd12d",
+            "station": "Andermatt, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-421-D.1.TA.4.j27",
+            "course": "2117",
+            "display": {
+              "name": "002117",
+              "category": "B",
+              "number": "421",
+              "operator": "OBA",
+              "to": "Andermatt, Gemsstockbahn",
+              "time": "2026-12-24T12:35:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Gemsstockbahn&datetime=2026-12-24+12%3A42&limit=28",
+            "response_sha256": "769c004dc22afed6ea8af670b2e9056a5fc443d3112b9d4fb0bd4400cd5ec72e",
+            "station": "Andermatt, Gemsstockbahn",
+            "gtfs_trip_id": ".ojp-92-421-D.1.TA.26.j27",
+            "course": "2118",
+            "display": {
+              "name": "002118",
+              "category": "B",
+              "number": "421",
+              "operator": "OBA",
+              "to": "Andermatt, Bahnhof",
+              "time": "2026-12-24T12:45:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "route_id": "92-422-D-j27-1",
+      "operator": "Ortsbus Andermatt",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.422.pdf",
+        "document_sha256": "d61319c502d7154dc5c9be7ee9bcde566198db8fb6d1948f65dea88952535856",
+        "official_area_references": [
+          {
+            "url": "https://www.gemeinde-andermatt.ch/",
+            "document_sha256": "9c17c86b571ba65ac8b8d95ae061f45913ebd5199537521907664fba0af8427c"
+          },
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/pages/anreise-skitag",
+            "document_sha256": "aed5a0f9103222af27ef2b00caf07ccd9911cc8a964d8f094982790c04b3045b"
+          },
+          {
+            "url": "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf",
+            "document_sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042"
+          }
+        ],
+        "operator_assignment": "Ortsbusstrecke Andermatt–Hospental",
+        "method": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot.",
+        "matched_gtfs_stops": [
+          "Andermatt, Bahnhofplatz",
+          "Andermatt, Gemsstockbahn",
+          "Hospental, Jugendherberge"
+        ],
+        "gtfs_destinations": [
+          "Andermatt, Bahnhofplatz",
+          "Hospental, Jugendherberge"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Bahnhofplatz&datetime=2026-12-24+13%3A14&limit=28",
+            "response_sha256": "97fed71e0760ca43bf3a57022b8bbfba318a3926ddd93b9ae8a12cb1de15d5e5",
+            "station": "Andermatt, Bahnhofplatz",
+            "gtfs_trip_id": ".ojp-92-422-D.1.TA.20.j27",
+            "course": "2216",
+            "display": {
+              "name": "002216",
+              "category": "B",
+              "number": "422",
+              "operator": "OBA",
+              "to": "Hospental, Jugendherberge",
+              "time": "2026-12-24T13:17:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hospental%2C+Jugendherberge&datetime=2026-12-24+13%3A24&limit=28",
+            "response_sha256": "bab9daa9515b9cdd476ea6ba089b2bea3d35b2ca53522853bbcd6767c1101d5b",
+            "station": "Hospental, Jugendherberge",
+            "gtfs_trip_id": ".ojp-92-422-D.1.TA.2.j27",
+            "course": "2217",
+            "display": {
+              "name": "002217",
+              "category": "B",
+              "number": "422",
+              "operator": "OBA",
+              "to": "Andermatt, Bahnhofplatz",
+              "time": "2026-12-24T13:27:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "route_id": "92-423-B-j27-1",
+      "operator": "Ortsbus Andermatt",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.423.pdf",
+        "document_sha256": "4729a3f3dc7cf7fcec7f85d18d45cb27cefd2959c81ab53e10178e0ccc89ff0c",
+        "official_area_references": [
+          {
+            "url": "https://www.gemeinde-andermatt.ch/",
+            "document_sha256": "9c17c86b571ba65ac8b8d95ae061f45913ebd5199537521907664fba0af8427c"
+          },
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/pages/anreise-skitag",
+            "document_sha256": "aed5a0f9103222af27ef2b00caf07ccd9911cc8a964d8f094982790c04b3045b"
+          },
+          {
+            "url": "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf",
+            "document_sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042"
+          }
+        ],
+        "operator_assignment": "Ortsbusstrecke Nordic House–Konzerthalle–Bahnhofplatz",
+        "method": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot.",
+        "matched_gtfs_stops": [
+          "Andermatt, The Nordic House",
+          "Andermatt, Konzerthalle",
+          "Andermatt, Bahnhofplatz"
+        ],
+        "gtfs_destinations": [
+          "Andermatt, Bahnhofplatz",
+          "Andermatt, Konzerthalle",
+          "Andermatt, The Nordic House"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Bahnhofplatz&datetime=2026-12-24+13%3A01&limit=28",
+            "response_sha256": "f6b8cc199648d20d4a9192396c86a5c4c68e9aa9c27cc5ffc88b84949d08da24",
+            "station": "Andermatt, Bahnhofplatz",
+            "gtfs_trip_id": ".ojp-92-423-B.1.TA.17.j27",
+            "course": "2318",
+            "display": {
+              "name": "002318",
+              "category": "B",
+              "number": "423",
+              "operator": "OBA",
+              "to": "Andermatt, The Nordic House",
+              "time": "2026-12-24T13:04:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+The+Nordic+House&datetime=2026-12-24+13%3A13&limit=28",
+            "response_sha256": "3809b57c571588e41da8af09c534cf01c500230fad6f1d1f9242fa98bb9a3b09",
+            "station": "Andermatt, The Nordic House",
+            "gtfs_trip_id": ".ojp-92-423-B.1.TA.9.j27",
+            "course": "2317",
+            "display": {
+              "name": "002317",
+              "category": "B",
+              "number": "423",
+              "operator": "OBA",
+              "to": "Andermatt, Bahnhofplatz",
+              "time": "2026-12-24T13:16:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "route_id": "92-318-j27-1",
+      "operator": "Auto AG Rothenburg",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.318.pdf",
+        "document_sha256": "155cad995c0cbd6d306f99231e0142d57153b684e2fca37fadb05ace8b7320d0",
+        "other_sources": [
+          {
+            "url": "https://www.ennetbuergen.ch/",
+            "document_sha256": "5dcda486fc6f25ed4ec98cd9fee420886173e48e0579913c1f2f4c7753acff59"
+          },
+          {
+            "url": "https://www.ennetbuergen.ch/honegg",
+            "document_sha256": "2bf8a956e7be6d755fff8668a956d268e11e51cd64fac03340d6a56c011eef46"
+          },
+          {
+            "url": "https://autoag.ch/",
+            "document_sha256": "a6ed073ecd2d42d53f4171a727dbe005d90f704c91cea0581d58c9742b923ae8"
+          }
+        ],
+        "method": "Fahrplanfeld und Abfahrten bestätigen den Bus der Auto AG Rothenburg von Ennetbürgen Schule/MZA zum Parkplatz Honegg. Die kommunale Honegg-Seite und der Betreiberauftritt liefern bisher kein eigenes Linienzeichen.",
+        "matched_gtfs_stops": [
+          "Ennetbürgen, Schule/MZA",
+          "Ennetbürgen, Hasli",
+          "Ennetbürgen, Parkplatz Honegg"
+        ],
+        "gtfs_destinations": [
+          "Ennetbürgen, Parkplatz Honegg",
+          "Ennetbürgen, Schule/MZA"
+        ],
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-10",
+        "scheduled_service_days": 184,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Ennetb%C3%BCrgen%2C+Schule%2FMZA&datetime=2027-01-04+07%3A12&limit=28",
+            "response_sha256": "db10a69cb29fe3afd3e83b51e38fb63503ff811ee62cbf8f8a856d91630f8e84",
+            "station": "Ennetbürgen, Schule/MZA",
+            "gtfs_trip_id": ".ojp-92-318.1.TA.6.j27",
+            "course": "3181",
+            "display": {
+              "name": "003181",
+              "category": "B",
+              "number": "318",
+              "operator": "AAGR",
+              "to": "Ennetbürgen, Parkplatz Honegg",
+              "time": "2027-01-04T07:15:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Ennetb%C3%BCrgen%2C+Parkplatz+Honegg&datetime=2027-01-04+07%3A32&limit=28",
+            "response_sha256": "5f6d71965249beda2dd01b8bbc200c379e62d8dd55fcc6bfa42bb6fbf7afb94d",
+            "station": "Ennetbürgen, Parkplatz Honegg",
+            "gtfs_trip_id": ".ojp-92-318.1.TA.11.j27",
+            "course": "3182",
+            "display": {
+              "name": "003182",
+              "category": "B",
+              "number": "318",
+              "operator": "AAGR",
+              "to": "Ennetbürgen, Schule/MZA",
+              "time": "2027-01-04T07:35:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "route_id": "92-619-j27-1",
+      "operator": "Zugerland Verkehrsbetriebe",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.619.pdf",
+        "document_sha256": "20ea33dde1b851209b1fb19b9bb75e955e2068f84a8d4920165b418584dcc678",
+        "other_sources": [
+          {
+            "url": "https://www.zvb.ch/fahrplan/fahrplan-zvb-2027/",
+            "document_sha256": "9eed82b2b540b355d674c741867d0bf5730501d355300241e81cdf87e8d66fd6"
+          },
+          {
+            "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/ZVB/2027/Liniennetzplan.pdf",
+            "document_sha256": "edba7d84e8279e5ca7197c6c83ec2046211f2fec012abbe6338b8f0a48287808"
+          },
+          {
+            "url": "https://www.klinik-adelheid.ch/",
+            "document_sha256": "95cbadc1c594dc54b7378fe2c69fbdf72bce0c16a0a60073b2c4c891c09181a4"
+          }
+        ],
+        "method": "Das aktuelle Jahresfahrplanfeld belegt die Klinik- und Chlösterli-Fahrten der 619. Der ZVB-Netzplan und die Klinikinformation liefern kein eindeutig zugeordnetes Linienzeichen für diesen Ortsverkehr.",
+        "matched_gtfs_stops": [
+          "Unterägeri, Klinik Adelheid",
+          "Unterägeri, Zentrum",
+          "Unterägeri, Chlösterli"
+        ],
+        "gtfs_destinations": [
+          "Unterägeri, Chlösterli",
+          "Unterägeri, Klinik Adelheid",
+          "Unterägeri, Zentrum"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Klinik+Adelheid&datetime=2026-12-24+12%3A50&limit=28",
+            "response_sha256": "6703ee0f3f6f64506d4b576732132a6adbf0ead886cb98714863b25d4d7303b1",
+            "station": "Unterägeri, Klinik Adelheid",
+            "gtfs_trip_id": ".ojp-92-619.1.TA.44.j27",
+            "course": "19020",
+            "display": {
+              "name": "019020",
+              "category": "B",
+              "number": "619",
+              "operator": "ZVB",
+              "to": "Unterägeri, Zentrum",
+              "time": "2026-12-24T12:53:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-24+12%3A57&limit=28",
+            "response_sha256": "7d64c1f59b8aba991685af6f5542b285cd3625d4ba5a5259ceaaa224175767ea",
+            "station": "Unterägeri, Zentrum",
+            "gtfs_trip_id": ".ojp-92-619.1.TA.61.j27",
+            "course": "19017",
+            "display": {
+              "name": "019017",
+              "category": "B",
+              "number": "619",
+              "operator": "ZVB",
+              "to": "Unterägeri, Klinik Adelheid",
+              "time": "2026-12-24T13:00:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "route_id": "92-41-E-j27-1",
+      "operator": "Auto AG Schwyz",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://www.aags.ch/fahrplan-3",
+        "document_sha256": "cad158082b3fe8aad986abbf97b100c8c9038fb809df50c8f8698c7b94ab9533",
+        "other_sources": [
+          {
+            "url": "https://www.aags.ch/fileadmin/Files/Haltestellen_20_21/liniennetzplan_2026.pdf",
+            "document_sha256": "a84aa97ac5e4dca6f7a15cd7cf3916feebee664765b63003ecf84c16d47baebd"
+          },
+          {
+            "url": "https://www.steinen.ch/aktuellesinformationen/3059398",
+            "document_sha256": "ecdfdf0e65ef460934b69b5050ad66a260eaee161fbf8f9357d604877e5945e5"
+          },
+          {
+            "url": "https://www.lauerz.ch/",
+            "document_sha256": "c1f07b74b01758d8382b2add6b4c16e97950edca72b7ba05f293cd9d9ea44ece"
+          },
+          {
+            "url": "https://www.tvsz.ch/fileadmin/Files/Documents/3250-Tarifzonenplan-TVSZ-A4quer-detailiert-26.pdf",
+            "document_sha256": "effbd48c33df70ae1713343e02fd8af0808507aa2b9380b8e2e049d1d2b40dcd"
+          }
+        ],
+        "method": "Die öffentliche Fahrplanauskunft bestätigt Bus 41 von Auto AG Schwyz zwischen Lauerz und Steinen. Betreiber- und Tarifnetze belegen benachbarte Angebote wie die 501 auf Teilabschnitten. Ein eigenständiges Linienzeichen der 41 für diesen Fahrweg ist noch offen.",
+        "matched_gtfs_stops": [
+          "Lauerz, Dorf",
+          "Lauerz, Schwanau",
+          "Steinen, Rest. Löwen"
+        ],
+        "gtfs_destinations": [
+          "Lauerz, Dorf",
+          "Steinen, Rest. Löwen"
+        ],
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-10",
+        "scheduled_service_days": 180,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lauerz%2C+Dorf&datetime=2027-01-11+07%3A10&limit=28",
+            "response_sha256": "ca552c565971f6125eeee13fad2ebbfd1c1e42e530f6a803b388b86321d180da",
+            "station": "Lauerz, Dorf",
+            "gtfs_trip_id": ".ojp-92-41-E.1.TA.54.j27",
+            "course": "41001",
+            "display": {
+              "name": "041001",
+              "category": "B",
+              "number": "41",
+              "operator": "AAGS",
+              "to": "Steinen, Rest. Löwen",
+              "time": "2027-01-11T07:13:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Steinen%2C+Rest.+L%C3%B6wen&datetime=2027-01-11+11%3A48&limit=28",
+            "response_sha256": "4cfdeb3d31cd1de52e90cad7d222eb0599c130567a5ba2f4ea54ac86c9c50513",
+            "station": "Steinen, Rest. Löwen",
+            "gtfs_trip_id": ".ojp-92-41-E.1.TA.91.j27",
+            "course": "41002",
+            "display": {
+              "name": "041002",
+              "category": "B",
+              "number": "41",
+              "operator": "AAGS",
+              "to": "Lauerz, Dorf",
+              "time": "2027-01-11T11:51:00+0100"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "route_id": "92-551-A-j27-1",
+      "operator": "Walker's Söhne Urnerboden",
+      "outcome": "open",
+      "appearance": {
+        "effective_badge": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "line_geometry": null
+      },
+      "evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/72.551.pdf",
+        "document_sha256": "62b841f10ef6c3b131c740aad49c278e8825ed381733420a430bda19bc6322a8",
+        "other_sources": [
+          {
+            "url": "https://urnerboden.ch/test/",
+            "document_sha256": "c4fba8089dd183d9b5c13210bc92e7c72ddaee552b6c8edf44e0c29fdaa19746"
+          },
+          {
+            "url": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "document_sha256": "f236a4c963c2230c8a830be5b4fec7217ad84c44440fa2fb325b0ec1d0420109"
+          },
+          {
+            "url": "https://aagu.ch/files/Fahrpl%C3%A4ne/Linienplan-2027_digital.pdf",
+            "document_sha256": "f43d39ad95ee5ea4e84f8b3e490fe5b01b67595cb69d152499b6f09e2e252042"
+          }
+        ],
+        "method": "Der Urnerboden Sprinter ist laut Fahrplan und Auskunft der saisonal verkehrende Reservierungsbus von Walker’s Söhne. Der verlinkte lokale Betreiberauftritt zeigt Fahrzeugfotos und führt das PostAuto-Angebot im Sommer separat. Ein Linienzeichen für die 551 fehlt weiterhin.",
+        "matched_gtfs_stops": [
+          "Linthal, Bahnhof",
+          "Urnerboden, Dorf"
+        ],
+        "gtfs_destinations": [
+          "Linthal, Bahnhof",
+          "Urnerboden, Dorf"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 271,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Linthal%2C+Bahnhof&datetime=2026-12-24+15%3A27&limit=28",
+            "response_sha256": "c4cf7f7824036b407463621ad6a1583f3f8390e0b434d378ba96ead45a79296d",
+            "station": "Linthal, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-551-A.1.TA.4.j27",
+            "course": "6",
+            "display": {
+              "name": "000006",
+              "category": "B",
+              "number": "551",
+              "operator": "WSU",
+              "to": "Urnerboden, Dorf",
+              "time": "2026-12-24T15:30:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Urnerboden%2C+Dorf&datetime=2026-12-24+15%3A57&limit=28",
+            "response_sha256": "f21123329418c65d4ce5731e46ad7946dad7267831264a5ccf820fc38e82962d",
+            "station": "Urnerboden, Dorf",
+            "gtfs_trip_id": ".ojp-92-551-A.1.TA.2.j27",
+            "course": "5",
+            "display": {
+              "name": "000005",
+              "category": "B",
+              "number": "551",
+              "operator": "WSU",
+              "to": "Linthal, Bahnhof",
+              "time": "2026-12-24T16:00:00+0100"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "route_changes": {
+    "92-33-I-j27-1": {
+      "identity": [
+        "865",
+        "700",
+        "33"
+      ],
+      "before": {
+        "line": "33",
+        "status": "default"
+      },
+      "after": {
+        "line": "33",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/910.pdf",
+        "document_sha256": "f9ed5b97c03febd19caf91e3b60da521c314c3ab27d0ed91e13f97da391a6351",
+        "official_timetable_field": "910",
+        "edition": 2027,
+        "published_line_label": "33",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "3091",
+            "printed_label": "33",
+            "page": 5,
+            "bbox_points": [
+              448.16,
+              84.2,
+              457.32,
+              94.1
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5646,
+              "#231F20": 1306
+            }
+          },
+          {
+            "course": "3082",
+            "printed_label": "33",
+            "page": 10,
+            "bbox_points": [
+              177.59,
+              552.51,
+              186.75,
+              562.41
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5627,
+              "#231F20": 1316
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "3082",
+          "3091"
+        ],
+        "operator_index": {
+          "url": "https://www.rhb.ch/de/streckennetz/",
+          "document_sha256": "341da27b777293f93ef3e739401fcb81d8aeda0bec9d7370769695de368a26cc"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Landquart, Bahnhof",
+          "Klosters Platz, Bahnhof",
+          "Davos Platz, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Davos Platz, Bahnhof",
+          "Landquart, Bahnhof"
+        ],
+        "first_service_date": "2026-12-18",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 111,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Klosters+Platz%2C+Bahnhof&datetime=2026-12-27+00%3A30&limit=28",
+            "response_sha256": "c33728ea1611cf618d56cb5e42ed1151cc9e59b7406d9431aafd4c1dc9fa1d86",
+            "station": "Klosters Platz, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-33-I.1.TA.2.j27",
+            "course": "3082",
+            "display": {
+              "name": "003082",
+              "category": "B",
+              "number": "33",
+              "operator": "RhB Auto",
+              "to": "Landquart, Bahnhof",
+              "time": "2026-12-27T00:33:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Landquart%2C+Bahnhof&datetime=2026-12-27+01%3A42&limit=28",
+            "response_sha256": "9af66b512ccf5a498d00192d6ad8d4280aedda9b1e17c9ad345211b38b687d5f",
+            "station": "Landquart, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-33-I.1.TA.1.j27",
+            "course": "3091",
+            "display": {
+              "name": "003091",
+              "category": "B",
+              "number": "33",
+              "operator": "RhB Auto",
+              "to": "Davos Platz, Bahnhof",
+              "time": "2026-12-27T01:45:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      },
+      "visible_change": true
+    },
+    "92-40-H-j27-1": {
+      "identity": [
+        "865",
+        "700",
+        "40"
+      ],
+      "before": {
+        "line": "40",
+        "status": "default"
+      },
+      "after": {
+        "line": "40",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/930.pdf",
+        "document_sha256": "f685bdda576ce5f004ad54fee0b2267979689b21ea96cea7b3fb8389ea312d40",
+        "official_timetable_field": "930",
+        "edition": 2027,
+        "published_line_label": "40",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "3477",
+            "printed_label": "40",
+            "page": 1,
+            "bbox_points": [
+              138.94,
+              334.42,
+              148.1,
+              344.32
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5437,
+              "#231F20": 1502
+            }
+          },
+          {
+            "course": "3480",
+            "printed_label": "40",
+            "page": 2,
+            "bbox_points": [
+              177.59,
+              416.02,
+              186.75,
+              425.92
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 5447,
+              "#231F20": 1515
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "3408",
+          "3477",
+          "3480",
+          "3481",
+          "3484",
+          "3485",
+          "3488"
+        ],
+        "operator_index": {
+          "url": "https://www.rhb.ch/de/streckennetz/",
+          "document_sha256": "341da27b777293f93ef3e739401fcb81d8aeda0bec9d7370769695de368a26cc"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Chur, Bahnhofplatz",
+          "Litzirüti, Arosastrasse/Bhf",
+          "Arosa, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Arosa, Bahnhof",
+          "Chur, Bahnhofplatz"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Chur%2C+Bahnhofplatz&datetime=2026-12-24+21%3A57&limit=28",
+            "response_sha256": "e801f7c52007fb12a3d0419bdf55d2e4812ab334b3c6f6a538d402daafbd4111",
+            "station": "Chur, Bahnhofplatz",
+            "gtfs_trip_id": ".ojp-92-40-H.1.TA.3.j27",
+            "course": "3477",
+            "display": {
+              "name": "003477",
+              "category": "B",
+              "number": "40",
+              "operator": "RhB Auto",
+              "to": "Arosa, Bahnhof",
+              "time": "2026-12-24T22:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Arosa%2C+Bahnhof&datetime=2026-12-24+23%3A00&limit=28",
+            "response_sha256": "7b0dc99582e46a6c798eca7d9c70ccb86361035df93616a691ae78f3ecc73a06",
+            "station": "Arosa, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-40-H.1.TA.5.j27",
+            "course": "3480",
+            "display": {
+              "name": "003480",
+              "category": "B",
+              "number": "40",
+              "operator": "RhB Auto",
+              "to": "Chur, Bahnhofplatz",
+              "time": "2026-12-24T23:03:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      },
+      "visible_change": true
+    },
+    "92-470-D-j27-1": {
+      "identity": [
+        "7050",
+        "700",
+        "470"
+      ],
+      "before": {
+        "line": "470",
+        "status": "default"
+      },
+      "after": {
+        "line": "470",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/470.pdf",
+        "document_sha256": "3f6f1723b0d9c406dac93850450060a2651bbda985d3da70fcd00ffa1141018c",
+        "official_timetable_field": "470",
+        "edition": 2027,
+        "published_line_label": "470",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "21519",
+            "printed_label": "470",
+            "page": 8,
+            "bbox_points": [
+              183.76,
+              64.04,
+              196.7,
+              73.94
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7918,
+              "#231F20": 2037
+            }
+          },
+          {
+            "course": "21525",
+            "printed_label": "470",
+            "page": 8,
+            "bbox_points": [
+              412.34,
+              64.04,
+              425.28,
+              73.94
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7814,
+              "#231F20": 2018
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "21519",
+          "21525"
+        ],
+        "operator_index": {
+          "url": "https://www.zentralbahn.ch/de/planen/betriebslage",
+          "document_sha256": "1a7c923df1eea80fa3ce2155ba44b81f8ab80f1baf39ae49b16217a149c6a72d"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Lungern, Dorfkapelle",
+          "Kaiserstuhl OW, Bahnhof",
+          "Giswil, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Giswil, Bahnhof"
+        ],
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-10",
+        "scheduled_service_days": 254,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lungern%2C+Dorfkapelle&datetime=2026-12-28+05%3A16&limit=28",
+            "response_sha256": "065da42fb34e2f989b1886241ec830c28a70382b0f3104ef2a6930a87a3292dd",
+            "station": "Lungern, Dorfkapelle",
+            "gtfs_trip_id": ".ojp-92-470-D.1.TA.7.j27",
+            "course": "21519",
+            "display": {
+              "name": "021519",
+              "category": "B",
+              "number": "470",
+              "operator": "ZB Bus F",
+              "to": "Giswil, Bahnhof",
+              "time": "2026-12-28T05:19:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      },
+      "visible_change": true
+    },
+    "92-480-B-j27-1": {
+      "identity": [
+        "7050",
+        "700",
+        "480"
+      ],
+      "before": {
+        "line": "480",
+        "status": "default"
+      },
+      "after": {
+        "line": "480",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/480.pdf",
+        "document_sha256": "1952076eef9d0be0e9af2cb2cf5ad10729889719bcfbfe5b335dbc19ddef09a6",
+        "official_timetable_field": "480",
+        "edition": 2027,
+        "published_line_label": "480",
+        "appearance_source": "printed_number_with_bus_pictogram",
+        "course_samples": [
+          {
+            "course": "21486",
+            "printed_label": "480",
+            "page": 4,
+            "bbox_points": [
+              177.59,
+              314.19,
+              190.53,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7532,
+              "#231F20": 2249
+            }
+          },
+          {
+            "course": "21490",
+            "printed_label": "480",
+            "page": 4,
+            "bbox_points": [
+              332.2,
+              314.19,
+              345.14,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7609,
+              "#231F20": 2259
+            }
+          },
+          {
+            "course": "21401",
+            "printed_label": "480",
+            "page": 5,
+            "bbox_points": [
+              177.59,
+              64.04,
+              190.53,
+              73.94
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7538,
+              "#231F20": 2249
+            }
+          },
+          {
+            "course": "21493",
+            "printed_label": "480",
+            "page": 8,
+            "bbox_points": [
+              332.2,
+              314.19,
+              345.14,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7608,
+              "#231F20": 2258
+            }
+          },
+          {
+            "course": "21495",
+            "printed_label": "480",
+            "page": 8,
+            "bbox_points": [
+              409.51,
+              314.19,
+              422.45,
+              324.09
+            ],
+            "pixels_per_point": 9,
+            "rendered_palette_pixels": {
+              "#FFFFFF": 7611,
+              "#231F20": 2249
+            }
+          }
+        ],
+        "documented_gtfs_courses": [
+          "21401",
+          "21486",
+          "21490",
+          "21493",
+          "21495"
+        ],
+        "operator_index": {
+          "url": "https://www.zentralbahn.ch/de/planen/betriebslage",
+          "document_sha256": "1a7c923df1eea80fa3ce2155ba44b81f8ab80f1baf39ae49b16217a149c6a72d"
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der amtliche Fahrplan 2027 stellt die Busliniennummer separat mit Buspiktogramm über den passenden Kursen dar. Die Ziffern und ihr weisser Hintergrund wurden direkt am gerenderten Fahrplan gemessen. Die öffentliche Auskunft bestätigt die Linie als Bus mit dem passenden Betreiber. Ein eigener Streckenstrich dieser Buslinie ist in der Quelle nicht nachgewiesen.",
+        "matched_gtfs_stops": [
+          "Wolfenschiessen, Bahnhof",
+          "Grafenort, Bahnhof",
+          "Engelberg, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Engelberg, Bahnhof",
+          "Wolfenschiessen, Bahnhof"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wolfenschiessen%2C+Bahnhof&datetime=2026-12-24+22%3A56&limit=28",
+            "response_sha256": "b5ab1b24d9ba4f2c4144eb3bfc03dd56661c109fb7720c237bbe6306e2f22ba8",
+            "station": "Wolfenschiessen, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-480-B.1.TA.8.j27",
+            "course": "21486",
+            "display": {
+              "name": "021486",
+              "category": "B",
+              "number": "480",
+              "operator": "ZB Bus F",
+              "to": "Engelberg, Bahnhof",
+              "time": "2026-12-24T22:59:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Engelberg%2C+Bahnhof&datetime=2026-12-24+23%3A36&limit=28",
+            "response_sha256": "8f5b0d7cf4a5bbe4e7eec9d3f862b968765ea5d1fc79128455bd6790623c9872",
+            "station": "Engelberg, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-480-B.1.TA.24.j27",
+            "course": "21493",
+            "display": {
+              "name": "021493",
+              "category": "B",
+              "number": "480",
+              "operator": "ZB Bus F",
+              "to": "Wolfenschiessen, Bahnhof",
+              "time": "2026-12-24T23:39:00+0100"
+            }
+          }
+        ],
+        "type": "official_timetable_number_with_vehicle_pictogram"
+      },
+      "visible_change": true
+    },
+    "92-N40-j27-1": {
+      "identity": [
+        "777",
+        "700",
+        "N40"
+      ],
+      "before": {
+        "line": "N40",
+        "status": "default"
+      },
+      "after": {
+        "line": "N40",
+        "status": "official_badge",
+        "colors": [
+          "#000000",
+          "#FFED00"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%C3%A4ne/nachtnetz.pdf",
+        "document_sha256": "b2bd5eae330b2516b3ed2ca6b9fd6539733541740e51c0c86891970411ce9ae7",
+        "source_index": {
+          "url": "https://www.zvv.ch/de/fahrplan-und-informationen/nachtnetz.html",
+          "document_sha256": "10475311ed401b8da68faa7a21ecfa1d42bd3a0201276f54478e27e91b049e2c"
+        },
+        "official_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/79.N40.pdf",
+          "document_sha256": "9ffb78d0d1b18ed5fa507bd803b2b6161d3008808a5ef11cd6def0e95def678a"
+        },
+        "plan_valid_from": "2026-12-13",
+        "printed_line_number": "N40",
+        "badge_sample": {
+          "page": 1,
+          "bbox_points": [
+            480.5,
+            963.4,
+            495.5,
+            977.4
+          ],
+          "pixels_per_point": 12,
+          "rendered_palette_pixels": {
+            "#000000": 22597,
+            "#FFED00": 5876
+          }
+        },
+        "geometry": {
+          "status": "confirmed",
+          "color": "#FFED00",
+          "scope": "official_night_network_style",
+          "drawn_section": "Richterswil–Schindellegi–Biberbrugg–Einsiedeln",
+          "url": "https://www.zvv.ch/content/dam/fahrgastinfo/netzpl%C3%A4ne/nachtnetz.pdf",
+          "document_sha256": "b2bd5eae330b2516b3ed2ca6b9fd6539733541740e51c0c86891970411ce9ae7",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                498,
+                965,
+                499.2,
+                972
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FFED00": 969
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                507.2,
+                1032,
+                509.5,
+                1034.2
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#FFED00": 410
+              }
+            }
+          ]
+        },
+        "alternate_badge": {
+          "url": "https://www.tvsz.ch/fileadmin/Files/Documents/3250-Tarifzonenplan-TVSZ-A4quer-detailiert-26.pdf",
+          "document_sha256": "effbd48c33df70ae1713343e02fd8af0808507aa2b9380b8e2e049d1d2b40dcd",
+          "plan_valid_from": "2026-12-13",
+          "colors": [
+            "#FFED00",
+            "#12120D"
+          ],
+          "sample": {
+            "page": 1,
+            "bbox_points": [
+              488.2,
+              100.3,
+              493.4,
+              108.8
+            ],
+            "pixels_per_point": 12,
+            "rendered_palette_pixels": {
+              "#FFED00": 2033,
+              "#12120D": 733
+            }
+          }
+        },
+        "method": "Der ZVV-Nachtnetzplan zeigt die Plakette N40 mit gelber Schrift auf Schwarz und einen eigenen gelben Fahrweg. Der aktuelle Schwyzer Tarifzonenplan verwendet Gelb als Füllung mit dunkler Schrift. Für die Test-Apps gilt das Linienzeichen des speziell für den Nachtverkehr veröffentlichten ZVV-Plans. Das amtliche Feld und beide öffentlichen Kurse bestätigen Bamert und die Strecke.",
+        "matched_gtfs_stops": [
+          "Richterswil, Bahnhof",
+          "Schindellegi, Sunnestrahl",
+          "Einsiedeln, Bahnhof"
+        ],
+        "gtfs_destinations": [
+          "Einsiedeln, Bahnhof",
+          "Richterswil, Bahnhof"
+        ],
+        "first_service_date": "2026-12-18",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 109,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Richterswil%2C+Bahnhof&datetime=2026-12-27+01%3A48&limit=28",
+            "response_sha256": "9e52591b4e185d3e6b1df591d4b5edb4b1b4e9a082a709d647629b6be3d12c5d",
+            "station": "Richterswil, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-N40.1.TA.13.j27",
+            "course": "44011",
+            "display": {
+              "name": "044011",
+              "category": "B",
+              "number": "N40",
+              "operator": "Bamert",
+              "to": "Einsiedeln, Bahnhof",
+              "time": "2026-12-27T01:51:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Einsiedeln%2C+Bahnhof&datetime=2026-12-27+02%3A15&limit=28",
+            "response_sha256": "910146f1a53285e076bad54abe54f98ceeaa2474dabb81e48e07d581c134ea0a",
+            "station": "Einsiedeln, Bahnhof",
+            "gtfs_trip_id": ".ojp-92-N40.1.TA.35.j27",
+            "course": "44012",
+            "display": {
+              "name": "044012",
+              "category": "B",
+              "number": "N40",
+              "operator": "Bamert",
+              "to": "Richterswil, Bahnhof",
+              "time": "2026-12-27T02:18:00+0100"
+            }
+          }
+        ],
+        "type": "official_night_network_badge_with_documented_regional_variant"
+      },
+      "visible_change": true
+    },
+    "92-410-A-j27-1": {
+      "identity": [
+        "816",
+        "700",
+        "410"
+      ],
+      "before": {
+        "line": "410",
+        "status": "default"
+      },
+      "after": {
+        "line": "410",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#1D1D1B"
+        ]
+      },
+      "old_estimate": null,
+      "old_evidence": null,
+      "new_evidence": {
+        "url": "https://aagu.ch/files/PDF/A65_Faltprospekt_Schnellbus_Andermatt_2026-2027_web.pdf",
+        "document_sha256": "a553e4f2c61fd70f3db9b471acc79f069e5ef0629e1ac4298c93f6cf235f11c4",
+        "official_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.410.pdf",
+          "document_sha256": "4d168b880b40cc4a861c8df913aa3ba60b2e436d9e03d87689955e03a325d921"
+        },
+        "operator_index": {
+          "url": "https://aagu.ch/angebot/unterwegs/saisonale-linien#andermatt",
+          "document_sha256": "7c53c6ee18fa2a5cd14436cb244d70557ecfd726f8c833ac93152370406731ee"
+        },
+        "published_line_label": "Schnellbus Andermatt",
+        "source_season": [
+          "2026-12-25",
+          "2027-03-29"
+        ],
+        "appearance_source": "published_named_line_heading",
+        "heading_sample": {
+          "page": 2,
+          "bbox_points": [
+            18,
+            43,
+            191,
+            65
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#FFFFFF": 270318,
+            "#1D1D1B": 32330
+          }
+        },
+        "geometry_status": "no_route_specific_stroke_verified",
+        "method": "Der eigene aktuelle Betreiberprospekt stellt den Schnellbus Andermatt im Fahrplanteil dunkel auf Weiss dar. Das Jahresfahrplanfeld 60.410 und die Abfahrten um 08.00 und 16.30 ordnen diesen Angebotsnamen der 410 zu. Die orange Tarifwerbung wird in der Evidenz getrennt von der publizierten Linienüberschrift behandelt.",
+        "matched_gtfs_stops": [
+          "Altdorf UR, Bahnhof Ost",
+          "Altdorf UR, Telldenkmal",
+          "Schattdorf, Dorf",
+          "Andermatt, Bahnhofplatz",
+          "Andermatt, Gemsstockbahn"
+        ],
+        "gtfs_destinations": [
+          "Altdorf UR, Bahnhof Ost",
+          "Andermatt, Gemsstockbahn"
+        ],
+        "first_service_date": "2026-12-25",
+        "last_service_date": "2027-03-29",
+        "scheduled_service_days": 51,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Altdorf+UR%2C+Bahnhof+Ost&datetime=2026-12-25+07%3A57&limit=28",
+            "response_sha256": "4651068c70da5016edcbfe452a008c024ffd98a2b4ccb74a347b33bc48754dd6",
+            "station": "Altdorf UR, Bahnhof Ost",
+            "gtfs_trip_id": ".ojp-92-410-A.1.TA.2.j27",
+            "course": "600",
+            "display": {
+              "name": "000600",
+              "category": "B",
+              "number": "410",
+              "operator": "AAGU",
+              "to": "Andermatt, Gemsstockbahn",
+              "time": "2026-12-25T08:00:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Gemsstockbahn&datetime=2026-12-25+16%3A27&limit=28",
+            "response_sha256": "429083892a4e530d22dd2df30addd048ce8db57129e8d6fd9b90530087e392c2",
+            "station": "Andermatt, Gemsstockbahn",
+            "gtfs_trip_id": ".ojp-92-410-A.1.TA.1.j27",
+            "course": "601",
+            "display": {
+              "name": "000601",
+              "category": "B",
+              "number": "410",
+              "operator": "AAGU",
+              "to": "Altdorf UR, Bahnhof Ost",
+              "time": "2026-12-25T16:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_current_named_service_heading"
+      },
+      "visible_change": true
+    }
+  },
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_run_check": "passed",
+    "catalog_and_evidence_copies": "byte_identical",
+    "scope_and_queue_totals": "passed",
+    "published_pages": "previous_main_baseline_verified_before_branch_update"
+  }
+}
