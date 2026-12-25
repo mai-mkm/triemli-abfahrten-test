@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T00:00:42+01:00",
+  "generated_at": "2026-12-26T00:21:30+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "7ac6d503176b2efca3111db84ca397d69ca28def",
-  "basis": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+  "based_on_review_commit": "71390bf3643e03cbc20131585cd61e1a06abbdc2",
+  "basis": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 267,
+  "confirmed_before_next_run": 268,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 81,
-  "open_route_count": 82,
-  "first_wave_cases": 81,
+  "open_case_count": 80,
+  "open_route_count": 81,
+  "first_wave_cases": 80,
   "reserve_cases": 0,
-  "existing_official_timetable_field_candidates": 47,
+  "existing_official_timetable_field_candidates": 46,
   "gtfs_classification": {
-    "übriger Linienbestand": 71,
+    "übriger Linienbestand": 70,
     "GTFS-Extraverkehr": 6,
     "GTFS-Ersatzverkehr": 4
   },
@@ -1077,12 +1077,12 @@
       ],
       "rank": 22,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-15"
       },
-      "documented_obstacle": "Der weiterhin offiziell verlinkte Sommerfahrplan benennt den Aletsch Express in dunkelgrauer Schrift auf Weiss. Das amtliche Fahrplanfeld 12.641 belegt dasselbe Busangebot zwischen Riederalp und Bettmeralp im Jahr 2027. Die bisherigen Farben des Liniennamens dienen als Schätzung bis zur neuen Saisondarstellung."
+      "documented_obstacle": "Auf dem offiziell eingebundenen Fahrzeugfoto trägt der Bus der Strecke Riederalp–Bettmeralp eine separate Pflaumenfarbe mit weisser Schrift am Frontschild ALETSCH EXPRESS. Dieser Fahrgasthinweis ist spezifischer als die graue Beschriftung im Sommerfahrplan. Hintergrundton und Weiss sind aus der Aufnahme mit Spiegelungen geschätzt. Eine farbverbindliche Originalvorlage sowie die nummerierte Darstellung der Saison 2027 fehlen weiterhin."
     },
     {
       "operator": "3205",
@@ -2210,42 +2210,6 @@
       "documented_obstacle": "TMR bestätigt die saisonale Brunet-Navette. Der aktuelle GTFS enthält die Variante über Lourtier und Fionnay. Für die konkrete Liniennummer und den Streckenstrich fehlt die verknüpfte Fahrgastdarstellung der Sommersaison 2027."
     },
     {
-      "operator": "856",
-      "mode": "715",
-      "line": "554",
-      "open_routes": [
-        "92-554-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Autobetrieb Sernftal",
-      "status_by_route": {
-        "92-554-A-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-554-A-j27-1": {
-          "first": "20261227",
-          "last": "20270328",
-          "active_days": 44
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "72.554"
-      ],
-      "rank": 54,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-27"
-      }
-    },
-    {
       "operator": "873",
       "mode": "700",
       "line": "945",
@@ -2270,7 +2234,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 55,
+      "rank": 54,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
       "next_review": {
@@ -2310,7 +2274,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 56,
+      "rank": 55,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2357,7 +2321,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 57,
+      "rank": 56,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2403,7 +2367,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 58,
+      "rank": 57,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2442,7 +2406,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 59,
+      "rank": 58,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
       "next_review": {
@@ -2476,7 +2440,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 60,
+      "rank": 59,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -2509,7 +2473,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 61,
+      "rank": 60,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
       "next_review": {
@@ -2543,7 +2507,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 62,
+      "rank": 61,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
       "next_review": {
@@ -2576,7 +2540,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 63,
+      "rank": 62,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
       "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
@@ -2610,7 +2574,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 64,
+      "rank": 63,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
       "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
@@ -2644,7 +2608,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 65,
+      "rank": 64,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
       "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
@@ -2678,7 +2642,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 66,
+      "rank": 65,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
       "next_review": {
@@ -2712,7 +2676,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 67,
+      "rank": 66,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -2750,7 +2714,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 68,
+      "rank": 67,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2793,7 +2757,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 69,
+      "rank": 68,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2836,7 +2800,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 70,
+      "rank": 69,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2877,7 +2841,7 @@
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
       "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
-      "rank": 71,
+      "rank": 70,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2914,7 +2878,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 72,
+      "rank": 71,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2952,7 +2916,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 73,
+      "rank": 72,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2987,7 +2951,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 74,
+      "rank": 73,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -3021,7 +2985,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 75,
+      "rank": 74,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -3056,7 +3020,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 76,
+      "rank": 75,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -3090,7 +3054,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 77,
+      "rank": 76,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -3123,7 +3087,7 @@
         }
       },
       "priority_score": -4,
-      "rank": 78,
+      "rank": 77,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -3157,7 +3121,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 79,
+      "rank": 78,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -3191,7 +3155,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 80,
+      "rank": 79,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -3232,7 +3196,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 81,
+      "rank": 80,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
       "next_review": {
