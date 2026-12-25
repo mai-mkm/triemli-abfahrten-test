@@ -1,0 +1,1636 @@
+{
+  "checked_at": "2026-12-26T00:38:42+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 7544,
+  "active_review_time_seconds": null,
+  "review_baseline": "5842de2a3c0ba8e9185258e3fffae90a8b6c5033",
+  "previous_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Aktuelle Betreiberseiten über die ausgeschriebenen Namen lokaler Angebote ermittelt.",
+    "Historische Karten mit den 2027er Fahrten, Ausgaben der Fahrplanauskunft und der sichtbaren Farbgebung abgeglichen."
+  ],
+  "summary": {
+    "initial_cases": 80,
+    "initial_variants": 81,
+    "variants_with_new_operator_evidence": 8,
+    "new_confirmed_color_cases": 0,
+    "new_estimates": 4,
+    "open_cases": 80,
+    "open_variants": 81,
+    "active_fallback_counts": {
+      "default": 34,
+      "estimated": 47
+    },
+    "weekly_confirmed": 268,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "before": {
+        "line": "258",
+        "status": "default"
+      },
+      "after": {
+        "line": "258",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#1D1D1B"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_current_named_service_label",
+        "url": "https://www.verbier.ch/app/uploads/ot-verbier/2026/11/Mobility-2026-hiver-WEB.pdf",
+        "document_sha256": "65ead515b469cb07ce3752787498b4631a383dc752276a2799deaa7d0c916df1",
+        "operator": "835",
+        "mode": "700",
+        "line": "258",
+        "route_id": "92-258-A-j27-1",
+        "placement": {
+          "page": 2,
+          "named_service": "LUNABUS VAL DE BAGNES",
+          "bbox_points": [
+            841.89,
+            526.66,
+            1006.56,
+            544.57
+          ],
+          "text_color": "#1D1D1B",
+          "background_color": "#FFFFFF",
+          "current_forward_and_reverse": [
+            "00:45 ab Verbier, station poste",
+            "01:45 ab Le Châble VS, gare"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "route_id": "92-258-A-j27-1",
+            "trip_id": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "origin_stop": "Verbier, station poste",
+            "origin_didok": "8501788",
+            "scheduled_departure": "2026-12-26T00:45:00+01:00",
+            "direction": "0",
+            "destination": "Lourtier, village",
+            "checked_at": "2026-12-26T00:38:00+01:00",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-26+00%3A42&limit=32",
+            "http_status": 200,
+            "sha256": "140026f7db6c49249ae38dc5245c7cb613f1c3586899b8f529c910e0c23bf2b0",
+            "matching_course": [
+              {
+                "course_name": "025801",
+                "number": "258",
+                "category": "B",
+                "operator": "TMR Auto",
+                "destination": "Lourtier, village",
+                "departure": "2026-12-26T00:45:00+0100",
+                "real_time_departure": null
+              }
+            ],
+            "nearby": []
+          }
+        ],
+        "method": "Der aktuelle Verbier-Winterfahrplan bezeichnet den Lunabus Val de Bagnes in sehr dunkler Schrift auf weissem Grund. Abfahrten, Abschnitt und Namensdarstellung passen zu 258. Die farbigen Plaketten im benachbarten Abschnitt gehören zu einem anderen Ortsangebot. Die benannte Darstellung liefert eine Schätzung für 258, für die eigene Nummernpalette fehlt weiterhin ein Beleg.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 135
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "departure": "2026-12-26T00:45:00+01:00",
+            "station": "Verbier, station poste",
+            "destination": "Lourtier, village",
+            "stops": [
+              "Verbier, station poste",
+              "Verbier, Pra Michaud",
+              "Verbier, Crettaz Cô",
+              "Verbier, fromagerie",
+              "Verbier, Les Colonnes",
+              "Verbier, Médières",
+              "Le Châble VS, Le Tarpin",
+              "Fontenelle"
+            ]
+          },
+          {
+            "trip": ".ojp-92-258-A.1.TA.2.j27",
+            "course": "25802",
+            "departure": "2026-12-26T01:45:00+01:00",
+            "station": "Le Châble VS, gare",
+            "destination": "Verbier, station poste",
+            "stops": [
+              "Le Châble VS, gare",
+              "Cotterg, village",
+              "Cotterg-d'en-Haut",
+              "Le Châble VS,Fontenelle-Dessou",
+              "Fontenelle",
+              "Le Châble VS, Le Tarpin",
+              "Verbier, Médières",
+              "Verbier, Les Colonnes"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "start": "2026-12-12",
+          "end": "2027-04-25",
+          "excluded_dates": [
+            "2026-12-31"
+          ]
+        }
+      }
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "before": {
+        "line": "391",
+        "status": "default"
+      },
+      "after": {
+        "line": "391",
+        "status": "estimated",
+        "colors": [
+          "#FEE59D",
+          "#07929B"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_named_route_timetable_banner",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/Bus_Alpin_210x148mm_web.pdf",
+        "document_sha256": "c08437152ca90117a3d907bca15e9a13e82f4c5d33e194364bf77dfa97c0682a",
+        "operator": "3205",
+        "mode": "700",
+        "line": "391",
+        "route_id": "92-391-A-j27-1",
+        "placement": {
+          "page": 2,
+          "route_banner": [
+            {
+              "text": "Fahrplan Bus alpin",
+              "color": "#07929B",
+              "bbox": [
+                36.0,
+                27.19,
+                280.41,
+                60.55
+              ],
+              "size": 24.0
+            },
+            {
+              "text": "Lütholdsmatt",
+              "color": "#07929B",
+              "bbox": [
+                36.0,
+                55.99,
+                210.25,
+                89.35
+              ],
+              "size": 24.0
+            }
+          ],
+          "exact_route_tag": {
+            "text": "Alpnach Dorf, Bahnhof - Alpnach Dorf, Spitzachen - Alp Lütholdsmatt",
+            "color": "#07929B",
+            "bbox": [
+              36.0,
+              92.97,
+              340.97,
+              106.2
+            ],
+            "size": 10.0
+          },
+          "banner_background": {
+            "rect": [
+              0.0,
+              0.0,
+              419.53,
+              128.03
+            ],
+            "color": "#FEE59D"
+          },
+          "common_early_courses": [
+            "08:05 Alpnach Dorf",
+            "08:30 Alp Lütholdsmatt"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/luetholdsmatt/sommer",
+            "sha256": "7463eaf6960cb57156d4773c081e7b344de0e0083a6061afa4f7a92b99011022"
+          },
+          {
+            "url": "https://www.alpnach.ch/fahrplan-bus-alpin",
+            "sha256": "a859a43060abe9382f04bd64451758835d8caa0de94d91337432671594f37767"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.391.pdf",
+            "sha256": "f838692c88a76b6601990603c9491950577994026e708b233c9952dbdb0ef117"
+          }
+        ],
+        "method": "Der von Bus alpin publizierte Flyer bezeichnet genau die Verbindung Alpnach Dorf–Alp Lütholdsmatt in Türkis auf hellgelbem Grund. Die beiden Fahrplanbeispiele 08:05 und 08:30 passen auch für den 2027er Fahrplan. Betreiberseite und Gemeinde bestätigen den Rufbus und die Betriebspartnerschaft. Der Farbwert aus der beschrifteten Kopfzeile ist eine Schätzung, solange das Fahrgastangebot 2027 keine Nummernplakette 391 zeigt.",
+        "service_days": {
+          "first": "20270522",
+          "last": "20271017",
+          "active_days": 50
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-391-A.1.TA.3.j27",
+            "course": "1",
+            "departure": "2027-05-22T08:05:00+02:00",
+            "station": "Alpnach Dorf, Bahnhof",
+            "destination": "Alp Lütholdsmatt",
+            "stops": [
+              "Alpnach Dorf, Bahnhof",
+              "Alp Lütholdsmatt"
+            ]
+          },
+          {
+            "trip": ".ojp-92-391-A.1.TA.5.j27",
+            "course": "2",
+            "departure": "2027-05-22T08:30:00+02:00",
+            "station": "Alp Lütholdsmatt",
+            "destination": "Alpnach Dorf, Bahnhof",
+            "stops": [
+              "Alp Lütholdsmatt",
+              "Alpnach Dorf, Bahnhof"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "archived_flyer_from": "2025-05-24",
+          "archived_flyer_to": "2025-10-19"
+        }
+      }
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "before": {
+        "line": "256",
+        "status": "default"
+      },
+      "after": {
+        "line": "256",
+        "status": "estimated",
+        "colors": [
+          "#E4333D",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_archived_exact_corridor_map_and_timetable",
+        "url": "https://www.bonatchiesse.ch/_files/ugd/bcceaa_a081cd04e2614b76a876f27a2a1c8d02.pdf?index=true",
+        "document_sha256": "898903b7cd5b69692fcb6b72ace563d239f49634e0637fa71ac0408821af3585",
+        "operator": "835",
+        "mode": "700",
+        "line": "256",
+        "route_id": "92-256-j27-1",
+        "placement": {
+          "page": 2,
+          "historical_timetable_header_samples": [
+            {
+              "bbox_points": [
+                32,
+                347,
+                117,
+                361
+              ],
+              "top_red": {
+                "#E4333D": 15611,
+                "#E5323D": 492,
+                "#F2A4A9": 425,
+                "#EB5C65": 425,
+                "#E3323C": 297,
+                "#E4323D": 292,
+                "#E4323C": 234,
+                "#E3323D": 177,
+                "#E3333D": 155,
+                "#E3323B": 147,
+                "#E3333C": 107,
+                "#E4323B": 106,
+                "#E4333C": 89,
+                "#E2323C": 74,
+                "#E4313C": 66,
+                "#E5323C": 60,
+                "#E3333B": 54,
+                "#E3313C": 50
+              },
+              "main_palette": {
+                "#E4333D": 15611,
+                "#FFFFFF": 3728,
+                "#E5323D": 492,
+                "#F5B2B5": 425,
+                "#EB5C65": 425,
+                "#F2A4A9": 425,
+                "#FCE9EA": 425,
+                "#FEFEFE": 377,
+                "#FEFEFD": 310,
+                "#E3323C": 297
+              }
+            },
+            {
+              "bbox_points": [
+                32,
+                430,
+                117,
+                445
+              ],
+              "top_red": {
+                "#E4333D": 12176,
+                "#E3333D": 1039,
+                "#E3323C": 580,
+                "#E4323C": 511,
+                "#E4323D": 494,
+                "#EA656D": 434,
+                "#E43740": 429,
+                "#EA6068": 425,
+                "#E3323D": 357,
+                "#E3323B": 289,
+                "#E4323B": 227,
+                "#E3333C": 178,
+                "#E4333C": 166,
+                "#E3333B": 148,
+                "#E2323C": 141,
+                "#E4313C": 114,
+                "#E5323D": 113,
+                "#E3313C": 113
+              },
+              "main_palette": {
+                "#E4333D": 12176,
+                "#FFFFFF": 6146,
+                "#E3333D": 1039,
+                "#E3323C": 580,
+                "#E4323C": 511,
+                "#E4323D": 494,
+                "#EA656D": 434,
+                "#E43740": 429,
+                "#FAD8DA": 425,
+                "#EA6068": 425
+              }
+            }
+          ],
+          "geographic_route_sample": {
+            "bbox_points": [
+              195,
+              235,
+              295,
+              325
+            ],
+            "top_red": {
+              "#E20612": 190,
+              "#E20613": 144,
+              "#E30612": 117,
+              "#E20611": 109,
+              "#E30613": 103,
+              "#E10612": 99,
+              "#E30713": 96,
+              "#E10613": 77,
+              "#E10712": 71,
+              "#E20712": 68,
+              "#E30611": 61,
+              "#E10611": 60,
+              "#E30512": 58,
+              "#E10711": 55,
+              "#E20614": 47,
+              "#E20512": 46,
+              "#E10713": 46,
+              "#E20711": 44
+            },
+            "main_palette": {
+              "#FFFFFF": 1632,
+              "#FEFEFE": 1134,
+              "#000000": 415,
+              "#E20612": 190,
+              "#FEFEFD": 155,
+              "#E20613": 144,
+              "#E30612": 117,
+              "#FFFEFF": 114,
+              "#E20611": 109,
+              "#FEFFFF": 105
+            }
+          },
+          "geographic_route_main_red": "#E20612",
+          "shared_stops": [
+            "Bonatchiesse",
+            "Fionnay",
+            "Lourtier, La Barmasse",
+            "Lourtier, parking Servay",
+            "Lourtier, Cabane Brunet"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.tmrsa.ch/navettes-cabane-de-brunet/",
+            "sha256": "163439d054902afc4ee5fd39df3b7f0bbee902d73a1f967815316098b3de5e8f"
+          }
+        ],
+        "method": "Der von Val de Bagnes und Verbier Tourisme herausgegebene Sommerplan zeigt auf Seite 2 den Korridor Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet sowohl auf der Karte als auch als konkrete Fahrplantabelle. Der Streckenstrich ist kräftig rot, die Richtungsüberschriften weiss auf einem etwas helleren Rot. Der 2027-Fahrplan belegt dieselbe Verbindung. Die Tabellendarstellung dient als Schätzung, bis der Betreiber die eigene Nummernplakette oder den Saisonplan 2027 zeigt.",
+        "service_days": {
+          "first": "20270612",
+          "last": "20270920",
+          "active_days": 59
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-256.1.TA.21.j27",
+            "course": "25651",
+            "departure": "2027-06-12T08:10:00+02:00",
+            "station": "Bonatchiesse",
+            "destination": "Lourtier, Cabane Brunet",
+            "stops": [
+              "Bonatchiesse",
+              "Lourtier, Brecholey",
+              "Fionnay",
+              "Lourtier, Le Mayen-du-Revers",
+              "Lourtier, La Barmasse",
+              "Lourtier, parking Servay",
+              "Lourtier, Cabane Brunet"
+            ]
+          },
+          {
+            "trip": ".ojp-92-256.1.TA.35.j27",
+            "course": "25652",
+            "departure": "2027-06-12T08:57:00+02:00",
+            "station": "Lourtier, Cabane Brunet",
+            "destination": "Lourtier, La Barmasse",
+            "stops": [
+              "Lourtier, Cabane Brunet",
+              "Lourtier, parking Servay",
+              "Lourtier, La Barmasse"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "archived_flyer_from": "2023-06-10",
+          "archived_flyer_to": "2023-09-17"
+        }
+      }
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "before": {
+        "line": "945",
+        "status": "default"
+      },
+      "after": {
+        "line": "945",
+        "status": "estimated",
+        "colors": [
+          "#2A2170",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "source_urls": []
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_current_service_timetable_palette",
+        "url": "https://www.tga.ch/artour/Fahrplan",
+        "document_sha256": "0eaa170f54bebd3b72379492fe41b9bb0d9dba50ac3c26391e46fd9b894f7b9b",
+        "operator": "873",
+        "mode": "700",
+        "line": "945",
+        "route_id": "92-945-j27-1",
+        "placement": {
+          "published_image_id": "1000319",
+          "image_pixels": [
+            1292,
+            865
+          ],
+          "selected_timetable_bands": [
+            {
+              "rect": [
+                25,
+                152,
+                232,
+                165
+              ],
+              "top": {
+                "#2A2172": 102,
+                "#2A226F": 97,
+                "#2A2174": 80,
+                "#2A226D": 78,
+                "#2A2170": 50,
+                "#2C216F": 36,
+                "#2C2170": 35,
+                "#2A2076": 14,
+                "#FEF8FF": 14,
+                "#FEF9FF": 14,
+                "#FEFAFF": 14,
+                "#2C2471": 13,
+                "#2B2273": 13,
+                "#29206F": 13,
+                "#271F6C": 12,
+                "#2B2370": 12,
+                "#2B2271": 11,
+                "#2C2374": 11,
+                "#281F70": 10,
+                "#2C246F": 10,
+                "#29216C": 10,
+                "#2B2263": 10
+              }
+            },
+            {
+              "rect": [
+                540,
+                130,
+                700,
+                143
+              ],
+              "top": {
+                "#2A2170": 1389,
+                "#2A2172": 52,
+                "#2A226F": 38,
+                "#2A2174": 33,
+                "#2A226D": 27,
+                "#2A226B": 15,
+                "#2A2076": 13,
+                "#2A2077": 12,
+                "#FEFCFF": 12,
+                "#2A2369": 8,
+                "#2B2273": 7,
+                "#FEFAFF": 7,
+                "#292071": 6,
+                "#2B2370": 6,
+                "#28206D": 6,
+                "#29216E": 6,
+                "#2E2578": 5,
+                "#FEFBFF": 5,
+                "#FEFDFF": 5,
+                "#2D2570": 4,
+                "#291F78": 4,
+                "#2C2372": 4
+              }
+            }
+          ],
+          "route_map_asset_id": "1000320",
+          "route_map_sha256": "6199c005625033080e16a145a04793d0a0f906c10e9d70b5903803fcd1278d85",
+          "actual_geographic_route_color": "Rot auf Haupt- und Wochenmarktroute",
+          "source_exact_service": "Altstadtlinie ARTOUR, Arbon Bahnhof Ost, Kante C",
+          "scheduled_departures_matching": [
+            "08:36",
+            "09:06",
+            "09:36",
+            "10:06",
+            "10:36"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.tga.ch/artour",
+            "sha256": "8d9b981935c2fcab43dc5f47f46ed2161907726b05fa5552f7fcd0ec775fa67c"
+          },
+          {
+            "url": "https://tga.ch/artour/Fahrplan",
+            "sha256": "b42c0823ee83d6662f06a5fe41b0e1f1dd8c102f2c68c1cd4ac6dc796f171423"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Arbon%2C+Bahnhof+Ost&datetime=2026-12-26+08%3A30&limit=16",
+            "sha256": "90d55ced1e5e10523c3e9eadbe21a6742ad27de364994a6ef55c7f61b0e46b0f",
+            "matches": [
+              {
+                "name": "094502",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T08:36:00+0100"
+              },
+              {
+                "name": "094504",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T09:06:00+0100"
+              },
+              {
+                "name": "094506",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T09:36:00+0100"
+              },
+              {
+                "name": "094508",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T10:06:00+0100"
+              },
+              {
+                "name": "094510",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T10:36:00+0100"
+              },
+              {
+                "name": "094512",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T11:06:00+0100"
+              },
+              {
+                "name": "094514",
+                "number": "945",
+                "category": "B",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T11:36:00+0100"
+              }
+            ]
+          }
+        ],
+        "method": "Der gültige ARTOUR-Fahrplan zeigt dieselbe Haltereihenfolge und dieselben Abfahrten der Arboner Linie 945 wie der aktuelle nationale Fahrplan. Die öffentliche Auskunft bestätigt Kurs 94502 um 08:36 und den Betreiber RBL. Die Fahrplantabelle ist Indigo mit weisser Schrift. Auf der separaten Streckenkarte ist der Verlauf rot. Für die App dient das Indigo der konkreten Fahrgasttabelle als Schätzung. Eine nummerierte Originalplakette 945 fehlt weiterhin.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-945.1.TA.21.j27",
+            "course": "94502",
+            "departure": "2026-12-26T08:36:00+01:00",
+            "station": "Arbon, Bahnhof Ost",
+            "destination": "Arbon, Bahnhof Ost",
+            "stops": [
+              "Arbon, Bahnhof Ost",
+              "Arbon, Hafen",
+              "Arbon, Schloss",
+              "Arbon, Medizinisches Zentrum",
+              "Arbon, Schwimmbad",
+              "Arbon, Seeparksaal",
+              "Arbon, Römerhof",
+              "Arbon, Schloss"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "regular_timetable_from": "2026-10-25",
+          "weekly_market_route": [
+            "2027-04-24",
+            "2027-09-25"
+          ]
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Shuttle_2_Busse_Hochformat.pdf",
+            "sha256": "3f42726e4e755c2d3d50914af12d3538ec16af6ef3101dc42e46deea53532a18"
+          },
+          "control_sources": [
+            {
+              "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+              "sha256": "330483e5dcf4d6ef213bda87a6f1db22e868bc19e683af149eb04720d16b5e3c"
+            }
+          ],
+          "finding": "Der vom Betreiber veröffentlichte Weihnachtsfahrtplan 26. Dezember 2026 bis 3. Januar 2027 zeigt zwei Zusatzbusse Leukerbad–Flaschen. Beide bedienen zwar sämtliche Ringjet-Halte, der zusätzliche Abschnitt, die Abfahrtszeiten und die Bezeichnungen Bus 1 und Bus 2 sind aber eigens ausgewiesen. Das Orange dieser Zusatzfahrten liefert keinen Farbwert für den Ortsbus 481."
+        }
+      ],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://meiringen-hasliberg.ch/cmsfiles/haesli-taxi_a5_bmh_print.pdf",
+            "sha256": "977e472e9181dd69f54e3d560c54de86c262427c48e70d92d3c74ac3531b4903"
+          },
+          "control_sources": [
+            {
+              "url": "https://haesli-taxi.ch/",
+              "sha256": "f6c21f6046868beefc02b4191644c99bc385cb0794a161e7d0071b20cf341f12"
+            }
+          ],
+          "finding": "Der aktuelle Betreiberflyer zeigt das Häsli-Taxi im Twing–Bidmi-Korridor rot auf Weiss. Er nennt Publikumsfahrten erst ab 09:10 beziehungsweise drei Rückfahrten ab 14:00. Die zwei für die Variante 159 gemeldeten Fahrten 05:40 und 06:12 sind darin nicht sichtbar. Der gleichzeitige Fahrplanabgleich der beiden Kurse folgt separat."
+        }
+      ],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der aktuelle Verbier-Winterfahrplan bezeichnet den Lunabus Val de Bagnes in sehr dunkler Schrift auf weissem Grund. Abfahrten, Abschnitt und Namensdarstellung passen zu 258. Die farbigen Plaketten im benachbarten Abschnitt gehören zu einem anderen Ortsangebot. Die benannte Darstellung liefert eine Schätzung für 258, für die eigene Nummernpalette fehlt weiterhin ein Beleg."
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://pizol.com/planen-buchen/anreise/",
+            "sha256": "a864635b78a0e2a31db41163d746acb9aef8b4487438592706851423ab0f0030"
+          },
+          "control_sources": [
+            {
+              "url": "https://www.infosnow.ch/~apgmontagne/?lang=de&id=47&tab=map-wi",
+              "sha256": "b9af57eb350266e9e21190bfe859ccb26ac912e7c0043f0010610433a1e632a8"
+            }
+          ],
+          "finding": "Die Pizolbahnen nennen für Wangs die Linien 429 und 430 sowie für Bad Ragaz die PostAuto-Linie 456. Das Winterpanorama enthält kein fahrtspezifisches Zeichen für den separaten Kurs 435 über Mels."
+        }
+      ],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der von Bus alpin publizierte Flyer bezeichnet genau die Verbindung Alpnach Dorf–Alp Lütholdsmatt in Türkis auf hellgelbem Grund. Die beiden Fahrplanbeispiele 08:05 und 08:30 passen auch für den 2027er Fahrplan. Betreiberseite und Gemeinde bestätigen den Rufbus und die Betriebspartnerschaft. Der Farbwert aus der beschrifteten Kopfzeile ist eine Schätzung, solange das Fahrgastangebot 2027 keine Nummernplakette 391 zeigt."
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der von Val de Bagnes und Verbier Tourisme herausgegebene Sommerplan zeigt auf Seite 2 den Korridor Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet sowohl auf der Karte als auch als konkrete Fahrplantabelle. Der Streckenstrich ist kräftig rot, die Richtungsüberschriften weiss auf einem etwas helleren Rot. Der 2027-Fahrplan belegt dieselbe Verbindung. Die Tabellendarstellung dient als Schätzung, bis der Betreiber die eigene Nummernplakette oder den Saisonplan 2027 zeigt."
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der gültige ARTOUR-Fahrplan zeigt dieselbe Haltereihenfolge und dieselben Abfahrten der Arboner Linie 945 wie der aktuelle nationale Fahrplan. Die öffentliche Auskunft bestätigt Kurs 94502 um 08:36 und den Betreiber RBL. Die Fahrplantabelle ist Indigo mit weisser Schrift. Auf der separaten Streckenkarte ist der Verlauf rot. Für die App dient das Indigo der konkreten Fahrgasttabelle als Schätzung. Eine nummerierte Originalplakette 945 fehlt weiterhin."
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transitapp.com/en/region/z%C3%BCrich/vbg-verkehrsbetriebe-glattal/bus-e-effretikon-oberkempttal-effretikon-bahnhof",
+            "sha256": "58e139ad9a453c88bcbfdf4287715eea7be1434cd3d1f4450ac0f9c463e8d73f"
+          },
+          "control_sources": [
+            {
+              "url": "https://transitapp.com/en/region/z%C3%BCrich/vbg-verkehrsbetriebe-glattal",
+              "sha256": "702fa52c0f2317da25cee48532a11455b7aa0cfbaf95428c8595c190c2497d06",
+              "same_palette_other_corridor": "#FF6300/#000000 bei E ETH/Universitätsspital–ETH Hönggerberg",
+              "control_difference": "Die Transit-App zeigt die Linien 759 und 765 grün-weiss. Das offizielle ZVV-GTFS weist beide weiss-schwarz aus."
+            }
+          ],
+          "finding": "Die öffentliche Transit-Web-App zeigt den konkreten Korridor der VBG-Fahrt E in Orange mit Schwarz. Die Kontrollprobe zeigt denselben Farbwert auf einer anderen E-Strecke sowie Abweichungen von den offiziellen Farben für 759 und 765. Die Web-App belegt die Fahrgastkennung und den Korridor. Der Orange-Wert wird nicht als Betreiberfarbe übernommen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": {
+    "method": "Geometrischen Streckenstrich, separate Nummer, Fahrgastname, Tabellenband und allgemeines Branding getrennt verglichen.",
+    "control_case_count_transit_vbg": 67
+  },
+  "following_pass": {
+    "checks": [
+      "Abfahrt von ARTOUR an der Haltestelle Arbon Bahnhof Ost mit Fahrt 94502 abgleichen.",
+      "Die zwei Häsli-Taxi-Kurse beim tatsächlichen Fahrzeitfenster einzeln prüfen.",
+      "Die Lunabus-Bezeichnung und den nach Mitternacht veröffentlichten Kurs in beiden Richtungen abgleichen."
+    ]
+  },
+  "verification": {
+    "npm_test": "8 passed",
+    "npm_run_check": "passed",
+    "both_catalogs_and_evidence_identical": true,
+    "targeted_runtime_route_checks_each_app": 4734,
+    "current_phase_published": false
+  }
+}
