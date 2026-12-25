@@ -1,24 +1,24 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-25T20:17:21+01:00",
+  "generated_at": "2026-12-25T20:49:57+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "0f30b182bd4c474c553f31742513872c5f25fb85",
-  "basis": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+  "based_on_review_commit": "1cf9e340e743b38195b3cae2ea8714f04be46303",
+  "basis": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 251,
+  "confirmed_before_next_run": 253,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 98,
-  "open_route_count": 100,
-  "first_wave_cases": 98,
+  "open_case_count": 95,
+  "open_route_count": 96,
+  "first_wave_cases": 95,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 57,
   "gtfs_classification": {
     "übriger Linienbestand": 85,
-    "GTFS-Extraverkehr": 7,
-    "GTFS-Ersatzverkehr": 6
+    "GTFS-Extraverkehr": 6,
+    "GTFS-Ersatzverkehr": 4
   },
   "source_bundles": [
     {
@@ -121,7 +121,7 @@
         "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen",
         "https://www.matterhorngotthardbahn.ch/de/stories/fahrplan-betriebslage"
       ],
-      "open_cases": 2,
+      "open_cases": 1,
       "cases_without_gtfs_replacement_or_extra_marking": 1
     },
     {
@@ -307,7 +307,7 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
@@ -342,7 +342,7 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 2,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -379,7 +379,7 @@
       ],
       "rank": 3,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -416,7 +416,7 @@
       ],
       "rank": 4,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
@@ -453,7 +453,7 @@
       ],
       "rank": 5,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
@@ -490,7 +490,7 @@
       ],
       "rank": 6,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -527,7 +527,7 @@
       ],
       "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
@@ -564,7 +564,7 @@
       ],
       "rank": 8,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -601,7 +601,7 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -638,7 +638,7 @@
       ],
       "rank": 10,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -674,7 +674,7 @@
       ],
       "rank": 11,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -710,7 +710,7 @@
       ],
       "rank": 12,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -747,7 +747,7 @@
       ],
       "rank": 13,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -783,7 +783,7 @@
       ],
       "rank": 14,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -819,7 +819,7 @@
       ],
       "rank": 15,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -855,7 +855,7 @@
       ],
       "rank": 16,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -892,7 +892,7 @@
       ],
       "rank": 17,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -929,7 +929,7 @@
       ],
       "rank": 18,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -965,7 +965,7 @@
       ],
       "rank": 19,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1001,7 +1001,7 @@
       ],
       "rank": 20,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1037,7 +1037,7 @@
       ],
       "rank": 21,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1076,7 +1076,7 @@
       "documented_obstacle": "Der aktuelle Winterfahrplan zeigt den Lunabus Val de Bagnes um 00.45 Uhr ab Verbier und um 01.45 Uhr ab Le Châble unter seinem Namen. Die öffentliche Auskunft bestätigt 258. Die farbigen Linienzeichen 11 und 251 im selben Prospekt gelten für separat belegte Angebote. Ein eigenes Nummernzeichen oder ein eindeutig zugeordneter Streckenstrich der 258 fehlt.",
       "rank": 22,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1112,7 +1112,7 @@
       ],
       "rank": 23,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1150,7 +1150,7 @@
       ],
       "rank": 24,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1185,7 +1185,7 @@
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
       "rank": 25,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
@@ -1220,7 +1220,7 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 26,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1253,7 +1253,7 @@
       "priority_score": 3,
       "rank": 27,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1290,7 +1290,7 @@
       ],
       "rank": 28,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-15"
@@ -1327,7 +1327,7 @@
       ],
       "rank": 29,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1363,7 +1363,7 @@
       ],
       "rank": 30,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -1399,7 +1399,7 @@
       ],
       "rank": 31,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1436,7 +1436,7 @@
       ],
       "rank": 32,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-10"
@@ -1473,7 +1473,7 @@
       ],
       "rank": 33,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-09"
@@ -1509,7 +1509,7 @@
       ],
       "rank": 34,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -1545,7 +1545,7 @@
       ],
       "rank": 35,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1581,7 +1581,7 @@
       ],
       "rank": 36,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1615,7 +1615,7 @@
       "source_bundle": "Busse Val Surses",
       "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
@@ -1649,7 +1649,7 @@
       "source_bundle": "Busse Val Surses",
       "rank": 38,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
@@ -1683,7 +1683,7 @@
       "source_bundle": "Busse Val Surses",
       "rank": 39,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -1719,7 +1719,7 @@
       ],
       "rank": 40,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1755,7 +1755,7 @@
       ],
       "rank": 41,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1791,7 +1791,7 @@
       ],
       "rank": 42,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-30"
@@ -1827,7 +1827,7 @@
       ],
       "rank": 43,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-08"
@@ -1860,7 +1860,7 @@
       "priority_score": 3,
       "rank": 44,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1896,7 +1896,7 @@
       ],
       "rank": 45,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1932,7 +1932,7 @@
       ],
       "rank": 46,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1968,7 +1968,7 @@
       ],
       "rank": 47,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -2004,7 +2004,7 @@
       ],
       "rank": 48,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2041,7 +2041,7 @@
       ],
       "rank": 49,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2078,7 +2078,7 @@
       ],
       "rank": 50,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -2115,7 +2115,7 @@
       ],
       "rank": 51,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -2151,7 +2151,7 @@
       ],
       "rank": 52,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-26"
@@ -2187,7 +2187,7 @@
       ],
       "rank": 53,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-06-05"
@@ -2223,7 +2223,7 @@
       ],
       "rank": 54,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-06-05"
@@ -2259,7 +2259,7 @@
       ],
       "rank": 55,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-16"
@@ -2295,7 +2295,7 @@
       ],
       "rank": 56,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2332,7 +2332,7 @@
       ],
       "rank": 57,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2369,7 +2369,7 @@
       ],
       "rank": 58,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2406,7 +2406,7 @@
       ],
       "rank": 59,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2439,7 +2439,7 @@
       "priority_score": 3,
       "rank": 60,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2474,7 +2474,7 @@
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
       "rank": 61,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-03-04"
@@ -2508,7 +2508,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 62,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2543,7 +2543,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 63,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -2580,7 +2580,7 @@
       ],
       "rank": 64,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-27"
@@ -2613,7 +2613,7 @@
       "priority_score": 3,
       "rank": 65,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2649,7 +2649,7 @@
       ],
       "rank": 66,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2686,7 +2686,7 @@
       ],
       "rank": 67,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2727,7 +2727,7 @@
       ],
       "rank": 68,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-02-21"
@@ -2769,7 +2769,7 @@
       ],
       "rank": 69,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-25"
@@ -2810,7 +2810,7 @@
       ],
       "rank": 70,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-02-21"
@@ -2844,7 +2844,7 @@
       "priority_score": 0,
       "rank": 71,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-17"
@@ -2877,7 +2877,7 @@
       "priority_score": 0,
       "rank": 72,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-27"
@@ -2910,7 +2910,7 @@
       "priority_score": 0,
       "rank": 73,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -2943,7 +2943,7 @@
       "priority_score": 0,
       "rank": 74,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2976,7 +2976,7 @@
       "priority_score": 0,
       "rank": 75,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -3010,7 +3010,7 @@
       "rank": 76,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-06-12"
@@ -3044,7 +3044,7 @@
       "rank": 77,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-06-12"
@@ -3078,7 +3078,7 @@
       "rank": 78,
       "wave": "first",
       "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-06-12"
@@ -3111,7 +3111,7 @@
       "priority_score": 0,
       "rank": 79,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3145,7 +3145,7 @@
       "priority_score": 0,
       "rank": 80,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-08"
@@ -3178,7 +3178,7 @@
       "priority_score": 0,
       "rank": 81,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-11"
@@ -3215,7 +3215,7 @@
       ],
       "rank": 82,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-02-21"
@@ -3253,7 +3253,7 @@
       ],
       "rank": 83,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-02-21"
@@ -3291,7 +3291,7 @@
       ],
       "rank": 84,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-02-21"
@@ -3327,7 +3327,7 @@
       "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
       "rank": 85,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3364,7 +3364,7 @@
       ],
       "rank": 86,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2027-01-02"
@@ -3402,53 +3402,12 @@
       ],
       "rank": 87,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2027-01-30"
       },
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
-    },
-    {
-      "operator": "11",
-      "mode": "117",
-      "line": "AG",
-      "open_routes": [
-        "91-1O-Y-j27-1",
-        "91-1P-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Bundesbahnen SBB",
-      "status_by_route": {
-        "91-1O-Y-j27-1": "default",
-        "91-1P-Y-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "AG"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-1O-Y-j27-1": {
-          "first": "20270209",
-          "last": "20270209",
-          "active_days": 1
-        },
-        "91-1P-Y-j27-1": {
-          "first": "20270209",
-          "last": "20270209",
-          "active_days": 1
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 88,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-01-19"
-      }
     },
     {
       "operator": "7257",
@@ -3476,9 +3435,9 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 89,
+      "rank": 88,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
@@ -3510,9 +3469,9 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 90,
+      "rank": 89,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
@@ -3545,9 +3504,9 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 91,
+      "rank": 90,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
@@ -3579,9 +3538,9 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 92,
+      "rank": 91,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
@@ -3612,47 +3571,14 @@
         }
       },
       "priority_score": -4,
-      "rank": 93,
+      "rank": 92,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Die offiziellen ZVV-Haltestellentafeln zeigen an den drei passenden SZU-Halten reguläre und Nachtbuslinien. Die Sonderfahrten mit der Kennung E fehlen in den geprüften Haltestellentafeln. Der fallbezogene Farbstatus bleibt offen."
-    },
-    {
-      "operator": "232",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-H-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhäzüns-Feldis/Veulden",
-      "status_by_route": {
-        "92-EV-H-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-H-j27-1": {
-          "first": "20270405",
-          "last": "20271112",
-          "active_days": 20
-        }
-      },
-      "priority_score": -7,
-      "rank": 94,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-15"
-      }
     },
     {
       "operator": "7000",
@@ -3664,7 +3590,7 @@
       "new_this_run": false,
       "operator_name": "Interimsfahrplan / Horaire interimaire / Orario ad interim",
       "status_by_route": {
-        "92-EV-N-j27-1": "default"
+        "92-EV-N-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EV"
@@ -3679,13 +3605,14 @@
         }
       },
       "priority_score": -7,
-      "rank": 95,
+      "rank": 93,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
+        "reason": "prove_actual_operator_and_country_for_interim_route",
         "not_before": "2027-02-07"
-      }
+      },
+      "documented_obstacle": "Die konkrete Linienplakette ist orange mit Schwarz belegt. Die Interimskennung wird in den öffentlichen Daten nur als Extrabus geführt. Der Unternehmenssitz und damit die vorrangige Auslandsregel bleiben zu prüfen."
     },
     {
       "operator": "7231",
@@ -3712,47 +3639,14 @@
         }
       },
       "priority_score": -7,
-      "rank": 96,
+      "rank": 94,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
-    },
-    {
-      "operator": "7274",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-A09-O-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Lugano-Ponte Tresa Ersatzverkehr",
-      "status_by_route": {
-        "92-A09-O-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A09-O-j27-1": {
-          "first": "20270802",
-          "last": "20270821",
-          "active_days": 20
-        }
-      },
-      "priority_score": -7,
-      "rank": 97,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-07-12"
-      }
     },
     {
       "operator": "841",
@@ -3786,9 +3680,9 @@
         }
       },
       "priority_score": -7,
-      "rank": 98,
+      "rank": 95,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-01-14"
