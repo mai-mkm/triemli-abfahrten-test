@@ -1,24 +1,24 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-24T23:40:31+01:00",
+  "generated_at": "2026-12-25T19:50:01+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "813c948b9da7b37884033b378067bd6f84ac673a",
-  "basis": "docs/line-color-audits/2026-12-24-continuity-review.json",
+  "based_on_review_commit": "d67ff4b3183b4bc1af4aa34cff88d4877598d854",
+  "basis": "docs/line-color-audits/2026-12-25-public-replacement-batch.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 238,
+  "confirmed_before_next_run": 245,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 122,
-  "open_route_count": 135,
-  "first_wave_cases": 122,
+  "open_case_count": 115,
+  "open_route_count": 128,
+  "first_wave_cases": 115,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 60,
   "gtfs_classification": {
     "übriger Linienbestand": 95,
     "GTFS-Extraverkehr": 13,
-    "GTFS-Ersatzverkehr": 14
+    "GTFS-Ersatzverkehr": 7
   },
   "source_bundles": [
     {
@@ -3061,11 +3061,12 @@
       ],
       "rank": 77,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-public-replacement-batch.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-25"
-      }
+      },
+      "documented_obstacle": "Der Kurs ist als EXT 38 bestätigt. Das angeforderte spezifische Piktogramm ext-38 hat in der Auskunft 0 Pixel Breite. Die RhB-Aushänge zeigen die Nummer 38 auf der Strecke, doch der geprüfte Zusatzkurs ist dort nicht eindeutig zuordenbar. Die bisherige Schätzung bleibt bestehen."
     },
     {
       "operator": "72",
@@ -4042,11 +4043,12 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 103,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-public-replacement-batch.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
-      }
+      },
+      "documented_obstacle": "Die Web-Fahrplanauskunft zeigt die geplanten TMR-Kurse als B EV2 mit transparenter Standardnummer in Dunkelgrau. Für die eigene EV2-Plakette des Betreibers liegt weiterhin kein Farbbeleg vor."
     },
     {
       "operator": "7257",
@@ -4318,39 +4320,6 @@
     {
       "operator": "7231",
       "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-K-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV-K-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-K-j27-1": {
-          "first": "20270214",
-          "last": "20270214",
-          "active_days": 1
-        }
-      },
-      "priority_score": -7,
-      "rank": 112,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-01-24"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
       "line": "EV3",
       "open_routes": [
         "92-A0A-X-j27-1"
@@ -4373,112 +4342,12 @@
         }
       },
       "priority_score": -7,
-      "rank": 113,
+      "rank": 112,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2027-04-02"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV5",
-      "open_routes": [
-        "92-EV5-E-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV5-E-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV5-E-j27-1": {
-          "first": "20270417",
-          "last": "20270905",
-          "active_days": 8
-        }
-      },
-      "priority_score": -7,
-      "rank": 114,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-27"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV6",
-      "open_routes": [
-        "92-EV6-D-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV6-D-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV6-D-j27-1": {
-          "first": "20270214",
-          "last": "20270214",
-          "active_days": 1
-        }
-      },
-      "priority_score": -7,
-      "rank": 115,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-01-24"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV8",
-      "open_routes": [
-        "92-EV8-S-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV8-S-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV8-S-j27-1": {
-          "first": "20270329",
-          "last": "20270412",
-          "active_days": 11
-        }
-      },
-      "priority_score": -7,
-      "documented_obstacle": "Zwei plausibel belegte Orangevarianten für andere Strecken. Für Moudon–Palézieux–Payerne fehlt eine streckenspezifische aktuelle Linienmarke.",
-      "rank": 116,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-08"
       }
     },
     {
@@ -4513,111 +4382,12 @@
         }
       },
       "priority_score": -7,
-      "rank": 117,
+      "rank": 113,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7250",
-      "mode": "700",
-      "line": "EV3",
-      "open_routes": [
-        "92-EV3-K-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhätische Bahn Ersatzverkehr",
-      "status_by_route": {
-        "92-EV3-K-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV3-K-j27-1": {
-          "first": "20270329",
-          "last": "20270415",
-          "active_days": 14
-        }
-      },
-      "priority_score": -7,
-      "rank": 118,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-08"
-      }
-    },
-    {
-      "operator": "7250",
-      "mode": "700",
-      "line": "EV4",
-      "open_routes": [
-        "92-A00-V-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhätische Bahn Ersatzverkehr",
-      "status_by_route": {
-        "92-A00-V-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A00-V-j27-1": {
-          "first": "20270329",
-          "last": "20270415",
-          "active_days": 14
-        }
-      },
-      "priority_score": -7,
-      "rank": 119,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-08"
-      }
-    },
-    {
-      "operator": "7250",
-      "mode": "700",
-      "line": "EV5",
-      "open_routes": [
-        "92-EV5-U-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "Rhätische Bahn Ersatzverkehr",
-      "status_by_route": {
-        "92-EV5-U-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV5-U-j27-1": {
-          "first": "20270330",
-          "last": "20270416",
-          "active_days": 14
-        }
-      },
-      "priority_score": -7,
-      "rank": 120,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-09"
       }
     },
     {
@@ -4645,7 +4415,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 121,
+      "rank": 114,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {
@@ -4685,7 +4455,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 122,
+      "rank": 115,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
       "next_review": {

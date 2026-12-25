@@ -1,0 +1,662 @@
+{
+  "checked_at": "2026-12-25T19:50:01+01:00",
+  "review_baseline": "d67ff4b3183b4bc1af4aa34cff88d4877598d854",
+  "publication_baseline": "f7ea3db7cc3c6b04756f0e8830b4494f5df70e72",
+  "prior_basis": "docs/line-color-audits/2026-12-24-continuity-review.json",
+  "research_scope": "Geplante Ersatzfahrten mit konkreter Haltestellen-, Zeit- und Kurszuordnung in der öffentlichen Fahrplanauskunft.",
+  "summary": {
+    "new_confirmed_cases": 7,
+    "weekly_goal": 200,
+    "confirmed_this_week": 245,
+    "open_cases": 115,
+    "open_route_variants": 128
+  },
+  "confirmed_cases": [
+    [
+      "7250",
+      "700",
+      "EV3"
+    ],
+    [
+      "7250",
+      "700",
+      "EV4"
+    ],
+    [
+      "7250",
+      "700",
+      "EV5"
+    ],
+    [
+      "7231",
+      "700",
+      "EV6"
+    ],
+    [
+      "7231",
+      "700",
+      "EV"
+    ],
+    [
+      "7231",
+      "700",
+      "EV8"
+    ],
+    [
+      "7231",
+      "700",
+      "EV5"
+    ]
+  ],
+  "remaining_web_cases": {
+    "91-38-C-j27-1": {
+      "label": "EXT 38",
+      "course": "2141",
+      "displayed_departure": "2026-12-26T14:17:00+01:00",
+      "url": "https://www.sbb.ch/de?stops=Samedan_I8509251~St.+Moritz_I8509253&day=2026-12-26&time=14_15&moment=dep",
+      "reason": "Der Kurs ist als EXT 38 bestätigt. Das angeforderte spezifische Piktogramm ext-38 hat in der Auskunft 0 Pixel Breite. Die RhB-Aushänge zeigen die Nummer 38 auf der Strecke, doch der geprüfte Zusatzkurs ist dort nicht eindeutig zuordenbar. Die bisherige Schätzung bleibt bestehen."
+    },
+    "92-A0C-C-j27-1": {
+      "label": "B EV2",
+      "displayed_departure": "2027-05-03T05:40:00+02:00",
+      "url": "https://www.sbb.ch/de?stops=Martigny,+gare_I8501292~Les+Mar%C3%A9cottes,+gare_I8593488&day=2027-05-03&time=05_37&moment=dep",
+      "reason": "Die Web-Fahrplanauskunft zeigt die geplanten TMR-Kurse als B EV2 mit transparenter Standardnummer in Dunkelgrau. Für die eigene EV2-Plakette des Betreibers liegt weiterhin kein Farbbeleg vor."
+    }
+  },
+  "route_changes": {
+    "92-EV3-K-j27-1": {
+      "identity": [
+        "7250",
+        "700",
+        "EV3"
+      ],
+      "before": null,
+      "after": {
+        "line": "EV3",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV3",
+        "course": "3786",
+        "departure": "2027-03-29T22:27:00+02:00",
+        "origin": "Ilanz, Bahnhof/Post",
+        "destination": "Reichenau-Tamins, Bahnhof",
+        "icon": "ev-3",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=Ilanz%2C+Bahnhof%2FPost_I8575120~Reichenau-Tamins%2C+Bahnhof_I8581999&day=2027-03-29&time=22_24&moment=dep",
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-EV3-K.1.TA.1.j27",
+        "gtfs_stop_names": [
+          "Ilanz, Bahnhof/Post",
+          "Reichenau-Tamins, Bahnhof"
+        ],
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-04-15",
+        "scheduled_service_days": 14,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-3.svg",
+          "document_sha256": "d9ffc61afa0b384bbafb40b9e6a733aee065f0d252934449eb33a45f7a2f8aec",
+          "rendered_palette_pixels": {
+            "#E84E10": 63202,
+            "#000000": 10650
+          }
+        }
+      }
+    },
+    "92-A00-V-j27-1": {
+      "identity": [
+        "7250",
+        "700",
+        "EV4"
+      ],
+      "before": null,
+      "after": {
+        "line": "EV4",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV4",
+        "course": "3792",
+        "departure": "2027-03-29T23:38:00+02:00",
+        "origin": "Ilanz, Bahnhof/Post",
+        "destination": "Chur, Gürtelstrasse/Bahnhof",
+        "icon": "ev-4",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=Ilanz%2C+Bahnhof%2FPost_I8575120~Reichenau-Tamins%2C+Bahnhof_I8581999&day=2027-03-29&time=22_24&moment=dep",
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-A00-V.1.TA.1.j27",
+        "gtfs_stop_names": [
+          "Ilanz, Bahnhof/Post",
+          "Reichenau-Tamins, Bahnhof",
+          "Domat/Ems, Plaz",
+          "Chur, Gürtelstrasse/Bahnhof"
+        ],
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-04-15",
+        "scheduled_service_days": 14,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-4.svg",
+          "document_sha256": "18f0464040a40c9b0b1dd8a050ff05e935a43791dc8e09c3efc2e6afeacc8812",
+          "rendered_palette_pixels": {
+            "#E84E10": 63576,
+            "#000000": 10401
+          }
+        }
+      }
+    },
+    "92-EV5-U-j27-1": {
+      "identity": [
+        "7250",
+        "700",
+        "EV5"
+      ],
+      "before": null,
+      "after": {
+        "line": "EV5",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV5",
+        "course": "3707",
+        "departure": "2027-03-30T04:44:00+02:00",
+        "origin": "Chur, Gürtelstrasse/Bahnhof",
+        "destination": "Ilanz, Bahnhof/Post",
+        "icon": "ev-5",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=Chur%2C+G%C3%BCrtelstrasse%2FBahnhof_I8572111~Ilanz%2C+Bahnhof%2FPost_I8575120&day=2027-03-30&time=04_41&moment=dep",
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-EV5-U.1.TA.1.j27",
+        "gtfs_stop_names": [
+          "Chur, Gürtelstrasse/Bahnhof",
+          "Reichenau-Tamins, Bahnhof",
+          "Ilanz, Bahnhof/Post"
+        ],
+        "first_service_date": "2027-03-30",
+        "last_service_date": "2027-04-16",
+        "scheduled_service_days": 14,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-5.svg",
+          "document_sha256": "90cb9300f29104571f5ae98d26aed4b9dd3ac2a107c7fe7c39a51df822634d5d",
+          "rendered_palette_pixels": {
+            "#E84E10": 63074,
+            "#000000": 10731
+          }
+        }
+      }
+    },
+    "92-EV6-D-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV6"
+      ],
+      "before": {
+        "line": "EV6",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV6",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-6.svg",
+        "document_sha256": "34d5bc485a45d9aa5b176ba9c8b5a3ad397378b32e1109644432be0f3a14b470",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 3,
+        "published_label": "EV6",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Bern, Bahnhof",
+          "Fribourg/Freiburg, gare rout."
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-6.svg",
+        "document_sha256": "34d5bc485a45d9aa5b176ba9c8b5a3ad397378b32e1109644432be0f3a14b470",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 3,
+        "published_label": "EV6",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Bern, Bahnhof",
+          "Fribourg/Freiburg, gare rout."
+        ]
+      },
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV6",
+        "course": "89102",
+        "departure": "2027-02-14T20:15:00+01:00",
+        "origin": "Bern, Bahnhof",
+        "destination": "Fribourg/Freiburg, gare rout.",
+        "icon": "ev-6",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=Bern%2C+Bahnhof_I8576646~Fribourg%2FFreiburg%2C+gare+rout._I8504881&day=2027-02-14&time=20_12&moment=dep",
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-EV6-D.1.TA.22.j27",
+        "gtfs_stop_names": [
+          "Bern, Bahnhof",
+          "Fribourg/Freiburg, gare rout."
+        ],
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-6.svg",
+          "document_sha256": "34d5bc485a45d9aa5b176ba9c8b5a3ad397378b32e1109644432be0f3a14b470",
+          "rendered_palette_pixels": {
+            "#E84E10": 62756,
+            "#000000": 11015
+          }
+        }
+      }
+    },
+    "92-EV-K-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV"
+      ],
+      "before": {
+        "line": "EV",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev.svg",
+        "document_sha256": "342f825b1b9014c3a28f1c41078d0bede88b8e0fdeec55319f9dab82e046dc5e",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 4,
+        "published_label": "EV",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Biel/Bienne, Bahnhof/Gare",
+          "Grenchen Süd, Bahnhof"
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev.svg",
+        "document_sha256": "342f825b1b9014c3a28f1c41078d0bede88b8e0fdeec55319f9dab82e046dc5e",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 4,
+        "published_label": "EV",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Biel/Bienne, Bahnhof/Gare",
+          "Grenchen Süd, Bahnhof"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV",
+        "course": "62400",
+        "departure": "2027-02-14T21:27:00+01:00",
+        "origin": "Grenchen Süd, Bahnhof",
+        "destination": "Biel/Bienne, Bahnhof/Gare",
+        "icon": "ev",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=Grenchen+S%C3%BCd%2C+Bahnhof_I8577914~Biel%2FBienne%2C+Bahnhof%2FGare_I8576391&day=2027-02-14&time=21_24&moment=dep",
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-EV-K.1.TA.1.j27",
+        "gtfs_stop_names": [
+          "Grenchen Süd, Bahnhof",
+          "Lengnau BE, Chasseralweg",
+          "Pieterlen, Bahnhof",
+          "Biel/Bienne, Bf Böz/gare Champ",
+          "Biel/Bienne,Bf Mett/gare Mâche",
+          "Biel/Bienne, Bahnhof/Gare"
+        ],
+        "first_service_date": "2027-02-14",
+        "last_service_date": "2027-02-14",
+        "scheduled_service_days": 1,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev.svg",
+          "document_sha256": "342f825b1b9014c3a28f1c41078d0bede88b8e0fdeec55319f9dab82e046dc5e",
+          "rendered_palette_pixels": {
+            "#E84E10": 66918,
+            "#000000": 7411
+          }
+        }
+      }
+    },
+    "92-EV8-S-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV8"
+      ],
+      "before": null,
+      "after": {
+        "line": "EV8",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV8",
+        "course": "43383",
+        "departure": "2027-03-29T21:09:00+02:00",
+        "origin": "Palézieux, gare",
+        "destination": "Moudon, gare",
+        "icon": "ev-8",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=Pal%C3%A9zieux,+gare_I8570440~Moudon,+gare_I8570393&day=2027-03-29&time=21_06&moment=dep",
+        "corroborating_course": {
+          "course": "43395",
+          "departure": "2027-03-30T00:19:00+02:00",
+          "destination": "Payerne, gare",
+          "same_svg_fills": true
+        },
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-EV8-S.1.TA.22.j27",
+        "gtfs_stop_names": [
+          "Palézieux, gare",
+          "Palézieux-Village, centre",
+          "Châtillens, gare",
+          "Ecublens-Rue, gare",
+          "Moudon, gare"
+        ],
+        "first_service_date": "2027-03-29",
+        "last_service_date": "2027-04-12",
+        "scheduled_service_days": 11,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-8.svg",
+          "document_sha256": "c88e1385d6928bbda1671a8cf35cb7e1b231c7dadb65c62cb1aedf3dae5c2fbc",
+          "rendered_palette_pixels": {
+            "#E84E10": 62653,
+            "#000000": 11116
+          }
+        }
+      }
+    },
+    "92-EV5-E-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV5"
+      ],
+      "before": {
+        "line": "EV5",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV5",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-5.svg",
+        "document_sha256": "90cb9300f29104571f5ae98d26aed4b9dd3ac2a107c7fe7c39a51df822634d5d",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 5,
+        "published_label": "EV5",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-09-05",
+        "scheduled_service_days": 8,
+        "destinations": [
+          "Courtelary, Place de la gare",
+          "La Chaux-de-F,gare/Av.L-Robert"
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-5.svg",
+        "document_sha256": "90cb9300f29104571f5ae98d26aed4b9dd3ac2a107c7fe7c39a51df822634d5d",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 5,
+        "published_label": "EV5",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-09-05",
+        "scheduled_service_days": 8,
+        "destinations": [
+          "Courtelary, Place de la gare",
+          "La Chaux-de-F,gare/Av.L-Robert"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "line": "EV5",
+        "course": "61151",
+        "departure": "2027-04-17T05:13:00+02:00",
+        "origin": "La Chaux-de-F,gare/Av.L-Robert",
+        "destination": "Courtelary, Place de la gare",
+        "icon": "ev-5",
+        "rendered_width_css_px": 59,
+        "fills": [
+          "#E84E10",
+          "#000000"
+        ],
+        "url": "https://www.sbb.ch/de?stops=La+Chaux-de-F,gare/Av.L-Robert_I8510897~Courtelary,+Place+de+la+gare_I8506542&day=2027-04-17&time=05_10&moment=dep",
+        "method": "Der öffentliche SBB-Fahrplan rendert das EV-Piktogramm für den datierten, mit dem gültigen GTFS abgeglichenen Kurs. Betreiber, Kursnummer, Fahrtzeit, Endpunkte und die sichtbaren SVG-Füllfarben sind dokumentiert.",
+        "gtfs_trip_id": ".ojp-92-EV5-E.1.TA.4.j27",
+        "gtfs_stop_names": [
+          "La Chaux-de-F,gare/Av.L-Robert",
+          "St-Imier, gare",
+          "Courtelary, Place de la gare"
+        ],
+        "first_service_date": "2027-04-17",
+        "last_service_date": "2027-09-05",
+        "scheduled_service_days": 8,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-5.svg",
+          "document_sha256": "90cb9300f29104571f5ae98d26aed4b9dd3ac2a107c7fe7c39a51df822634d5d",
+          "rendered_palette_pixels": {
+            "#E84E10": 63074,
+            "#000000": 10731
+          }
+        }
+      }
+    }
+  },
+  "incremental_sources": {
+    "same": 56
+  },
+  "gtfs_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "members": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "atlas_v3_check": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "outcome": "Kein öffentlich lesbarer V3-Export gefunden."
+  },
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_check": "passed",
+    "both_catalog_and_evidence_copies_identical": true
+  }
+}
