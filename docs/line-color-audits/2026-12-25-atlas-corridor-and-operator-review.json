@@ -1,0 +1,1952 @@
+{
+  "checked_at": "2026-12-25T23:00:45+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 1667,
+  "active_review_time_seconds": null,
+  "review_baseline": "1d266f5675fee388576f87c7a8a9ed28801da938",
+  "previous_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Abgleich der noch offenen Varianten mit amtlichen atlas-V2-Exporten, GTFS-Stoppfolgen und älteren Fahrplandaten.",
+    "Prüfung öffentlicher Betreiberpläne, saisonaler Fahrpläne, Fahrzeugdarstellungen und Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 84,
+    "initial_variants": 85,
+    "variants_with_new_operator_evidence": 23,
+    "new_confirmed_color_cases": 0,
+    "new_estimates": 2,
+    "open_cases": 84,
+    "open_variants": 85,
+    "active_fallback_counts": {
+      "default": 52,
+      "estimated": 33
+    },
+    "weekly_confirmed": 264,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "before": {
+        "line": "551",
+        "status": "default"
+      },
+      "after": {
+        "line": "551",
+        "status": "estimated",
+        "colors": [
+          "#268364",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.gasthaus-urnerboden.ch/userfiles/image/20201014_090212.jpg",
+        "document_sha256": "bccc502af24ad48c66618092b3113748dc45257411c1e8c03ba7aa73b01853ef",
+        "operator": "7027",
+        "mode": "700",
+        "line": "551",
+        "route_id": "92-551-A-j27-1",
+        "placement": {
+          "visible_lettering": "URNERBODEN SPRINTER",
+          "available_photo_panel": {
+            "photo": {
+              "url": "https://www.gasthaus-urnerboden.ch/userfiles/image/20201014_090212.jpg",
+              "http_status": 200,
+              "sha256": "bccc502af24ad48c66618092b3113748dc45257411c1e8c03ba7aa73b01853ef",
+              "bytes": 4577475,
+              "dimensions": [
+                4032,
+                3024
+              ]
+            },
+            "sample_resolution": [
+              833,
+              625
+            ],
+            "bbox": [
+              510,
+              334,
+              560,
+              446
+            ],
+            "green_pixel_count": 909,
+            "representative_green": "#339571",
+            "white_pixel_count": 2145
+          },
+          "measured_sample_with_readable_contrast": "#268364",
+          "contrast_ratio_with_white": 4.65
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "requested": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "status": 200,
+            "sha256": "f236a4c963c2230c8a830be5b4fec7217ad84c44440fa2fb325b0ec1d0420109"
+          },
+          {
+            "url": "https://urnerboden.ch/test/",
+            "requested": "https://urnerboden.ch/test/",
+            "status": 200,
+            "sha256": "088805e5d02b72a44a67315e1275c8a1131c725e02b173506d8d7d82831d10d1"
+          }
+        ],
+        "method": "Der Betreiber stellt den Urnerboden Sprinter mit eigenem grünen Schriftband und weissem Namen dar. Abfahrt Linthal 08.30 und Streckenname stimmen im Betreiberangebot und im gültigen Fahrplan überein. Das Foto zeigt ein seitlich am Fahrzeug angebrachtes Zeichen des Angebots. Das Paar bleibt bis zum Nachweis einer Nummernplakette als Schätzung geführt.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 271
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-551-A.1.TA.6.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Linthal, Bahnhof",
+            "destination": "Urnerboden, Dorf",
+            "stops": [
+              "Linthal, Bahnhof",
+              "Urnerboden, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-551-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T09:00:00+01:00",
+            "station": "Urnerboden, Dorf",
+            "destination": "Linthal, Bahnhof",
+            "stops": [
+              "Urnerboden, Dorf",
+              "Linthal, Bahnhof"
+            ]
+          }
+        ]
+      }
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "before": {
+        "line": "580",
+        "status": "default"
+      },
+      "after": {
+        "line": "580",
+        "status": "estimated",
+        "colors": [
+          "#C52829",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.riffelalp.com/about/arrival-and-departure/",
+        "document_sha256": "a36ee1dafe45f657412d0b330afac1edd6add949e4d00158c9f9d091d2110c10",
+        "operator": "7005",
+        "mode": "900",
+        "line": "580",
+        "route_id": "91-580-j27-1",
+        "placement": {
+          "visible_service": "Riffelalp Tram",
+          "photo_region_pixels": [
+            132,
+            184,
+            178,
+            216
+          ],
+          "observed_red_pixels": 1015,
+          "median_vehicle_red": "#C52829",
+          "gold_trim_sample": "#E6B487",
+          "selected_text_contrast_with_white": 5.66
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.riffelalp.com/media/m2qir1hz/riffelalp-resort-arrival-departure-en.pdf",
+            "requested": "https://www.riffelalp.com/media/m2qir1hz/riffelalp-resort-arrival-departure-en.pdf",
+            "status": 200,
+            "sha256": "fe8c98d41b8b0c3f8ed491f728b4aca33f1ba6386afa5362b7b40de7c2a628d6"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Riffelalptram_3_2021-08-21.jpg",
+            "requested": "https://commons.wikimedia.org/wiki/File:Riffelalptram_3_2021-08-21.jpg",
+            "status": 200,
+            "sha256": "a33e61985afc9f9c6d31fc51687665ce3c30b220aeb000112db085c4246afb50"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riffelalptram_3_2021-08-21.jpg/330px-Riffelalptram_3_2021-08-21.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "requested": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riffelalptram_3_2021-08-21.jpg/330px-Riffelalptram_3_2021-08-21.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "status": 200,
+            "sha256": "0363b624f7439b771d36f9247b11dc4fc76814c3500ddcec41be1b07646ac319"
+          }
+        ],
+        "method": "Die offizielle Anreisebeschreibung nennt das Riffelalp-Tram zwischen Station und Hotel. Ihre Karte zeichnet dort die roten Tramwagen ein. Ein eindeutig zugeordnetes Fahrzeugfoto bestätigt die rote Gestaltung. Rot mit kontrastreicher weisser Schrift bleibt eine App-Schätzung, weil das Farbfoto keine Nummernplakette 580 zeigt.",
+        "service_days": {
+          "first": "20270620",
+          "last": "20270925",
+          "active_days": 98
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-580.1.TA.1.j27",
+            "course": "58001",
+            "departure": "2027-06-20T11:20:00+02:00",
+            "station": "Riffelalp, Hotel",
+            "destination": "Riffelalp, Station",
+            "stops": [
+              "Riffelalp, Hotel",
+              "Riffelalp, Station"
+            ]
+          },
+          {
+            "trip": ".ojp-91-580.1.TA.20.j27",
+            "course": "58002",
+            "departure": "2027-06-20T11:34:00+02:00",
+            "station": "Riffelalp, Station",
+            "destination": "Riffelalp, Hotel",
+            "stops": [
+              "Riffelalp, Station",
+              "Riffelalp, Hotel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv"
+          },
+          "finding": "Das Schweizer Linienverzeichnis belegt die amtliche Liniennummer, die Streckenbezeichnung und die Gültigkeit. Die Geschäftsorganisationsreferenz bezeichnet das Transportrecht. Die Registerzeile enthält keine Linienfarbe.",
+          "atlas_line": {
+            "slnid": "ch:1:slnid:1025821",
+            "swissLineNumber": "r.12.481",
+            "validFrom": "2017-12-10",
+            "validTo": "2027-12-12",
+            "number": "481",
+            "shortNumber": "",
+            "offerCategory": "B",
+            "description": "Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+            "longName": "",
+            "businessOrganisation": "ch:1:sboid:100654",
+            "editionTime": "2026-04-02 11:45:10"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-704-C-j27-1",
+              "year": "2027",
+              "label": "704",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#D9CB00",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "92-705-D-j27-1",
+              "year": "2027",
+              "label": "705",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#C9B9CA",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "92-701-E-j27-1",
+              "year": "2027",
+              "label": "701",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#8DB9E1",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "92-702-D-j27-1",
+              "year": "2027",
+              "label": "702",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#0076B9",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "92-703-C-j27-1",
+              "year": "2027",
+              "label": "703",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#D1151A",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Betreiber stellt den Urnerboden Sprinter mit eigenem grünen Schriftband und weissem Namen dar. Abfahrt Linthal 08.30 und Streckenname stimmen im Betreiberangebot und im gültigen Fahrplan überein. Das Foto zeigt ein seitlich am Fahrzeug angebrachtes Zeichen des Angebots. Das Paar bleibt bis zum Nachweis einer Nummernplakette als Schätzung geführt."
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-251-A-j27-1",
+              "year": "2027",
+              "label": "251",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB1F26",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "91-3-C-j26-1",
+              "year": "2026",
+              "label": "IC3",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB0000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-3-C-j27-1",
+              "year": "2027",
+              "label": "IC3",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB0000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-4B-Y-j26-1",
+              "year": "2026",
+              "label": "IC",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB0000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-2N-Y-j26-1",
+              "year": "2026",
+              "label": "TGV",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB0000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-37-j26-1",
+              "year": "2026",
+              "label": "IR37",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB0000",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv"
+          },
+          "finding": "Das Schweizer Linienverzeichnis belegt die amtliche Liniennummer, die Streckenbezeichnung und die Gültigkeit. Die Geschäftsorganisationsreferenz bezeichnet das Transportrecht. Die Registerzeile enthält keine Linienfarbe.",
+          "atlas_line": {
+            "slnid": "ch:1:slnid:1028977",
+            "swissLineNumber": "r80.435",
+            "validFrom": "2026-12-13",
+            "validTo": "2038-12-11",
+            "number": "435",
+            "shortNumber": "",
+            "offerCategory": "B",
+            "description": "Heiligkreuz (Mels) - Wangs Pizolbahn (Skibus)",
+            "longName": "Heiligkreuz (Mels) - Wangs Pizolbahn (Skibus)",
+            "businessOrganisation": "ch:1:sboid:100111",
+            "editionTime": "2026-11-19 12:03:30"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv"
+          },
+          "finding": "Das Schweizer Linienverzeichnis belegt die amtliche Liniennummer, die Streckenbezeichnung und die Gültigkeit. Die Geschäftsorganisationsreferenz bezeichnet das Transportrecht. Die Registerzeile enthält keine Linienfarbe.",
+          "atlas_line": {
+            "slnid": "ch:1:slnid:1028576",
+            "swissLineNumber": "r.12.517",
+            "validFrom": "2025-12-14",
+            "validTo": "2035-12-13",
+            "number": "517",
+            "shortNumber": "",
+            "offerCategory": "B",
+            "description": "Staldenried z'Furrersch Hüs - Staldenried Räbwier (Rufbus)",
+            "longName": "",
+            "businessOrganisation": "ch:1:sboid:100238",
+            "editionTime": "2026-06-23 10:39:16"
+          }
+        },
+        {
+          "source": {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf",
+            "requested": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf",
+            "status": 200,
+            "sha256": "2d9140783c808c6a568d716942282407c7fafa5faa6a46faa8fecb30354123bd"
+          },
+          "finding": "Der gültige amtliche Fahrplan belegt den Rufbus ab Z’Furrersch Hüs um 06.52 und die lokale Betreiberangabe. Das Standardblatt enthält keine separate Darstellung für Nummer 517."
+        }
+      ],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die offizielle Anreisebeschreibung nennt das Riffelalp-Tram zwischen Station und Hotel. Ihre Karte zeichnet dort die roten Tramwagen ein. Ein eindeutig zugeordnetes Fahrzeugfoto bestätigt die rote Gestaltung. Rot mit kontrastreicher weisser Schrift bleibt eine App-Schätzung, weil das Farbfoto keine Nummernplakette 580 zeigt."
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv"
+          },
+          "finding": "Das Schweizer Linienverzeichnis belegt die amtliche Liniennummer, die Streckenbezeichnung und die Gültigkeit. Die Geschäftsorganisationsreferenz bezeichnet das Transportrecht. Die Registerzeile enthält keine Linienfarbe.",
+          "atlas_line": {
+            "slnid": "ch:1:slnid:1026389",
+            "swissLineNumber": "r.40.090",
+            "validFrom": "2025-01-01",
+            "validTo": "9999-12-31",
+            "number": "90",
+            "shortNumber": "",
+            "offerCategory": "B",
+            "description": "Kleindietwil - Oeschenbach - Walterswil BE - Kleindietwil",
+            "longName": "",
+            "businessOrganisation": "ch:1:sboid:101179",
+            "editionTime": "2026-06-17 14:05:54"
+          }
+        },
+        {
+          "source": {
+            "url": "https://www.oeschenbach.ch/images/startseite/Fahrplan_f%C3%BCr_Haltestellen_Spezialfahrplan_copy.pdf",
+            "requested": "https://www.oeschenbach.ch/images/startseite/Fahrplan_f%C3%BCr_Haltestellen_Spezialfahrplan_copy.pdf",
+            "status": 200,
+            "sha256": "cebe2e662a9509714d588d0d0876a8fa9f0b1c948269f2093007681ad46c4c3e"
+          },
+          "finding": "Die Gemeinde hat für die Strassensperrung vom 4. bis längstens 22. Januar 2027 einen Sonderfahrplan veröffentlicht. Er nennt ausdrücklich Feld 40.090. Die schwarze Titelzeile mit weisser Schrift gehört zur befristeten Ausgabe und wird ohne Vergleich zum regulären Aushang nicht pauschal übernommen."
+        },
+        {
+          "source": {
+            "url": "https://www.oeschenbach.ch/",
+            "requested": "https://www.oeschenbach.ch/",
+            "status": 200,
+            "sha256": "9432d0f2b340b4afc79430735255c20084bc0db9c31311116bcf437040038a32"
+          },
+          "finding": "Die Gemeinde beschreibt weiter den Fahrbetrieb des Bürgerbusses während des Holzschlags mit zwei ausgelassenen Haltestellen. Es gibt keinen Hinweis auf einen neu eingerichteten Ersatzbus."
+        }
+      ],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv"
+          },
+          "finding": "Das Schweizer Linienverzeichnis belegt die amtliche Liniennummer, die Streckenbezeichnung und die Gültigkeit. Die Geschäftsorganisationsreferenz bezeichnet das Transportrecht. Die Registerzeile enthält keine Linienfarbe.",
+          "atlas_line": {
+            "slnid": "ch:1:slnid:1024792",
+            "swissLineNumber": "f.2246",
+            "validFrom": "2016-09-15",
+            "validTo": "9999-12-31",
+            "number": "2246",
+            "shortNumber": "",
+            "offerCategory": "B",
+            "description": "Oberems - Gruben VS (Turtmanntal)",
+            "longName": "",
+            "businessOrganisation": "ch:1:sboid:100248",
+            "editionTime": "2025-08-06 13:43:12"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-814-B-j26-1",
+              "year": "2026",
+              "label": "814",
+              "relation": "stop_overlap",
+              "similarity": 0.782608695652174,
+              "reference_colors": [
+                "#F48346",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "92-814-B-j27-1",
+              "year": "2027",
+              "label": "814",
+              "relation": "stop_overlap",
+              "similarity": 0.782608695652174,
+              "reference_colors": [
+                "#F39200",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-544-A-j27-1",
+              "year": "2027",
+              "label": "544",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#91B7D4",
+                "#1A1A18"
+              ]
+            },
+            {
+              "reference": "92-544-A-j26-1",
+              "year": "2026",
+              "label": "544",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#FFFFFF",
+                "#231F20"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv"
+          },
+          "finding": "Das Schweizer Linienverzeichnis belegt die amtliche Liniennummer, die Streckenbezeichnung und die Gültigkeit. Die Geschäftsorganisationsreferenz bezeichnet das Transportrecht. Die Registerzeile enthält keine Linienfarbe.",
+          "atlas_line": {
+            "slnid": "ch:1:slnid:1028345",
+            "swissLineNumber": "r.80.945",
+            "validFrom": "2025-04-01",
+            "validTo": "2027-12-10",
+            "number": "945",
+            "shortNumber": "",
+            "offerCategory": "B",
+            "description": "Arbon Bahnhof - Schloss - Seeparksaal",
+            "longName": "",
+            "businessOrganisation": "ch:1:sboid:100672",
+            "editionTime": "2026-08-25 09:04:25"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "91-19-G-j27-1",
+              "year": "2027",
+              "label": "R19",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#A4BC22",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-19-G-j26-1",
+              "year": "2026",
+              "label": "R19",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#A4BC22",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-29-B-j27-1",
+              "year": "2027",
+              "label": "R29",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "91-38-j27-1",
+              "year": "2027",
+              "label": "IR38",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EA8F16",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-38-A-j26-1",
+              "year": "2026",
+              "label": "R38",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#000000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-38-B-j26-1",
+              "year": "2026",
+              "label": "RE38",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#000000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-38-j26-1",
+              "year": "2026",
+              "label": "IR38",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EA8F16",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-3-U-j26-1",
+              "year": "2026",
+              "label": "RE3",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#30AAAB",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "91-15-J-j27-1",
+              "year": "2027",
+              "label": "R15",
+              "relation": "stop_overlap",
+              "similarity": 0.9444444444444444,
+              "reference_colors": [
+                "#C80B0E",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-4-O-j27-1",
+              "year": "2027",
+              "label": "R4",
+              "relation": "stop_overlap",
+              "similarity": 0.9444444444444444,
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "91-15-J-j26-1",
+              "year": "2026",
+              "label": "R15",
+              "relation": "stop_overlap",
+              "similarity": 0.8888888888888888,
+              "reference_colors": [
+                "#000000",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-La_Chaux-de-Fonds__Morgarten-450-23-1.pdf?1795621956",
+            "requested": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-La_Chaux-de-Fonds__Morgarten-450-23-1.pdf?1795621956",
+            "status": 200,
+            "sha256": "1058bae0dc54e960b97607c541da4f2c4abb02eed73376587a78ca093ff5fb3f"
+          },
+          "finding": "Der aktuelle offizielle Haltestellenaushang zeigt die reguläre Nachtlinie 450 NoctamRUN. Für den gesonderten Silvesterkurs mit Kennung 16 bleibt eine eigene Darstellung zu prüfen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "91-15-J-j27-1",
+              "year": "2027",
+              "label": "R15",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#C80B0E",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-46-Y-j27-1",
+              "year": "2027",
+              "label": "EXT",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#EB0000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-15-J-j26-1",
+              "year": "2026",
+              "label": "R15",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#000000",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "91-15-J-j26-1",
+              "year": "2026",
+              "label": "R15",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#000000",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-15-J-j27-1",
+              "year": "2027",
+              "label": "R15",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#C80B0E",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-3-U-j27-1",
+              "year": "2027",
+              "label": "RE3",
+              "relation": "stop_overlap",
+              "similarity": 0.8333333333333334,
+              "reference_colors": [
+                "#30AAAB",
+                "#FFFFFF"
+              ]
+            },
+            {
+              "reference": "91-3-U-j26-1",
+              "year": "2026",
+              "label": "RE3",
+              "relation": "contained",
+              "similarity": 0.8,
+              "reference_colors": [
+                "#30AAAB",
+                "#FFFFFF"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-A03-1-j27-1",
+              "year": "2027",
+              "label": "EV1",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#E84E10",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "92-A03-1-j26-1",
+              "year": "2026",
+              "label": "EV1",
+              "relation": "contained",
+              "similarity": 0.8333333333333334,
+              "reference_colors": [
+                "#E84E10",
+                "#000000"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-EV2-J-j27-1",
+              "year": "2027",
+              "label": "EV2",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#E84E10",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "92-A04-A-j26-1",
+              "year": "2026",
+              "label": "EV1",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#E84E10",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "92-EV1-K-j27-1",
+              "year": "2027",
+              "label": "EV1",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#E84E10",
+                "#000000"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-155-B-j27-1",
+              "year": "2027",
+              "label": "155",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "92-150-j26-1",
+              "year": "2026",
+              "label": "150",
+              "relation": "identical",
+              "similarity": 1.0,
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "92-134-A-j26-1",
+              "year": "2026",
+              "label": "134",
+              "relation": "contained",
+              "similarity": 0.7777777777777778,
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ]
+            },
+            {
+              "reference": "92-134-A-j27-1",
+              "year": "2027",
+              "label": "134",
+              "relation": "contained",
+              "similarity": 0.7777777777777778,
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Ein anderer öffentlicher Liniencode bedient Teile oder die ganze Haltefolge. Eine abweichende Fahrtbezeichnung bleibt ein Gegenbeleg zur automatischen Farbübernahme.",
+          "geom_candidates": [
+            {
+              "reference": "92-EV5-S-j26-1",
+              "year": "2026",
+              "label": "EV5",
+              "relation": "stop_overlap",
+              "similarity": 0.7647058823529411,
+              "reference_colors": [
+                "#E84E10",
+                "#000000"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "national_current_listing": {
+      "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020",
+      "requested": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020",
+      "status": 200,
+      "sha256": "01bfd8cf41f01d9dcb78f9cf15caa96015f6fbfa720a53a4b69bc675ef20e898"
+    },
+    "feed_archive_download_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+    "atlas_public_documentation": {
+      "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+      "requested": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+      "status": 200,
+      "sha256": "7abe6f57707322d72483e9a0355ac5ab603c8a11bc71276eb39ba3eecdf6143b"
+    },
+    "atlas_v2_exports": {
+      "actual": {
+        "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/8c1aaa37-6724-49f0-aeb1-df55ca5f61ce/download/actual-date-line.csv",
+        "rows_read": 3837
+      },
+      "timetable_years": {
+        "url": "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/945f7670-7263-4077-a8fb-9e683dab75e7/download/timetable-years-line.csv",
+        "rows_read": 3870
+      }
+    },
+    "netex_palette_check": {
+      "source": "Schweizer Fahrplan NeTEx, lokal vorliegende Exporte 2026 und 2027",
+      "checked_members": [
+        {
+          "local_archive": "remaining-colors/netex-2027.zip",
+          "member": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_RESOURCE_1_1_202611301511.xml",
+          "uncompressed_bytes": 702571,
+          "declared_crc32": "12d90646",
+          "tag_counts": {}
+        },
+        {
+          "local_archive": "remaining-colors/netex-2027.zip",
+          "member": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202611301511.xml",
+          "uncompressed_bytes": 75241289,
+          "declared_crc32": "34503062",
+          "tag_counts": {
+            "line": 3747
+          }
+        },
+        {
+          "local_archive": "remaining-colors/netex-2027.zip",
+          "member": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_COMMON_1_1_202611301511.xml",
+          "uncompressed_bytes": 132533583,
+          "declared_crc32": "15f6ba42",
+          "tag_counts": {
+            "lineref": 41962
+          }
+        },
+        {
+          "local_archive": "remaining-colors/netex-2026.zip",
+          "member": "PROD_NETEX_TT_1.10_CHE_SKI_2026_OEV-SCHWEIZ_RESOURCE_1_1_202609120609.xml",
+          "uncompressed_bytes": 745131,
+          "declared_crc32": "59a77e32",
+          "tag_counts": {}
+        },
+        {
+          "local_archive": "remaining-colors/netex-2026.zip",
+          "member": "PROD_NETEX_TT_1.10_CHE_SKI_2026_OEV-SCHWEIZ_SERVICE_1_1_202609120609.xml",
+          "uncompressed_bytes": 73318569,
+          "declared_crc32": "5dd6f9c3",
+          "tag_counts": {
+            "line": 4173
+          }
+        },
+        {
+          "local_archive": "remaining-colors/netex-2026.zip",
+          "member": "PROD_NETEX_TT_1.10_CHE_SKI_2026_OEV-SCHWEIZ_COMMON_1_1_202609120609.xml",
+          "uncompressed_bytes": 344244857,
+          "declared_crc32": "de2d7749",
+          "tag_counts": {
+            "lineref": 118044,
+            "line": 1
+          }
+        }
+      ],
+      "finding": "In den gelesenen SERVICE-, COMMON- und RESOURCE-Mitgliedern enthalten die Linien keine eigenen NeTEx-Palettenfelder."
+    },
+    "parallel_route_geometry": {
+      "current_gtfs_snapshot": "20261219",
+      "older_gtfs_snapshot": "20261128",
+      "latest_routes_crc32": "da830e14",
+      "latest_trips_crc32": "7549596e",
+      "latest_all_stop_times_crc32": "15437ab1",
+      "candidate_routes_with_similar_offer": 14
+    }
+  },
+  "verification": {
+    "npm_test": "8/8",
+    "npm_run_check": "bestanden",
+    "queue_variants_checked": 85,
+    "runtime_lookup_paths_checked": 2,
+    "same_catalog_and_evidence_in_both_apps": true,
+    "operational_release": false
+  }
+}

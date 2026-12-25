@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-25T22:45:40+01:00",
+  "generated_at": "2026-12-25T23:00:45+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "4103db9aed833e371cc897c82c911c9673b9459b",
-  "basis": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+  "based_on_review_commit": "1d266f5675fee388576f87c7a8a9ed28801da938",
+  "basis": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 264,
   "required_new_confirmations_at_next_run": 0,
@@ -308,7 +308,7 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
@@ -343,7 +343,7 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 2,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -581,7 +581,7 @@
       "new_this_run": false,
       "operator_name": "Walker's Söhne Urnerboden",
       "status_by_route": {
-        "92-551-A-j27-1": "default"
+        "92-551-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -601,12 +601,12 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der Urnerboden Sprinter ist laut Fahrplan und Auskunft der saisonal verkehrende Reservierungsbus von Walker’s Söhne. Der verlinkte lokale Betreiberauftritt zeigt Fahrzeugfotos und führt das PostAuto-Angebot im Sommer separat. Ein Linienzeichen für die 551 fehlt weiterhin."
+      "documented_obstacle": "Der Betreiber stellt den Urnerboden Sprinter mit eigenem grünen Schriftband und weissem Namen dar. Abfahrt Linthal 08.30 und Streckenname stimmen im Betreiberangebot und im gültigen Fahrplan überein. Das Foto zeigt ein seitlich am Fahrzeug angebrachtes Zeichen des Angebots. Das Paar bleibt bis zum Nachweis einer Nummernplakette als Schätzung geführt."
     },
     {
       "operator": "7038",
@@ -857,7 +857,7 @@
       "documented_obstacle": "Der aktuelle Winterfahrplan zeigt den Lunabus Val de Bagnes um 00.45 Uhr ab Verbier und um 01.45 Uhr ab Le Châble unter seinem Namen. Die öffentliche Auskunft bestätigt 258. Die farbigen Linienzeichen 11 und 251 im selben Prospekt gelten für separat belegte Angebote. Ein eigenes Nummernzeichen oder ein eindeutig zugeordneter Streckenstrich der 258 fehlt.",
       "rank": 16,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -966,7 +966,7 @@
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
       "rank": 19,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
@@ -1001,7 +1001,7 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 20,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1034,7 +1034,7 @@
       "priority_score": 3,
       "rank": 21,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1555,7 +1555,7 @@
       "new_this_run": false,
       "operator_name": "Riffelalp Resort AG Zermatt",
       "status_by_route": {
-        "91-580-j27-1": "default"
+        "91-580-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "T"
@@ -1575,11 +1575,12 @@
       ],
       "rank": 36,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-30"
-      }
+      },
+      "documented_obstacle": "Die offizielle Anreisebeschreibung nennt das Riffelalp-Tram zwischen Station und Hotel. Ihre Karte zeichnet dort die roten Tramwagen ein. Ein eindeutig zugeordnetes Fahrzeugfoto bestätigt die rote Gestaltung. Rot mit kontrastreicher weisser Schrift bleibt eine App-Schätzung, weil das Farbfoto keine Nummernplakette 580 zeigt."
     },
     {
       "operator": "7025",
@@ -1644,7 +1645,7 @@
       "priority_score": 3,
       "rank": 38,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1863,7 +1864,7 @@
       ],
       "rank": 44,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -2226,7 +2227,7 @@
       "priority_score": 3,
       "rank": 54,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2332,7 +2333,7 @@
       ],
       "rank": 57,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-27"
@@ -2365,7 +2366,7 @@
       "priority_score": 3,
       "rank": 58,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2405,7 +2406,7 @@
       ],
       "rank": 59,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -2452,7 +2453,7 @@
       ],
       "rank": 60,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -2498,7 +2499,7 @@
       ],
       "rank": 61,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -2772,7 +2773,7 @@
       "priority_score": 0,
       "rank": 69,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2843,7 +2844,7 @@
       ],
       "rank": 71,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -2929,7 +2930,7 @@
       ],
       "rank": 73,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -3007,7 +3008,7 @@
       ],
       "rank": 75,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2027-01-02"
@@ -3045,7 +3046,7 @@
       ],
       "rank": 76,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2027-01-30"
@@ -3216,7 +3217,7 @@
       "priority_score": -4,
       "rank": 81,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -3284,7 +3285,7 @@
       "priority_score": -7,
       "rank": 83,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
         "reason": "need_current_section_specific_line_badge_or_operation_message",
         "not_before": "2026-12-30"
