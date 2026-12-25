@@ -1,0 +1,1552 @@
+{
+  "checked_at": "2026-12-25T22:45:40+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 762,
+  "active_review_time_seconds": null,
+  "review_baseline": "4103db9aed833e371cc897c82c911c9673b9459b",
+  "previous_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 87,
+    "initial_variants": 88,
+    "variants_with_new_operator_evidence": 20,
+    "new_confirmed_color_cases": 3,
+    "new_estimates": 0,
+    "open_cases": 84,
+    "open_variants": 85,
+    "active_fallback_counts": {
+      "default": 54,
+      "estimated": 31
+    },
+    "weekly_confirmed": 264,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7055",
+        "700",
+        "79"
+      ],
+      "routes": [
+        "92-79-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "222",
+        "700",
+        "349"
+      ],
+      "routes": [
+        "92-349-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "83",
+        "106",
+        "T4"
+      ],
+      "routes": [
+        "91-T4-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-79-j27-1": {
+      "identity": [
+        "7055",
+        "700",
+        "79"
+      ],
+      "before": {
+        "line": "79",
+        "status": "default"
+      },
+      "after": {
+        "line": "79",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#221F1F"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_printed_line_designation",
+        "url": "https://www.evilard.ch/wAssets/docs/Aushangfahrplan_Linie_79_ab_13.12.2026_par-arret.pdf",
+        "document_sha256": "0858134d105e2e657eaa2cbcc932c047101ca29af358dc6208da68f115c62fc9",
+        "operator": "7055",
+        "mode": "700",
+        "line": "79",
+        "route_id": "92-79-j27-1",
+        "placement": {
+          "boards": {
+            "11": {
+              "page": 11,
+              "bbox_points": [
+                25.200000762939453,
+                35.233821868896484,
+                83.42965698242188,
+                85.0284194946289
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 36768,
+                "#221F1F": 8947,
+                "#A3A1A1": 91,
+                "#959393": 69,
+                "#211E1E": 25,
+                "#F9F9F9": 19,
+                "#696767": 16,
+                "#FCFCFC": 12,
+                "#FEFEFE": 12,
+                "#F8F8F8": 11
+              }
+            },
+            "20": {
+              "page": 20,
+              "bbox_points": [
+                21.479999542236328,
+                43.513851165771484,
+                79.70965576171875,
+                93.3084487915039
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 36534,
+                "#221F1F": 8947,
+                "#A3A1A1": 91,
+                "#959393": 69,
+                "#211E1E": 25,
+                "#F9F9F9": 19,
+                "#696767": 16,
+                "#FCFCFC": 12,
+                "#FEFEFE": 12,
+                "#F8F8F8": 11
+              }
+            }
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.evilard.ch/wAssets/docs/Fahrplan_Linie_79_ab_13.12.2026-002.pdf",
+            "requested": "https://www.evilard.ch/wAssets/docs/Fahrplan_Linie_79_ab_13.12.2026-002.pdf",
+            "status": 200,
+            "sha256": "3de4e28981ba7931593a93e3a49399c3c4a1908450656f9eb8bfbc9d9511e737"
+          },
+          {
+            "url": "https://www.funicar.ch/linienverkehr/liniennetz/linie-ortsbus-leubringen-magglingen",
+            "requested": "https://www.funicar.ch/linienverkehr/liniennetz/linie-ortsbus-leubringen-magglingen",
+            "status": 200,
+            "sha256": "d2c38a58b9246a2ac2ba4a39043cee1e0eaf7221ba7557ceacce23a7d505253d"
+          }
+        ],
+        "method": "Die offiziellen Haltestellenaushänge für Magglingen, End der Welt und Leubringen, Dorfplatz zeigen die ausdrückliche Liniennummer 79 dunkel auf weissem Grund. Die gelben Tabellenfelder bezeichnen Schulkurse und gehören nicht zur Darstellung der Liniennummer. Die Kurszeiten 20.19 und 07.34 stimmen im Gemeindefahrplan und GTFS überein.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-79.1.TA.101.j27",
+            "course": "790111",
+            "departure": "2026-12-25T20:19:00+01:00",
+            "station": "Magglingen, End der Welt",
+            "destination": "Evilard, place du village",
+            "stops": [
+              "Magglingen, End der Welt",
+              "Magglingen, Alte Sporthalle",
+              "Magglingen, Lärchenplatz",
+              "Magglingen, Kapellenweg",
+              "Magglingen, Seilbahn",
+              "Magglingen, Epicerie",
+              "Magglingen,Zum Alten Schweizer",
+              "Evilard, La Lisière"
+            ]
+          },
+          {
+            "trip": ".ojp-92-79.1.TA.4.j27",
+            "course": "790016",
+            "departure": "2026-12-26T07:34:00+01:00",
+            "station": "Evilard, place du village",
+            "destination": "Magglingen, End der Welt",
+            "stops": [
+              "Evilard, place du village",
+              "Evilard, chapelle",
+              "Evilard, La Lisière",
+              "Magglingen,Zum Alten Schweizer",
+              "Magglingen, Epicerie",
+              "Magglingen, Seilbahn",
+              "Magglingen, Kapellenweg",
+              "Magglingen, Lärchenplatz"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-13",
+            "2027-12-11"
+          ]
+        ]
+      }
+    },
+    "92-349-j27-1": {
+      "identity": [
+        "222",
+        "700",
+        "349"
+      ],
+      "before": {
+        "line": "349",
+        "status": "default"
+      },
+      "after": {
+        "line": "349",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_named_digital_route_mark",
+        "url": "https://infosnow.ch/~apgmontagne/?id=117&tab=map-su&lang=de&mini=1&tv=1&fit=2",
+        "document_sha256": "172a44013b5da79c58c095d72673dad643a24ee55fd6a407a338d4a1e9a210fa",
+        "operator": "222",
+        "mode": "700",
+        "line": "349",
+        "route_id": "92-349-j27-1",
+        "placement": {
+          "map_service": "Frutt-Zug",
+          "feature_id": "4067",
+          "marks": {
+            "13667": {
+              "fill": [
+                "#231F20",
+                "#FFFFFF"
+              ],
+              "stroke": [
+                "#231F20"
+              ]
+            },
+            "13667_1": {
+              "fill": [
+                "#231F20",
+                "#FFFFFF"
+              ],
+              "stroke": [
+                "#231F20"
+              ]
+            },
+            "13667_2": {
+              "fill": [],
+              "stroke": [
+                "#231F20"
+              ]
+            }
+          },
+          "sampled_pixel_counts": {
+            "#FFFFFF": 37666,
+            "#231F20": 17384,
+            "#D8D7D7": 175,
+            "#A7A5A6": 174,
+            "#E5E4E4": 152,
+            "#989697": 138,
+            "#7A7878": 135,
+            "#5D5A5B": 134
+          },
+          "document_sha256": "172a44013b5da79c58c095d72673dad643a24ee55fd6a407a338d4a1e9a210fa"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://frutt.ch/sommer/planen-buchen/saisonkarte-frutt-zug",
+            "requested": "https://frutt.ch/sommer/planen-buchen/saisonkarte-frutt-zug",
+            "status": 200,
+            "sha256": "50a110e89808ada3a10b16c880964dbeb870b4404f56581aab61e1486c954680"
+          },
+          {
+            "url": "https://frutt.ch/sommer/planen-buchen/oeffnungszeiten-sommer-2026",
+            "requested": "https://frutt.ch/sommer/planen-buchen/oeffnungszeiten-sommer-2026",
+            "status": 200,
+            "sha256": "b6e0068e30874943291f62fc2843f610651310eaa3140a12523df0c1f42fd551"
+          }
+        ],
+        "method": "Die vom Betreiber verlinkte Sommerkarte verbindet den namentlich bezeichneten Frutt-Zug mit dem weiss hinterlegten, dunkel gedruckten Zugzeichen an zwei Punkten. Die separat ausgewiesene Streckenlinie ist dunkel. Fahrzeiten der veröffentlichten Rundstrecke sowie die Haltefolge verbinden das Angebot mit GTFS 349 und der publizierten Sommersaison 2027.",
+        "service_days": {
+          "first": "20270612",
+          "last": "20271017",
+          "active_days": 128
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-349.1.TA.6.j27",
+            "course": "101",
+            "departure": "2027-06-12T09:00:00+02:00",
+            "station": "Melchsee-Frutt, alte Bergstat.",
+            "destination": "Melchsee-Frutt, Tannalp",
+            "stops": [
+              "Melchsee-Frutt, alte Bergstat.",
+              "Melchsee-Frutt, Dörfli",
+              "Melchsee-Frutt, Panoramalift",
+              "Melchsee-Frutt, Kapelle",
+              "Melchsee-Frutt, Distelboden",
+              "Melchsee-Frutt, Tannendamm",
+              "Melchsee-Frutt, Tannensee",
+              "Melchsee-Frutt, Fachshubel"
+            ]
+          },
+          {
+            "trip": ".ojp-92-349.1.TA.13.j27",
+            "course": "102",
+            "departure": "2027-06-12T09:30:00+02:00",
+            "station": "Melchsee-Frutt, Tannalp",
+            "destination": "Melchsee-Frutt, alte Bergstat.",
+            "stops": [
+              "Melchsee-Frutt, Tannalp",
+              "Melchsee-Frutt, Fachshubel",
+              "Melchsee-Frutt, Tannensee",
+              "Melchsee-Frutt, Tannendamm",
+              "Melchsee-Frutt, Distelboden",
+              "Melchsee-Frutt, Kapelle",
+              "Melchsee-Frutt, Panoramalift",
+              "Melchsee-Frutt, Dörfli"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2027-06-12",
+            "2027-10-17"
+          ]
+        ]
+      }
+    },
+    "91-T4-j27-1": {
+      "identity": [
+        "83",
+        "106",
+        "T4"
+      ],
+      "before": {
+        "line": "T4",
+        "status": "default"
+      },
+      "after": {
+        "line": "T4",
+        "status": "official_badge",
+        "colors": [
+          "#C51A1B",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_map_named_service_label",
+        "url": "https://www.verticalp-emosson.ch/UserFiles/File/organisme/UserFiles-verticalp-emosson/File/Les%20transports/Verticalp-plan-global-A4-2025.pdf",
+        "document_sha256": "dc4c488edefd87b3816644f07afb66292563805241a1fc831d2da4ef84b8885f",
+        "operator": "83",
+        "mode": "106",
+        "line": "T4",
+        "route_id": "91-T4-j27-1",
+        "placement": {
+          "named_service_label": {
+            "page": 1,
+            "bbox_points": [
+              260,
+              257,
+              371,
+              277
+            ],
+            "rendered_palette_pixels": {
+              "#C51A1B": 23524,
+              "#FFFFFF": 6050,
+              "#C4191A": 492,
+              "#FDF8F8": 189,
+              "#E7A2A3": 183,
+              "#EFC3C3": 100,
+              "#CA2F30": 97,
+              "#D45657": 89,
+              "#D24F50": 75,
+              "#FEFEFE": 45
+            }
+          },
+          "adjacent_illustrated_icon": {
+            "page": 1,
+            "bbox_points": [
+              232,
+              252,
+              256,
+              275
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 3867,
+              "#878786": 889,
+              "#C51A1B": 691,
+              "#FDFDFD": 181,
+              "#FEFEFE": 167,
+              "#D86666": 142,
+              "#CC3839": 88,
+              "#FCFCFC": 55,
+              "#FBFBFB": 46,
+              "#868685": 46
+            }
+          },
+          "separate_geometry": "Die schwarze Fahrwegdarstellung ist von der rot-weissen Beschriftung getrennt."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.verticalp-emosson.ch/fr/infos-pratiques/plans-cartes",
+            "requested": "https://www.verticalp-emosson.ch/fr/infos-pratiques/plans-cartes",
+            "status": 200,
+            "sha256": "d1c6efa808b048fdbf961f439f2d6790baec11f5b441d7bdb58a18a65f7cdfd9"
+          },
+          {
+            "url": "https://www.verticalp-emosson.ch/fr/le-petit-train-panoramique-fp47793",
+            "requested": "https://www.verticalp-emosson.ch/fr/le-petit-train-panoramique-fp47793",
+            "status": 200,
+            "sha256": "0fcc64bab304f124f6c1ffaa5db284d1b86633e226f9b998c27868fc37d86e50"
+          },
+          {
+            "url": "https://infosnow.ch/~apgmontagne/?id=80&tab=web&saison=2&lang=fr",
+            "requested": "https://infosnow.ch/~apgmontagne/?id=80&tab=web&saison=2&lang=fr",
+            "status": 200,
+            "sha256": "46908fffeab291a444751f7f0d9856afe15a96b0e38000d94b8282dd12c3e6cd"
+          }
+        ],
+        "method": "Die weiterhin offiziell verlinkte Karte beschriftet das Teilstück Les Montuires–Pied du barrage ausdrücklich als Train panoramique in Weiss auf Rot. Die aktuelle Betriebsanzeige nennt die mit GTFS übereinstimmende Sommersaison 2027. Der getrennt eingezeichnete Funiculaire ist ein anderes Verkehrsmittel.",
+        "service_days": {
+          "first": "20270529",
+          "last": "20271024",
+          "active_days": 149
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-T4.1.TA.24.j27",
+            "course": "201",
+            "departure": "2027-05-29T08:55:00+02:00",
+            "station": "Les Montuires",
+            "destination": "Pied du barrage",
+            "stops": [
+              "Les Montuires",
+              "Pied du barrage"
+            ]
+          },
+          {
+            "trip": ".ojp-91-T4.1.TA.4.j27",
+            "course": "206",
+            "departure": "2027-05-29T09:40:00+02:00",
+            "station": "Pied du barrage",
+            "destination": "Les Montuires",
+            "stops": [
+              "Pied du barrage",
+              "Les Montuires"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2027-05-29",
+            "2027-10-24"
+          ]
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://kander-reisen.ch/busbetrieb/elsigen-metsch",
+            "requested": "https://kander-reisen.ch/busbetrieb/elsigen-metsch",
+            "status": 200,
+            "sha256": "8787a28d9a23a299382295bc4254207decb1d66a211725a38f37fb4c15ddba63"
+          },
+          "finding": "Die Betreiberseite bestätigt den Skibus ab Frutigen nach Elsigbach. Die Fahrgastdarstellung zeigt den gemeinsamen Auftritt von Kander Reisen und kein eigenes Linienzeichen 231."
+        }
+      ],
+      "status": "default"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-79-j27-1": {
+      "identity": [
+        "7055",
+        "700",
+        "79"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die offiziellen Haltestellenaushänge für Magglingen, End der Welt und Leubringen, Dorfplatz zeigen die ausdrückliche Liniennummer 79 dunkel auf weissem Grund. Die gelben Tabellenfelder bezeichnen Schulkurse und gehören nicht zur Darstellung der Liniennummer. Die Kurszeiten 20.19 und 07.34 stimmen im Gemeindefahrplan und GTFS überein."
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.verbier.ch/app/uploads/ot-verbier/2026/12/Mobility-2026-hiver-WEB.pdf",
+            "requested": "https://www.verbier.ch/app/uploads/ot-verbier/2026/12/Mobility-2026-hiver-WEB.pdf",
+            "status": 200,
+            "sha256": "65ead515b469cb07ce3752787498b4631a383dc752276a2799deaa7d0c916df1"
+          },
+          "finding": "Der gültige Winter-Mobilitätsplan zeigt den namentlich zugeordneten Lunabus Val de Bagnes mit Verbier 00.45 und Le Châble 01.45. Die Tabelle ist dunkel auf Weiss in einem gemeinsamen roten Rahmen. Die separate Plakette 11 auf der anderen Planseite gehört zum Lunabus Verbier."
+        }
+      ],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "requested": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "status": 200,
+            "sha256": "b6f16c6af6053538f504ec2cb5001fdd37fd77bc4aca2ebc5f8751eebf10a8df"
+          },
+          "finding": "Die öffentlichen Betriebsmeldungen liefern bisher keine verlässlich zuordenbare Darstellung für die gesuchten lokalen Kurse."
+        }
+      ],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://heidiland.com/region/pizol/winter.html",
+            "requested": "https://heidiland.com/region/pizol/winter.html",
+            "status": 200,
+            "sha256": "ea054c80c7b1b8f1c2bc330e2062accd9aa877de85925dbc688d8dd395e96a60"
+          },
+          "finding": "Die Tourismusübersicht Pizol listet die Zubringer ohne eindeutig zugeordnetes Linienzeichen 435 für Heiligkreuz–Wangs."
+        }
+      ],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+            "requested": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+            "status": 200,
+            "sha256": "0f0460b307b8e825190bbbcb893670b8c4fdc9670ffa289a60786c930572f84c"
+          },
+          "finding": "Die nummerierten Fahrplanabschnitte binden je eine Karte ein. Die aktuelle Betreiberseite zeigt weiterhin Sommerfahrten des Jahres 2026. Sie dient zur Zuordnung. Für den fortgeführten Betrieb 2027 steht der neue Sommerbeleg aus."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://kander-reisen.ch/wp-content/uploads/Fahrplan-Kandersteg-Selden-2026-1.pdf",
+            "requested": "https://kander-reisen.ch/wp-content/uploads/Fahrplan-Kandersteg-Selden-2026-1.pdf",
+            "status": 200,
+            "sha256": "72cfadbd8ef39d72c5bf31fc43d6b98acfc53a18e004a7f24650eed06f7d7225"
+          },
+          "finding": "Der Betreiber verlinkt den Vorjahresfahrplan weiterhin. Das rote R kennzeichnet Reservationen, das Tabellenlayout enthält kein eigenes Linienzeichen für die 240."
+        }
+      ],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://alplift.ch/data/files/2026ltuotarifeturtmanntal-2.jpg",
+            "requested": "https://alplift.ch/data/files/2026ltuotarifeturtmanntal-2.jpg",
+            "status": 200,
+            "sha256": "6eb64d3183761132cfc3bec8e6130c0449e126b1dfd1e66b92bbd00c24e31b0f"
+          },
+          "finding": "Das beim zuständigen Betrieb verlinkte Tarifblatt Sommer 2026 zeigt genau den Bus Turtmanntal Oberems–Gruben mit Kursen ab 08.10 und 08.35. Der Fahrplan ist schwarz-weiss. Das rote Zeichen gehört zur Luftseilbahn und belegt keine Linienplakette 2246."
+        }
+      ],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+            "requested": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+            "status": 200,
+            "sha256": "0f0460b307b8e825190bbbcb893670b8c4fdc9670ffa289a60786c930572f84c"
+          },
+          "finding": "Die nummerierten Fahrplanabschnitte binden je eine Karte ein. Die aktuelle Betreiberseite zeigt weiterhin Sommerfahrten des Jahres 2026. Sie dient zur Zuordnung. Für den fortgeführten Betrieb 2027 steht der neue Sommerbeleg aus."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://tourismusportal.ch/files/uri/Uri-Tourismus/14-Brosch%C3%BCren-Berichte-PDFs/G%C3%A4stekarte/2026_G%C3%A4stekarte_2026-09-18-071259_ypnb.pdf",
+            "requested": "https://tourismusportal.ch/files/uri/Uri-Tourismus/14-Brosch%C3%BCren-Berichte-PDFs/G%C3%A4stekarte/2026_G%C3%A4stekarte_2026-09-18-071259_ypnb.pdf",
+            "status": 200,
+            "sha256": "8fd3c71cbd15fa24074f2e553f3c51fd491ddb33ef19a10fcfaf06540b65d243"
+          },
+          "finding": "Die kantonale Gästekarte enthält ÖV-Hinweise und allgemeine Informationen zum Angebot. Für die drei Andermatter Varianten ergibt sich daraus keine zuzuordnende Farblegende."
+        }
+      ],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://tourismusportal.ch/files/uri/Uri-Tourismus/14-Brosch%C3%BCren-Berichte-PDFs/G%C3%A4stekarte/2026_G%C3%A4stekarte_2026-09-18-071259_ypnb.pdf",
+            "requested": "https://tourismusportal.ch/files/uri/Uri-Tourismus/14-Brosch%C3%BCren-Berichte-PDFs/G%C3%A4stekarte/2026_G%C3%A4stekarte_2026-09-18-071259_ypnb.pdf",
+            "status": 200,
+            "sha256": "8fd3c71cbd15fa24074f2e553f3c51fd491ddb33ef19a10fcfaf06540b65d243"
+          },
+          "finding": "Die kantonale Gästekarte enthält ÖV-Hinweise und allgemeine Informationen zum Angebot. Für die drei Andermatter Varianten ergibt sich daraus keine zuzuordnende Farblegende."
+        }
+      ],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://tourismusportal.ch/files/uri/Uri-Tourismus/14-Brosch%C3%BCren-Berichte-PDFs/G%C3%A4stekarte/2026_G%C3%A4stekarte_2026-09-18-071259_ypnb.pdf",
+            "requested": "https://tourismusportal.ch/files/uri/Uri-Tourismus/14-Brosch%C3%BCren-Berichte-PDFs/G%C3%A4stekarte/2026_G%C3%A4stekarte_2026-09-18-071259_ypnb.pdf",
+            "status": 200,
+            "sha256": "8fd3c71cbd15fa24074f2e553f3c51fd491ddb33ef19a10fcfaf06540b65d243"
+          },
+          "finding": "Die kantonale Gästekarte enthält ÖV-Hinweise und allgemeine Informationen zum Angebot. Für die drei Andermatter Varianten ergibt sich daraus keine zuzuordnende Farblegende."
+        }
+      ],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.verbier.ch/pratique/move-transport-et-mobilite/comment-se-deplacer-dans-le-val-de-bagnes/",
+            "requested": "https://www.verbier.ch/pratique/move-transport-et-mobilite/comment-se-deplacer-dans-le-val-de-bagnes/",
+            "status": 200,
+            "sha256": "59a2d31c5d0a0fc41194d4b3df12d0de48287b70a6a8ca7825cbc2ec2afb29c4"
+          },
+          "finding": "Die öffentliche Winterdarstellung der Region bestätigt Anreise über Fionnay/La Barmasse. Die direkte Sommerlinie zur Cabane Brunet hat auf dieser Übersicht kein zuordenbares Fahrgastzeichen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.rbl.ch/wp-content/uploads/2026/12/Flyer_Fahrplan_2027_RBL.pdf",
+            "requested": "https://www.rbl.ch/wp-content/uploads/2026/12/Flyer_Fahrplan_2027_RBL.pdf",
+            "status": 200,
+            "sha256": "300fa64d7e63b806c308ce6a6f68a777f125fb99fb5c363170da091264ea58ee"
+          },
+          "finding": "Die originäre Regionalbus-Lenzburg-Übersicht für 2027 bezieht sich auf das Regelnetz im Raum Lenzburg. Sie gibt für die im GTFS separat ausgewiesene Arboner Fahrt keine Farbe vor."
+        }
+      ],
+      "status": "default"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-349-j27-1": {
+      "identity": [
+        "222",
+        "700",
+        "349"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die vom Betreiber verlinkte Sommerkarte verbindet den namentlich bezeichneten Frutt-Zug mit dem weiss hinterlegten, dunkel gedruckten Zugzeichen an zwei Punkten. Die separat ausgewiesene Streckenlinie ist dunkel. Fahrzeiten der veröffentlichten Rundstrecke sowie die Haltefolge verbinden das Angebot mit GTFS 349 und der publizierten Sommersaison 2027."
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T4-j27-1": {
+      "identity": [
+        "83",
+        "106",
+        "T4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die weiterhin offiziell verlinkte Karte beschriftet das Teilstück Les Montuires–Pied du barrage ausdrücklich als Train panoramique in Weiss auf Rot. Die aktuelle Betriebsanzeige nennt die mit GTFS übereinstimmende Sommersaison 2027. Der getrennt eingezeichnete Funiculaire ist ein anderes Verkehrsmittel."
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.vbg.ch/wp-content/uploads/2026/05/Infoblatt_Planbare-Ereignisse_2026.pdf",
+            "requested": "https://www.vbg.ch/wp-content/uploads/2026/05/Infoblatt_Planbare-Ereignisse_2026.pdf",
+            "status": 200,
+            "sha256": "1d416c855481222031884946507b36da7999916548b3740dbe5afa82e7fe4d05"
+          },
+          "finding": "Die offizielle VBG-Infoseite für planbare Ereignisse nennt Effretikon als Zuständigkeitsbereich. Das Dokument enthält keine Fahrtmeldung für den E nach Oberkempttal."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.szu.ch/de/unterwegs/fahrplanwechsel/",
+            "requested": "https://www.szu.ch/de/unterwegs/fahrplanwechsel/",
+            "status": 200,
+            "sha256": "abbe050fa02fd170dabbea43f2f6ebcccd5b555d1dc5a3b2afe7029545c51aaa"
+          },
+          "finding": "Die SZU informiert zum Fahrplanwechsel und verweist für den Zimmerbergbus auf die ZVV-Auskunft. Die zu untersuchende E-Variante Hirzel–Horgen gehört zu einem anderen Fahrtverlauf als der amtlich belegte E Wädenswil–Hütten."
+        }
+      ],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "requested": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "status": 200,
+            "sha256": "b6f16c6af6053538f504ec2cb5001fdd37fd77bc4aca2ebc5f8751eebf10a8df"
+          },
+          "finding": "Die öffentlichen Betriebsmeldungen liefern bisher keine verlässlich zuordenbare Darstellung für die gesuchten lokalen Kurse."
+        }
+      ],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "requested": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "status": 200,
+            "sha256": "b6f16c6af6053538f504ec2cb5001fdd37fd77bc4aca2ebc5f8751eebf10a8df"
+          },
+          "finding": "Die öffentlichen Betriebsmeldungen liefern bisher keine verlässlich zuordenbare Darstellung für die gesuchten lokalen Kurse."
+        }
+      ],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_run_check": "passed",
+    "both_catalog_and_evidence_copies": {
+      "identical": true,
+      "route_lookup_checks": "passed",
+      "fixed_policies": "passed"
+    },
+    "published_main": "0f30b182bd4c474c553f31742513872c5f25fb85"
+  }
+}
