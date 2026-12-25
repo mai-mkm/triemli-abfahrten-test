@@ -1,0 +1,1750 @@
+{
+  "checked_at": "2026-12-25T23:29:40+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 3402,
+  "active_review_time_seconds": null,
+  "review_baseline": "9e9185dcced04aa2d00f973a68fdda7a844a4c09",
+  "previous_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Vergleich gerenderter amtlicher Schul- und Saisonfahrpläne, Legenden und Kartenmarker für exakt identifizierte Angebote.",
+    "Abgleich der aktuellen GTFS-Prüfsummen und der tatsächlich ausgelieferten Kataloge beider Test-Apps."
+  ],
+  "summary": {
+    "initial_cases": 84,
+    "initial_variants": 85,
+    "variants_with_new_operator_evidence": 12,
+    "new_confirmed_color_cases": 1,
+    "new_estimates": 1,
+    "open_cases": 83,
+    "open_variants": 84,
+    "active_fallback_counts": {
+      "default": 43,
+      "estimated": 41
+    },
+    "weekly_confirmed": 265,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "routes": [
+        "92-107-D-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "before": {
+        "line": "107",
+        "status": "estimated",
+        "colors": [
+          "#3A4654",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "107",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "previous_effective_colors": [
+        "#3A4654",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/7525_Winterprospekt_display.pdf",
+        "document_sha256": "3a09469c412cad7a4d10693dcd039ee56b48ad181e5e73245a7ee3a8d442fc0e",
+        "type": "older_operator_named_service_colors_estimate",
+        "document_period": "2025/26",
+        "current_service_reference": {
+          "url": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+          "document_sha256": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348"
+        },
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.107.pdf",
+          "document_sha256": "876c66e9350d1a47a83d2bfe05b00726142096b4472e1271337815cb9f8d76f4"
+        },
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2C+Z%C3%A4undli&datetime=2026-12-26+09%3A27&limit=28",
+            "response_sha256": "7f3aa0d339eaad304cec6155feb8dfc6e7920ff8108ed1a6b36e85b0f62e5ed8",
+            "course": "10703",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.4.j27",
+            "station": "Habkern, Zäundli",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern,Lombachalp-Roteschwand",
+                "departure": "2026-12-26T09:30:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2CLombachalp-Roteschwand&datetime=2026-12-26+09%3A57&limit=28",
+            "response_sha256": "8e4c7b36b8e49d6f690c96a0f3142d15b1891cad70c248ddb61061a7da220350",
+            "course": "10704",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.9.j27",
+            "station": "Habkern,Lombachalp-Roteschwand",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern, Zäundli",
+                "departure": "2026-12-26T10:00:00+0100"
+              }
+            ]
+          }
+        ],
+        "matched_stops": [
+          "Habkern, Zäundli",
+          "Habkern,Lombachalp-Roteschwand"
+        ],
+        "label": "Bus alpin Habkern",
+        "page": 2,
+        "bbox_points": [
+          10,
+          540,
+          103,
+          565
+        ],
+        "rendered_palette_pixels": {
+          "#3A4654": 31733,
+          "#FFFFFF": 3001
+        },
+        "method": "Der offizielle Bus-alpin-Auftritt verlinkt weiter den Winterprospekt 2025/26. Der ausdrücklich benannte Angebotsabschnitt steht dort weiss auf Schiefergrau. Betreiber, Halte und die öffentlich sichtbare Nummer 107 sind für 2026/27 bestätigt. Die Farben des aktuellen Linienzeichens bleiben offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-09-26",
+        "scheduled_service_days": 162,
+        "destinations": [
+          "Habkern, Zäundli",
+          "Habkern,Lombachalp-Roteschwand"
+        ]
+      },
+      "before_estimate": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/7525_Winterprospekt_display.pdf",
+        "document_sha256": "3a09469c412cad7a4d10693dcd039ee56b48ad181e5e73245a7ee3a8d442fc0e",
+        "type": "older_operator_named_service_colors_estimate",
+        "document_period": "2025/26",
+        "current_service_reference": {
+          "url": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+          "document_sha256": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348"
+        },
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.107.pdf",
+          "document_sha256": "876c66e9350d1a47a83d2bfe05b00726142096b4472e1271337815cb9f8d76f4"
+        },
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2C+Z%C3%A4undli&datetime=2026-12-26+09%3A27&limit=28",
+            "response_sha256": "7f3aa0d339eaad304cec6155feb8dfc6e7920ff8108ed1a6b36e85b0f62e5ed8",
+            "course": "10703",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.4.j27",
+            "station": "Habkern, Zäundli",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern,Lombachalp-Roteschwand",
+                "departure": "2026-12-26T09:30:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2CLombachalp-Roteschwand&datetime=2026-12-26+09%3A57&limit=28",
+            "response_sha256": "8e4c7b36b8e49d6f690c96a0f3142d15b1891cad70c248ddb61061a7da220350",
+            "course": "10704",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.9.j27",
+            "station": "Habkern,Lombachalp-Roteschwand",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern, Zäundli",
+                "departure": "2026-12-26T10:00:00+0100"
+              }
+            ]
+          }
+        ],
+        "matched_stops": [
+          "Habkern, Zäundli",
+          "Habkern,Lombachalp-Roteschwand"
+        ],
+        "label": "Bus alpin Habkern",
+        "page": 2,
+        "bbox_points": [
+          10,
+          540,
+          103,
+          565
+        ],
+        "rendered_palette_pixels": {
+          "#3A4654": 31733,
+          "#FFFFFF": 3001
+        },
+        "method": "Der offizielle Bus-alpin-Auftritt verlinkt weiter den Winterprospekt 2025/26. Der ausdrücklich benannte Angebotsabschnitt steht dort weiss auf Schiefergrau. Betreiber, Halte und die öffentlich sichtbare Nummer 107 sind für 2026/27 bestätigt. Die Farben des aktuellen Linienzeichens bleiben offen.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2026-12-26",
+        "last_service_date": "2027-09-26",
+        "scheduled_service_days": 162,
+        "destinations": [
+          "Habkern, Zäundli",
+          "Habkern,Lombachalp-Roteschwand"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_route_specific_map_symbol",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/Sommerprospekt_2026.pdf",
+        "document_sha256": "ba02fa1a5732f3e704178260a90f51a3d0bb75d14806656f522f951ee633e195",
+        "operator": "7080",
+        "mode": "700",
+        "line": "107",
+        "route_id": "92-107-D-j27-1",
+        "placement": {
+          "legend_label": "Bus alpin / Shuttlebus",
+          "summer_timetable_heading": {
+            "page": 2,
+            "text": "Fahrplan und Fahrpreise Linie 31.107"
+          },
+          "symbol_white_field_and_dark_ink_match_in": {
+            "summer": {
+              "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/Sommerprospekt_2026.pdf",
+              "sha256": "ba02fa1a5732f3e704178260a90f51a3d0bb75d14806656f522f951ee633e195",
+              "page": 1,
+              "lombachalp_roteschwand_markers": [
+                {
+                  "bbox": [
+                    967.5816040039062,
+                    304.9012451171875,
+                    977.2376098632812,
+                    314.5572204589844
+                  ],
+                  "palette": {
+                    "#FFFFFF": 1207,
+                    "#231F20": 663,
+                    "#8E9092": 35,
+                    "#E0E1E2": 34,
+                    "#373637": 32,
+                    "#737578": 23,
+                    "#2D2A2B": 19,
+                    "#49494B": 14
+                  },
+                  "types": "fs",
+                  "path_style": "c"
+                },
+                {
+                  "bbox": [
+                    956.4400024414062,
+                    304.9012451171875,
+                    966.0960083007812,
+                    314.5572509765625
+                  ],
+                  "palette": {
+                    "#FFFFFF": 1186,
+                    "#231F20": 768,
+                    "#CACCCE": 40,
+                    "#333132": 34,
+                    "#E0E1E2": 31,
+                    "#9A9C9E": 19,
+                    "#525354": 19,
+                    "#353435": 18
+                  },
+                  "types": "fs",
+                  "path_style": "c"
+                }
+              ],
+              "legend": {
+                "bbox": [
+                  1272.6578369140625,
+                  29.97986602783203,
+                  1410.5006103515625,
+                  56.02853012084961
+                ],
+                "paths": [
+                  [
+                    [
+                      1286.012451171875,
+                      22.500350952148438,
+                      1295.66845703125,
+                      32.156349182128906
+                    ],
+                    [
+                      1.0,
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    0.26600000262260437,
+                    "[] 0"
+                  ],
+                  [
+                    [
+                      1286.04833984375,
+                      24.30694580078125,
+                      1294.7703857421875,
+                      30.234947204589844
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    null,
+                    null,
+                    null
+                  ],
+                  [
+                    [
+                      1287.411376953125,
+                      28.550983428955078,
+                      1290.1234130859375,
+                      31.262981414794922
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    null,
+                    null,
+                    null
+                  ],
+                  [
+                    [
+                      1286.012451171875,
+                      39.37449645996094,
+                      1295.66845703125,
+                      49.030494689941406
+                    ],
+                    [
+                      1.0,
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    0.26600000262260437,
+                    "[] 0"
+                  ],
+                  [
+                    [
+                      1291.07373046875,
+                      46.01249313354492,
+                      1293.1326904296875,
+                      48.07949447631836
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    null,
+                    null,
+                    null
+                  ],
+                  [
+                    [
+                      1286.052734375,
+                      41.295654296875,
+                      1294.876708984375,
+                      47.22465515136719
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              }
+            },
+            "winter": {
+              "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/7525_Winterprospekt_display.pdf",
+              "sha256": "3a09469c412cad7a4d10693dcd039ee56b48ad181e5e73245a7ee3a8d442fc0e",
+              "page": 1,
+              "lombachalp_roteschwand_markers": [
+                {
+                  "bbox": [
+                    968.582275390625,
+                    306.51385498046875,
+                    978.23828125,
+                    316.1698303222656
+                  ],
+                  "palette": {
+                    "#FFFFFF": 1206,
+                    "#231F20": 687,
+                    "#8E9092": 34,
+                    "#66676A": 34,
+                    "#D2D3D5": 32,
+                    "#49494B": 29,
+                    "#535254": 27,
+                    "#2D2A2B": 19
+                  },
+                  "types": "fs",
+                  "path_style": "c"
+                },
+                {
+                  "bbox": [
+                    957.440673828125,
+                    306.513427734375,
+                    967.0966796875,
+                    316.16943359375
+                  ],
+                  "palette": {
+                    "#FFFFFF": 1190,
+                    "#231F20": 757,
+                    "#CACCCE": 40,
+                    "#48484A": 33,
+                    "#D2D3D5": 32,
+                    "#535355": 31,
+                    "#353435": 18,
+                    "#9A9C9E": 18
+                  },
+                  "types": "fs",
+                  "path_style": "c"
+                }
+              ],
+              "legend": {
+                "bbox": [
+                  1258.0230712890625,
+                  38.558074951171875,
+                  1413.0687255859375,
+                  66.66659927368164
+                ],
+                "paths": [
+                  [
+                    [
+                      1270.971435546875,
+                      48.58435821533203,
+                      1281.9644775390625,
+                      59.57735824584961
+                    ],
+                    [
+                      1.0,
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    0.30300000309944153,
+                    "[] 0"
+                  ],
+                  [
+                    [
+                      1276.7333984375,
+                      56.141754150390625,
+                      1279.077392578125,
+                      58.494754791259766
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    null,
+                    null,
+                    null
+                  ],
+                  [
+                    [
+                      1271.01708984375,
+                      50.77157211303711,
+                      1281.06298828125,
+                      57.520572662353516
+                    ],
+                    [
+                      0.13669031858444214,
+                      0.12195010483264923,
+                      0.1252918243408203
+                    ],
+                    null,
+                    null,
+                    null
+                  ]
+                ]
+              }
+            }
+          },
+          "mapped_route": "Habkern, Zäundli – Lombachalp-Roteschwand",
+          "separate_geometric_stroke": "Die Sommerkarte überlagert dort Wanderrouten. Die dunklen Striche auf den Karten wurden getrennt betrachtet.",
+          "reference_trip": {
+            "gtfs_course": "10703",
+            "departure": "2026-12-26T09:30:00+01:00"
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/habkern-lombachalp/sommer",
+            "sha256": "0451926997cb46174424f52cf7ec776d4e330b469fe7f43d2a51e41738aad99f"
+          },
+          {
+            "url": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+            "sha256": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.107.pdf",
+            "document_sha256": "876c66e9350d1a47a83d2bfe05b00726142096b4472e1271337815cb9f8d76f4"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Habkern%2C+Z%C3%A4undli&datetime=2026-12-26+09%3A27&limit=28",
+            "response_sha256": "7f3aa0d339eaad304cec6155feb8dfc6e7920ff8108ed1a6b36e85b0f62e5ed8",
+            "course": "10703",
+            "gtfs_trip_id": ".ojp-92-107-D.1.TA.4.j27",
+            "station": "Habkern, Zäundli",
+            "observations": [
+              {
+                "operator": "BALA",
+                "number": "107",
+                "category": "B",
+                "destination": "Habkern,Lombachalp-Roteschwand",
+                "departure": "2026-12-26T09:30:00+0100"
+              }
+            ]
+          }
+        ],
+        "method": "Der Betreiber verlinkt eine Sommer- und eine Winterkarte mit demselben eigenen Shuttle-Piktogramm am Halt Roteschwand. Die Legende trennt den Shuttlebus vom regulären Ortsbus. Die Sommerbroschüre verknüpft das Angebot auf der nächsten Seite ausdrücklich mit Feld 31.107. Der gültige Fahrplan und die öffentliche Kursauskunft bestätigen die Halte Zäundli und Lombachalp-Roteschwand. Beide gerenderten Vorlagen belegen weissen Hintergrund und dunkelgraues Zeichen. Die Zahl 107 verwendet im App-Symbol die bestätigte Zeichenfarbe.",
+        "service_days": {
+          "first": "20261226",
+          "last": "20270926",
+          "active_days": 162
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-107-D.1.TA.4.j27",
+            "course": "10703",
+            "departure": "2026-12-26T09:30:00+01:00",
+            "station": "Habkern, Zäundli",
+            "destination": "Habkern,Lombachalp-Roteschwand",
+            "stops": [
+              "Habkern, Zäundli",
+              "Habkern,Lombachalp-Roteschwand"
+            ]
+          },
+          {
+            "trip": ".ojp-92-107-D.1.TA.9.j27",
+            "course": "10704",
+            "departure": "2026-12-26T10:00:00+01:00",
+            "station": "Habkern,Lombachalp-Roteschwand",
+            "destination": "Habkern, Zäundli",
+            "stops": [
+              "Habkern,Lombachalp-Roteschwand",
+              "Habkern, Zäundli"
+            ]
+          }
+        ]
+      }
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "before": {
+        "line": "T7",
+        "status": "default"
+      },
+      "after": {
+        "line": "T7",
+        "status": "estimated",
+        "colors": [
+          "#C72219",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20270508",
+          "last": "20271024",
+          "active_days": 170
+        },
+        "source_urls": []
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://brienz-rothorn-bahn.ch/wp-content/uploads/2024/02/Titelbild_1_4zu3.jpg",
+        "document_sha256": "32635a91164cc6bd1be73eaf14e1653317f37e664974f48e3fa20580d4d0ad84",
+        "operator": "104",
+        "mode": "116",
+        "line": "T7",
+        "route_id": "93-T7-j27-1",
+        "placement": {
+          "service": "Brienz Rothorn Bahn, Brienz bis Planalp",
+          "official_period": [
+            "2027-05-08",
+            "2027-06-04"
+          ],
+          "specific_public_departure": "2027-05-08T09:45:00+02:00",
+          "application_palette": {
+            "url": "https://brienz-rothorn-bahn.ch/wp-content/uploads/2024/02/Titelbild_1_4zu3.jpg",
+            "sha256": "32635a91164cc6bd1be73eaf14e1653317f37e664974f48e3fa20580d4d0ad84",
+            "background": "#C72219",
+            "text": "#FFFFFF",
+            "observed_operator_icon_colors": [
+              "#E53026",
+              "#FFFEF7"
+            ],
+            "vehicle_sample_bbox": [
+              435,
+              810,
+              1110,
+              1024
+            ],
+            "sample_count": 4519
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://brienz-rothorn-bahn.ch/fahrplan-preise/",
+            "sha256": "224358f2dec634ab08310ae3c9f4d3c16f16b65c903b85592071a973788c696e"
+          },
+          {
+            "url": "https://brienz-rothorn-bahn.ch/strecke/",
+            "sha256": "a1c87713a4e81522e18db7f88785ea32e63f4fce70be688f86826fe0db233425",
+            "status": 200
+          },
+          {
+            "url": "https://brienz-rothorn-bahn.ch/wp-content/uploads/2024/02/brb_icon_red.svg",
+            "sha256": "132cf8e18c5162ee72a79dba107442aea6701b9b23f6dfbbe03a100f71cd5c57",
+            "status": 200
+          }
+        ],
+        "method": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7.",
+        "service_days": {
+          "first": "20270508",
+          "last": "20271024",
+          "active_days": 170
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-93-T7.1.TA.3.j27",
+            "course": "71",
+            "departure": "2027-05-08T09:45:00+02:00",
+            "station": "Brienz BRB",
+            "destination": "Planalp",
+            "stops": [
+              "Brienz BRB",
+              "Planalp"
+            ]
+          },
+          {
+            "trip": ".ojp-93-T7.1.TA.16.j27",
+            "course": "72",
+            "departure": "2027-05-08T10:45:00+02:00",
+            "station": "Planalp",
+            "destination": "Brienz BRB",
+            "stops": [
+              "Planalp",
+              "Brienz BRB"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://meiringen-hasliberg.ch/93/nachtskifahren-und-nachtschlitteln",
+            "sha256": "bf19cc6ba7664b60bb3c16944dd506cff3e188d43c303e8efeb20f0ea352d3dd"
+          },
+          "finding": "Die Betreiberinformation für das Nachtskifahren beschreibt das zusätzliche Angebot. Der geprüfte Taxi-Kurs 159 startet separat um 05.40 Uhr in Bidmi. Die touristische Illustration zum Nachtskifahren bleibt daher ohne Zuordnung zu dieser Fahrt."
+        }
+      ],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/luetholdsmatt/sommer",
+            "sha256": "7463eaf6960cb57156d4773c081e7b344de0e0083a6061afa4f7a92b99011022"
+          },
+          "finding": "Die öffentliche Bus-alpin-Seite bestätigt das buchbare Angebot zur Alp Lütholdsmatt. Die drei gesichteten Anbieterfotos zeigen den Zielort und die Landschaft. Der konkrete Nachweis einer Angebots- oder Nummernplakette fehlt weiterhin.",
+          "route_illustrations": [
+            {
+              "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/20231015_123755.jpg",
+              "sha256": "4fd96b4116ff3cb19b677904a49ccb858d7fb002f26d824be0906800e91a616b"
+            },
+            {
+              "url": "https://busalpin.ch/fileadmin/_processed_/4/4/csm_20231015_135226_f75f7c7338.jpg",
+              "sha256": "3d536ad0b90bfbe6898765d49487ee6a879b4e8ec9584b721101029137879ad7"
+            },
+            {
+              "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/20231015_161114.jpg",
+              "sha256": "38c153a4e1e03bd1986d35d3832b4e26263b5ecaa6eb15399a480bedccaddc9b",
+              "status": 200
+            }
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg",
+            "sha256": "af7ea0d18926c326cc7b00cd9bbd71252b23ca63278ff112c84f63e49b22ec8e"
+          },
+          "finding": "Das Veranstaltungsangebot für die sechs Sonntage zeigt im eigenen Bild eine dunkle Lok sowie unterschiedlich farbige historisch erhaltene Wagen. Das illustriert den Zug der Veranstaltung, liefert aber keine feste Nummernplakette.",
+          "operator_page": {
+            "url": "https://blonay-chamby.ch/riviera-belle-epoque/",
+            "sha256": "b56e085248d14ceeb384a73af7e35a87e15e291f176cb6c84fd8b5b38c1a7888"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.oeschenbach.ch/",
+            "sha256": "767b969a9b038c383d07b3e60f02382bbd9b31f06a1d1eca9fd7948e288ce74f"
+          },
+          "finding": "Die Gemeinden bestätigen Walterswil als Betriebsführer seit Januar 2025 und die Verlängerung des Leistungsauftrags für 2027–2030. Dies ergänzt die amtliche Linienregisterkennung mit einem Beleg zur tatsächlichen Betriebsführung. Das schwarze Titelband ist bisher für den Sonderfahrplan im Januar nachgewiesen.",
+          "civic_notice": {
+            "url": "https://www.oeschenbach.ch/images/Infoblatt_03_2026_Homepage.pdf",
+            "sha256": "2895d2189b74afa70c2c2a994c212cce1c35cda22f44794a854870fa2b48673f"
+          },
+          "council_protocol": {
+            "url": "https://www.oeschenbach.ch/images/Gemeindeversammlung/Protokoll_Gemeindeversammlung_03.12.2026_Homepage.pdf",
+            "sha256": "bbfbaf64d5d5eab9a253be3c9f9677b6641b913b8b0d94d2bc2ae9ff463c6afc"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/gantrisch/sommer",
+            "sha256": "05c3012036876818fc6939e0044e19759472af13fc689f238f619c96333334a9",
+            "status": 200
+          },
+          "finding": "Die Bus-alpin-Übersicht beschreibt den Natur- und Sportbus Gantrisch und verweist in der Sommeransicht auf das Feld 30.323. Der Winterflyer gehört zum Schneebus 30.615. Die geprüfte Route 616 von Schwarzenburg über Riffenmatt und Wasserscheide führt zu einem eigenen Fahrplanangebot.",
+          "winter_operator_page": {
+            "url": "https://busalpin.ch/regionen/gantrisch/winter",
+            "sha256": "342087047a3c03595fb5cd95dd01102e23b2f75fc6017bed40ac2609987beaf7",
+            "status": 200
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der Betreiber verlinkt eine Sommer- und eine Winterkarte mit demselben eigenen Shuttle-Piktogramm am Halt Roteschwand. Die Legende trennt den Shuttlebus vom regulären Ortsbus. Die Sommerbroschüre verknüpft das Angebot auf der nächsten Seite ausdrücklich mit Feld 31.107. Der gültige Fahrplan und die öffentliche Kursauskunft bestätigen die Halte Zäundli und Lombachalp-Roteschwand. Beide gerenderten Vorlagen belegen weissen Hintergrund und dunkelgraues Zeichen. Die Zahl 107 verwendet im App-Symbol die bestätigte Zeichenfarbe."
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/stories/anreise",
+            "sha256": "00e7c718bb3a06dc27839e596c214524541242a0a66cd41c7dcdf74fb8da9793"
+          },
+          "finding": "Die öffentliche regionale Anreiseseite behandelt den allgemeinen öffentlichen Verkehr. In den gesichteten Fahrgastangaben fehlt eine separate farbige Plakette für diese Variante.",
+          "another_resort_portal": {
+            "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/",
+            "sha256": "66e137d93ca52de6f4283d7e04924fe75bcbde396f10544b8669e603e1466b89"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/stories/anreise",
+            "sha256": "00e7c718bb3a06dc27839e596c214524541242a0a66cd41c7dcdf74fb8da9793"
+          },
+          "finding": "Die öffentliche regionale Anreiseseite behandelt den allgemeinen öffentlichen Verkehr. In den gesichteten Fahrgastangaben fehlt eine separate farbige Plakette für diese Variante.",
+          "another_resort_portal": {
+            "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/",
+            "sha256": "66e137d93ca52de6f4283d7e04924fe75bcbde396f10544b8669e603e1466b89"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/stories/anreise",
+            "sha256": "00e7c718bb3a06dc27839e596c214524541242a0a66cd41c7dcdf74fb8da9793"
+          },
+          "finding": "Die öffentliche regionale Anreiseseite behandelt den allgemeinen öffentlichen Verkehr. In den gesichteten Fahrgastangaben fehlt eine separate farbige Plakette für diese Variante.",
+          "another_resort_portal": {
+            "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/",
+            "sha256": "66e137d93ca52de6f4283d7e04924fe75bcbde396f10544b8669e603e1466b89"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.arbon.ch/freizeit/tourismus-und-mobilitaet.html/51",
+            "sha256": "f9a1252517ff33688c0caa8859813f6d50c371f30a5d2057cc2c4d0650ce6dfc"
+          },
+          "finding": "Die Stadt Arbon führt das Mobilitäts- und Tourismusportal. Die geprüften örtlichen Angaben liefern für die eindeutige amtliche Haltefolge Bahnhof Ost–Schloss–Seeparksaal noch keinen Beleg für das Fahrzeug oder die konkrete Farbzuordnung.",
+          "municipal_sitemap": {
+            "url": "https://www.arbon.ch/services/sitemap.html/5",
+            "sha256": "e974bdc27725bbc91735846f506858743ef4e42c1d2e0dfa6c733ac650e67eeb"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7."
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.neuchatelville.ch/",
+            "sha256": "a65a16da8880dc448cc4d51b172bdbc6acbf9309be6e4ebf23bfbdcbabef8087"
+          },
+          "finding": "Die öffentliche Suche in den aktuellen Veranstaltungen von Neuenburg und La Chaux-de-Fonds ergab keinen auf die konkrete zusätzliche Abendfahrt übertragbaren Nummernbeleg. Das Angebot wird im Fahrplan mit separatem Kurs weitergeführt.",
+          "other_public_events": {
+            "url": "https://www.chaux-de-fonds.ch/",
+            "sha256": "9dd04c1b99ac7c536b65a20819b8e405597802f6f10a414341076cda39f21615"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Bei den restlichen Varianten gezielt zusätzliche Betreiber-Panoramakarten und Fahrgastpläne prüfen.",
+      "Neu aufgeführte amtliche ZIP-Versionen an den erfassten Routen, Betreibern und Gültigkeiten abgleichen.",
+      "Die Quellen für ausstehende Saisonfahrpläne und befristete Ersatzverkehre nach der begleiteten Prüfung erneut auswerten."
+    ]
+  },
+  "parallel_source_checks": {
+    "national_feed": {
+      "checked_at": "2026-12-25T23:22:07+01:00",
+      "date": "20261219",
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "zip_size": 139507605,
+      "baseline": "20261219",
+      "member_changes": {},
+      "member_count": 10
+    },
+    "github_pages": {
+      "checked_at": "2026-12-25T23:24:44+01:00",
+      "revision": "0f30b182bd4c474c553f31742513872c5f25fb85",
+      "sources": [
+        {
+          "url": "https://mai-mkm.github.io/triemli-abfahrten-test/",
+          "status": 200,
+          "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06",
+          "git_same": true
+        },
+        {
+          "url": "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/",
+          "status": 200,
+          "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a",
+          "git_same": true
+        },
+        {
+          "url": "https://mai-mkm.github.io/triemli-abfahrten-test/data/national-line-colors.json",
+          "status": 200,
+          "sha256": "49dabe1a2a500c22624430fb61c0d863298274d06642c0615d512f4272d553f0",
+          "git_same": true
+        },
+        {
+          "url": "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/data/national-line-colors.json",
+          "status": 200,
+          "sha256": "49dabe1a2a500c22624430fb61c0d863298274d06642c0615d512f4272d553f0",
+          "git_same": true
+        },
+        {
+          "url": "https://mai-mkm.github.io/triemli-abfahrten-test/data/national-line-color-evidence.json",
+          "status": 200,
+          "sha256": "85f89cb7a98f2acb1ee7d9f767d8afd7f15206f4db54a8a41be8bc261446134e",
+          "git_same": true
+        },
+        {
+          "url": "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/data/national-line-color-evidence.json",
+          "status": 200,
+          "sha256": "85f89cb7a98f2acb1ee7d9f767d8afd7f15206f4db54a8a41be8bc261446134e",
+          "git_same": true
+        }
+      ]
+    },
+    "extended_monitoring": {
+      "time_zone": "Europe/Zurich",
+      "until": "2026-12-26T16:00:00+01:00",
+      "data_change_comparison": "Datierter Archivname und CRC aller zehn GTFS-Dateien",
+      "source_list_checks": 10
+    }
+  },
+  "verification": {
+    "npm_test": "8/8",
+    "npm_run_check": "bestanden",
+    "queue_variants_checked": 85,
+    "runtime_lookup_paths_checked": 2,
+    "same_catalog_and_evidence_in_both_apps": true,
+    "public_assets_match_last_release": true,
+    "operational_release": false
+  }
+}
