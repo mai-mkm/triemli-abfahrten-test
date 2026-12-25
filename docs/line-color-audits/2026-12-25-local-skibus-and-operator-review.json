@@ -1,0 +1,3426 @@
+{
+  "checked_at": "2026-12-25T22:27:19+01:00",
+  "started_at": "2026-12-25T20:43:11+00:00",
+  "resumed_at": "2026-12-25T21:22:31+00:00",
+  "measured_research_elapsed_seconds": 855,
+  "active_review_time_seconds": null,
+  "review_baseline": "d93da155073b6336b10286119e3874bd9d860d88",
+  "published_baseline": "0f30b182bd4c474c553f31742513872c5f25fb85",
+  "previous_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+  "scope": [
+    "Abgleich lokaler, saisonaler Betreiberfahrpläne und Gemeindenachweise über Strecken, Kurszeiten, Zuordnung und Fahrplangültigkeit.",
+    "Separater Abgleich beschrifteter Legenden, Tabellen und geometrischer Linien. Hintergründe und Schriftfarben stammen aus tatsächlich gerenderten Ausschnitten.",
+    "Ältere Betreiberpläne mit aktuellen amtlichen Streckendaten für begründete Schätzwerte.",
+    "Publikationsstand der angekündigten Sonderfahrpläne und Betriebsinformationen für die offenen Fälle."
+  ],
+  "summary": {
+    "initial_cases": 93,
+    "initial_variants": 94,
+    "variants_with_new_operator_evidence": 36,
+    "new_confirmed_color_cases": 6,
+    "new_estimates": 4,
+    "open_cases": 87,
+    "open_variants": 88,
+    "active_fallback_counts": {
+      "default": 57,
+      "estimated": 31
+    },
+    "weekly_confirmed": 261,
+    "weekly_goal": 200,
+    "catalog_total_routes": 4646,
+    "catalog_cases": 3939
+  },
+  "publication_follow_up": [
+    {
+      "source": {
+        "url": "https://engadin-skimarathon.ch/service/anreise",
+        "requested": "https://engadin-skimarathon.ch/service/anreise",
+        "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+        "status": 200
+      },
+      "routes": [
+        "91-2-D-j27-1",
+        "91-3-V-j27-1",
+        "91-4-B-j27-1",
+        "91-15-F-j27-1",
+        "91-19-j27-1",
+        "91-38-C-j27-1"
+      ],
+      "announced_for": "Anfang 2027",
+      "check_from": "2027-01-04",
+      "target": "Gedruckte Nummern, Legendenfarben und Kurszuordnung für die Sonderzüge am 14. März."
+    }
+  ],
+  "source_status": {
+    "fetches_by_result": {
+      "200": 142,
+      "request_failed": 24
+    },
+    "search_index": "Allgemeine Websuche hat HTTP 429 geliefert. Die relevanten positiven Nachweise stammen direkt von den Gemeinde- und Betreiberportalen.",
+    "past_checks": "Bestehende Protokolle bleiben die Referenz für Varianten ohne neue Primärquelle."
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "682",
+        "700",
+        "793"
+      ],
+      "routes": [
+        "92-793-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "682",
+        "700",
+        "794"
+      ],
+      "routes": [
+        "92-794-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "682",
+        "700",
+        "795"
+      ],
+      "routes": [
+        "92-795-B-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "835",
+        "700",
+        "226"
+      ],
+      "routes": [
+        "92-226-B-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "9028",
+        "700",
+        "614"
+      ],
+      "routes": [
+        "92-614-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "9028",
+        "700",
+        "615"
+      ],
+      "routes": [
+        "92-615-B-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-793-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "793"
+      ],
+      "before": {
+        "line": "793",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "793",
+        "status": "official_badge",
+        "colors": [
+          "#FFCC66",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://www.abderhalden.net/fileadmin/user_upload/Skibusfahrplan_2026-27.pdf",
+        "document_sha256": "b293f71cc0285a9b5a20780e51c6addc2c1a4a2d9aa93d6e42da57fa89e161c5",
+        "operator_index": {
+          "url": "https://www.abderhalden.net/aktuelles",
+          "requested": "https://www.abderhalden.net/aktuelles",
+          "sha256": "1f4f9652e3f74229c5f627ad69e6ed65982e9aa99c72942809cccb83ff1187f6",
+          "status": 200
+        },
+        "operator": "682",
+        "mode": "700",
+        "line": "793",
+        "route_id": "92-793-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270329",
+          "active_days": 101
+        },
+        "method": "Legendenfeld 1 und die einzelnen Fahrzeitspalten des gültigen Betreiberfahrplans tragen dieselben Farben. Gültigkeit, Kurse und Stoppfolge bei Schönenboden belegen die Zuordnung zum amtlichen GTFS.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "local_legend_number": "1",
+          "legend": {
+            "bbox_points": [
+              396,
+              51,
+              422,
+              63
+            ],
+            "rendered_palette_pixels": {
+              "#FFCC66": 10812,
+              "#000000": 310,
+              "#3B2F17": 28,
+              "#AC8944": 22,
+              "#806633": 11,
+              "#CBA251": 2,
+              "#BC964B": 2
+            }
+          },
+          "timetable": {
+            "bbox_points": [
+              165,
+              116,
+              192,
+              124
+            ],
+            "rendered_palette_pixels": {
+              "#FFCC66": 5167,
+              "#000000": 1624,
+              "#EEBE5F": 167,
+              "#FECB65": 13,
+              "#FCC964": 12,
+              "#050402": 11,
+              "#F5C462": 10
+            }
+          },
+          "second_official_copy": {
+            "url": "https://wildhaus.ch/files/wildhaus.ch/Planen_Buchen/Fahrplan/Skibusfahrplan_2026-27.pdf?version=88a1e3cdeffa4fdb",
+            "requested": "https://wildhaus.ch/files/wildhaus.ch/Planen_Buchen/Fahrplan/Skibusfahrplan_2026-27.pdf?version=88a1e3cdeffa4fdb",
+            "sha256": "b293f71cc0285a9b5a20780e51c6addc2c1a4a2d9aa93d6e42da57fa89e161c5",
+            "status": 200
+          },
+          "line_geometry": {
+            "recorded_separately_from_palette": true,
+            "basis": "Schematische Karte am unteren Planrand"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "2",
+            "trip": ".ojp-92-793.1.TA.9.j27",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Wildhaus, Schönenboden",
+            "destination": "Wildhaus, Bergbahnen",
+            "stops": [
+              "Wildhaus, Schönenboden",
+              "Wildhaus, Seewis",
+              "Wildhaus, Unterseewis",
+              "Wildhaus, Bodenweidli",
+              "Wildhaus, Bergbahn Gamplüt",
+              "Wildhaus, Hof",
+              "Wildhaus, Dorf",
+              "Wildhaus, Passhöhe"
+            ]
+          },
+          {
+            "course": "1",
+            "trip": ".ojp-92-793.1.TA.15.j27",
+            "departure": "2026-12-26T08:40:00+01:00",
+            "station": "Wildhaus, Bergbahnen",
+            "destination": "Wildhaus, Feriendorf",
+            "stops": [
+              "Wildhaus, Bergbahnen",
+              "Wildhaus, Lisighaus",
+              "Wildhaus, Moosstrasse Acker",
+              "Wildhaus, Gründli",
+              "Wildhaus, Feriendorf"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-03-29"
+          ]
+        ]
+      }
+    },
+    "92-794-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "794"
+      ],
+      "before": {
+        "line": "794",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "794",
+        "status": "official_badge",
+        "colors": [
+          "#B8CCE4",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://www.abderhalden.net/fileadmin/user_upload/Skibusfahrplan_2026-27.pdf",
+        "document_sha256": "b293f71cc0285a9b5a20780e51c6addc2c1a4a2d9aa93d6e42da57fa89e161c5",
+        "operator_index": {
+          "url": "https://www.abderhalden.net/aktuelles",
+          "requested": "https://www.abderhalden.net/aktuelles",
+          "sha256": "1f4f9652e3f74229c5f627ad69e6ed65982e9aa99c72942809cccb83ff1187f6",
+          "status": 200
+        },
+        "operator": "682",
+        "mode": "700",
+        "line": "794",
+        "route_id": "92-794-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270228",
+          "active_days": 46
+        },
+        "method": "Legendenfeld 2 und die einzelnen Fahrzeitspalten des gültigen Betreiberfahrplans tragen dieselben Farben. Gültigkeit, Kurse und Stoppfolge bei Plattenholz belegen die Zuordnung zum amtlichen GTFS.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "local_legend_number": "2",
+          "legend": {
+            "bbox_points": [
+              396,
+              63.5,
+              422,
+              75
+            ],
+            "rendered_palette_pixels": {
+              "#B8CCE4": 9938,
+              "#000000": 375,
+              "#FFCC66": 156,
+              "#CACCC2": 156,
+              "#2B2F35": 12,
+              "#010101": 4,
+              "#030304": 3
+            }
+          },
+          "timetable": {
+            "bbox_points": [
+              224,
+              165,
+              249,
+              171
+            ],
+            "rendered_palette_pixels": {
+              "#B8CCE4": 3845,
+              "#000000": 839,
+              "#30363C": 155,
+              "#08090A": 18,
+              "#B5C9E1": 9,
+              "#8A99AB": 8,
+              "#91A1B4": 8
+            }
+          },
+          "second_official_copy": {
+            "url": "https://wildhaus.ch/files/wildhaus.ch/Planen_Buchen/Fahrplan/Skibusfahrplan_2026-27.pdf?version=88a1e3cdeffa4fdb",
+            "requested": "https://wildhaus.ch/files/wildhaus.ch/Planen_Buchen/Fahrplan/Skibusfahrplan_2026-27.pdf?version=88a1e3cdeffa4fdb",
+            "sha256": "b293f71cc0285a9b5a20780e51c6addc2c1a4a2d9aa93d6e42da57fa89e161c5",
+            "status": 200
+          },
+          "line_geometry": {
+            "recorded_separately_from_palette": true,
+            "basis": "Schematische Karte am unteren Planrand"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "2",
+            "trip": ".ojp-92-794.1.TA.4.j27",
+            "departure": "2026-12-26T09:20:00+01:00",
+            "station": "Wildhaus, Hof",
+            "destination": "Wildhaus, Bergbahnen",
+            "stops": [
+              "Wildhaus, Hof",
+              "Wildhaus, Dorf",
+              "Wildhaus, Passhöhe",
+              "Wildhaus, Bergbahnen",
+              "Wildhaus, Plattenholz",
+              "Wildhaus, Moos",
+              "Wildhaus, Feriendorf",
+              "Wildhaus, Gründli"
+            ]
+          },
+          {
+            "course": "1",
+            "trip": ".ojp-92-794.1.TA.12.j27",
+            "departure": "2026-12-26T09:25:00+01:00",
+            "station": "Wildhaus, Bergbahnen",
+            "destination": "Wildhaus, Plattenholz",
+            "stops": [
+              "Wildhaus, Bergbahnen",
+              "Wildhaus, Lisighaus",
+              "Wildhaus, Moosstrasse Acker",
+              "Wildhaus, Gründli",
+              "Wildhaus, Feriendorf",
+              "Wildhaus, Moos",
+              "Wildhaus, Plattenholz"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-01-03"
+          ],
+          [
+            "2027-01-30",
+            "2027-02-28"
+          ]
+        ]
+      }
+    },
+    "92-795-B-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "795"
+      ],
+      "before": {
+        "line": "795",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "795",
+        "status": "official_badge",
+        "colors": [
+          "#C3D69A",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://www.abderhalden.net/fileadmin/user_upload/Skibusfahrplan_2026-27.pdf",
+        "document_sha256": "b293f71cc0285a9b5a20780e51c6addc2c1a4a2d9aa93d6e42da57fa89e161c5",
+        "operator_index": {
+          "url": "https://www.abderhalden.net/aktuelles",
+          "requested": "https://www.abderhalden.net/aktuelles",
+          "sha256": "1f4f9652e3f74229c5f627ad69e6ed65982e9aa99c72942809cccb83ff1187f6",
+          "status": 200
+        },
+        "operator": "682",
+        "mode": "700",
+        "line": "795",
+        "route_id": "92-795-B-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270228",
+          "active_days": 46
+        },
+        "method": "Legendenfeld 3 und die einzelnen Fahrzeitspalten des gültigen Betreiberfahrplans tragen dieselben Farben. Gültigkeit, Kurse und Stoppfolge bei Befang belegen die Zuordnung zum amtlichen GTFS.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "local_legend_number": "3",
+          "legend": {
+            "bbox_points": [
+              396,
+              76,
+              422,
+              87
+            ],
+            "rendered_palette_pixels": {
+              "#C3D69A": 9748,
+              "#000000": 371,
+              "#C1D498": 4,
+              "#555D43": 4,
+              "#333828": 4,
+              "#9CAC7B": 3,
+              "#596246": 3
+            }
+          },
+          "timetable": {
+            "bbox_points": [
+              149,
+              444,
+              174,
+              452
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 3432,
+              "#C3D69A": 2761,
+              "#000000": 691,
+              "#767676": 78,
+              "#5A6347": 72,
+              "#B9CB92": 5,
+              "#89976C": 4
+            }
+          },
+          "second_official_copy": {
+            "url": "https://wildhaus.ch/files/wildhaus.ch/Planen_Buchen/Fahrplan/Skibusfahrplan_2026-27.pdf?version=88a1e3cdeffa4fdb",
+            "requested": "https://wildhaus.ch/files/wildhaus.ch/Planen_Buchen/Fahrplan/Skibusfahrplan_2026-27.pdf?version=88a1e3cdeffa4fdb",
+            "sha256": "b293f71cc0285a9b5a20780e51c6addc2c1a4a2d9aa93d6e42da57fa89e161c5",
+            "status": 200
+          },
+          "line_geometry": {
+            "recorded_separately_from_palette": true,
+            "basis": "Schematische Karte am unteren Planrand"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "2",
+            "trip": ".ojp-92-795-B.1.TA.6.j27",
+            "departure": "2026-12-26T09:00:00+01:00",
+            "station": "Wildhaus, Befang",
+            "destination": "Wildhaus, Bergbahnen",
+            "stops": [
+              "Wildhaus, Befang",
+              "Wildhaus, Schönau",
+              "Wildhaus, Thurgüetliweg",
+              "Wildhaus, Bergbahnen",
+              "Wildhaus, Dusi",
+              "Wildhaus, Kollersweidstrasse",
+              "Wildhaus, Bergbahnen"
+            ]
+          },
+          {
+            "course": "1",
+            "trip": ".ojp-92-795-B.1.TA.9.j27",
+            "departure": "2026-12-26T09:05:00+01:00",
+            "station": "Wildhaus, Bergbahnen",
+            "destination": "Wildhaus, Dusi",
+            "stops": [
+              "Wildhaus, Bergbahnen",
+              "Wildhaus, Kollersweidstrasse",
+              "Wildhaus, Dusi"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-01-03"
+          ],
+          [
+            "2027-01-30",
+            "2027-02-28"
+          ]
+        ]
+      }
+    },
+    "92-614-A-j27-1": {
+      "identity": [
+        "9028",
+        "700",
+        "614"
+      ],
+      "before": {
+        "line": "614",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "614",
+        "status": "official_badge",
+        "colors": [
+          "#FFD500",
+          "#084D78"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://www.gemeinde-celerina.ch/fileadmin/user_upload/Dokumente/PDF/Tourismus/Skibusplan_26_27.pdf",
+        "document_sha256": "a68370c0fbd044861a645a6733355d2bfaa8ff21a37354762dee366dcda42797",
+        "operator_index": {
+          "url": "https://www.gemeinde-celerina.ch/leben-in-celerina/oeffentlicher-verkehr",
+          "requested": "https://www.gemeinde-celerina.ch/leben-in-celerina/oeffentlicher-verkehr",
+          "sha256": "a7669ab1ad6b7884eb05365ccad9ab5c566557ed2b6f00beb45d5bf7c8e1651d",
+          "status": 200
+        },
+        "operator": "9028",
+        "mode": "700",
+        "line": "614",
+        "route_id": "92-614-A-j27-1",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270329",
+          "active_days": 107
+        },
+        "method": "Die Gemeinde gestaltet die Fahrplantabelle und den beschrifteten Streckenplan für Parkplatz Buogl bis Talstation mit demselben Farbpaar. Der erste Hinfahrtkurs und der Beginn des Rückfahrtangebots stimmen mit dem amtlichen GTFS überein.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "timetable": {
+            "page": 1,
+            "bbox_points": [
+              20,
+              150.8,
+              198,
+              163.2
+            ],
+            "rendered_palette_pixels": {
+              "#FFD500": 70596,
+              "#084D78": 6294,
+              "#F1F1F1": 456,
+              "#E1C40E": 150,
+              "#D9C012": 114,
+              "#3A685F": 108,
+              "#FCD301": 85
+            }
+          },
+          "map_stop_label": {
+            "page": 2,
+            "bbox_points": [
+              430,
+              350,
+              493,
+              364
+            ],
+            "rendered_palette_pixels": {
+              "#FFD500": 21544,
+              "#084D78": 2988,
+              "#D7D4D1": 2723,
+              "#D9D8D4": 861,
+              "#D8D5D2": 370,
+              "#D6D3D0": 351,
+              "#E8EBE8": 251
+            }
+          },
+          "line_geometry": {
+            "page": 2,
+            "basis": "Linienstrich und zugehörige Haltestellenschilder sind gemeinsam eingefärbt",
+            "background": "#FFD500"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "trip": ".ojp-92-614-A.1.TA.1.j27",
+            "departure": "2026-12-26T08:00:00+01:00",
+            "station": "Celerina, Buogl",
+            "destination": "Celerina, Talstation",
+            "stops": [
+              "Celerina, Buogl",
+              "Celerina, Rosatsch",
+              "Celerina, Vietta Saluver",
+              "Celerina, Pradatsch Suot",
+              "Celerina, Trais Fluors",
+              "Celerina, Centrum",
+              "Celerina, Talstation"
+            ]
+          },
+          {
+            "course": "2",
+            "trip": ".ojp-92-614-A.1.TA.14.j27",
+            "departure": "2026-12-26T14:30:00+01:00",
+            "station": "Celerina, Talstation",
+            "destination": "Celerina, Buogl",
+            "stops": [
+              "Celerina, Talstation",
+              "Celerina, Centrum",
+              "Celerina, Trais Fluors",
+              "Celerina, Pradatsch Suot",
+              "Celerina, Vietta Saluver",
+              "Celerina, Rosatsch",
+              "Celerina, Buogl"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-11-28",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-615-B-j27-1": {
+      "identity": [
+        "9028",
+        "700",
+        "615"
+      ],
+      "before": {
+        "line": "615",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "615",
+        "status": "official_badge",
+        "colors": [
+          "#084D78",
+          "#FFFFFF"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://www.gemeinde-celerina.ch/fileadmin/user_upload/Dokumente/PDF/Tourismus/Skibusplan_26_27.pdf",
+        "document_sha256": "a68370c0fbd044861a645a6733355d2bfaa8ff21a37354762dee366dcda42797",
+        "operator_index": {
+          "url": "https://www.gemeinde-celerina.ch/leben-in-celerina/oeffentlicher-verkehr",
+          "requested": "https://www.gemeinde-celerina.ch/leben-in-celerina/oeffentlicher-verkehr",
+          "sha256": "a7669ab1ad6b7884eb05365ccad9ab5c566557ed2b6f00beb45d5bf7c8e1651d",
+          "status": 200
+        },
+        "operator": "9028",
+        "mode": "700",
+        "line": "615",
+        "route_id": "92-615-B-j27-1",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270329",
+          "active_days": 107
+        },
+        "method": "Die Gemeinde gestaltet die Fahrplantabelle und den beschrifteten Streckenplan für Cresta Run bis Talstation mit demselben Farbpaar. Der erste Hinfahrtkurs und der Beginn des Rückfahrtangebots stimmen mit dem amtlichen GTFS überein.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "timetable": {
+            "page": 1,
+            "bbox_points": [
+              20,
+              300.5,
+              198,
+              312.5
+            ],
+            "rendered_palette_pixels": {
+              "#084D78": 66388,
+              "#FFFFFF": 6294,
+              "#F1F1F1": 432,
+              "#256288": 150,
+              "#2D688C": 114,
+              "#CCDAE3": 108,
+              "#0A4F79": 85
+            }
+          },
+          "map_stop_label": {
+            "page": 2,
+            "bbox_points": [
+              23,
+              117.5,
+              68,
+              130
+            ],
+            "rendered_palette_pixels": {
+              "#084D78": 16723,
+              "#FFFFFF": 1882,
+              "#B9CCD9": 43,
+              "#E8EBE8": 41,
+              "#256186": 41,
+              "#235E83": 40,
+              "#235F84": 38
+            }
+          },
+          "line_geometry": {
+            "page": 2,
+            "basis": "Linienstrich und zugehörige Haltestellenschilder sind gemeinsam eingefärbt",
+            "background": "#084D78"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "trip": ".ojp-92-615-B.1.TA.4.j27",
+            "departure": "2026-12-26T08:15:00+01:00",
+            "station": "Celerina, Cresta Run",
+            "destination": "Celerina, Talstation",
+            "stops": [
+              "Celerina, Cresta Run",
+              "Celerina, Cresta Kulm",
+              "Celerina, Nuschpigna",
+              "Celerina, Panorama",
+              "Celerina, Suot Crasta",
+              "Celerina, Suot Mulin",
+              "Celerina, Provizel",
+              "Celerina, Punt Schlattain"
+            ]
+          },
+          {
+            "course": "2",
+            "trip": ".ojp-92-615-B.1.TA.17.j27",
+            "departure": "2026-12-26T14:30:00+01:00",
+            "station": "Celerina, Talstation",
+            "destination": "Celerina, Punt Schlattain",
+            "stops": [
+              "Celerina, Talstation",
+              "Celerina, Cresta Run",
+              "Celerina, Cresta Kulm",
+              "Celerina, Nuschpigna",
+              "Celerina, Panorama",
+              "Celerina, Suot Crasta",
+              "Celerina, Suot Mulin",
+              "Celerina, Provizel"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-11-28",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "before": {
+        "line": "188",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "188",
+        "status": "estimated",
+        "colors": [
+          "#FFC000",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "historical_operator_timetable_palette",
+        "url": "https://storage.e.jimdo.com/image/536434550/0384a3c5-26b5-4a2b-bdaa-70560288ca38.png",
+        "document_sha256": "261a41518d18ba88695969de19376a36764ce6767a9ca1a71af8dde78c9f217f",
+        "operator_index": {
+          "url": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "requested": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "sha256": "9c2376d60baf01083c11340325f857e74839a09b0c1a0d3fdde0c7d8abc3d9eb",
+          "status": 200
+        },
+        "operator": "654",
+        "mode": "700",
+        "line": "188",
+        "route_id": "92-188-B-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Les Allamans identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus.",
+        "placement": {
+          "type": "historical_operator_timetable_palette",
+          "samples": [
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                48,
+                450,
+                85
+              ],
+              "pixels": {
+                "#FFC000": 4874,
+                "#FFFFFF": 4856,
+                "#000000": 1297,
+                "#F6B900": 421,
+                "#040300": 412,
+                "#090909": 405,
+                "#5F4700": 402,
+                "#F3F3F3": 401,
+                "#FEBF00": 88
+              }
+            },
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                301,
+                450,
+                317
+              ],
+              "pixels": {
+                "#FFC000": 4390,
+                "#000000": 83,
+                "#FEBF00": 82,
+                "#FABC00": 37,
+                "#E2AA00": 34,
+                "#FCBD00": 29,
+                "#816100": 29,
+                "#D6A100": 27,
+                "#3B2C00": 24,
+                "#F8BA00": 24,
+                "#ECB100": 23,
+                "#E5AC00": 21
+              }
+            }
+          ],
+          "times_identified": [
+            "08h38",
+            "09h08"
+          ]
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17140",
+            "trip": ".ojp-92-188-B.1.TA.2.j27",
+            "departure": "2026-12-26T08:38:00+01:00",
+            "station": "Rougemont, Les Allamans",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, Les Allamans",
+              "Rougemont, chemin du Rouet",
+              "Ch. du Perrex",
+              "Rougemont, pl. de la Fontaine",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "course": "17141",
+            "trip": ".ojp-92-188-B.1.TA.19.j27",
+            "departure": "2026-12-26T09:08:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, Les Allamans",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, pl. de la Fontaine",
+              "Ch. du Perrex",
+              "Rougemont, chemin du Rouet",
+              "Rougemont, Les Allamans"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2025-12-20",
+            "2026-03-15"
+          ]
+        ]
+      }
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "before": {
+        "line": "189",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "189",
+        "status": "estimated",
+        "colors": [
+          "#FFC000",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "historical_operator_timetable_palette",
+        "url": "https://storage.e.jimdo.com/image/536434550/0384a3c5-26b5-4a2b-bdaa-70560288ca38.png",
+        "document_sha256": "261a41518d18ba88695969de19376a36764ce6767a9ca1a71af8dde78c9f217f",
+        "operator_index": {
+          "url": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "requested": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "sha256": "9c2376d60baf01083c11340325f857e74839a09b0c1a0d3fdde0c7d8abc3d9eb",
+          "status": 200
+        },
+        "operator": "654",
+        "mode": "700",
+        "line": "189",
+        "route_id": "92-189-A-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Flendruz identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus.",
+        "placement": {
+          "type": "historical_operator_timetable_palette",
+          "samples": [
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                515,
+                450,
+                545
+              ],
+              "pixels": {
+                "#FFFFFF": 5924,
+                "#FFC000": 2324,
+                "#000000": 1697,
+                "#B2B2B2": 409,
+                "#4E4E4E": 406,
+                "#B08400": 405,
+                "#4C4C4C": 398,
+                "#FEFEFE": 23,
+                "#FDFDFD": 16
+              }
+            }
+          ],
+          "times_identified": [
+            "09h28",
+            "16h48"
+          ]
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17101",
+            "trip": ".ojp-92-189-A.1.TA.2.j27",
+            "departure": "2026-12-26T09:28:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Flendruz, village",
+              "Flendruz, gare",
+              "Flendruz, Le Crêt",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "course": "17102",
+            "trip": ".ojp-92-189-A.1.TA.7.j27",
+            "departure": "2026-12-26T16:48:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Flendruz, village",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Flendruz, Le Crêt",
+              "Flendruz, gare",
+              "Flendruz, village"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2025-12-20",
+            "2026-03-15"
+          ]
+        ]
+      }
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "before": {
+        "line": "43",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "43",
+        "status": "estimated",
+        "colors": [
+          "#205867",
+          "#FFFFFF"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "current_service_timetable_palette_estimate",
+        "url": "https://da80abdd-ba8e-457a-a310-70345b05368f.filesusr.com/ugd/d70145_2e43a33844314559a92e427b28dd9f62.pdf",
+        "document_sha256": "288ff6a1dbccdf8cd3cb9c5f55929b7b862dd22f7bf34c2f5b269a555961e3e5",
+        "operator_index": {
+          "url": "https://www.hochwang.ch/",
+          "requested": "https://www.hochwang.ch/",
+          "sha256": "6d1d4aa1e5e3b606e84c3207880c30d29465f485e8230e9620f88803afb5cbb9",
+          "status": 200
+        },
+        "operator": "3042",
+        "mode": "700",
+        "line": "43",
+        "route_id": "92-43-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Die Winterfahrten Molinis–Fatschel und zurück stehen unter dem dunkelpetrolfarbenen Hauptabschnitt mit weisser Schrift. Die selteneren Wochentage verwenden helleres Petrol. Die Wahl des Hauptabschnitts ist ein Schätzwert aus dem Regionalbusfahrplan.",
+        "placement": {
+          "type": "current_service_timetable_palette_estimate",
+          "main_service_block": {
+            "page": 1,
+            "bbox_points": [
+              211.5,
+              125.5,
+              642,
+              164.4
+            ],
+            "rendered_palette_pixels": {
+              "#205867": 564406,
+              "#FFFFFF": 29312,
+              "#F1F5F6": 363,
+              "#7799A2": 250,
+              "#F5F7F8": 248,
+              "#537E89": 234,
+              "#5E8691": 217
+            }
+          },
+          "weekday_block": {
+            "page": 1,
+            "bbox_points": [
+              668,
+              125.5,
+              781,
+              164.4
+            ],
+            "rendered_palette_pixels": {
+              "#399FB8": 130801,
+              "#FFFFFF": 20375,
+              "#F6FAFB": 222,
+              "#F3F9FA": 221,
+              "#3CA0B9": 176,
+              "#86C4D3": 169,
+              "#76BDCE": 155
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "4303",
+            "trip": ".ojp-92-43.1.TA.46.j27",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Molinis, Dorf",
+            "destination": "St. Peter Fatschel, Hochwang",
+            "stops": [
+              "Molinis, Dorf",
+              "St. Peter-Molinis, Bahnhof",
+              "St. Peter, Rathaus",
+              "Pagig, Abzw.",
+              "St. Peter, Unterbofel",
+              "St. Peter, Oberbofel",
+              "St. Peter Fatschel, Hochwang"
+            ]
+          },
+          {
+            "course": "4302",
+            "trip": ".ojp-92-43.1.TA.126.j27",
+            "departure": "2026-12-26T14:35:00+01:00",
+            "station": "St. Peter Fatschel, Hochwang",
+            "destination": "Molinis, Dorf",
+            "stops": [
+              "St. Peter Fatschel, Hochwang",
+              "St. Peter, Oberbofel",
+              "St. Peter, Unterbofel",
+              "Pagig, Abzw.",
+              "St. Peter, Rathaus",
+              "St. Peter-Molinis, Bahnhof",
+              "Molinis, Dorf"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-03-14"
+          ]
+        ]
+      }
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "before": {
+        "line": "540",
+        "status": "default"
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after": {
+        "line": "540",
+        "status": "estimated",
+        "colors": [
+          "#EAF1F8",
+          "#001F5F"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "current_service_title_palette_estimate",
+        "url": "https://kallnach.ch/assets/uploads/Dokumente/Fyler_Buergerbus_nach-Beschluss-Gemeindeversammlung.pdf",
+        "document_sha256": "08b752e65480c0a33c6169d21f619f400d6e3977e64512926a2dc204ce03bf3c",
+        "operator_index": {
+          "url": "https://kallnach.ch/aktuelles/projektstart-buergerbus",
+          "requested": "https://kallnach.ch/aktuelles/projektstart-buergerbus",
+          "sha256": "91e26c0dcf483fe329e3dd4d1b6b60303cf96b4f606f131c93dff160cecd774a",
+          "status": 200
+        },
+        "operator": "636",
+        "mode": "700",
+        "line": "540",
+        "route_id": "92-540-A-j27-1",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 254
+        },
+        "method": "Die Gemeinde verwendet für die Ankündigung genau dieses Bürgerbusses Hellblau und dunkelblaue Schrift. Im selben Flyer stehen Strecke, Fahrplanfeld 30.540 und die amtlich abgeglichenen Kurse. Die eingebettete Fahrplantabelle und die Haltestellentafeln verwenden eine neutrale Gestaltung. Die Farben des Angebotstitels bleiben eine Schätzung.",
+        "placement": {
+          "type": "current_service_title_palette_estimate",
+          "source_sample": {
+            "page": 1,
+            "bbox_points": [
+              316,
+              126,
+              543,
+              190
+            ],
+            "rendered_palette_pixels": {
+              "#EAF1F8": 422106,
+              "#001F5F": 74222,
+              "#FFFFFF": 9534,
+              "#EEF3F9": 1362,
+              "#ECF2F8": 1349,
+              "#798CAE": 1061,
+              "#15326D": 978
+            }
+          },
+          "timetable_page": 2,
+          "public_stop_signs": {
+            "url": "https://kallnach.ch/assets/uploads/Dokumente/Haltestellen-mit-Tafeln.pdf",
+            "requested": "https://kallnach.ch/assets/uploads/Dokumente/Haltestellen-mit-Tafeln.pdf",
+            "sha256": "77b9b9f3241b8e9dd76398440799f6a4217e892db77bf9988b9994f0df64a1c4",
+            "status": 200
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "52301",
+            "trip": ".ojp-92-540-A.1.TA.10.j27",
+            "departure": "2026-12-28T06:20:00+01:00",
+            "station": "Kallnach, Bahnhof",
+            "destination": "Kerzers, Bahnhof",
+            "stops": [
+              "Kallnach, Bahnhof",
+              "Kallnach, Mitteldorf",
+              "Kallnach, Buttenrain",
+              "Kallnach, Krosenrain",
+              "Niederried b. Kallnach, Dorf",
+              "Niederried b. K., Bodenacher",
+              "Golaten, Lache",
+              "Golaten, Dorf"
+            ]
+          },
+          {
+            "course": "52300",
+            "trip": ".ojp-92-540-A.1.TA.24.j27",
+            "departure": "2026-12-28T06:45:00+01:00",
+            "station": "Kerzers, Bahnhof",
+            "destination": "Kallnach, Bahnhof",
+            "stops": [
+              "Kerzers, Bahnhof",
+              "Kerzers, Schwimmbad",
+              "Golaten, Dorf",
+              "Golaten, Lache",
+              "Niederried b. K., Bodenacher",
+              "Niederried b. Kallnach, Dorf",
+              "Kallnach, Krosenrain",
+              "Kallnach, Buttenrain"
+            ]
+          }
+        ]
+      }
+    },
+    "92-226-B-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "226"
+      ],
+      "before": {
+        "line": "226",
+        "status": "estimated",
+        "colors": [
+          "#F5821F",
+          "#231F20"
+        ]
+      },
+      "previous_effective_colors": [
+        "#F5821F",
+        "#231F20"
+      ],
+      "after": {
+        "line": "226",
+        "status": "official_badge",
+        "colors": [
+          "#FED6B3",
+          "#211205"
+        ]
+      },
+      "before_evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+        "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+        "operator_or_partner_index": {
+          "url": "https://www.verticalp-lesmarecottes.ch/fr/navette-gratuite-gare-parking-telecabine-fp101018",
+          "document_sha256": "4f3c46be12ccae189abab44822c632cb780f3f18a36432c721be99eb0c43b83d"
+        },
+        "winter_operating_window": [
+          "2026-12-24",
+          "2027-03-28"
+        ],
+        "geometry": {
+          "status": "confirmed",
+          "color": "#F5821F",
+          "scope": "route_specific",
+          "drawn_section": "Salvan–Les Granges–Les Marécottes Télécabine",
+          "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+          "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                294,
+                60.24,
+                304.7,
+                60.64
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 774
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                175,
+                89,
+                186,
+                90
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 1557
+              }
+            }
+          ]
+        },
+        "printed_heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            76,
+            209,
+            160,
+            217
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#E7E8E8": 39482,
+            "#DF771C": 8633
+          }
+        },
+        "method": "Der Wintersaisonplan zeigt den einzelnen Fahrweg Salvan–Les Granges–Télécabine in Orange. Die Legende und die Fahrplantabellen stimmen mit den öffentlich sichtbaren Kursen der 226 überein. Orange dient als geschätzter Plakettenhintergrund. Dunkle, kontrastreiche Schrift folgt der Beschriftung im Fahrplan. Eine eigene Nummernplakette fehlt.",
+        "matched_gtfs_stops": [
+          "Salvan, Le Tinderet",
+          "Salvan, Le Carre",
+          "Les Granges (Salvan), bif.",
+          "Les Marécottes, télécabine"
+        ],
+        "gtfs_destinations": [
+          "Les Marécottes, télécabine",
+          "Salvan, Le Carre",
+          "Salvan, Le Tinderet"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-03-28",
+        "scheduled_service_days": 98,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Les+Mar%C3%A9cottes%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+09%3A15&limit=28",
+            "response_sha256": "7c86a73550f4f144086be3e290618010e8f0df96bb8b56437fe552febeead534",
+            "station": "Les Marécottes, télécabine",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.33.j27",
+            "course": "22602",
+            "display": {
+              "name": "022602",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Salvan, Le Tinderet",
+              "time": "2026-12-24T09:18:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Salvan%2C+Le+Tinderet&datetime=2026-12-24+09%3A27&limit=28",
+            "response_sha256": "8228fdc4e42c6b97f7307be37bfeff43db2dd30967cc0d9c2e8264746a8f60df",
+            "station": "Salvan, Le Tinderet",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.26.j27",
+            "course": "22603",
+            "display": {
+              "name": "022603",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Les Marécottes, télécabine",
+              "time": "2026-12-24T09:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_route_stroke_with_estimated_badge"
+      },
+      "before_estimate": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+        "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+        "operator_or_partner_index": {
+          "url": "https://www.verticalp-lesmarecottes.ch/fr/navette-gratuite-gare-parking-telecabine-fp101018",
+          "document_sha256": "4f3c46be12ccae189abab44822c632cb780f3f18a36432c721be99eb0c43b83d"
+        },
+        "winter_operating_window": [
+          "2026-12-24",
+          "2027-03-28"
+        ],
+        "geometry": {
+          "status": "confirmed",
+          "color": "#F5821F",
+          "scope": "route_specific",
+          "drawn_section": "Salvan–Les Granges–Les Marécottes Télécabine",
+          "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+          "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+          "samples": [
+            {
+              "page": 1,
+              "bbox_points": [
+                294,
+                60.24,
+                304.7,
+                60.64
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 774
+              }
+            },
+            {
+              "page": 1,
+              "bbox_points": [
+                175,
+                89,
+                186,
+                90
+              ],
+              "pixels_per_point": 12,
+              "rendered_palette_pixels": {
+                "#F5821F": 1557
+              }
+            }
+          ]
+        },
+        "printed_heading_sample": {
+          "page": 1,
+          "bbox_points": [
+            76,
+            209,
+            160,
+            217
+          ],
+          "pixels_per_point": 9,
+          "rendered_palette_pixels": {
+            "#E7E8E8": 39482,
+            "#DF771C": 8633
+          }
+        },
+        "method": "Der Wintersaisonplan zeigt den einzelnen Fahrweg Salvan–Les Granges–Télécabine in Orange. Die Legende und die Fahrplantabellen stimmen mit den öffentlich sichtbaren Kursen der 226 überein. Orange dient als geschätzter Plakettenhintergrund. Dunkle, kontrastreiche Schrift folgt der Beschriftung im Fahrplan. Eine eigene Nummernplakette fehlt.",
+        "matched_gtfs_stops": [
+          "Salvan, Le Tinderet",
+          "Salvan, Le Carre",
+          "Les Granges (Salvan), bif.",
+          "Les Marécottes, télécabine"
+        ],
+        "gtfs_destinations": [
+          "Les Marécottes, télécabine",
+          "Salvan, Le Carre",
+          "Salvan, Le Tinderet"
+        ],
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-03-28",
+        "scheduled_service_days": 98,
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Les+Mar%C3%A9cottes%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+09%3A15&limit=28",
+            "response_sha256": "7c86a73550f4f144086be3e290618010e8f0df96bb8b56437fe552febeead534",
+            "station": "Les Marécottes, télécabine",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.33.j27",
+            "course": "22602",
+            "display": {
+              "name": "022602",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Salvan, Le Tinderet",
+              "time": "2026-12-24T09:18:00+0100"
+            }
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Salvan%2C+Le+Tinderet&datetime=2026-12-24+09%3A27&limit=28",
+            "response_sha256": "8228fdc4e42c6b97f7307be37bfeff43db2dd30967cc0d9c2e8264746a8f60df",
+            "station": "Salvan, Le Tinderet",
+            "gtfs_trip_id": ".ojp-92-226-B.1.TA.26.j27",
+            "course": "22603",
+            "display": {
+              "name": "022603",
+              "category": "B",
+              "number": "226",
+              "operator": "TMR Auto",
+              "to": "Les Marécottes, télécabine",
+              "time": "2026-12-24T09:30:00+0100"
+            }
+          }
+        ],
+        "type": "official_route_stroke_with_estimated_badge"
+      },
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+        "document_sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+        "operator_index": {
+          "url": "https://www.tmrsa.ch/horaires/",
+          "requested": "https://www.tmrsa.ch/horaires/",
+          "sha256": "d6505a701f3a52d6e275c8eb1362ed552f9794007ebd798f39c0384675e6db69",
+          "status": 200
+        },
+        "operator": "835",
+        "mode": "700",
+        "line": "226",
+        "route_id": "92-226-B-j27-1",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270328",
+          "active_days": 98
+        },
+        "method": "Der aktuelle gemeinsame Fahrplan von TMR und Salvan weist die Fahrten Le Tinderet 08.30 und Télécabine 09.18 derselben orangefarbenen Route zu. Fahrplantabellen und Netzplan haben eigene Farbtöne. Die App übernimmt das lesbare Farbpaar der zugehörigen Tabellenzeile.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "outbound_timetable": {
+            "bbox_points": [
+              59,
+              229,
+              122,
+              235.5
+            ],
+            "rendered_palette_pixels": {
+              "#FED6B3": 11464,
+              "#E7E8E8": 1510,
+              "#211205": 472,
+              "#EBE4DC": 378,
+              "#2F2216": 39,
+              "#8D7866": 36,
+              "#F7D1AE": 20
+            }
+          },
+          "return_timetable": {
+            "bbox_points": [
+              59,
+              481,
+              123,
+              489
+            ],
+            "rendered_palette_pixels": {
+              "#FED6B3": 10499,
+              "#FFFFFF": 4110,
+              "#E7E8E8": 1536,
+              "#211205": 487,
+              "#F3DECB": 384,
+              "#FBFBFB": 384,
+              "#231F20": 34
+            }
+          },
+          "second_official_copy": {
+            "url": "https://www.verticalp-lesmarecottes.ch/UserFiles/File/organisme/UserFiles-telemarecottes/File/Navettes%20ski%20bus/horaire_bus_hiver_150x185mm_26_27.pdf",
+            "requested": "https://www.verticalp-lesmarecottes.ch/UserFiles/File/organisme/UserFiles-telemarecottes/File/Navettes%20ski%20bus/horaire_bus_hiver_150x185mm_26_27.pdf",
+            "sha256": "692272e90cde53afdca9b4ff313515a9aa76124e2a43fd953d4f5b90f613ca19",
+            "status": 200
+          },
+          "line_geometry": {
+            "color": "#F5821F",
+            "sample": {
+              "bbox_points": [
+                294,
+                57.2,
+                306,
+                62.4
+              ],
+              "rendered_palette_pixels": {
+                "#E7E8E8": 1828,
+                "#F5821F": 335,
+                "#F0B17B": 67,
+                "#F49647": 67,
+                "#EEBE92": 5,
+                "#EBD0B8": 1,
+                "#EDC6A3": 1
+              }
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "22601",
+            "trip": ".ojp-92-226-B.1.TA.24.j27",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Salvan, Le Tinderet",
+            "destination": "Les Marécottes, télécabine",
+            "stops": [
+              "Salvan, Le Tinderet",
+              "Salvan, Le Carre",
+              "Salvan, gare",
+              "Salvan, Le Crêtelet",
+              "Salvan, Damont le Bioley",
+              "Les Granges (Salvan), bif.",
+              "Salvan, Le Danfieu",
+              "Les Marécottes, gare"
+            ]
+          },
+          {
+            "course": "22602",
+            "trip": ".ojp-92-226-B.1.TA.36.j27",
+            "departure": "2026-12-26T09:18:00+01:00",
+            "station": "Les Marécottes, télécabine",
+            "destination": "Salvan, Le Tinderet",
+            "stops": [
+              "Les Marécottes, télécabine",
+              "Les Marécottes, Les Perrons",
+              "Les Marécottes, Les Bettex",
+              "Les Marécottes, gare",
+              "Salvan, Le Danfieu",
+              "Les Granges (Salvan), bif.",
+              "Salvan, Damont le Bioley",
+              "Salvan, Le Crêtelet"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-11-28",
+            "2027-03-28"
+          ]
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271211",
+        "active_days": 312
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated",
+      "finding": "Die Gemeinde verwendet für die Ankündigung genau dieses Bürgerbusses Hellblau und dunkelblaue Schrift. Im selben Flyer stehen Strecke, Fahrplanfeld 30.540 und die amtlich abgeglichenen Kurse. Die eingebettete Fahrplantabelle und die Haltestellentafeln verwenden eine neutrale Gestaltung. Die Farben des Angebotstitels bleiben eine Schätzung."
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "service_days": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 47
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "service_days": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 132
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "service_days": {
+        "first": "20270621",
+        "last": "20271015",
+        "active_days": 85
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-793-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "793"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270329",
+        "active_days": 101
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "official_badge",
+      "finding": "Legendenfeld 1 und die einzelnen Fahrzeitspalten des gültigen Betreiberfahrplans tragen dieselben Farben. Gültigkeit, Kurse und Stoppfolge bei Schönenboden belegen die Zuordnung zum amtlichen GTFS."
+    },
+    "92-794-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "794"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270228",
+        "active_days": 46
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "official_badge",
+      "finding": "Legendenfeld 2 und die einzelnen Fahrzeitspalten des gültigen Betreiberfahrplans tragen dieselben Farben. Gültigkeit, Kurse und Stoppfolge bei Plattenholz belegen die Zuordnung zum amtlichen GTFS."
+    },
+    "92-795-B-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "795"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270228",
+        "active_days": 46
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "official_badge",
+      "finding": "Legendenfeld 3 und die einzelnen Fahrzeitspalten des gültigen Betreiberfahrplans tragen dieselben Farben. Gültigkeit, Kurse und Stoppfolge bei Befang belegen die Zuordnung zum amtlichen GTFS."
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+            "requested": "https://www.esgo.ch/_doc/512854",
+            "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1",
+            "status": 200
+          },
+          "finding": "Der kommunale Betreiberfahrplan bestätigt Holz 06.30 nach Oberricken und die 2026/27 gültigen Schulfahrten. Der Fahrplan zeigt eine schwarz-weisse Tabelle ohne eigene farbige Linienplakette."
+        },
+        {
+          "source": {
+            "url": "https://www.esgo.ch/_docn/465637/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2025.pdf",
+            "requested": "https://www.esgo.ch/_doc/465637",
+            "sha256": "7da5353874fc6010a723cb6695a114ca47bdb931e7c1e5bafd34782909f94b43",
+            "status": 200
+          },
+          "finding": "Die vorherige Schulausgabe zeigt die gleiche Streckenführung und ebenfalls das schwarz-weisse Tabellenlayout."
+        }
+      ],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 271
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271017",
+        "active_days": 263
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://elsigen-metsch.ch/anreisewinter/",
+            "requested": "https://elsigen-metsch.ch/anreisewinter/",
+            "sha256": "7bb3e8d1ad4dd31ff98f319340223dfd6e12485561ceeca5959ae5a1c9c4fd0b",
+            "status": 200
+          },
+          "finding": "Die Ortsseite bestätigt den 08.35-Kurs von Frutigen in Richtung Metschalp und die Rückfahrt um 10.15. Beide Richtungstabellen verwenden eine gemeinsame Web-Tabellenvorlage, ohne eigene Plakette für Linie 231."
+        }
+      ],
+      "status": "default"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://sde192c6062e1ae76.jimcontent.com/download/version/1794572180/module/9498304076/name/BB%20Fahrplan%202024.pdf",
+            "requested": "https://www.gondiswil.ch/app/download/9498304076/BB%20Fahrplan%202024.pdf?t=1794572180",
+            "sha256": "3d6661ba0006d88c8b3c379ddd0c2d40a029ad590589bf3bf426812353063e0b",
+            "status": 200
+          },
+          "finding": "Die Gemeinde verlinkt weiterhin einen ab 10. Dezember 2023 gültig bezeichneten Bürgerbusfahrplan. Die gedruckten Standardtabellen und der R10-Anschluss belegen kein eigenes Farbpaar für den gesuchten 492-Kurs."
+        }
+      ],
+      "status": "default"
+    },
+    "92-79-j27-1": {
+      "identity": [
+        "7055",
+        "700",
+        "79"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271211",
+        "active_days": 305
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271211",
+        "active_days": 305
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 184
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 135
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 180
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "service_days": {
+        "first": "20270103",
+        "last": "20270103",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 63
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://staldenried.ch/fahrplanwechsel-am-sonntag-13-dezember-2026/",
+            "requested": "https://staldenried.ch/fahrplanwechsel-am-sonntag-13-dezember-2026/",
+            "sha256": "32d2c9724d5486550d6aef545e7934d84af0c332149994df6750c1ddc15ed797",
+            "status": 200
+          },
+          "finding": "Die Gemeindeankündigung zum aktuellen Fahrplanwechsel verlinkt die zwei Luftseilbahnsektionen. Die Zuordnung zum Rufbus Z’Furrersch Hüs–Räbwier ergibt sich aus dessen eigenem Fahrplanfeld und bleibt farblich offen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "service_days": {
+        "first": "20270605",
+        "last": "20271024",
+        "active_days": 142
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.aletscharena.ch/planen-buchen/anreise-mobilitaet/fahrplan-betriebszeiten",
+            "requested": "https://www.aletscharena.ch/planen-buchen/anreise-mobilitaet/fahrplan-betriebszeiten",
+            "sha256": "d9b4c384100375cab9f39d76295b8c5b8289dab33ff6fad2a156790e75d7c817",
+            "status": 200
+          },
+          "finding": "Die aktuelle Übersicht 2027 zeigt Bergbahn-Jahrespläne und getrennte Sportbusangebote. Sie liefert kein aktuelles eigenes Zeichen der Sommerverbindung Aletsch-Express."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270404",
+        "active_days": 107
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 50
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "service_days": {
+        "first": "20270501",
+        "last": "20271031",
+        "active_days": 54
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "service_days": {
+        "first": "20270530",
+        "last": "20271031",
+        "active_days": 6
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20271024",
+        "active_days": 135
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "requested": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "sha256": "e5ff6fa6abcf7af1bd124d78afe84a02a41f4a7deee0cf26178c77b7bc5b627b",
+            "status": 200
+          },
+          "finding": "Die Bergbahnen verlinken für Adelboden Post–Gilbach–Geils direkt zur öffentlichen SBB-Auskunft. Die Webübersicht liefert keine separate Nummernplakette für diese Fahrten."
+        }
+      ],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "requested": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "sha256": "e5ff6fa6abcf7af1bd124d78afe84a02a41f4a7deee0cf26178c77b7bc5b627b",
+            "status": 200
+          },
+          "finding": "Die Bergbahnen verlinken für Adelboden Post–Gilbach–Geils direkt zur öffentlichen SBB-Auskunft. Die Webübersicht liefert keine separate Nummernplakette für diese Fahrten."
+        }
+      ],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://alpintrans.ch/wp-content/uploads/2026/05/Fahrplan.pdf",
+            "requested": "https://alpintrans.ch/wp-content/uploads/2026/05/Fahrplan.pdf",
+            "sha256": "b46eb4b06330696e3d4713296cacc5f3ecb530d4ac08958632109ab96ffafaa8",
+            "status": 200
+          },
+          "finding": "Die aktuelle Betreiberseite verlinkt den Sommerplan 2026. Er zeigt Hin- und Rückfahrt mit unterschiedlichen Farben, Grün und Gelb. Ein gemeinsames Linienfarbpaar geht daraus nicht hervor."
+        }
+      ],
+      "status": "default"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "service_days": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 47
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "service_days": {
+        "first": "20270621",
+        "last": "20271015",
+        "active_days": 85
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://bow.datacycle.cloud/assets/24_oev-inkl_geltungsbereich-jpg.jpeg",
+            "requested": "https://bow.datacycle.cloud/assets/24_oev-inkl_geltungsbereich-jpg.jpeg",
+            "sha256": "12687fab2e1805bc6126808292cf76c9c710df7b49894eabb39b42eb0eca1b39",
+            "status": 200
+          },
+          "finding": "Die Gstaad-Karte enthält die MOB-Haltestelle Rougemont. Die Gander-Linien fehlen in der Karte. Das Farbpaar stammt aus dem zugehörigen Fahrplan des Busbetreibers."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Les Allamans identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus."
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://bow.datacycle.cloud/assets/24_oev-inkl_geltungsbereich-jpg.jpeg",
+            "requested": "https://bow.datacycle.cloud/assets/24_oev-inkl_geltungsbereich-jpg.jpeg",
+            "sha256": "12687fab2e1805bc6126808292cf76c9c710df7b49894eabb39b42eb0eca1b39",
+            "status": 200
+          },
+          "finding": "Die Gstaad-Karte enthält die MOB-Haltestelle Rougemont. Die Gander-Linien fehlen in der Karte. Das Farbpaar stammt aus dem zugehörigen Fahrplan des Busbetreibers."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Flendruz identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus."
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "service_days": {
+        "first": "20270620",
+        "last": "20270925",
+        "active_days": 98
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "service_days": {
+        "first": "20270529",
+        "last": "20271003",
+        "active_days": 128
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 36
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20270912",
+        "active_days": 93
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "service_days": {
+        "first": "20261226",
+        "last": "20270926",
+        "active_days": 162
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+            "requested": "https://busalpin.ch/regionen/habkern-lombachalp/winter",
+            "sha256": "69fc8a76b13de74b166e7e8756ce2d69752846fa4cd15cef29c13d9146adb348",
+            "status": 200
+          },
+          "finding": "Bus alpin verlinkt für den aktuellen Winter weiterhin ausdrücklich den Prospekt 2025/26. Die derzeit begründete Schätzung besitzt noch keinen aktuellen zweiten Farbstand."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "service_days": {
+        "first": "20270626",
+        "last": "20271017",
+        "active_days": 46
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "service_days": {
+        "first": "20270626",
+        "last": "20271017",
+        "active_days": 57
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "service_days": {
+        "first": "20270606",
+        "last": "20271003",
+        "active_days": 7
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "service_days": {
+        "first": "20270118",
+        "last": "20270118",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+            "requested": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+            "sha256": "3c56fb5ef06633e8e0f26958fb46e0d8f25520cc1130a8015e54e145d8b9b5d5",
+            "status": 200
+          },
+          "finding": "Die offizielle Änderungsliste 2027 beschreibt die Regelangebote und ihre Anpassungen, ohne die gesuchten Sonder- oder Stadtbuskennungen farblich zu belegen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+            "requested": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+            "sha256": "3c56fb5ef06633e8e0f26958fb46e0d8f25520cc1130a8015e54e145d8b9b5d5",
+            "status": 200
+          },
+          "finding": "Die offizielle Änderungsliste 2027 beschreibt die Regelangebote und ihre Anpassungen, ohne die gesuchten Sonder- oder Stadtbuskennungen farblich zu belegen."
+        }
+      ],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "service_days": {
+        "first": "20270325",
+        "last": "20270325",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://unterwegs.sob.ch/de/stories/aktuelle-betriebsmeldungen",
+            "requested": "https://unterwegs.sob.ch/de/stories/aktuelle-betriebsmeldungen",
+            "sha256": "e71fb17eec15f4d27588c43f4cb5196cbea0474cfab2c5b3042571a7ededb8bd",
+            "status": 200
+          },
+          "finding": "Aktuelle Betriebsmeldungen der SOB. Die Einzelfahrten nach Locarno und Bellinzona am 25. März sind in dieser Übersicht noch nicht farblich ausgewiesen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-226-B-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "226"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270328",
+        "active_days": 98
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "official_badge",
+      "finding": "Der aktuelle gemeinsame Fahrplan von TMR und Salvan weist die Fahrten Le Tinderet 08.30 und Télécabine 09.18 derselben orangefarbenen Route zu. Fahrplantabellen und Netzplan haben eigene Farbtöne. Die App übernimmt das lesbare Farbpaar der zugehörigen Tabellenzeile."
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20270920",
+        "active_days": 59
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "service_days": {
+        "first": "20261227",
+        "last": "20270328",
+        "active_days": 44
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+            "requested": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+            "sha256": "3c56fb5ef06633e8e0f26958fb46e0d8f25520cc1130a8015e54e145d8b9b5d5",
+            "status": 200
+          },
+          "finding": "Die offizielle Änderungsliste 2027 beschreibt die Regelangebote und ihre Anpassungen, ohne die gesuchten Sonder- oder Stadtbuskennungen farblich zu belegen."
+        },
+        {
+          "source": {
+            "url": "https://oev.tg.ch/liniennetze.html/16968",
+            "requested": "https://oev.tg.ch/liniennetze.html/16968",
+            "sha256": "fb231c5bc10b6b243bdb6e50df230363a06c3e5a6b9ea5d590735c2c04c88a6c",
+            "status": 200
+          },
+          "finding": "Die kantonale Kartenübersicht bietet die Buslinien nach Takt an. Diese Darstellung gehört zum Angebotsplan und belegt kein öffentliches Linienzeichen 945 für die Arboner Rundfahrt."
+        }
+      ],
+      "status": "default"
+    },
+    "92-614-A-j27-1": {
+      "identity": [
+        "9028",
+        "700",
+        "614"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270329",
+        "active_days": 107
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "official_badge",
+      "finding": "Die Gemeinde gestaltet die Fahrplantabelle und den beschrifteten Streckenplan für Parkplatz Buogl bis Talstation mit demselben Farbpaar. Der erste Hinfahrtkurs und der Beginn des Rückfahrtangebots stimmen mit dem amtlichen GTFS überein."
+    },
+    "92-615-B-j27-1": {
+      "identity": [
+        "9028",
+        "700",
+        "615"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270329",
+        "active_days": 107
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "official_badge",
+      "finding": "Die Gemeinde gestaltet die Fahrplantabelle und den beschrifteten Streckenplan für Cresta Run bis Talstation mit demselben Farbpaar. Der erste Hinfahrtkurs und der Beginn des Rückfahrtangebots stimmen mit dem amtlichen GTFS überein."
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "requested": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+            "status": 200
+          },
+          "finding": "Der Veranstalter nennt den 14. März 2027 und kündigt den Spezialfahrplan von RhB und Bus für Anfang 2027 an. Für die betroffenen Sonderkurse ist dies die nächste angekündigte Primärquelle."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "service_days": {
+        "first": "20261225",
+        "last": "20270314",
+        "active_days": 11
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "requested": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+            "status": 200
+          },
+          "finding": "Der Veranstalter nennt den 14. März 2027 und kündigt den Spezialfahrplan von RhB und Bus für Anfang 2027 an. Für die betroffenen Sonderkurse ist dies die nächste angekündigte Primärquelle."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "requested": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+            "status": 200
+          },
+          "finding": "Der Veranstalter nennt den 14. März 2027 und kündigt den Spezialfahrplan von RhB und Bus für Anfang 2027 an. Für die betroffenen Sonderkurse ist dies die nächste angekündigte Primärquelle."
+        }
+      ],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "service_days": {
+        "first": "20270508",
+        "last": "20271024",
+        "active_days": 170
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "service_days": {
+        "first": "20270617",
+        "last": "20270926",
+        "active_days": 60
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-349-j27-1": {
+      "identity": [
+        "222",
+        "700",
+        "349"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20271017",
+        "active_days": 128
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated",
+      "finding": "Die Winterfahrten Molinis–Fatschel und zurück stehen unter dem dunkelpetrolfarbenen Hauptabschnitt mit weisser Schrift. Die selteneren Wochentage verwenden helleres Petrol. Die Wahl des Hauptabschnitts ist ein Schätzwert aus dem Regionalbusfahrplan."
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20271024",
+        "active_days": 135
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "requested": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "sha256": "e5ff6fa6abcf7af1bd124d78afe84a02a41f4a7deee0cf26178c77b7bc5b627b",
+            "status": 200
+          },
+          "finding": "Die Bergbahnen verlinken für Adelboden Post–Gilbach–Geils direkt zur öffentlichen SBB-Auskunft. Die Webübersicht liefert keine separate Nummernplakette für diese Fahrten."
+        }
+      ],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "service_days": {
+        "first": "20270703",
+        "last": "20271024",
+        "active_days": 64
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "service_days": {
+        "first": "20270703",
+        "last": "20271024",
+        "active_days": 64
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "service_days": {
+        "first": "20270703",
+        "last": "20271024",
+        "active_days": 64
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "service_days": {
+        "first": "20261231",
+        "last": "20261231",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.neuchatelville.ch/sortir-et-decouvrir/transport-et-deplacement/noctambus",
+            "requested": "https://www.neuchatelville.ch/sortir-et-decouvrir/transport-et-deplacement/noctambus",
+            "sha256": "3cf2285be7d76b8867d6944cf91130d41995749f2dfac2aeebc4d81c66f88906",
+            "status": 200
+          },
+          "finding": "Die Stadt zeigt den Noctambus und verweist auf Noctamrun. Die abweichende einmalige Silvesterfahrt B 16 ist darin nicht ausgewiesen."
+        }
+      ],
+      "status": "default"
+    },
+    "91-T4-j27-1": {
+      "identity": [
+        "83",
+        "106",
+        "T4"
+      ],
+      "service_days": {
+        "first": "20270529",
+        "last": "20271024",
+        "active_days": 149
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "service_days": {
+        "first": "20270502",
+        "last": "20271031",
+        "active_days": 15
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "requested": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+            "status": 200
+          },
+          "finding": "Der Veranstalter nennt den 14. März 2027 und kündigt den Spezialfahrplan von RhB und Bus für Anfang 2027 an. Für die betroffenen Sonderkurse ist dies die nächste angekündigte Primärquelle."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "requested": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+            "status": 200
+          },
+          "finding": "Der Veranstalter nennt den 14. März 2027 und kündigt den Spezialfahrplan von RhB und Bus für Anfang 2027 an. Für die betroffenen Sonderkurse ist dies die nächste angekündigte Primärquelle."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "requested": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "bccae06ed1b3cf72d06c35845e9a35b44f278923d163f95a9f5baaf2b7434c9a",
+            "status": 200
+          },
+          "finding": "Der Veranstalter nennt den 14. März 2027 und kündigt den Spezialfahrplan von RhB und Bus für Anfang 2027 an. Für die betroffenen Sonderkurse ist dies die nächste angekündigte Primärquelle."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "service_days": {
+        "first": "20270620",
+        "last": "20270620",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "service_days": {
+        "first": "20270416",
+        "last": "20270416",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "service_days": {
+        "first": "20270503",
+        "last": "20271128",
+        "active_days": 98
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "requested": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "sha256": "a19e3621d71cafde13cd6a2ba91fdbd12928aa0c54324ef16bb9d2ef8c6325fe",
+            "status": 200
+          },
+          "finding": "Das Bau- und Störungsportal wurde für die späteren geplanten Fahrten im Mai und Oktober geprüft. Eine konkrete Linienplakette für diese Fahrten ist derzeit dort nicht ausgewiesen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "service_days": {
+        "first": "20270503",
+        "last": "20271128",
+        "active_days": 98
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "requested": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "sha256": "a19e3621d71cafde13cd6a2ba91fdbd12928aa0c54324ef16bb9d2ef8c6325fe",
+            "status": 200
+          },
+          "finding": "Das Bau- und Störungsportal wurde für die späteren geplanten Fahrten im Mai und Oktober geprüft. Eine konkrete Linienplakette für diese Fahrten ist derzeit dort nicht ausgewiesen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "service_days": {
+        "first": "20271004",
+        "last": "20271128",
+        "active_days": 56
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "requested": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "sha256": "a19e3621d71cafde13cd6a2ba91fdbd12928aa0c54324ef16bb9d2ef8c6325fe",
+            "status": 200
+          },
+          "finding": "Das Bau- und Störungsportal wurde für die späteren geplanten Fahrten im Mai und Oktober geprüft. Eine konkrete Linienplakette für diese Fahrten ist derzeit dort nicht ausgewiesen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "service_days": {
+        "first": "20271004",
+        "last": "20271128",
+        "active_days": 56
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "requested": "https://www.mont-blanc-express.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+            "sha256": "a19e3621d71cafde13cd6a2ba91fdbd12928aa0c54324ef16bb9d2ef8c6325fe",
+            "status": 200
+          },
+          "finding": "Das Bau- und Störungsportal wurde für die späteren geplanten Fahrten im Mai und Oktober geprüft. Eine konkrete Linienplakette für diese Fahrten ist derzeit dort nicht ausgewiesen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 192
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "service_days": {
+        "first": "20270228",
+        "last": "20270302",
+        "active_days": 3
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [
+        {
+          "source": {
+            "url": "https://www.oebb.at/de/fahrplan/baustelleninformation",
+            "requested": "https://www.oebb.at/de/fahrplan/baustelleninformation",
+            "sha256": "a9a34edbec638e5e72aaef66db08b4b864833c2de1b4d447c3c743e16601f0c0",
+            "status": 200
+          },
+          "finding": "Die veröffentlichte Baustellenübersicht weist für den konkreten Kurs am 1. März noch keinen belegten ausführenden Betrieb aus."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "service_days": {
+        "first": "20270201",
+        "last": "20271031",
+        "active_days": 88
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20270204",
+        "last": "20270208",
+        "active_days": 2
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20270204",
+        "last": "20270204",
+        "active_days": 1
+      },
+      "previous_audit": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_findings": [],
+      "status": "default"
+    }
+  },
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_run_check": "passed",
+    "both_apps": {
+      "data_byte_identical": true,
+      "updated_routes_checked": 10,
+      "explicit_and_ojp_route_references": "passed",
+      "fixed_display_policies": "passed"
+    },
+    "published_pages": {
+      "index.html": {
+        "url": "https://mai-mkm.github.io/triemli-abfahrten-test/",
+        "status": 200,
+        "matches_live_release": true,
+        "sha256": "a8e946bd2fd3aca8243e93ce2ac7d59fccb579f868586c083ac35f52fa0e8d06"
+      },
+      "ojp/index.html": {
+        "url": "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/",
+        "status": 200,
+        "matches_live_release": true,
+        "sha256": "05ccd8dc33031144c8498a7817afcdc3fbc54fbca560d0b92d188c380a6eb71a"
+      },
+      "data/national-line-colors.json": {
+        "url": "https://mai-mkm.github.io/triemli-abfahrten-test/data/national-line-colors.json",
+        "status": 200,
+        "matches_live_release": true,
+        "sha256": "49dabe1a2a500c22624430fb61c0d863298274d06642c0615d512f4272d553f0"
+      },
+      "data/national-line-color-evidence.json": {
+        "url": "https://mai-mkm.github.io/triemli-abfahrten-test/data/national-line-color-evidence.json",
+        "status": 200,
+        "matches_live_release": true,
+        "sha256": "85f89cb7a98f2acb1ee7d9f767d8afd7f15206f4db54a8a41be8bc261446134e"
+      },
+      "ojp/data/national-line-colors.json": {
+        "url": "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/data/national-line-colors.json",
+        "status": 200,
+        "matches_live_release": true,
+        "sha256": "49dabe1a2a500c22624430fb61c0d863298274d06642c0615d512f4272d553f0"
+      },
+      "ojp/data/national-line-color-evidence.json": {
+        "url": "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/data/national-line-color-evidence.json",
+        "status": 200,
+        "matches_live_release": true,
+        "sha256": "85f89cb7a98f2acb1ee7d9f767d8afd7f15206f4db54a8a41be8bc261446134e"
+      }
+    }
+  },
+  "publication_status": "Die Änderungen sind für beide Test-Apps gemeinsam auf dem Prüfbranch vorbereitet. Die öffentlich ausgelieferte Freitagsversion wurde auf sechs Pfaden bestätigt."
+}
