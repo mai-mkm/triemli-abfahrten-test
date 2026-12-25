@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T00:48:52+01:00",
+  "generated_at": "2026-12-26T00:56:28+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "f974e391d713d583884754c77c7a3f8165272c22",
-  "basis": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+  "based_on_review_commit": "c397977865be076e9200449e20c8f4b563f38d68",
+  "basis": "docs/line-color-audits/2026-12-26-pany-numbered-line-continuity-review.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 269,
+  "confirmed_before_next_run": 272,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 79,
-  "open_route_count": 80,
-  "first_wave_cases": 79,
+  "open_case_count": 76,
+  "open_route_count": 77,
+  "first_wave_cases": 76,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 45,
   "gtfs_classification": {
-    "übriger Linienbestand": 69,
+    "übriger Linienbestand": 66,
     "GTFS-Extraverkehr": 6,
     "GTFS-Ersatzverkehr": 4
   },
@@ -2484,108 +2484,6 @@
       }
     },
     {
-      "operator": "7094",
-      "mode": "700",
-      "line": "226",
-      "open_routes": [
-        "92-226-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Luzein",
-      "status_by_route": {
-        "92-226-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-226-j27-1": {
-          "first": "20270703",
-          "last": "20271024",
-          "active_days": 64
-        }
-      },
-      "priority_score": 0,
-      "rank": 61,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-12"
-      }
-    },
-    {
-      "operator": "7094",
-      "mode": "700",
-      "line": "227",
-      "open_routes": [
-        "92-227-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Luzein",
-      "status_by_route": {
-        "92-227-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-227-j27-1": {
-          "first": "20270703",
-          "last": "20271024",
-          "active_days": 64
-        }
-      },
-      "priority_score": 0,
-      "rank": 62,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-12"
-      }
-    },
-    {
-      "operator": "7094",
-      "mode": "700",
-      "line": "228",
-      "open_routes": [
-        "92-228-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Luzein",
-      "status_by_route": {
-        "92-228-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-228-j27-1": {
-          "first": "20270703",
-          "last": "20271024",
-          "active_days": 64
-        }
-      },
-      "priority_score": 0,
-      "rank": 63,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-12"
-      }
-    },
-    {
       "operator": "792",
       "mode": "700",
       "line": "16",
@@ -2610,7 +2508,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 64,
+      "rank": 61,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
       "next_review": {
@@ -2644,7 +2542,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 65,
+      "rank": 62,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -2682,7 +2580,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 66,
+      "rank": 63,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2725,7 +2623,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 67,
+      "rank": 64,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2768,7 +2666,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 68,
+      "rank": 65,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2809,7 +2707,7 @@
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
       "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
-      "rank": 69,
+      "rank": 66,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
       "next_review": {
@@ -2846,7 +2744,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 70,
+      "rank": 67,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2884,7 +2782,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 71,
+      "rank": 68,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2919,7 +2817,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 72,
+      "rank": 69,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2953,7 +2851,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 73,
+      "rank": 70,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2988,7 +2886,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 74,
+      "rank": 71,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -3022,7 +2920,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 75,
+      "rank": 72,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -3055,7 +2953,7 @@
         }
       },
       "priority_score": -4,
-      "rank": 76,
+      "rank": 73,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -3089,7 +2987,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 77,
+      "rank": 74,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -3123,7 +3021,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 78,
+      "rank": 75,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -3164,7 +3062,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 79,
+      "rank": 76,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
       "next_review": {

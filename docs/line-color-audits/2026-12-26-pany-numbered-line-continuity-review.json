@@ -1,0 +1,1961 @@
+{
+  "checked_at": "2026-12-26T00:56:28+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 8610,
+  "active_review_time_seconds": null,
+  "review_baseline": "c397977865be076e9200449e20c8f4b563f38d68",
+  "previous_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Je drei Nummernschilder des offiziellen Pany–St. Antönien-Flyers für 2024, 2025 und 2026 visuell und mit Farbmessung verglichen.",
+    "Die öffentlich weiterhin verlinkte Ausgabe mit sämtlichen Kursnummern, Haltefolgen und Uhrzeiten der amtlichen GTFS-Ausgaben 2026 und 2027 abgeglichen."
+  ],
+  "summary": {
+    "initial_cases": 79,
+    "initial_variants": 80,
+    "variants_with_new_operator_evidence": 3,
+    "new_confirmed_color_cases": 3,
+    "new_estimates": 0,
+    "open_cases": 76,
+    "open_variants": 77,
+    "active_fallback_counts": {
+      "default": 30,
+      "estimated": 47
+    },
+    "weekly_confirmed": 272,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "routes": [
+        "92-226-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "routes": [
+        "92-227-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "routes": [
+        "92-228-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "before": {
+        "line": "226",
+        "status": "estimated",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "226",
+        "status": "official_badge",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#BCD7EE",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "type": "official_printed_line_designation",
+        "page": 1,
+        "published_label": "226",
+        "badge_text_bbox_pt": [
+          81.72,
+          139.59,
+          98.47,
+          150.63
+        ],
+        "sample_pixels": [
+          6124,
+          2432
+        ],
+        "matched_places": [
+          "St. Antönien, Platz",
+          "St. Antönien, Bärgli"
+        ],
+        "method": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus.",
+        "reference": {
+          "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+          "document_sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b"
+        },
+        "effective_source_period": {
+          "from": "2026-06-27",
+          "to": "2026-10-25"
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-07-03",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 64,
+        "destinations": [
+          "St. Antönien, Bärgli",
+          "St. Antönien, Platz"
+        ]
+      },
+      "before_estimate": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "type": "official_printed_line_designation",
+        "page": 1,
+        "published_label": "226",
+        "badge_text_bbox_pt": [
+          81.72,
+          139.59,
+          98.47,
+          150.63
+        ],
+        "sample_pixels": [
+          6124,
+          2432
+        ],
+        "matched_places": [
+          "St. Antönien, Platz",
+          "St. Antönien, Bärgli"
+        ],
+        "method": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus.",
+        "reference": {
+          "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+          "document_sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b"
+        },
+        "effective_source_period": {
+          "from": "2026-06-27",
+          "to": "2026-10-25"
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-07-03",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 64,
+        "destinations": [
+          "St. Antönien, Bärgli",
+          "St. Antönien, Platz"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_numbered_badge_unchanged_across_seasons",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "operator": "7094",
+        "mode": "700",
+        "line": "226",
+        "route_id": "92-226-j27-1",
+        "placement": {
+          "page": 1,
+          "numbered_mark": {
+            "line": "226",
+            "page": 1,
+            "bbox": [
+              79.72,
+              140.59,
+              102.92,
+              149.63
+            ],
+            "source_text_color": "#000000",
+            "rendered_palette": {
+              "#BCD7EE": 9875,
+              "#000000": 3237,
+              "#99AFC2": 45,
+              "#010101": 13,
+              "#B9D4EB": 10,
+              "#050506": 10,
+              "#93A8BA": 9,
+              "#2A3035": 8
+            }
+          },
+          "corridor": "St. Antönien, Platz–Bärgli",
+          "current_operator_source_edition": "2026"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b",
+            "currently_linked_public_timetable": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf"
+          },
+          {
+            "season": "2024",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2024.pdf",
+            "document_sha256": "27c75607362ae0b735abeb002a45dc191f178d792860412926be2a3e34ec611b",
+            "public_operator_archive": "https://web.archive.org/web/20240624033206/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "202066ec4ce79ff4e70dcd5857bbbc8114343f398958c19a49123b17a2865105",
+            "plan_validity": {
+              "start": "2024-06-29",
+              "end": "2024-10-20"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.9199829101562,
+                595.3200073242188
+              ],
+              "clip": [
+                77,
+                136,
+                105,
+                153
+              ],
+              "palette": {
+                "#BCD6ED": 25699,
+                "#000000": 3708,
+                "#8092A2": 91,
+                "#62707C": 60,
+                "#5D6A75": 44,
+                "#8497A7": 29,
+                "#8A9DAE": 25,
+                "#BBD5EC": 21,
+                "#596570": 20,
+                "#57636E": 17,
+                "#020303": 17,
+                "#AEC6DC": 16
+              }
+            }
+          },
+          {
+            "season": "2025",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2025.pdf",
+            "document_sha256": "3b38e25ccb0d698027d7d293c1f380c95073c0c773d796d83576a43580de2f14",
+            "public_operator_archive": "https://web.archive.org/web/20250814200656/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "b4d73471f023d8bae7941a9fea58a31c4e09099c9a89e7c7c6b032d949d9ac64",
+            "plan_validity": {
+              "start": "2025-06-28",
+              "end": "2025-10-19"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.9199829101562,
+                595.3200073242188
+              ],
+              "clip": [
+                77,
+                136,
+                105,
+                153
+              ],
+              "palette": {
+                "#BCD6ED": 25699,
+                "#000000": 3708,
+                "#8092A2": 91,
+                "#62707C": 60,
+                "#5D6A75": 44,
+                "#8497A7": 29,
+                "#8A9DAE": 25,
+                "#BBD5EC": 21,
+                "#596570": 20,
+                "#57636E": 17,
+                "#020303": 17,
+                "#AEC6DC": 16
+              }
+            }
+          },
+          {
+            "season": "2026",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+            "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+            "public_operator_archive": "https://web.archive.org/web/20260514204059/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "416978fde2cf8d61704fe31a8cb6a6de4f344add44bf3a991d3d2f709311b174",
+            "plan_validity": {
+              "start": "2026-06-27",
+              "end": "2026-10-25"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.919921875,
+                595.3198852539062
+              ],
+              "clip": [
+                77,
+                136,
+                105,
+                153
+              ],
+              "palette": {
+                "#BCD7EE": 26501,
+                "#000000": 3237,
+                "#99AFC2": 45,
+                "#010101": 13,
+                "#B9D4EB": 10,
+                "#050506": 10,
+                "#93A8BA": 9,
+                "#2A3035": 8,
+                "#121417": 8,
+                "#505C66": 8,
+                "#0C0E0F": 8,
+                "#050607": 8
+              }
+            }
+          },
+          {
+            "name": "Gemeinde Luzein",
+            "agency_id": "7094",
+            "gtfs_route_type": "700",
+            "2026_archive": "20261128",
+            "2027_archive": "20261219",
+            "same_operator_stops_courses_and_departure_times": {
+              "same_operator": true,
+              "same_active_stops": true,
+              "same_departure_pattern": true,
+              "same_numbered_courses_and_times": true,
+              "old_trip_count": 56,
+              "current_trip_count": 56,
+              "old_schedule_profiles": 2,
+              "new_schedule_profiles": 2,
+              "changed_times_old": [],
+              "changed_times_current": []
+            },
+            "2026_gtfs_members_crc32": {
+              "trips.txt": "960c54ed",
+              "stop_times.txt": "500ab55d"
+            },
+            "2027_gtfs_members_crc32": {
+              "trips.txt": "7549596e",
+              "stop_times.txt": "15437ab1"
+            },
+            "current_gtfs_route_id": "92-226-j27-1",
+            "last_previous_gtfs_route_id": "92-226-j26-1"
+          }
+        ],
+        "method": "Bus alpin zeigt die Nummer 226 auf St. Antönien, Platz–Bärgli seit 2024 durchgängig schwarz auf einem hellblauen Linienzeichen. Der Betreiber verlinkt die PDF-Fassung 2026 weiterhin direkt. Zwischen den amtlichen Fahrplanexporten 2026 und 2027 stimmen Gemeinde Luzein, alle Haltefolgen, Kursnummern und Uhrzeiten dieser Linie überein. Der Nachweis verwendet den präzisen RGB-Wert der jüngsten offiziell verlinkten Ausgabe. Die beiden älteren Rasterausgaben weisen eine RGB-Abweichung von jeweils einem Schritt im Grün- und Blaukanal auf.",
+        "service_days": {
+          "first": "20270703",
+          "last": "20271024",
+          "active_days": 64
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-226.1.TA.3.j27",
+            "course": "822601",
+            "departure": "2027-07-03T07:45:00+02:00",
+            "station": "St. Antönien, Platz",
+            "destination": "St. Antönien, Bärgli",
+            "stops": [
+              "St. Antönien, Platz",
+              "St. Antönien, Abzw. Michelshof",
+              "St. Antönien, Aschüel",
+              "St. Antönien, Älpli",
+              "St. Antönien, Bärgli"
+            ]
+          },
+          {
+            "trip": ".ojp-92-226.1.TA.39.j27",
+            "course": "822602",
+            "departure": "2027-07-03T08:07:00+02:00",
+            "station": "St. Antönien, Bärgli",
+            "destination": "St. Antönien, Platz",
+            "stops": [
+              "St. Antönien, Bärgli",
+              "St. Antönien, Älpli",
+              "St. Antönien, Aschüel",
+              "St. Antönien, Abzw. Michelshof",
+              "St. Antönien, Platz"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "source_editions": {
+            "2024": {
+              "start": "2024-06-29",
+              "end": "2024-10-20"
+            },
+            "2025": {
+              "start": "2025-06-28",
+              "end": "2025-10-19"
+            },
+            "2026": {
+              "start": "2026-06-27",
+              "end": "2026-10-25"
+            }
+          },
+          "continuity_applies_to_gtfs_season": "2027"
+        }
+      }
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "before": {
+        "line": "227",
+        "status": "estimated",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "227",
+        "status": "official_badge",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#BCD7EE",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "type": "official_printed_line_designation",
+        "page": 1,
+        "published_label": "227",
+        "badge_text_bbox_pt": [
+          486.19,
+          133.59,
+          502.94,
+          144.63
+        ],
+        "sample_pixels": [
+          6445,
+          2185
+        ],
+        "matched_places": [
+          "St. Antönien, Sagaris",
+          "St. Antönien, Partnun Alpenrösli"
+        ],
+        "method": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus.",
+        "reference": {
+          "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+          "document_sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b"
+        },
+        "effective_source_period": {
+          "from": "2026-06-27",
+          "to": "2026-10-25"
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-07-03",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 64,
+        "destinations": [
+          "St. Antönien, Sagaris",
+          "St. Antönien,PartnunAlpenrösli"
+        ]
+      },
+      "before_estimate": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "type": "official_printed_line_designation",
+        "page": 1,
+        "published_label": "227",
+        "badge_text_bbox_pt": [
+          486.19,
+          133.59,
+          502.94,
+          144.63
+        ],
+        "sample_pixels": [
+          6445,
+          2185
+        ],
+        "matched_places": [
+          "St. Antönien, Sagaris",
+          "St. Antönien, Partnun Alpenrösli"
+        ],
+        "method": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus.",
+        "reference": {
+          "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+          "document_sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b"
+        },
+        "effective_source_period": {
+          "from": "2026-06-27",
+          "to": "2026-10-25"
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-07-03",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 64,
+        "destinations": [
+          "St. Antönien, Sagaris",
+          "St. Antönien,PartnunAlpenrösli"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_numbered_badge_unchanged_across_seasons",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "operator": "7094",
+        "mode": "700",
+        "line": "227",
+        "route_id": "92-227-j27-1",
+        "placement": {
+          "page": 1,
+          "numbered_mark": {
+            "line": "227",
+            "page": 1,
+            "bbox": [
+              484.19,
+              134.59,
+              507.36,
+              143.63
+            ],
+            "source_text_color": "#000000",
+            "rendered_palette": {
+              "#BCD7EE": 10190,
+              "#000000": 2924,
+              "#99AFC2": 44,
+              "#262B30": 32,
+              "#B6D1E7": 29,
+              "#010101": 12,
+              "#B9D4EB": 11,
+              "#050506": 8
+            }
+          },
+          "corridor": "St. Antönien, Sagaris–Partnun Alpenrösli",
+          "current_operator_source_edition": "2026"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b",
+            "currently_linked_public_timetable": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf"
+          },
+          {
+            "season": "2024",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2024.pdf",
+            "document_sha256": "27c75607362ae0b735abeb002a45dc191f178d792860412926be2a3e34ec611b",
+            "public_operator_archive": "https://web.archive.org/web/20240624033206/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "202066ec4ce79ff4e70dcd5857bbbc8114343f398958c19a49123b17a2865105",
+            "plan_validity": {
+              "start": "2024-06-29",
+              "end": "2024-10-20"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.9199829101562,
+                595.3200073242188
+              ],
+              "clip": [
+                482,
+                130,
+                508,
+                148
+              ],
+              "palette": {
+                "#BCD6ED": 25809,
+                "#000000": 3209,
+                "#8496A6": 95,
+                "#5E6B77": 56,
+                "#58646F": 53,
+                "#131618": 44,
+                "#8B9EAF": 43,
+                "#AEC6DB": 28,
+                "#65737F": 26,
+                "#5D6A75": 23,
+                "#B9D2E9": 23,
+                "#0D0F11": 17
+              }
+            }
+          },
+          {
+            "season": "2025",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2025.pdf",
+            "document_sha256": "3b38e25ccb0d698027d7d293c1f380c95073c0c773d796d83576a43580de2f14",
+            "public_operator_archive": "https://web.archive.org/web/20250814200656/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "b4d73471f023d8bae7941a9fea58a31c4e09099c9a89e7c7c6b032d949d9ac64",
+            "plan_validity": {
+              "start": "2025-06-28",
+              "end": "2025-10-19"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.9199829101562,
+                595.3200073242188
+              ],
+              "clip": [
+                482,
+                130,
+                508,
+                148
+              ],
+              "palette": {
+                "#BCD6ED": 25809,
+                "#000000": 3209,
+                "#8496A6": 95,
+                "#5E6B77": 56,
+                "#58646F": 53,
+                "#131618": 44,
+                "#8B9EAF": 43,
+                "#AEC6DB": 28,
+                "#65737F": 26,
+                "#5D6A75": 23,
+                "#B9D2E9": 23,
+                "#0D0F11": 17
+              }
+            }
+          },
+          {
+            "season": "2026",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+            "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+            "public_operator_archive": "https://web.archive.org/web/20260514204059/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "416978fde2cf8d61704fe31a8cb6a6de4f344add44bf3a991d3d2f709311b174",
+            "plan_validity": {
+              "start": "2026-06-27",
+              "end": "2026-10-25"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.919921875,
+                595.3198852539062
+              ],
+              "clip": [
+                482,
+                130,
+                508,
+                148
+              ],
+              "palette": {
+                "#BCD7EE": 26378,
+                "#000000": 2924,
+                "#99AFC2": 44,
+                "#262B30": 32,
+                "#B6D1E7": 29,
+                "#010101": 12,
+                "#B9D4EB": 11,
+                "#050506": 8,
+                "#BBD6ED": 8,
+                "#A8C0D4": 8,
+                "#3A434A": 7,
+                "#AAC2D7": 7
+              }
+            }
+          },
+          {
+            "name": "Gemeinde Luzein",
+            "agency_id": "7094",
+            "gtfs_route_type": "700",
+            "2026_archive": "20261128",
+            "2027_archive": "20261219",
+            "same_operator_stops_courses_and_departure_times": {
+              "same_operator": true,
+              "same_active_stops": true,
+              "same_departure_pattern": true,
+              "same_numbered_courses_and_times": true,
+              "old_trip_count": 42,
+              "current_trip_count": 42,
+              "old_schedule_profiles": 2,
+              "new_schedule_profiles": 2,
+              "changed_times_old": [],
+              "changed_times_current": []
+            },
+            "2026_gtfs_members_crc32": {
+              "trips.txt": "960c54ed",
+              "stop_times.txt": "500ab55d"
+            },
+            "2027_gtfs_members_crc32": {
+              "trips.txt": "7549596e",
+              "stop_times.txt": "15437ab1"
+            },
+            "current_gtfs_route_id": "92-227-j27-1",
+            "last_previous_gtfs_route_id": "92-227-j26-1"
+          }
+        ],
+        "method": "Bus alpin zeigt die Nummer 227 auf St. Antönien, Sagaris–Partnun Alpenrösli seit 2024 durchgängig schwarz auf einem hellblauen Linienzeichen. Der Betreiber verlinkt die PDF-Fassung 2026 weiterhin direkt. Zwischen den amtlichen Fahrplanexporten 2026 und 2027 stimmen Gemeinde Luzein, alle Haltefolgen, Kursnummern und Uhrzeiten dieser Linie überein. Der Nachweis verwendet den präzisen RGB-Wert der jüngsten offiziell verlinkten Ausgabe. Die beiden älteren Rasterausgaben weisen eine RGB-Abweichung von jeweils einem Schritt im Grün- und Blaukanal auf.",
+        "service_days": {
+          "first": "20270703",
+          "last": "20271024",
+          "active_days": 64
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-227.1.TA.9.j27",
+            "course": "822701",
+            "departure": "2027-07-03T08:57:00+02:00",
+            "station": "St. Antönien, Sagaris",
+            "destination": "St. Antönien,PartnunAlpenrösli",
+            "stops": [
+              "St. Antönien, Sagaris",
+              "St. Antönien, Garstett P6",
+              "St. Antönien, Äbi",
+              "St. Antönien, Partnun Sulzfluh",
+              "St. Antönien,PartnunAlpenrösli"
+            ]
+          },
+          {
+            "trip": ".ojp-92-227.1.TA.22.j27",
+            "course": "822702",
+            "departure": "2027-07-03T09:05:00+02:00",
+            "station": "St. Antönien,PartnunAlpenrösli",
+            "destination": "St. Antönien, Sagaris",
+            "stops": [
+              "St. Antönien,PartnunAlpenrösli",
+              "St. Antönien, Partnun Sulzfluh",
+              "St. Antönien, Äbi",
+              "St. Antönien, Garstett P6",
+              "St. Antönien, Sagaris"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "source_editions": {
+            "2024": {
+              "start": "2024-06-29",
+              "end": "2024-10-20"
+            },
+            "2025": {
+              "start": "2025-06-28",
+              "end": "2025-10-19"
+            },
+            "2026": {
+              "start": "2026-06-27",
+              "end": "2026-10-25"
+            }
+          },
+          "continuity_applies_to_gtfs_season": "2027"
+        }
+      }
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "before": {
+        "line": "228",
+        "status": "estimated",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "228",
+        "status": "official_badge",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#BCD7EE",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "type": "official_printed_line_designation",
+        "page": 1,
+        "published_label": "228",
+        "badge_text_bbox_pt": [
+          486.79,
+          359.24,
+          503.54,
+          370.28
+        ],
+        "sample_pixels": [
+          5996,
+          2545
+        ],
+        "matched_places": [
+          "St. Antönien, Rüti",
+          "St. Antönien, Gafia Edelweiss"
+        ],
+        "method": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus.",
+        "reference": {
+          "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+          "document_sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b"
+        },
+        "effective_source_period": {
+          "from": "2026-06-27",
+          "to": "2026-10-25"
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-07-03",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 64,
+        "destinations": [
+          "St. Antönien, Gafia Edelweiss",
+          "St. Antönien, Rüti"
+        ]
+      },
+      "before_estimate": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "type": "official_printed_line_designation",
+        "page": 1,
+        "published_label": "228",
+        "badge_text_bbox_pt": [
+          486.79,
+          359.24,
+          503.54,
+          370.28
+        ],
+        "sample_pixels": [
+          5996,
+          2545
+        ],
+        "matched_places": [
+          "St. Antönien, Rüti",
+          "St. Antönien, Gafia Edelweiss"
+        ],
+        "method": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus.",
+        "reference": {
+          "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+          "document_sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b"
+        },
+        "effective_source_period": {
+          "from": "2026-06-27",
+          "to": "2026-10-25"
+        },
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-07-03",
+        "last_service_date": "2027-10-24",
+        "scheduled_service_days": 64,
+        "destinations": [
+          "St. Antönien, Gafia Edelweiss",
+          "St. Antönien, Rüti"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_numbered_badge_unchanged_across_seasons",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+        "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+        "operator": "7094",
+        "mode": "700",
+        "line": "228",
+        "route_id": "92-228-j27-1",
+        "placement": {
+          "page": 1,
+          "numbered_mark": {
+            "line": "228",
+            "page": 1,
+            "bbox": [
+              484.79,
+              360.24,
+              507.96,
+              369.28
+            ],
+            "source_text_color": "#000000",
+            "rendered_palette": {
+              "#BCD7EE": 9634,
+              "#000000": 3365,
+              "#99AFC2": 45,
+              "#010101": 14,
+              "#BBD6ED": 12,
+              "#B9D4EB": 10,
+              "#0F1113": 10,
+              "#0C0E0F": 9
+            }
+          },
+          "corridor": "St. Antönien, Rüti–Gafia Edelweiss",
+          "current_operator_source_edition": "2026"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "sha256": "369ceb2a26ed20cd01bd10173452a7994a96d601700ca14f7fbaf1a540f22b3b",
+            "currently_linked_public_timetable": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf"
+          },
+          {
+            "season": "2024",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2024.pdf",
+            "document_sha256": "27c75607362ae0b735abeb002a45dc191f178d792860412926be2a3e34ec611b",
+            "public_operator_archive": "https://web.archive.org/web/20240624033206/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "202066ec4ce79ff4e70dcd5857bbbc8114343f398958c19a49123b17a2865105",
+            "plan_validity": {
+              "start": "2024-06-29",
+              "end": "2024-10-20"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.9199829101562,
+                595.3200073242188
+              ],
+              "clip": [
+                483,
+                356,
+                510,
+                374
+              ],
+              "palette": {
+                "#BCD6ED": 26530,
+                "#000000": 3595,
+                "#798A99": 112,
+                "#6F7F8C": 78,
+                "#748493": 32,
+                "#BAD4EB": 22,
+                "#1B1E22": 20,
+                "#010101": 17,
+                "#BBD5EC": 17,
+                "#020202": 17,
+                "#31383E": 17,
+                "#040505": 17
+              }
+            }
+          },
+          {
+            "season": "2025",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2025.pdf",
+            "document_sha256": "3b38e25ccb0d698027d7d293c1f380c95073c0c773d796d83576a43580de2f14",
+            "public_operator_archive": "https://web.archive.org/web/20250814200656/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "b4d73471f023d8bae7941a9fea58a31c4e09099c9a89e7c7c6b032d949d9ac64",
+            "plan_validity": {
+              "start": "2025-06-28",
+              "end": "2025-10-19"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.9199829101562,
+                595.3200073242188
+              ],
+              "clip": [
+                483,
+                356,
+                510,
+                374
+              ],
+              "palette": {
+                "#BCD6ED": 26530,
+                "#000000": 3595,
+                "#798A99": 112,
+                "#6F7F8C": 78,
+                "#748493": 32,
+                "#BAD4EB": 22,
+                "#1B1E22": 20,
+                "#010101": 17,
+                "#BBD5EC": 17,
+                "#020202": 17,
+                "#31383E": 17,
+                "#040505": 17
+              }
+            }
+          },
+          {
+            "season": "2026",
+            "official_plan_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+            "document_sha256": "7100a9e6660744652d9b97d30339b0e5a78d08b406b3df6e3910d21347234ded",
+            "public_operator_archive": "https://web.archive.org/web/20260514204059/https://busalpin.ch/regionen/pany-st-antoenien/sommer",
+            "operator_archive_sha256": "416978fde2cf8d61704fe31a8cb6a6de4f344add44bf3a991d3d2f709311b174",
+            "plan_validity": {
+              "start": "2026-06-27",
+              "end": "2026-10-25"
+            },
+            "rendered_number_sample": {
+              "page_points": [
+                0.0,
+                0.0,
+                841.919921875,
+                595.3198852539062
+              ],
+              "clip": [
+                483,
+                356,
+                510,
+                374
+              ],
+              "palette": {
+                "#BCD7EE": 26542,
+                "#000000": 3365,
+                "#EDF4FA": 216,
+                "#FFFFFF": 216,
+                "#99AFC2": 45,
+                "#010101": 14,
+                "#BBD6ED": 12,
+                "#B9D4EB": 10,
+                "#0F1113": 10,
+                "#0C0E0F": 9,
+                "#A8C0D4": 9,
+                "#121417": 8
+              }
+            }
+          },
+          {
+            "name": "Gemeinde Luzein",
+            "agency_id": "7094",
+            "gtfs_route_type": "700",
+            "2026_archive": "20261128",
+            "2027_archive": "20261219",
+            "same_operator_stops_courses_and_departure_times": {
+              "same_operator": true,
+              "same_active_stops": true,
+              "same_departure_pattern": true,
+              "same_numbered_courses_and_times": true,
+              "old_trip_count": 14,
+              "current_trip_count": 14,
+              "old_schedule_profiles": 2,
+              "new_schedule_profiles": 2,
+              "changed_times_old": [],
+              "changed_times_current": []
+            },
+            "2026_gtfs_members_crc32": {
+              "trips.txt": "960c54ed",
+              "stop_times.txt": "500ab55d"
+            },
+            "2027_gtfs_members_crc32": {
+              "trips.txt": "7549596e",
+              "stop_times.txt": "15437ab1"
+            },
+            "current_gtfs_route_id": "92-228-j27-1",
+            "last_previous_gtfs_route_id": "92-228-j26-1"
+          }
+        ],
+        "method": "Bus alpin zeigt die Nummer 228 auf St. Antönien, Rüti–Gafia Edelweiss seit 2024 durchgängig schwarz auf einem hellblauen Linienzeichen. Der Betreiber verlinkt die PDF-Fassung 2026 weiterhin direkt. Zwischen den amtlichen Fahrplanexporten 2026 und 2027 stimmen Gemeinde Luzein, alle Haltefolgen, Kursnummern und Uhrzeiten dieser Linie überein. Der Nachweis verwendet den präzisen RGB-Wert der jüngsten offiziell verlinkten Ausgabe. Die beiden älteren Rasterausgaben weisen eine RGB-Abweichung von jeweils einem Schritt im Grün- und Blaukanal auf.",
+        "service_days": {
+          "first": "20270703",
+          "last": "20271024",
+          "active_days": 64
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-228.1.TA.6.j27",
+            "course": "822801",
+            "departure": "2027-07-03T11:50:00+02:00",
+            "station": "St. Antönien, Rüti",
+            "destination": "St. Antönien, Gafia Edelweiss",
+            "stops": [
+              "St. Antönien, Rüti",
+              "St. Antönien, Gafia Dörfji",
+              "St. Antönien, Gafia Edelweiss"
+            ]
+          },
+          {
+            "trip": ".ojp-92-228.1.TA.8.j27",
+            "course": "822802",
+            "departure": "2027-07-03T13:20:00+02:00",
+            "station": "St. Antönien, Gafia Edelweiss",
+            "destination": "St. Antönien, Rüti",
+            "stops": [
+              "St. Antönien, Gafia Edelweiss",
+              "St. Antönien, Gafia Dörfji",
+              "St. Antönien, Rüti"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "source_editions": {
+            "2024": {
+              "start": "2024-06-29",
+              "end": "2024-10-20"
+            },
+            "2025": {
+              "start": "2025-06-28",
+              "end": "2025-10-19"
+            },
+            "2026": {
+              "start": "2026-06-27",
+              "end": "2026-10-25"
+            }
+          },
+          "continuity_applies_to_gtfs_season": "2027"
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Bus alpin zeigt die Nummer 226 auf St. Antönien, Platz–Bärgli seit 2024 durchgängig schwarz auf einem hellblauen Linienzeichen. Der Betreiber verlinkt die PDF-Fassung 2026 weiterhin direkt. Zwischen den amtlichen Fahrplanexporten 2026 und 2027 stimmen Gemeinde Luzein, alle Haltefolgen, Kursnummern und Uhrzeiten dieser Linie überein. Der Nachweis verwendet den präzisen RGB-Wert der jüngsten offiziell verlinkten Ausgabe. Die beiden älteren Rasterausgaben weisen eine RGB-Abweichung von jeweils einem Schritt im Grün- und Blaukanal auf."
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Bus alpin zeigt die Nummer 227 auf St. Antönien, Sagaris–Partnun Alpenrösli seit 2024 durchgängig schwarz auf einem hellblauen Linienzeichen. Der Betreiber verlinkt die PDF-Fassung 2026 weiterhin direkt. Zwischen den amtlichen Fahrplanexporten 2026 und 2027 stimmen Gemeinde Luzein, alle Haltefolgen, Kursnummern und Uhrzeiten dieser Linie überein. Der Nachweis verwendet den präzisen RGB-Wert der jüngsten offiziell verlinkten Ausgabe. Die beiden älteren Rasterausgaben weisen eine RGB-Abweichung von jeweils einem Schritt im Grün- und Blaukanal auf."
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Bus alpin zeigt die Nummer 228 auf St. Antönien, Rüti–Gafia Edelweiss seit 2024 durchgängig schwarz auf einem hellblauen Linienzeichen. Der Betreiber verlinkt die PDF-Fassung 2026 weiterhin direkt. Zwischen den amtlichen Fahrplanexporten 2026 und 2027 stimmen Gemeinde Luzein, alle Haltefolgen, Kursnummern und Uhrzeiten dieser Linie überein. Der Nachweis verwendet den präzisen RGB-Wert der jüngsten offiziell verlinkten Ausgabe. Die beiden älteren Rasterausgaben weisen eine RGB-Abweichung von jeweils einem Schritt im Grün- und Blaukanal auf."
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": {
+    "numbered_labels_independently_rendered": 9,
+    "comparison_whole_season_gtfs": true,
+    "active_2027_years_pass_comparison": {
+      "226": {
+        "same_operator": true,
+        "same_active_stops": true,
+        "same_departure_pattern": true,
+        "same_numbered_courses_and_times": true,
+        "old_trip_count": 56,
+        "current_trip_count": 56,
+        "old_schedule_profiles": 2,
+        "new_schedule_profiles": 2,
+        "changed_times_old": [],
+        "changed_times_current": []
+      },
+      "227": {
+        "same_operator": true,
+        "same_active_stops": true,
+        "same_departure_pattern": true,
+        "same_numbered_courses_and_times": true,
+        "old_trip_count": 42,
+        "current_trip_count": 42,
+        "old_schedule_profiles": 2,
+        "new_schedule_profiles": 2,
+        "changed_times_old": [],
+        "changed_times_current": []
+      },
+      "228": {
+        "same_operator": true,
+        "same_active_stops": true,
+        "same_departure_pattern": true,
+        "same_numbered_courses_and_times": true,
+        "old_trip_count": 14,
+        "current_trip_count": 14,
+        "old_schedule_profiles": 2,
+        "new_schedule_profiles": 2,
+        "changed_times_old": [],
+        "changed_times_current": []
+      }
+    }
+  },
+  "following_pass": {
+    "recheck": "Einen später erscheinenden Flyer 2027 gegen die dokumentierten, bereits nachgewiesenen Werte abgleichen."
+  },
+  "verification": {
+    "npm_test": "8 passed",
+    "npm_run_check": "passed",
+    "both_catalogs_and_evidence_identical": true,
+    "targeted_runtime_route_checks_each_app": 4734,
+    "current_phase_published": false
+  }
+}
