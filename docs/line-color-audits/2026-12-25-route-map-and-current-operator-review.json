@@ -1,0 +1,4254 @@
+{
+  "checked_at": "2026-12-25T21:13:02+01:00",
+  "started_at": "2026-12-25T19:53:43+00:00",
+  "measured_research_elapsed_seconds": 1159,
+  "active_review_time_seconds": null,
+  "review_baseline": "80bf6d381b9c884034f6531769881ecbba7f35b6",
+  "published_baseline": "0f30b182bd4c474c553f31742513872c5f25fb85",
+  "previous_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+  "scope": [
+    "Aktuelle Betreiber-Web-Apps und die dort verlinkten Originaldokumente.",
+    "Ältere schematische Liniennetze, Linien- und Haltestellensymbole in touristischen Fahrgastkarten und die heutigen Fahrtdaten.",
+    "Abgleich der Geometrie und der Farben mit der Gültigkeit je Linie. Prüfung auf verwechselbare Liniennummern in öffentlichen Kartendaten."
+  ],
+  "summary": {
+    "cases_reviewed": 95,
+    "variants_reviewed": 96,
+    "new_confirmed_color_cases": 2,
+    "new_estimates": 4,
+    "open_cases": 93,
+    "open_variants": 94,
+    "active_fallback_counts": {
+      "default": 66,
+      "estimated": 28
+    },
+    "weekly_goal": 200,
+    "weekly_confirmed": 255,
+    "archived_field_sources_from_prior_pass": 50,
+    "supplementary_public_map_route_relations_screened": 297
+  },
+  "incremental_feed_checks": {
+    "national": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "comparison": {
+        "agency.txt": {
+          "previous": "95702a19",
+          "current": "95702a19",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "da830e14",
+          "current": "da830e14",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "7549596e",
+          "current": "7549596e",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "a7280eed",
+          "current": "a7280eed",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "8243d777",
+          "current": "8243d777",
+          "same": true
+        }
+      }
+    },
+    "zurich": {
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+      "comparison": {
+        "agency.txt": {
+          "previous": "f3fb85db",
+          "current": "f3fb85db",
+          "same": true
+        },
+        "routes.txt": {
+          "previous": "b2208900",
+          "current": "b2208900",
+          "same": true
+        },
+        "trips.txt": {
+          "previous": "529ad13a",
+          "current": "529ad13a",
+          "same": true
+        },
+        "calendar.txt": {
+          "previous": "b1ed8a67",
+          "current": "b1ed8a67",
+          "same": true
+        },
+        "calendar_dates.txt": {
+          "previous": "44f994ad",
+          "current": "44f994ad",
+          "same": true
+        }
+      }
+    }
+  },
+  "atlas_v3": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "result": "Kein öffentlich lesbarer V3-Export gefunden",
+    "probes": [
+      "https://data.opentransportdata.swiss/en/dataset/?q=line-v3",
+      "https://data.opentransportdata.swiss/en/dataset/?q=SLNID+Integration&res_format=CSV"
+    ]
+  },
+  "source_revision_check": {
+    "same": 56
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7062",
+        "700",
+        "170"
+      ],
+      "routes": [
+        "92-170-B-j27-1"
+      ],
+      "outcome": "official_badge"
+    },
+    {
+      "identity": [
+        "7062",
+        "700",
+        "171"
+      ],
+      "routes": [
+        "92-171-A-j27-1"
+      ],
+      "outcome": "official_badge"
+    }
+  ],
+  "route_changes": {
+    "92-170-B-j27-1": {
+      "identity": [
+        "7062",
+        "700",
+        "170"
+      ],
+      "before": {
+        "line": "170",
+        "status": "estimated",
+        "colors": [
+          "#E1EEF7",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "170",
+        "status": "official_badge",
+        "colors": [
+          "#B3DCF3",
+          "#221F1F"
+        ]
+      },
+      "previous_effective_colors": [
+        "#E1EEF7",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.170.pdf",
+          "document_sha256": "323f219824811e7aac29bcd8147b7db68050af49a1c1360ddea124d02c55d9cb"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            380,
+            299,
+            516
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#E1EEF7": 35258
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 170 eine eigene Fahrplantabelle in Hellblau mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Tobogganing Park",
+          "Leysin, Central Résidence"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Tobogganing Park",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.8.j27",
+            "course": "17001",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+07%3A33&limit=28",
+            "response_sha256": "a8c84085b282e09d522db60ced65a1bdef173fd6e2de8bdccddebcf21ab6c70d",
+            "observation": {
+              "name": "017001",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, Tobogganing Park",
+              "time": "2026-12-24T07:36:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Tobogganing Park",
+            "trip": ".ojp-92-170-B.1.TA.28.j27",
+            "course": "17021",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Tobogganing+Park&datetime=2026-12-24+07%3A43&limit=28",
+            "response_sha256": "aa60d6aac826bf40fa6eb2b0c264dcebbc43b58362c14c4d7d57daebef0c025d",
+            "observation": {
+              "name": "017021",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T07:46:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.2.j27",
+            "course": "17015",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+09%3A20&limit=28",
+            "response_sha256": "e1b7dd9c69c2e653c701b5376ff5c0cb6e03981c09b0882dc5a3f8fd55b0b052",
+            "observation": {
+              "name": "017015",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T09:23:00+0100"
+            }
+          }
+        ]
+      },
+      "before_estimate": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.170.pdf",
+          "document_sha256": "323f219824811e7aac29bcd8147b7db68050af49a1c1360ddea124d02c55d9cb"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            380,
+            299,
+            516
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#E1EEF7": 35258
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 170 eine eigene Fahrplantabelle in Hellblau mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Tobogganing Park",
+          "Leysin, Central Résidence"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Tobogganing Park",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.8.j27",
+            "course": "17001",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+07%3A33&limit=28",
+            "response_sha256": "a8c84085b282e09d522db60ced65a1bdef173fd6e2de8bdccddebcf21ab6c70d",
+            "observation": {
+              "name": "017001",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, Tobogganing Park",
+              "time": "2026-12-24T07:36:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Tobogganing Park",
+            "trip": ".ojp-92-170-B.1.TA.28.j27",
+            "course": "17021",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Tobogganing+Park&datetime=2026-12-24+07%3A43&limit=28",
+            "response_sha256": "aa60d6aac826bf40fa6eb2b0c264dcebbc43b58362c14c4d7d57daebef0c025d",
+            "observation": {
+              "name": "017021",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T07:46:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-170-B.1.TA.2.j27",
+            "course": "17015",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+09%3A20&limit=28",
+            "response_sha256": "e1b7dd9c69c2e653c701b5376ff5c0cb6e03981c09b0882dc5a3f8fd55b0b052",
+            "observation": {
+              "name": "017015",
+              "category": "B",
+              "number": "170",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T09:23:00+0100"
+            }
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://tpc.ch/wp-content/uploads/Bus-navette-Leysin-26-27.pdf",
+        "operator_index": {
+          "url": "https://tpc.ch/voyager/horaires-a-telecharger/",
+          "requested": "https://tpc.ch/voyager/horaires-a-telecharger/",
+          "sha256": "ec8174931578a7bbb6812c53fd58d74cf2195b2fdf0965e97d8e8e35432c9f21",
+          "status": 200
+        },
+        "document_sha256": "4713dc08ad4180d5bd0872d4cbb15bbdb2740aa3c5db6e15d9149ad55323bb82",
+        "route_id": "92-170-B-j27-1",
+        "operator": "7062",
+        "mode": "700",
+        "line": "170",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "method": "Aktuelle öffentliche Gestaltung der klar nummerierten Linie 170: blaue Streckendarstellung mit demselben Liniennamen und separat zugeordneten blauen Fahrplantabellen mit dunkler Schrift. Das kräftigere Blau der abwechselnden Tabellenzeilen bildet den App-Hintergrund.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "table_crop": {
+            "bbox_points": [
+              61,
+              353,
+              98,
+              363
+            ],
+            "rendered_palette_pixels": {
+              "#B3DCF3": 11939,
+              "#221F1F": 1136,
+              "#6F8490": 222,
+              "#8DAABB": 2,
+              "#242223": 1,
+              "#87A3B4": 1,
+              "#2C2D2E": 1
+            }
+          },
+          "map_text_crop": {
+            "bbox_points": [
+              255,
+              183,
+              286,
+              200
+            ],
+            "rendered_palette_pixels": {
+              "#FDFEFE": 396,
+              "#FFFFFF": 344,
+              "#FEFFFF": 192,
+              "#FCFDFD": 173,
+              "#FEFEFE": 167,
+              "#FFFEFE": 118,
+              "#FBFDFC": 104
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17001",
+            "departure": "2026-12-26T07:36:00+01:00",
+            "station": "Leysin-Feydey, gare",
+            "destination": "Leysin, Tobogganing Park",
+            "stops": [
+              "Leysin-Feydey, gare",
+              "Leysin, Village Camps",
+              "Leysin, Central Résidence",
+              "Leysin, télécabine Berneuse",
+              "Leysin, place du Marché",
+              "Leysin, place de la Tour d'Aï",
+              "Leysin, Tobogganing Park"
+            ],
+            "trip": ".ojp-92-170-B.1.TA.8.j27"
+          },
+          {
+            "course": "17021",
+            "departure": "2026-12-26T07:46:00+01:00",
+            "station": "Leysin, Tobogganing Park",
+            "destination": "Leysin-Feydey, gare",
+            "stops": [
+              "Leysin, Tobogganing Park",
+              "Leysin, Centres Sportifs",
+              "Leysin, place de la Tour d'Aï",
+              "Leysin, Maison de Commune",
+              "Leysin, La Croisée",
+              "Leysin, place du Marché",
+              "Leysin, télécabine Berneuse",
+              "Leysin, Central Résidence"
+            ],
+            "trip": ".ojp-92-170-B.1.TA.28.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "published_plan_validity": [
+          "2026-12-13",
+          "2027-12-11"
+        ],
+        "line_geometry": {
+          "color_family": "blue",
+          "type": "map_stroke",
+          "scope": "separate from timetable palette"
+        }
+      }
+    },
+    "92-171-A-j27-1": {
+      "identity": [
+        "7062",
+        "700",
+        "171"
+      ],
+      "before": {
+        "line": "171",
+        "status": "estimated",
+        "colors": [
+          "#FBCFDE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "171",
+        "status": "official_badge",
+        "colors": [
+          "#FBD0D1",
+          "#221F1F"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FBCFDE",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.171.pdf",
+          "document_sha256": "20c0d7ab55bf8cecb7d539c1e70281f07ebf6017f6aaa188374ee130d8a84278"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            628,
+            299,
+            711
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#FBCFDE": 10491
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 171 eine eigene Fahrplantabelle in Rosa mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Fabiola",
+          "Leysin, Esplanade-Kumon"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Grand Hôtel (virage)",
+          "Leysin, Les Esserts-Fontaine",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.6.j27",
+            "course": "17101",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A24&limit=28",
+            "response_sha256": "f06c0f72fd9f0ad5552d8a00362532a1685c1ebfe77f5d223689d505c6f3f562",
+            "observation": {
+              "name": "017101",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, Les Esserts-Fontaine",
+              "time": "2026-12-24T08:27:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Les Esserts-Fontaine",
+            "trip": ".ojp-92-171-A.1.TA.19.j27",
+            "course": "17121",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Les+Esserts-Fontaine&datetime=2026-12-24+08%3A36&limit=28",
+            "response_sha256": "c5c2ae41ba27d07604aa0b85e3d9eafedab5790db909121aaaa8ec95a7d1c04e",
+            "observation": {
+              "name": "017121",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T08:39:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.3.j27",
+            "course": "17115",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A48&limit=28",
+            "response_sha256": "725e43a7315bbfbcee8c87cf2c73d6c16dacba7bdbf7eaca15b3c29ce3c0e758",
+            "observation": {
+              "name": "017115",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T08:51:00+0100"
+            }
+          }
+        ]
+      },
+      "before_estimate": {
+        "url": "https://leysin.ch/wp-content/uploads/2025/12/Bus-Horaire-2025-2026-170-171-et-plan-schema.pdf",
+        "document_sha256": "c2b724478cb4d6f96651f1ef993342c1d2f65669ae4feb094e97ebf197a078c7",
+        "type": "older_municipal_timetable_palette_estimate",
+        "linked_by": {
+          "url": "https://leysin.ch/local/mobilite/",
+          "document_sha256": "41d2ce614a5862504340abfd93fbeaa542b294f9b2627feb92872713dbc1e047"
+        },
+        "older_supporting_plan": {
+          "url": "https://leysin.ch/wp-content/uploads/2024/11/Horaire-general-170-et-171-2024-2025.pdf",
+          "document_sha256": "02b0776a6b4d177abea9de315b21d7526ca302b5d5ebd4dd2bd0e2c6fe0c2530"
+        },
+        "source_period": "2025/26",
+        "source_valid_until": "2026-12-12",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.171.pdf",
+          "document_sha256": "20c0d7ab55bf8cecb7d539c1e70281f07ebf6017f6aaa188374ee130d8a84278"
+        },
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            109,
+            628,
+            299,
+            711
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#FBCFDE": 10491
+          }
+        },
+        "method": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 171 eine eigene Fahrplantabelle in Rosa mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 364,
+        "matched_gtfs_stops": [
+          "Leysin-Feydey, gare",
+          "Leysin, Fabiola",
+          "Leysin, Esplanade-Kumon"
+        ],
+        "gtfs_destinations": [
+          "Leysin, Grand Hôtel (virage)",
+          "Leysin, Les Esserts-Fontaine",
+          "Leysin, télécabine Berneuse",
+          "Leysin-Feydey, gare"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.6.j27",
+            "course": "17101",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A24&limit=28",
+            "response_sha256": "f06c0f72fd9f0ad5552d8a00362532a1685c1ebfe77f5d223689d505c6f3f562",
+            "observation": {
+              "name": "017101",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, Les Esserts-Fontaine",
+              "time": "2026-12-24T08:27:00+0100"
+            }
+          },
+          {
+            "station": "Leysin, Les Esserts-Fontaine",
+            "trip": ".ojp-92-171-A.1.TA.19.j27",
+            "course": "17121",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin%2C+Les+Esserts-Fontaine&datetime=2026-12-24+08%3A36&limit=28",
+            "response_sha256": "c5c2ae41ba27d07604aa0b85e3d9eafedab5790db909121aaaa8ec95a7d1c04e",
+            "observation": {
+              "name": "017121",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin-Feydey, gare",
+              "time": "2026-12-24T08:39:00+0100"
+            }
+          },
+          {
+            "station": "Leysin-Feydey, gare",
+            "trip": ".ojp-92-171-A.1.TA.3.j27",
+            "course": "17115",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leysin-Feydey%2C+gare&datetime=2026-12-24+08%3A48&limit=28",
+            "response_sha256": "725e43a7315bbfbcee8c87cf2c73d6c16dacba7bdbf7eaca15b3c29ce3c0e758",
+            "observation": {
+              "name": "017115",
+              "category": "B",
+              "number": "171",
+              "operator": "OTL",
+              "to": "Leysin, télécabine Berneuse",
+              "time": "2026-12-24T08:51:00+0100"
+            }
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "route_specific_timetable_palette",
+        "url": "https://tpc.ch/wp-content/uploads/Bus-navette-Leysin-26-27.pdf",
+        "operator_index": {
+          "url": "https://tpc.ch/voyager/horaires-a-telecharger/",
+          "requested": "https://tpc.ch/voyager/horaires-a-telecharger/",
+          "sha256": "ec8174931578a7bbb6812c53fd58d74cf2195b2fdf0965e97d8e8e35432c9f21",
+          "status": 200
+        },
+        "document_sha256": "4713dc08ad4180d5bd0872d4cbb15bbdb2740aa3c5db6e15d9149ad55323bb82",
+        "route_id": "92-171-A-j27-1",
+        "operator": "7062",
+        "mode": "700",
+        "line": "171",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "method": "Aktuelle öffentliche Gestaltung der klar nummerierten Linie 171: rote Streckendarstellung mit demselben Liniennamen und separat zugeordneten rosa Fahrplantabellen mit dunkler Schrift. Das kräftigere Rosa der abwechselnden Tabellenzeilen bildet den App-Hintergrund.",
+        "placement": {
+          "type": "route_specific_timetable_palette",
+          "table_crop": {
+            "bbox_points": [
+              25,
+              593,
+              65,
+              602
+            ],
+            "rendered_palette_pixels": {
+              "#FBD0D1": 6667,
+              "#FCE3E4": 2400,
+              "#221F1F": 2242,
+              "#3E3636": 243,
+              "#DFC8C9": 240,
+              "#514545": 34,
+              "#B8999A": 32
+            }
+          },
+          "map_text_crop": {
+            "bbox_points": [
+              411,
+              202,
+              443,
+              215
+            ],
+            "rendered_palette_pixels": {
+              "#FFFFFF": 1794,
+              "#FDFEFE": 163,
+              "#FEFEFE": 142,
+              "#FEFFFF": 100,
+              "#FFFDFD": 78,
+              "#FEFEFD": 69,
+              "#FDFDFD": 53
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17101",
+            "departure": "2026-12-26T08:27:00+01:00",
+            "station": "Leysin-Feydey, gare",
+            "destination": "Leysin, Les Esserts-Fontaine",
+            "stops": [
+              "Leysin-Feydey, gare",
+              "Leysin, Esplanade-Kumon",
+              "Leysin, American School",
+              "Leysin, Miremont",
+              "Leysin, place du Marché",
+              "Leysin, télécabine Berneuse",
+              "Leysin, Fabiola",
+              "Leysin, Les Esserts-Fontaine"
+            ],
+            "trip": ".ojp-92-171-A.1.TA.6.j27"
+          },
+          {
+            "course": "17121",
+            "departure": "2026-12-26T08:39:00+01:00",
+            "station": "Leysin, Les Esserts-Fontaine",
+            "destination": "Leysin-Feydey, gare",
+            "stops": [
+              "Leysin, Les Esserts-Fontaine",
+              "Leysin, Les Alpes",
+              "Leysin, télécabine Berneuse",
+              "Leysin, place du Marché",
+              "Leysin, Miremont",
+              "Leysin, American School",
+              "Leysin, Esplanade-Kumon",
+              "Leysin-Feydey, gare"
+            ],
+            "trip": ".ojp-92-171-A.1.TA.19.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "published_plan_validity": [
+          "2026-12-13",
+          "2027-12-11"
+        ],
+        "line_geometry": {
+          "color_family": "red",
+          "type": "map_stroke",
+          "scope": "separate from timetable palette"
+        }
+      }
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "before": {
+        "line": "475",
+        "status": "default"
+      },
+      "after": {
+        "line": "475",
+        "status": "estimated",
+        "colors": [
+          "#92268F",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "historical_route_terminal_symbol",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+        "operator_index": {
+          "url": "https://busalpin.ch/regionen/greina/sommer",
+          "requested": "https://busalpin.ch/regionen/greina/sommer",
+          "sha256": "57afd9bc37a74424507b0d5876d00a30bc48e6a3b61b4d72dd67f0e00e767f93",
+          "status": 200
+        },
+        "document_sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+        "route_id": "92-475-A-j27-1",
+        "operator": "7047",
+        "mode": "700",
+        "line": "475",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "method": "Der bisher veröffentlichte Greina-Plan weist Rabius-Surrein und Runcahez dasselbe violette Buszeichen mit weissem Symbol zu. Andere Greina-Verbindungen haben andersfarbige Haltezeichen. Die im selben Betreiberangebot verzeichneten Halte und Zeiten entsprechen dem gültigen GTFS. Für die App ist dies ein Schätzwert aus der fortgeführten Verbindung.",
+        "placement": {
+          "type": "historical_route_terminal_symbol",
+          "symbol_crops": {
+            "rabius_bus_marker": {
+              "page": 1,
+              "bbox_points": [
+                450.42,
+                233.42,
+                465.66,
+                246.32
+              ],
+              "rendered_palette_pixels": {
+                "#92268F": 7132,
+                "#FFFFFF": 4847,
+                "#F4EDF5": 252,
+                "#A04F9E": 107,
+                "#973795": 71,
+                "#E9DCED": 70,
+                "#A254A1": 70
+              }
+            },
+            "runcahez_bus_marker": {
+              "page": 1,
+              "bbox_points": [
+                479.74,
+                403.5,
+                494.99,
+                416.4
+              ],
+              "rendered_palette_pixels": {
+                "#92268F": 6546,
+                "#FFFFFF": 5480,
+                "#D4B8D8": 137,
+                "#F4EDF5": 115,
+                "#B37AB4": 99,
+                "#973795": 70,
+                "#E9DCED": 70
+              }
+            },
+            "legend_runcahez_marker": {
+              "page": 1,
+              "bbox_points": [
+                754.21,
+                1148.33,
+                771.81,
+                1161.23
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 7361,
+                "#92268F": 5987,
+                "#EBEAE5": 208,
+                "#973594": 155,
+                "#AA66AA": 134,
+                "#E9DCED": 115,
+                "#9E4E9D": 104
+              }
+            }
+          },
+          "line_geometry": {
+            "color": "#007C89",
+            "scope": "shared Bus alpin stroke",
+            "sample": {
+              "page": 1,
+              "bbox_points": [
+                912.56,
+                1063.87,
+                955.96,
+                1070.91
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 11484,
+                "#007C89": 8004,
+                "#008E9C": 348,
+                "#70B5BF": 348
+              }
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "3",
+            "departure": "2027-06-19T09:34:00+02:00",
+            "station": "Rabius, vitg",
+            "destination": "Runcahez Val Sumvitg",
+            "stops": [
+              "Rabius, vitg",
+              "Rabius-Surrein, staziun",
+              "Surrein, vitg",
+              "Surrein, Val",
+              "Bogn Tenigia / Tenigerbad",
+              "Runcahez Val Sumvitg"
+            ],
+            "trip": ".ojp-92-475-A.1.TA.4.j27"
+          },
+          {
+            "course": "4",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Runcahez Val Sumvitg",
+            "destination": "Rabius-Surrein, staziun",
+            "stops": [
+              "Runcahez Val Sumvitg",
+              "Bogn Tenigia / Tenigerbad",
+              "Surrein, Val",
+              "Surrein, vitg",
+              "Rabius-Surrein, staziun"
+            ],
+            "trip": ".ojp-92-475-A.1.TA.5.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      }
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "before": {
+        "line": "553",
+        "status": "default"
+      },
+      "after": {
+        "line": "553",
+        "status": "estimated",
+        "colors": [
+          "#00A3DC",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "historical_service_map_symbol",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "operator_index": {
+          "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "requested": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "sha256": "6a0539d1271b1292aa9181a2b2ea03079eea1ab39b4f23056ea4a2860faf1b52",
+          "status": 200
+        },
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "route_id": "92-553-A-j27-1",
+        "operator": "7081",
+        "mode": "700",
+        "line": "553",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 46
+        },
+        "method": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Wergenstein–Dumagns–Tguma mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert.",
+        "placement": {
+          "type": "historical_service_map_symbol",
+          "legend_crop": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              55.72,
+              605.05,
+              66.47
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 3785,
+              "#000000": 1540,
+              "#006C92": 88,
+              "#004057": 80,
+              "#002633": 60,
+              "#071F27": 49,
+              "#F9FCF6": 48
+            }
+          },
+          "section_crop": {
+            "page": 1,
+            "bbox_points": [
+              790.77,
+              353.84,
+              803.47,
+              365.57
+            ],
+            "rendered_palette_pixels": {
+              "#25ACDF": 884,
+              "#000000": 231,
+              "#FFFFFF": 137,
+              "#1E8EB8": 57,
+              "#C1C4CD": 32,
+              "#CAD8D9": 32,
+              "#D4DCDE": 32
+            }
+          },
+          "line_geometry": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              71.35,
+              607.0,
+              77.22
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 1738,
+              "#FFFFFF": 948,
+              "#F8F9F2": 95,
+              "#F9FCF5": 90,
+              "#F8F8F1": 88,
+              "#F8F9F1": 82,
+              "#43BBE5": 79
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "55303",
+            "departure": "2027-06-26T08:27:00+02:00",
+            "station": "Wergenstein, Dorf",
+            "destination": "Wergenstein, Tguma",
+            "stops": [
+              "Wergenstein, Dorf",
+              "Wergenstein, Lavanos",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Tguma"
+            ],
+            "trip": ".ojp-92-553-A.1.TA.3.j27"
+          },
+          {
+            "course": "55302",
+            "departure": "2027-06-26T08:56:00+02:00",
+            "station": "Wergenstein, Tguma",
+            "destination": "Wergenstein, Dorf",
+            "stops": [
+              "Wergenstein, Tguma",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Dorf"
+            ],
+            "trip": ".ojp-92-553-A.1.TA.9.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      }
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "before": {
+        "line": "557",
+        "status": "default"
+      },
+      "after": {
+        "line": "557",
+        "status": "estimated",
+        "colors": [
+          "#00A3DC",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "historical_service_map_symbol",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "operator_index": {
+          "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "requested": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "sha256": "6a0539d1271b1292aa9181a2b2ea03079eea1ab39b4f23056ea4a2860faf1b52",
+          "status": 200
+        },
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "route_id": "92-557-A-j27-1",
+        "operator": "7081",
+        "mode": "700",
+        "line": "557",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 57
+        },
+        "method": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Rofflaschlucht–Crestawald–Sufers–Lai da Vons mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert.",
+        "placement": {
+          "type": "historical_service_map_symbol",
+          "legend_crop": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              55.72,
+              605.05,
+              66.47
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 3785,
+              "#000000": 1540,
+              "#006C92": 88,
+              "#004057": 80,
+              "#002633": 60,
+              "#071F27": 49,
+              "#F9FCF6": 48
+            }
+          },
+          "section_crop": {
+            "page": 1,
+            "bbox_points": [
+              621.67,
+              408.58,
+              631.44,
+              418.35
+            ],
+            "rendered_palette_pixels": {
+              "#25ACDF": 1193,
+              "#FFFFFF": 822,
+              "#C0CDD5": 32,
+              "#C2CCD8": 28,
+              "#C5E8F6": 27,
+              "#D3EEF8": 26,
+              "#C2CEDA": 24
+            }
+          },
+          "line_geometry": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              71.35,
+              607.0,
+              77.22
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 1738,
+              "#FFFFFF": 948,
+              "#F8F9F2": 95,
+              "#F9FCF5": 90,
+              "#F8F8F1": 88,
+              "#F8F9F1": 82,
+              "#43BBE5": 79
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "departure": "2027-06-26T10:01:00+02:00",
+            "station": "Andeer, Rofflaschlucht",
+            "destination": "Sufers, Lai da Vons",
+            "stops": [
+              "Andeer, Rofflaschlucht",
+              "Sufers, Festung Crestawald",
+              "Sufers, Underem Dorf",
+              "Sufers, Dorf",
+              "Sufers, Lai da Vons"
+            ],
+            "trip": ".ojp-92-557-A.1.TA.2.j27"
+          },
+          {
+            "course": "2",
+            "departure": "2027-06-26T10:31:00+02:00",
+            "station": "Sufers, Lai da Vons",
+            "destination": "Andeer, Rofflaschlucht",
+            "stops": [
+              "Sufers, Lai da Vons",
+              "Sufers, Dorf",
+              "Sufers, Underem Dorf",
+              "Sufers, Festung Crestawald",
+              "Andeer, Rofflaschlucht"
+            ],
+            "trip": ".ojp-92-557-A.1.TA.4.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      }
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "before": {
+        "line": "621",
+        "status": "default"
+      },
+      "after": {
+        "line": "621",
+        "status": "estimated",
+        "colors": [
+          "#004F9E",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "current_service_timetable_palette_estimate",
+        "url": "https://api.sils.ch/fileadmin/user_upload/sils/PDF/2026_Sils_OrstbusFahrplan_A3_Haltestellen_Rahmen_RZ_low_1.pdf",
+        "operator_index": {
+          "url": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+          "requested": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+          "sha256": "e861d704968a1c84e68a84da54478613240e49497b0bb1516f36bcd2b8bf9287",
+          "status": 200
+        },
+        "document_sha256": "ce1254d0807d2a152766bdc2c965626efabbad5dba4acbbc16501ac61e5281b5",
+        "route_id": "92-621-A-j27-1",
+        "operator": "3183",
+        "mode": "700",
+        "line": "621",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270404",
+          "active_days": 107
+        },
+        "method": "Der amtlich nummerierte Betreiberfahrplan Winter 2026/27 zeigt beide Fahrtabellen und die nummerierten Haltestellenmarkierungen durchgehend blau mit weisser Schrift. Die Zeile mit der amtlichen Liniennummer selbst steht dunkel auf Weiss. Das Farbpaar aus den Tabellen ist daher eine begründete Schätzung für das Linienschild.",
+        "placement": {
+          "type": "current_service_timetable_palette_estimate",
+          "samples": {
+            "morning_table_title": {
+              "bbox_points": [
+                175,
+                301,
+                300,
+                350
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 184459,
+                "#FFFFFF": 30509,
+                "#80A7CE": 370,
+                "#84AAD0": 360,
+                "#FCFCFD": 168,
+                "#0754A1": 116,
+                "#F8FAFC": 113
+              }
+            },
+            "afternoon_table_title": {
+              "bbox_points": [
+                555,
+                301,
+                686,
+                350
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 189318,
+                "#FFFFFF": 35572,
+                "#80A7CE": 565,
+                "#84AAD0": 407,
+                "#03519F": 214,
+                "#FCFCFD": 175,
+                "#0754A1": 120
+              }
+            },
+            "morning_stop_marker": {
+              "bbox_points": [
+                57,
+                539,
+                74,
+                556
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 5442,
+                "#FFFFFF": 4385,
+                "#FAFBFD": 9,
+                "#A6C1DD": 8,
+                "#125BA4": 8,
+                "#02509E": 6,
+                "#004E9D": 6
+              }
+            },
+            "number_in_poster_title": {
+              "bbox_points": [
+                440,
+                258,
+                540,
+                281
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 73103,
+                "#666B6E": 7060,
+                "#83878A": 228,
+                "#C1C3C4": 172,
+                "#929597": 157,
+                "#B1B3B5": 132,
+                "#A2A5A7": 105
+              }
+            }
+          },
+          "line_geometry": {
+            "stroke": "Grau",
+            "morning_direction": "Gelb",
+            "afternoon_direction": "Grün"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "departure": "2026-12-26T07:55:00+01:00",
+            "station": "Sils/Segl Maria, Föglias",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria, Föglias",
+              "Sils/Segl Baselgia,San Lurench",
+              "Sils/Segl Baselgia, Margna",
+              "Sils/Segl Baselgia, Randolina",
+              "Sils/Segl Baselgia, Muttals",
+              "Sils/Segl Baselgia, Silserhof",
+              "Sils/Segl Maria, Alpenrose",
+              "Sils/Segl Maria, Chesa Fonio"
+            ],
+            "trip": ".ojp-92-621-A.1.TA.1.j27"
+          },
+          {
+            "course": "2",
+            "departure": "2026-12-26T13:30:00+01:00",
+            "station": "Sils/Segl Maria,Furtschellasb.",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria,Furtschellasb.",
+              "Sils/Segl Maria, Pas-chs",
+              "Sils/Segl Maria, Fainera",
+              "Sils/Segl Maria, Maria",
+              "Sils/Segl Maria, Posta",
+              "Sils/Segl Maria, Edelweiss",
+              "Sils/Segl Maria,Chesa Cumünela",
+              "Sils/Segl Maria, Chesa Fonio"
+            ],
+            "trip": ".ojp-92-621-A.1.TA.19.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "published_plan_validity": [
+          "2026-12-19",
+          "2027-04-04"
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "12.481"
+        ],
+        [
+          2025,
+          "12.481"
+        ],
+        [
+          2026,
+          "12.481"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+            "requested": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+            "sha256": "330483e5dcf4d6ef213bda87a6f1db22e868bc19e683af149eb04720d16b5e3c",
+            "status": 200
+          },
+          "finding": "Das amtlich datierte Feld 12.481 beim lokalen Betreiber bestätigt den Ring-Jet. Die allgemeinen Fahrplantabellen verwenden keine eigene Linienfarbe."
+        }
+      ],
+      "status": "default",
+      "finding": "Die aktuellen Fahrplandaten bestätigen den Ortsbus Ringjet 481. Das amtliche Fahrplanblatt verwendet das allgemeine Layout. Der Kantonsnetzplan zeigt die Nummer 481 nicht. Weiss mit Schwarz bleibt der Rückfallwert."
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271211",
+        "active_days": 312
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+            "requested": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+            "sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+            "status": 200
+          },
+          "finding": "Der Betreiber nennt das On-Demand-Angebot für Zone 916 mit dem bekannten Anthrazit als Angebotstitel. Eine separat referenzierte Linienplakette 700 ist nicht sichtbar."
+        },
+        {
+          "source": {
+            "url": "https://www.wilmobil.ch/reisen/fahrplanabfrage",
+            "requested": "https://www.wilmobil.ch/reisen/fahrplanabfrage",
+            "sha256": "510ba712524dc51cf40f8c2958ae1a76728fec09236af955de121dfd8870ea68",
+            "status": 200
+          },
+          "finding": "Die öffentlich geprüfte Fahrplan-Web-App von Wilmobil verweist auf die gemeinsame SBB-Auskunft."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Im aktuellen Wilmobil-Nachtnetz steht das On-Demand-Angebot der Zone 916 weiss auf Anthrazit. Acht Abfragen an Halten des Gebiets führen den Rufbus 700 von Bus Ostschweiz. Das Angebotsfeld trägt keine Nummer. Deshalb bleibt die Zuordnung der Farben zur 700 eine Schätzung."
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "service_days": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 47
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "service_days": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 132
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "service_days": {
+        "first": "20270621",
+        "last": "20271015",
+        "active_days": 85
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-793-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "793"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270329",
+        "active_days": 101
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.wildhaus-altstjohann.ch/",
+            "requested": "https://www.wildhaus-altstjohann.ch/",
+            "sha256": "8ac9ea4aee35fc0ca9db4e00d74d05a372ed48e73a05aa3ee9088e6c8cf38b2b",
+            "status": 200
+          },
+          "finding": "Die aktuelle kommunale Übersicht liefert keine direkt verlinkte farbige Skibusplakette. Die bereits datierten amtlichen Felder sichern die Zuordnung der drei Dienste."
+        }
+      ],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-794-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "794"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270228",
+        "active_days": 46
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.wildhaus-altstjohann.ch/",
+            "requested": "https://www.wildhaus-altstjohann.ch/",
+            "sha256": "8ac9ea4aee35fc0ca9db4e00d74d05a372ed48e73a05aa3ee9088e6c8cf38b2b",
+            "status": 200
+          },
+          "finding": "Die aktuelle kommunale Übersicht liefert keine direkt verlinkte farbige Skibusplakette. Die bereits datierten amtlichen Felder sichern die Zuordnung der drei Dienste."
+        }
+      ],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-795-B-j27-1": {
+      "identity": [
+        "682",
+        "700",
+        "795"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270228",
+        "active_days": 46
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.wildhaus-altstjohann.ch/",
+            "requested": "https://www.wildhaus-altstjohann.ch/",
+            "sha256": "8ac9ea4aee35fc0ca9db4e00d74d05a372ed48e73a05aa3ee9088e6c8cf38b2b",
+            "status": 200
+          },
+          "finding": "Die aktuelle kommunale Übersicht liefert keine direkt verlinkte farbige Skibusplakette. Die bereits datierten amtlichen Felder sichern die Zuordnung der drei Dienste."
+        }
+      ],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "80.624"
+        ],
+        [
+          2025,
+          "80.624"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 271
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "72.551"
+        ],
+        [
+          2025,
+          "72.551"
+        ],
+        [
+          2026,
+          "72.551"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der Urnerboden Sprinter ist laut Fahrplan und Auskunft der saisonal verkehrende Reservierungsbus von Walker’s Söhne. Der verlinkte lokale Betreiberauftritt zeigt Fahrzeugfotos und führt das PostAuto-Angebot im Sommer separat. Ein Linienzeichen für die 551 fehlt weiterhin."
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271017",
+        "active_days": 263
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "31.231"
+        ],
+        [
+          2025,
+          "31.231"
+        ],
+        [
+          2026,
+          "31.231"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "30.492"
+        ],
+        [
+          2025,
+          "30.492"
+        ],
+        [
+          2026,
+          "30.492"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-79-j27-1": {
+      "identity": [
+        "7055",
+        "700",
+        "79"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "22.079"
+        ],
+        [
+          2025,
+          "22.079"
+        ],
+        [
+          2026,
+          "22.079"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-170-B-j27-1": {
+      "identity": [
+        "7062",
+        "700",
+        "170"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "12.170"
+        ],
+        [
+          2025,
+          "12.170"
+        ],
+        [
+          2026,
+          "12.170"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "official_badge",
+      "finding": "Aktuelle öffentliche Gestaltung der klar nummerierten Linie 170: blaue Streckendarstellung mit demselben Liniennamen und separat zugeordneten blauen Fahrplantabellen mit dunkler Schrift. Das kräftigere Blau der abwechselnden Tabellenzeilen bildet den App-Hintergrund."
+    },
+    "92-171-A-j27-1": {
+      "identity": [
+        "7062",
+        "700",
+        "171"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "12.171"
+        ],
+        [
+          2025,
+          "12.171"
+        ],
+        [
+          2026,
+          "12.171"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "official_badge",
+      "finding": "Aktuelle öffentliche Gestaltung der klar nummerierten Linie 171: rote Streckendarstellung mit demselben Liniennamen und separat zugeordneten rosa Fahrplantabellen mit dunkler Schrift. Das kräftigere Rosa der abwechselnden Tabellenzeilen bildet den App-Hintergrund."
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "31.159"
+        ],
+        [
+          2025,
+          "31.159"
+        ],
+        [
+          2026,
+          "31.159"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271211",
+        "active_days": 305
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.591"
+        ],
+        [
+          2025,
+          "90.591"
+        ],
+        [
+          2026,
+          "90.591"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "requested": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+            "status": 200
+          },
+          "finding": "Der ältere Parc-Ela-Plan unterscheidet Alp Flix, Albulapass und Val Tuors. Das blaue Bus-alpin-Feld gehört jeweils zu diesen drei Angeboten und wurde nicht pauschal auf den Ortsbus Latsch–Stugl übertragen."
+        }
+      ],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271211",
+        "active_days": 305
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.591"
+        ],
+        [
+          2025,
+          "90.591"
+        ],
+        [
+          2026,
+          "90.591"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "requested": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+            "status": 200
+          },
+          "finding": "Der ältere Parc-Ela-Plan unterscheidet Alp Flix, Albulapass und Val Tuors. Das blaue Bus-alpin-Feld gehört jeweils zu diesen drei Angeboten und wurde nicht pauschal auf den Ortsbus Latsch–Stugl übertragen."
+        }
+      ],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 184
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2026,
+          "60.318"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Fahrplanfeld und Abfahrten bestätigen den Bus der Auto AG Rothenburg von Ennetbürgen Schule/MZA zum Parkplatz Honegg. Die kommunale Honegg-Seite und der Betreiberauftritt liefern bisher kein eigenes Linienzeichen."
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 135
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2026,
+          "12.258"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "default",
+      "finding": "Der aktuelle Winterfahrplan zeigt den Lunabus Val de Bagnes um 00.45 Uhr ab Verbier und um 01.45 Uhr ab Le Châble unter seinem Namen. Die öffentliche Auskunft bestätigt 258. Die farbigen Linienzeichen 11 und 251 im selben Prospekt gelten für separat belegte Angebote. Ein eigenes Nummernzeichen oder ein eindeutig zugeordneter Streckenstrich der 258 fehlt."
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "60.619"
+        ],
+        [
+          2025,
+          "60.619"
+        ],
+        [
+          2026,
+          "60.619"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das aktuelle Jahresfahrplanfeld belegt die Klinik- und Chlösterli-Fahrten der 619. Der ZVB-Netzplan und die Klinikinformation liefern kein eindeutig zugeordnetes Linienzeichen für diesen Ortsverkehr."
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 180
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "60.041"
+        ],
+        [
+          2025,
+          "60.041"
+        ],
+        [
+          2026,
+          "60.041"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die öffentliche Fahrplanauskunft bestätigt Bus 41 von Auto AG Schwyz zwischen Lauerz und Steinen. Betreiber- und Tarifnetze belegen benachbarte Angebote wie die 501 auf Teilabschnitten. Ein eigenständiges Linienzeichen der 41 für diesen Fahrweg ist noch offen."
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "service_days": {
+        "first": "20270103",
+        "last": "20270103",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Die öffentliche Auskunft bestätigt EC 3 für den konkreten Kurs. Rot und Weiss sind aus dem offiziellen allgemeinen EC-Zeichen abgeleitet. Ein Zeichen mit der Nummer 3 fehlt im geprüften Fahrplanzeichenkatalog."
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 63
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf",
+            "requested": "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf",
+            "sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86",
+            "status": 200
+          },
+          "finding": "Der Betreiberplan zeigt Wangs und Heiligkreuz mit anderen Liniennummern. Eine Plaquette 435 ist nicht ausgewiesen."
+        }
+      ],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Amtlicher Fahrplan und öffentliche Auskunft belegen den Rufbus von Stalden-Gspon. Der kommunal veröffentlichte Fahrplan betrifft die Luftseilbahn und liefert für den Rufbus keine Farbzuordnung. Weiss mit Schwarz bleibt der Rückfallwert."
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "service_days": {
+        "first": "20270605",
+        "last": "20271024",
+        "active_days": 142
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "12.641"
+        ],
+        [
+          2025,
+          "12.641"
+        ],
+        [
+          2026,
+          "12.641"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Der weiterhin offiziell verlinkte Sommerfahrplan benennt den Aletsch Express in dunkelgrauer Schrift auf Weiss. Das amtliche Fahrplanfeld 12.641 belegt dasselbe Busangebot zwischen Riederalp und Bettmeralp im Jahr 2027. Die bisherigen Farben des Liniennamens dienen als Schätzung bis zur neuen Saisondarstellung."
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270404",
+        "active_days": 107
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.621"
+        ],
+        [
+          2025,
+          "90.621"
+        ],
+        [
+          2026,
+          "90.621"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Der amtlich nummerierte Betreiberfahrplan Winter 2026/27 zeigt beide Fahrtabellen und die nummerierten Haltestellenmarkierungen durchgehend blau mit weisser Schrift. Die Zeile mit der amtlichen Liniennummer selbst steht dunkel auf Weiss. Das Farbpaar aus den Tabellen ist daher eine begründete Schätzung für das Linienschild."
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 50
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2025,
+          "60.391"
+        ],
+        [
+          2026,
+          "60.391"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/luetholdsmatt/sommer",
+            "requested": "https://busalpin.ch/regionen/luetholdsmatt/sommer",
+            "sha256": "7463eaf6960cb57156d4773c081e7b344de0e0083a6061afa4f7a92b99011022",
+            "status": 200
+          },
+          "finding": "Das veröffentlichte Reservierungsangebot nennt Alpnach–Alp Lütholdsmatt einzeln. Es nutzt das allgemeine Tabellenlayout von Bus alpin."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.593"
+        ],
+        [
+          2025,
+          "90.593"
+        ],
+        [
+          2026,
+          "90.593"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "requested": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+            "status": 200
+          },
+          "finding": "Der ältere Parc-Ela-Plan unterscheidet Alp Flix, Albulapass und Val Tuors. Das blaue Bus-alpin-Feld gehört jeweils zu diesen drei Angeboten und wurde nicht pauschal auf den Ortsbus Latsch–Stugl übertragen."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt."
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "service_days": {
+        "first": "20270501",
+        "last": "20271031",
+        "active_days": 54
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "115"
+        ],
+        [
+          2025,
+          "115"
+        ],
+        [
+          2026,
+          "115"
+        ],
+        [
+          2024,
+          "116"
+        ],
+        [
+          2025,
+          "116"
+        ],
+        [
+          2026,
+          "116"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/horaires-tarifs/",
+            "requested": "https://blonay-chamby.ch/horaires-tarifs/",
+            "sha256": "84c6428850e950dfab82f168b6754337df7ebe24854ceab0e84e2ce302fcf4d6",
+            "status": 200
+          },
+          "finding": "Die Betreiber-Webseite bindet für dieselbe Linie T2 drei ältere Fahrplantafeln mit unterschiedlichen Tagesfarben ein. Die Farben können deshalb nicht als ein einziges dauerhaftes Farbpaar für T2 übernommen werden."
+        },
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-blanc-2025.png",
+            "requested": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-blanc-2025.png",
+            "sha256": "c1a8c409438652b9d94f2e6e01ed9bf187972e1dc705a2e4e4600e737123d683",
+            "status": 200
+          },
+          "finding": "Gerenderte Fahrplantafel für Samstag. Die ausdrücklich gedruckte Linienbezeichnung bleibt T2."
+        },
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-rouge-2025.png",
+            "requested": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-rouge-2025.png",
+            "sha256": "ae9cbde0fc98fce70435e52ad7a6635ddf943bf8c0390ee6d24c6127a7730733",
+            "status": 200
+          },
+          "finding": "Gerenderte Fahrplantafel für Sonntag. Die ausdrücklich gedruckte Linienbezeichnung bleibt T2."
+        },
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-bleu-2025.png",
+            "requested": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-bleu-2025.png",
+            "sha256": "3592a7000eeeb4f57dd48cc3fba4370f1021fd222810f9c2e9f9074094762b1f",
+            "status": 200
+          },
+          "finding": "Gerenderte Fahrplantafel für letzter Sonntag im Monat. Die ausdrücklich gedruckte Linienbezeichnung bleibt T2."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "service_days": {
+        "first": "20270530",
+        "last": "20271031",
+        "active_days": 6
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "115"
+        ],
+        [
+          2025,
+          "115"
+        ],
+        [
+          2026,
+          "115"
+        ],
+        [
+          2024,
+          "116"
+        ],
+        [
+          2025,
+          "116"
+        ],
+        [
+          2026,
+          "116"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/wp-content/uploads/2026/10/Horaire-BC-LaDer-2026-03_A3.pdf",
+            "requested": "https://blonay-chamby.ch/wp-content/uploads/2026/10/Horaire-BC-LaDer-2026-03_A3.pdf",
+            "sha256": "db5e8aac11496cc5402cb135b1ed832c07e67a172b9b042fee316d0b77796ddf",
+            "status": 200
+          },
+          "finding": "Älterer amtlicher Ankündigungsfahrplan für Museumsfahrten, einschliesslich der Sonntagsverbindung Vevey–Blonay. Die Tabellengrafik ist schwarz auf Weiss. Die Tagesfarben der T2-Tafeln belegen keine T3-Plakette."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20271024",
+        "active_days": 135
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "31.233"
+        ],
+        [
+          2025,
+          "31.233"
+        ],
+        [
+          2026,
+          "31.233"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "31.234"
+        ],
+        [
+          2025,
+          "31.234"
+        ],
+        [
+          2026,
+          "31.234"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.619"
+        ],
+        [
+          2025,
+          "90.619"
+        ],
+        [
+          2026,
+          "90.619"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "service_days": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 47
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "service_days": {
+        "first": "20270621",
+        "last": "20271015",
+        "active_days": 85
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "requested": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+            "status": 200
+          },
+          "finding": "Die direkte Veranstalterseite führt Pensa, Plang la Curvanera, Radons, Munter und Val Faller nach Namen und Tagen. Tabellenfarben sind gemeinsam und die verlinkten weiteren Karten beschreiben Wanderwege."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "requested": "https://www.valsurses.ch/de/transport-ort",
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+            "status": 200
+          },
+          "finding": "Die Betreiberübersicht bindet saisonale Angebote ein. Der separat veröffentlichte Nachtbus und der Wegweiser zu Fuss nach Radons sind andere Darstellungen."
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "requested": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0",
+            "status": 200
+          },
+          "finding": "Früherer separater Sommerbus Radons–Tigignas. Die Fahrzeugaufnahme zeigt keinen zuordenbaren Linienfarbmarker."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "service_days": {
+        "first": "20270620",
+        "last": "20270925",
+        "active_days": 98
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "12.580"
+        ],
+        [
+          2025,
+          "12.580"
+        ],
+        [
+          2026,
+          "12.580"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "service_days": {
+        "first": "20270529",
+        "last": "20271003",
+        "active_days": 128
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "31.240"
+        ],
+        [
+          2025,
+          "31.240"
+        ],
+        [
+          2026,
+          "31.240"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://kander-reisen.ch/wp-content/uploads/Fahrplan-Kandersteg-Selden-2026-1.pdf",
+            "requested": "https://kander-reisen.ch/wp-content/uploads/Fahrplan-Kandersteg-Selden-2026-1.pdf",
+            "sha256": "72cfadbd8ef39d72c5bf31fc43d6b98acfc53a18e004a7f24650eed06f7d7225",
+            "status": 200
+          },
+          "finding": "Der offizielle alte Betreiberfahrplan zeigt die Route, aber keine eigene Linienplakette. Das rote R bezeichnet die Reservationspflicht."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.475"
+        ],
+        [
+          2025,
+          "90.475"
+        ],
+        [
+          2026,
+          "90.475"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://sumvitg.ch/wp/wp-content/uploads/2026/12/20261213i_urari_bus-local_urari-per-internet.pdf",
+            "requested": "https://sumvitg.ch/wp/wp-content/uploads/2026/12/20261213i_urari_bus-local_urari-per-internet.pdf",
+            "sha256": "d885b9591d076e23451e45b10c825aaf35af7993467045dea6b3f8244cffa826",
+            "status": 200
+          },
+          "finding": "Das aktuelle kommunale Ortsbusblatt ist ausdrücklich 90.474. Für die Sommerverbindung 475 gilt die getrennt geprüfte Greina-Karte."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der bisher veröffentlichte Greina-Plan weist Rabius-Surrein und Runcahez dasselbe violette Buszeichen mit weissem Symbol zu. Andere Greina-Verbindungen haben andersfarbige Haltezeichen. Die im selben Betreiberangebot verzeichneten Halte und Zeiten entsprechen dem gültigen GTFS. Für die App ist dies ein Schätzwert aus der fortgeführten Verbindung."
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 36
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "30.616"
+        ],
+        [
+          2025,
+          "30.616"
+        ],
+        [
+          2026,
+          "30.616"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/regionen/gantrisch/sommer",
+            "requested": "https://busalpin.ch/regionen/gantrisch/sommer",
+            "sha256": "05c3012036876818fc6939e0044e19759472af13fc689f238f619c96333334a9",
+            "status": 200
+          },
+          "finding": "Das aktuell besonders verlinkte Feld 30.323 zeigt den Natur- und Sportbus auf einer anderen Strecke. Die Liniennummer 616 darf daraus farblich nicht übernommen werden."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "service_days": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.188"
+        ],
+        [
+          2025,
+          "90.188"
+        ],
+        [
+          2026,
+          "90.188"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "requested": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+            "status": 200
+          },
+          "finding": "Der ältere Parc-Ela-Plan unterscheidet Alp Flix, Albulapass und Val Tuors. Das blaue Bus-alpin-Feld gehört jeweils zu diesen drei Angeboten und wurde nicht pauschal auf den Ortsbus Latsch–Stugl übertragen."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt."
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2025,
+          "12.393"
+        ],
+        [
+          2026,
+          "12.393"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/18895868"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation nennt Weiss. Sie belegt keine offizielle Linienplakette und löst den Unterschied zum roten offiziellen Kartenlayer nicht auf."
+        },
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/18895869"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation nennt Weiss. Sie belegt keine offizielle Linienplakette und löst den Unterschied zum roten offiziellen Kartenlayer nicht auf."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen."
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2025,
+          "12.394"
+        ],
+        [
+          2026,
+          "12.394"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/18894413"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation nennt Weiss. Sie belegt keine offizielle Linienplakette und löst den Unterschied zum roten offiziellen Kartenlayer nicht auf."
+        },
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/18894414"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation nennt Weiss. Sie belegt keine offizielle Linienplakette und löst den Unterschied zum roten offiziellen Kartenlayer nicht auf."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen."
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20270912",
+        "active_days": 93
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "2246"
+        ],
+        [
+          2025,
+          "2246"
+        ],
+        [
+          2026,
+          "2246"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das amtliche Feld 2246 belegt den saisonalen Busbetrieb Oberems–Gruben. Das Betreiberangebot führt den Bus im Fahrplan auf. Ein eigenes Farbpaar für den Sommerbus ist noch offen. Das Fahrplanfeld benennt die Betriebseinheit ALPLIFT AG LTUO."
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "service_days": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.592"
+        ],
+        [
+          2025,
+          "90.592"
+        ],
+        [
+          2026,
+          "90.592"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "requested": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+            "status": 200
+          },
+          "finding": "Der ältere Parc-Ela-Plan unterscheidet Alp Flix, Albulapass und Val Tuors. Das blaue Bus-alpin-Feld gehört jeweils zu diesen drei Angeboten und wurde nicht pauschal auf den Ortsbus Latsch–Stugl übertragen."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt."
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "service_days": {
+        "first": "20261226",
+        "last": "20270926",
+        "active_days": 162
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "31.107"
+        ],
+        [
+          2025,
+          "31.107"
+        ],
+        [
+          2026,
+          "31.107"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Der offizielle Bus-alpin-Auftritt verlinkt weiter den Winterprospekt 2025/26. Der ausdrücklich benannte Angebotsabschnitt steht dort weiss auf Schiefergrau. Betreiber, Halte und die öffentlich sichtbare Nummer 107 sind für 2026/27 bestätigt. Die Farben des aktuellen Linienzeichens bleiben offen."
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "service_days": {
+        "first": "20270626",
+        "last": "20271017",
+        "active_days": 46
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.553"
+        ],
+        [
+          2025,
+          "90.553"
+        ],
+        [
+          2026,
+          "90.553"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Wergenstein–Dumagns–Tguma mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert."
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "service_days": {
+        "first": "20270626",
+        "last": "20271017",
+        "active_days": 57
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2025,
+          "90.557"
+        ],
+        [
+          2026,
+          "90.557"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Rofflaschlucht–Crestawald–Sufers–Lai da Vons mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert."
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "service_days": {
+        "first": "20270606",
+        "last": "20271003",
+        "active_days": 7
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "30.272"
+        ],
+        [
+          2025,
+          "30.272"
+        ],
+        [
+          2026,
+          "30.272"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "60.421"
+        ],
+        [
+          2025,
+          "60.421"
+        ],
+        [
+          2026,
+          "60.421"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot."
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2025,
+          "60.422"
+        ],
+        [
+          2026,
+          "60.422"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot."
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 113
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2025,
+          "60.423"
+        ],
+        [
+          2026,
+          "60.423"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot."
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "service_days": {
+        "first": "20270118",
+        "last": "20270118",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "service_days": {
+        "first": "20270325",
+        "last": "20270325",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die ZVV-Auskunft zeigt S42 für Arth-Goldau. Der offene GTFS-Datensatz bedient Bellinzona/Locarno. Die Farbe der Zürcher Quelle gilt nur für die dort dargestellte Linie."
+    },
+    "92-226-B-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "226"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270328",
+        "active_days": 98
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der Wintersaisonplan zeigt den einzelnen Fahrweg Salvan–Les Granges–Télécabine in Orange. Die Legende und die Fahrplantabellen stimmen mit den öffentlich sichtbaren Kursen der 226 überein. Orange dient als geschätzter Plakettenhintergrund. Dunkle, kontrastreiche Schrift folgt der Beschriftung im Fahrplan. Eine eigene Nummernplakette fehlt."
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20270920",
+        "active_days": 59
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "default",
+      "finding": "TMR bestätigt die saisonale Brunet-Navette. Der aktuelle GTFS enthält die Variante über Lourtier und Fionnay. Für die konkrete Liniennummer und den Streckenstrich fehlt die verknüpfte Fahrgastdarstellung der Sommersaison 2027."
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "service_days": {
+        "first": "20261227",
+        "last": "20270328",
+        "active_days": 44
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "72.554"
+        ],
+        [
+          2025,
+          "72.554"
+        ],
+        [
+          2026,
+          "72.554"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Die Auskunft bestätigt den Rufbus 554 des Autobetriebs Sernftal in beiden Richtungen. Der aktuelle Netzplan belegt den Abschnitt bis Kies für die Linie 544. Die sechs belegten Sernftal-Linien im gleichen Plan verwenden dasselbe Hellblau mit dunkler Schrift. Dieser Farbwert bleibt für 554 eine Schätzung."
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "80.945"
+        ],
+        [
+          2025,
+          "80.945"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-614-A-j27-1": {
+      "identity": [
+        "9028",
+        "700",
+        "614"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270329",
+        "active_days": 107
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.614"
+        ],
+        [
+          2025,
+          "90.614"
+        ],
+        [
+          2026,
+          "90.614"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das amtliche Jahresfahrplanfeld und die Auskunft bestätigen die Strecke. Die geprüften regionalen Seiten und Fahrpläne lieferten kein zugeordnetes Farbpaar. Weiss mit Schwarz bleibt der Rückfallwert."
+    },
+    "92-615-B-j27-1": {
+      "identity": [
+        "9028",
+        "700",
+        "615"
+      ],
+      "service_days": {
+        "first": "20261213",
+        "last": "20270329",
+        "active_days": 107
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.615"
+        ],
+        [
+          2025,
+          "90.615"
+        ],
+        [
+          2026,
+          "90.615"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Das amtliche Jahresfahrplanfeld und die Auskunft bestätigen die Strecke. Die geprüften regionalen Seiten und Fahrpläne lieferten kein zugeordnetes Farbpaar. Weiss mit Schwarz bleibt der Rückfallwert."
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.731"
+        ],
+        [
+          2025,
+          "90.731"
+        ],
+        [
+          2026,
+          "90.731"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Das sichtbare EXT-Grundzeichen der RhB hat dieselben Farben im bereits verifizierten Fahrgastkurs desselben Anlasses. Die Auskunft bestätigt diese Extrazugnummer. Das spezifische SVG bleibt unsichtbar."
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "service_days": {
+        "first": "20261225",
+        "last": "20270314",
+        "active_days": 11
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.731"
+        ],
+        [
+          2025,
+          "90.731"
+        ],
+        [
+          2026,
+          "90.731"
+        ],
+        [
+          2024,
+          "940"
+        ],
+        [
+          2025,
+          "940"
+        ],
+        [
+          2026,
+          "940"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Die öffentliche Fahrplanauskunft führt sämtliche 13 Kursnummern dieser GTFS-Route als EXT 38. Das offizielle digitale EXT-Grundzeichen ist rot mit weisser Schrift. Der RhB-Netzplan verwendet Orange für die reguläre Linie IR 38 auf demselben Korridor. Für EXT 38 fehlt ein eigenes Farbzeichen. Rot und Weiss bleiben die Schätzung anhand der angezeigten Kategorie."
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.731"
+        ],
+        [
+          2025,
+          "90.731"
+        ],
+        [
+          2026,
+          "90.731"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Das sichtbare EXT-Grundzeichen der RhB hat dieselben Farben im bereits verifizierten Fahrgastkurs desselben Anlasses. Die Auskunft bestätigt diese Extrazugnummer. Das spezifische SVG bleibt unsichtbar."
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "service_days": {
+        "first": "20270508",
+        "last": "20271024",
+        "active_days": 170
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://brienz-rothorn-bahn.ch/fahrplan-preise/",
+            "requested": "https://brienz-rothorn-bahn.ch/fahrplan-preise/",
+            "sha256": "4b6a08571957aca69f02bb68236cd9eb631b46aafd6ba943b8d58596232ced56",
+            "status": 200
+          },
+          "finding": "Der Betreiberfahrplan ab Mai 2027 bestätigt die T7-Kurse Brienz–Planalp 09.45 und Planalp–Brienz 10.45. Die Darstellung ist eine gemeinsame Fahrplantabelle ohne separate farbige Nummernplakette."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "service_days": {
+        "first": "20270617",
+        "last": "20270926",
+        "active_days": 60
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "142"
+        ],
+        [
+          2025,
+          "142"
+        ],
+        [
+          2026,
+          "142"
+        ]
+      ],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+            "requested": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+            "sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52",
+            "status": 200
+          },
+          "finding": "Der Betreiberfahrplan 17. Juni bis 26. September 2027 bestätigt beide T1-Fahrten ab Realp und Oberwald. Die roten Rubrikentitel gelten auch für Preise. Die Tabellen und die Zugzeichen sind schwarz auf Weiss."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-349-j27-1": {
+      "identity": [
+        "222",
+        "700",
+        "349"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20271017",
+        "active_days": 128
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://frutt.ch/sommer/anlagen-und-karte",
+            "requested": "https://frutt.ch/sommer/anlagen-und-karte",
+            "sha256": "3fd6de5b739a80a9fadfdb3a55f09335a652fb9820b6c4fbf17348c90c4b219b",
+            "status": 200
+          },
+          "finding": "Die aktuelle Sommerkarte ist auf dem Betreiberauftritt sichtbar. Ein separat nachgewiesener Farbchip zur Fahrplanliniennummer 349 bleibt offen."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "service_days": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Der konkrete Kurs erschien bei der Fahrplanabfrage. Die Abfahrtstafel liefert Identität, Abfahrtszeit und Fahrtziel; die einschlägigen Quellen enthalten kein verlässlich zuordenbares Farbpaar."
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "service_days": {
+        "first": "20270612",
+        "last": "20271024",
+        "active_days": 135
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "service_days": {
+        "first": "20270703",
+        "last": "20271024",
+        "active_days": 64
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/12231042"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation schreibt diesen Kurs PostAuto zu. Die veröffentlichte Linie und deren Betreiberkennung Gemeinde Luzein bleiben massgeblich."
+        },
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/12231043"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation schreibt diesen Kurs PostAuto zu. Die veröffentlichte Linie und deren Betreiberkennung Gemeinde Luzein bleiben massgeblich."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus."
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "service_days": {
+        "first": "20270703",
+        "last": "20271024",
+        "active_days": 64
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/12231065"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation schreibt diesen Kurs PostAuto zu. Die veröffentlichte Linie und deren Betreiberkennung Gemeinde Luzein bleiben massgeblich."
+        },
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/12231066"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation schreibt diesen Kurs PostAuto zu. Die veröffentlichte Linie und deren Betreiberkennung Gemeinde Luzein bleiben massgeblich."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus."
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "service_days": {
+        "first": "20270703",
+        "last": "20271024",
+        "active_days": 64
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/12231081"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation schreibt diesen Kurs PostAuto zu. Die veröffentlichte Linie und deren Betreiberkennung Gemeinde Luzein bleiben massgeblich."
+        },
+        {
+          "source": {
+            "url": "https://www.openstreetmap.org/relation/12231082"
+          },
+          "finding": "Die gemeinschaftlich erfasste Relation schreibt diesen Kurs PostAuto zu. Die veröffentlichte Linie und deren Betreiberkennung Gemeinde Luzein bleiben massgeblich."
+        }
+      ],
+      "status": "estimated",
+      "finding": "Der ältere Fahrplanflyer zeigt die nummerierte Darstellung auf derselben Strecke. Der amtliche GTFS-Fahrplan bestätigt das fortgeführte Angebot für den Sommer 2027. Der neue Saisonflyer für den Farbvergleich steht noch aus."
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "service_days": {
+        "first": "20261231",
+        "last": "20261231",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die SBB-Web-Fahrplanauskunft zeigt den Silvesterbus als B 16 mit der allgemeinen Busnummerndarstellung. Die transN-Linienübersicht für die regulären Nachtverbindungen führt diese Nummer nicht. Der ähnlich verlaufende NoctamRUN 450 hat andere Kursnummern und Fahrzeiten. Für die Linie 16 bleibt der neutrale Rückfallwert bestehen."
+    },
+    "91-T4-j27-1": {
+      "identity": [
+        "83",
+        "106",
+        "T4"
+      ],
+      "service_days": {
+        "first": "20270529",
+        "last": "20271024",
+        "active_days": 149
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "service_days": {
+        "first": "20270502",
+        "last": "20271031",
+        "active_days": 15
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://dvzo.ch/rundfahrten/",
+            "requested": "https://dvzo.ch/rundfahrten/",
+            "sha256": "d39458a39b83b92c020d26ceffbfc88e1472aac1c40fb7a2ee288baac0b38359",
+            "status": 200
+          },
+          "finding": "Die Betreiber-Webseite beschreibt die namentlich angebotene Oldtimer-Rundfahrt zur Hulftegg. Die Fahrtzeiten stimmen mit GTFS überein. Eine farbige Buslinienplakette ist nicht ausgewiesen."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Das sichtbare EXT-Grundzeichen der RhB hat dieselben Farben im bereits verifizierten Fahrgastkurs desselben Anlasses. Die Auskunft bestätigt diese Extrazugnummer. Das spezifische SVG bleibt unsichtbar."
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.731"
+        ],
+        [
+          2025,
+          "90.731"
+        ],
+        [
+          2026,
+          "90.731"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Das sichtbare EXT-Grundzeichen der RhB hat dieselben Farben im bereits verifizierten Fahrgastkurs desselben Anlasses. Die Auskunft bestätigt diese Extrazugnummer. Das spezifische SVG bleibt unsichtbar."
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "service_days": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [
+        [
+          2024,
+          "90.731"
+        ],
+        [
+          2025,
+          "90.731"
+        ],
+        [
+          2026,
+          "90.731"
+        ]
+      ],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Das sichtbare EXT-Grundzeichen der RhB hat dieselben Farben im bereits verifizierten Fahrgastkurs desselben Anlasses. Die Auskunft bestätigt diese Extrazugnummer. Das spezifische SVG bleibt unsichtbar."
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html"
+          },
+          "finding": "Live-Linienverzeichnis. Die gelisteten E-Verbindungen bedienen Zürich ETH und Bülach–Flughafen. Damit sind Effretikon–Oberkempttal und die SZU-Sonderfahrt nicht belegt."
+        }
+      ],
+      "status": "default",
+      "finding": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle."
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "service_days": {
+        "first": "20270620",
+        "last": "20270620",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Im selben Fahrplanjahr sind Betreiber, Haltefolge, Bezeichnung und Kurs 2395 identisch. Der bereits belegte Kurs ist als EV geführt, die weitere Variante als B. Die Verwendung der EV1-Plakette bleibt als Schätzung vermerkt."
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "service_days": {
+        "first": "20270416",
+        "last": "20270416",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Die bestätigte Gegenrichtung desselben Betreibers zeigt orange mit schwarzer Schrift. Die abweichende Anzeige B EV2 für diese konkrete Richtung lässt eine Schätzung zu."
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "service_days": {
+        "first": "20270503",
+        "last": "20271128",
+        "active_days": 98
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "service_days": {
+        "first": "20270503",
+        "last": "20271128",
+        "active_days": 98
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "default",
+      "finding": "Die Web-Fahrplanauskunft zeigt die geplanten TMR-Kurse als B EV2 mit transparenter Standardnummer in Dunkelgrau. Für die eigene EV2-Plakette des Betreibers liegt weiterhin kein Farbbeleg vor."
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "service_days": {
+        "first": "20271004",
+        "last": "20271128",
+        "active_days": 56
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "service_days": {
+        "first": "20271004",
+        "last": "20271128",
+        "active_days": 56
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "requested": "https://www.tmrsa.ch/wp-content/uploads/tmr-assets/plan-reseau/plan-schematique-tmr.png",
+            "sha256": "861359159160221fcb924c394b11eb5fd9a62d62ab2d5685e0b59197bbbefedb",
+            "status": 200
+          },
+          "finding": "Der noch öffentlich sichtbare Netzplan trägt das Datum 10.12.2023. Für Brunet, Lunabus und die geplanten EV-Fahrten zeigt er keine eigenen Nummernplaketten. Die roten Regelbuslinien 225, 251 und 253 sind getrennte Fälle."
+        }
+      ],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 192
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [
+        {
+          "source": {
+            "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html"
+          },
+          "finding": "Live-Linienverzeichnis. Die gelisteten E-Verbindungen bedienen Zürich ETH und Bülach–Flughafen. Damit sind Effretikon–Oberkempttal und die SZU-Sonderfahrt nicht belegt."
+        }
+      ],
+      "status": "default",
+      "finding": "Die offiziellen ZVV-Haltestellentafeln zeigen an den drei passenden SZU-Halten reguläre und Nachtbuslinien. Die Sonderfahrten mit der Kennung E fehlen in den geprüften Haltestellentafeln. Der fallbezogene Farbstatus bleibt offen."
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "service_days": {
+        "first": "20270228",
+        "last": "20270302",
+        "active_days": 3
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Die konkrete Linienplakette ist orange mit Schwarz belegt. Die Interimskennung wird in den öffentlichen Daten nur als Extrabus geführt. Der Unternehmenssitz und damit die vorrangige Auslandsregel bleiben zu prüfen."
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "service_days": {
+        "first": "20270201",
+        "last": "20271031",
+        "active_days": 88
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "estimated",
+      "finding": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt."
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20270204",
+        "last": "20270208",
+        "active_days": 2
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "service_days": {
+        "first": "20270204",
+        "last": "20270204",
+        "active_days": 1
+      },
+      "previous_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "archived_timetable_documents": [],
+      "this_pass_sources": [],
+      "status": "default",
+      "finding": "Die geprüften Fahrplandaten sichern die Varianten-Zuordnung. Aus den zugehörigen Quellen lässt sich derzeit kein verlässlich zuordenbares Farbpaar ableiten."
+    }
+  },
+  "public_archive_access_limits": {
+    "gond-history": {
+      "requested": "https://web.archive.org/cdx/search/cdx?url=*.gondiswil.ch/*&from=2015&to=2026&filter=statuscode:200&filter=original:.*bus.*&collapse=urlkey&output=json",
+      "error": "The read operation timed out"
+    },
+    "andermatt-old": {
+      "requested": "https://web.archive.org/cdx/search/cdx?url=*.andermatt.ch/*&from=2015&to=2026&filter=statuscode:200&filter=original:.*ortsbus.*&collapse=urlkey&output=json",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  },
+  "publication_status": "Daten beider Test-Apps auf dem Prüfbranch vorbereitet. Die sechs öffentlich laufenden App- und Dateipfade wurden gegen die Freitagsversion geprüft.",
+  "verification": {
+    "npm_test": {
+      "passed": 8,
+      "failed": 0
+    },
+    "npm_run_check": "passed",
+    "both_apps": {
+      "catalogs_and_evidence_byte_identical": true,
+      "updated_routes_checked_with_explicit_and_ojp_route_references": 6,
+      "fixed_policies_and_open_case_counts": "passed"
+    },
+    "previous_pages_release": {
+      "checked_public_paths": 6,
+      "all_match_published_baseline": true
+    }
+  }
+}
