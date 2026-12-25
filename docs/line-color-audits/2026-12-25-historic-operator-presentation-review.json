@@ -1,0 +1,4814 @@
+{
+  "checked_at": "2026-12-25T23:15:35+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 2557,
+  "active_review_time_seconds": null,
+  "review_baseline": "8924718",
+  "previous_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Ergänzende amtliche Fahrplanausgaben 2020 bis 2023 und gültige regionale Betreiberunterlagen.",
+    "Aktuelle und ältere Bild- und Kartendarstellungen für benannte Sonderangebote. Separate Prüfung von Fahrzeugdarstellung, Nummernplakette und geometrischer Linie."
+  ],
+  "summary": {
+    "initial_cases": 84,
+    "initial_variants": 85,
+    "variants_with_new_operator_evidence": 20,
+    "new_confirmed_color_cases": 0,
+    "new_estimates": 8,
+    "open_cases": 84,
+    "open_variants": 85,
+    "active_fallback_counts": {
+      "default": 44,
+      "estimated": 41
+    },
+    "weekly_confirmed": 264,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "before": {
+        "line": "584",
+        "status": "default"
+      },
+      "after": {
+        "line": "584",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "584",
+        "route_id": "92-584-A-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "ski_network_geometry_excluded": true,
+          "operator_branding": "Bike- & Wanderbus",
+          "verified_destination": "Cre digl Lai",
+          "public_operator_timetable_edition": 2026,
+          "matched_gtfs_timetable_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          }
+        ],
+        "method": "Der Tourismusbetreiber nennt Cre digl Lai als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+        "service_days": {
+          "first": "20270515",
+          "last": "20271017",
+          "active_days": 47
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-584-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2027-05-15T14:24:00+02:00",
+            "station": "Savognin, posta",
+            "destination": "Salouf, Cre digl Lai",
+            "stops": [
+              "Savognin, posta",
+              "Cunter, vischnanca",
+              "Salouf, vischnanca",
+              "Salouf, Cre digl Lai"
+            ]
+          },
+          {
+            "trip": ".ojp-92-584-A.1.TA.3.j27",
+            "course": "2",
+            "departure": "2027-05-15T14:52:00+02:00",
+            "station": "Salouf, Cre digl Lai",
+            "destination": "Savognin, posta",
+            "stops": [
+              "Salouf, Cre digl Lai",
+              "Salouf, vischnanca",
+              "Cunter, vischnanca",
+              "Savognin, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "before": {
+        "line": "588",
+        "status": "default"
+      },
+      "after": {
+        "line": "588",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "588",
+        "route_id": "92-588-A-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "ski_network_geometry_excluded": true,
+          "operator_branding": "Bike- & Wanderbus",
+          "verified_destination": "Pensa",
+          "public_operator_timetable_edition": 2026,
+          "matched_gtfs_timetable_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          }
+        ],
+        "method": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+        "service_days": {
+          "first": "20270621",
+          "last": "20271015",
+          "active_days": 85
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-588-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2027-06-21T09:08:00+02:00",
+            "station": "Savognin, posta",
+            "destination": "Tinizong, Pensa",
+            "stops": [
+              "Savognin, posta",
+              "Tinizong, Tga Communala",
+              "Tinizong, Pensa"
+            ]
+          },
+          {
+            "trip": ".ojp-92-588-A.1.TA.3.j27",
+            "course": "2",
+            "departure": "2027-06-21T09:24:00+02:00",
+            "station": "Tinizong, Pensa",
+            "destination": "Savognin, posta",
+            "stops": [
+              "Tinizong, Pensa",
+              "Tinizong, Tga Communala",
+              "Savognin, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "before": {
+        "line": "231",
+        "status": "default"
+      },
+      "after": {
+        "line": "231",
+        "status": "estimated",
+        "colors": [
+          "#B42529",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/Skibus-3.avif",
+        "document_sha256": "b0b61776071bb4eafe684a3463b82a71986f4b2d2712ce3e37a2bd78282255d2",
+        "operator": "7038",
+        "mode": "715",
+        "line": "231",
+        "route_id": "92-231-A-j27-1",
+        "placement": {
+          "documented_vehicle_text": "ELSIGEN-METSCH",
+          "sample_px": [
+            300,
+            976,
+            624,
+            1088
+          ],
+          "chromatic_samples": 23798,
+          "current_winter_departure": "Frutigen, Bahnhof 08:35",
+          "annual_field": "31.231",
+          "seasonal_limit": "Die öffentlich bebilderte Betreiberseite beschreibt den Winter-Skibus."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://kander-reisen.ch/busbetrieb/elsigen-metsch",
+            "status": 200,
+            "sha256": "8787a28d9a23a299382295bc4254207decb1d66a211725a38f37fb4c15ddba63"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.231.pdf",
+            "status": 200,
+            "sha256": "9c9a2f981f61bea4c255f0fccfea6fcd5011d96e78ea05202f21c4226f04747e"
+          },
+          {
+            "url": "https://elsigen-metsch.ch/anreisewinter/",
+            "status": 200,
+            "sha256": "7bb3e8d1ad4dd31ff98f319340223dfd6e12485561ceeca5959ae5a1c9c4fd0b"
+          }
+        ],
+        "method": "Die Skibusseite zeigt das rote Fahrzeug mit weissem Namenszug ELSIGEN-METSCH. Das gültige Feld 31.231 führt die Fahrt ab Frutigen um 08.35 Uhr und nennt für Winterskibus-Kurse dieselbe Buchungsnummer wie die bebilderte Seite. Rot mit Weiss ist die Schätzung für das gezeigte Winterangebot. Die Darstellung der Sommerkurse bleibt zu prüfen.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271017",
+          "active_days": 263
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-231-A.1.TA.10.j27",
+            "course": "231",
+            "departure": "2026-12-26T08:35:00+01:00",
+            "station": "Frutigen, Bahnhof",
+            "destination": "Achseten, Höchst/Skilift",
+            "stops": [
+              "Frutigen, Bahnhof",
+              "Frutigen, Marktplatz",
+              "Achseten, Höchst/Skilift"
+            ]
+          },
+          {
+            "trip": ".ojp-92-231-A.1.TA.20.j27",
+            "course": "232",
+            "departure": "2026-12-26T10:15:00+01:00",
+            "station": "Achseten, Höchst/Skilift",
+            "destination": "Frutigen, Bahnhof",
+            "stops": [
+              "Achseten, Höchst/Skilift",
+              "Achseten, Elsigbach/Luftseilb.",
+              "Frutigen, Bahnhof"
+            ]
+          }
+        ]
+      }
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "before": {
+        "line": "619",
+        "status": "default"
+      },
+      "after": {
+        "line": "619",
+        "status": "estimated",
+        "colors": [
+          "#D8BF37",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.varusch.ch/fileadmin/_processed_/8/9/csm_Zug-Express-Parc-Naziunel-Alpintrans-1920x1000_1c9b59c4ad.webp",
+        "document_sha256": "aa10d6ddd3761e9e0a2fad6755fc3b3c0e823656ee1ccd553dd7f49d764247c6",
+        "operator": "617",
+        "mode": "900",
+        "line": "619",
+        "route_id": "91-619-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#D8BF37",
+            "crop": [
+              525,
+              420,
+              1290,
+              880
+            ],
+            "image_size": [
+              1500,
+              1000
+            ],
+            "samples": 117733
+          },
+          "service_name": "Express Parc Naziunel",
+          "observed_branding": "gelber Wagenkasten mit dunklem Schriftzug",
+          "timetable_table_color_meaning": "Hin- und Rückfahrtrichtung im Plan von 2026"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.varusch.ch/alpintrans",
+            "status": 200,
+            "sha256": "3fc5deac241960c13b6b88eb0a4db6e8905653ddc6d633df753b365fd2487581"
+          },
+          {
+            "url": "https://alpintrans.ch/",
+            "sha256": "11f3eef82a841545d0a9d15a1d0225ce82d710b66281f63bcda71f6aec1d9155"
+          }
+        ],
+        "method": "Die offizielle Angebotsseite identifiziert den Express Parc Naziunel von Zuoz über S-chanf nach Varusch. Das Bild der bedienten Parkhütte zeigt den gelben Zug mit dunklem Namenszug. Der ältere Fahrplan verwendet verschiedene Tabellenfarben für die beiden Richtungen. Deshalb dient Gelb mit Schwarz als Schätzung für das Fahrzeugangebot der Linie 619.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-619.1.TA.7.j27",
+            "course": "1",
+            "departure": "2027-06-19T08:20:00+02:00",
+            "station": "Zuoz, staziun",
+            "destination": "S-chanf, Varusch",
+            "stops": [
+              "Zuoz, staziun",
+              "S-chanf, staziun",
+              "S-chanf, Punt da Crap",
+              "S-chanf, Parc Naziunal",
+              "S-chanf, Punt da Scrigns",
+              "S-chanf, Varusch"
+            ]
+          },
+          {
+            "trip": ".ojp-91-619.1.TA.11.j27",
+            "course": "2",
+            "departure": "2027-06-19T08:58:00+02:00",
+            "station": "S-chanf, Varusch",
+            "destination": "S-chanf, staziun",
+            "stops": [
+              "S-chanf, Varusch",
+              "S-chanf, Punt da Scrigns",
+              "S-chanf, Parc Naziunal",
+              "S-chanf, staziun"
+            ]
+          }
+        ]
+      }
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "before": {
+        "line": "587",
+        "status": "default"
+      },
+      "after": {
+        "line": "587",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "587",
+        "route_id": "92-587-A-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "ski_network_geometry_excluded": true,
+          "operator_branding": "Bike- & Wanderbus",
+          "verified_destination": "Munter",
+          "public_operator_timetable_edition": 2026,
+          "matched_gtfs_timetable_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          }
+        ],
+        "method": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+        "service_days": {
+          "first": "20270515",
+          "last": "20271017",
+          "active_days": 47
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-587-A.1.TA.4.j27",
+            "course": "3",
+            "departure": "2027-05-15T08:00:00+02:00",
+            "station": "Savognin, pendicularas/Bahnen",
+            "destination": "Salouf, Munter",
+            "stops": [
+              "Savognin, pendicularas/Bahnen",
+              "Savognin, posta",
+              "Cunter, vischnanca",
+              "Salouf, vischnanca",
+              "Salouf, Munter"
+            ]
+          },
+          {
+            "trip": ".ojp-92-587-A.1.TA.5.j27",
+            "course": "4",
+            "departure": "2027-05-15T08:36:00+02:00",
+            "station": "Salouf, Munter",
+            "destination": "Savognin, posta",
+            "stops": [
+              "Salouf, Munter",
+              "Salouf, vischnanca",
+              "Cunter, vischnanca",
+              "Savognin, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "before": {
+        "line": "589",
+        "status": "default"
+      },
+      "after": {
+        "line": "589",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "589",
+        "route_id": "92-589-A-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "ski_network_geometry_excluded": true,
+          "operator_branding": "Bike- & Wanderbus",
+          "verified_destination": "Plang la Curvanera",
+          "public_operator_timetable_edition": 2026,
+          "matched_gtfs_timetable_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          }
+        ],
+        "method": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+        "service_days": {
+          "first": "20270621",
+          "last": "20271015",
+          "active_days": 85
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-589-A.1.TA.2.j27",
+            "course": "1",
+            "departure": "2027-06-21T08:00:00+02:00",
+            "station": "Savognin, pendicularas/Bahnen",
+            "destination": "Savognin, Plang la Curvanera",
+            "stops": [
+              "Savognin, pendicularas/Bahnen",
+              "Savognin, posta",
+              "Savognin, Soras",
+              "Savognin, Plang la Curvanera"
+            ]
+          },
+          {
+            "trip": ".ojp-92-589-A.1.TA.3.j27",
+            "course": "2",
+            "departure": "2027-06-21T08:33:00+02:00",
+            "station": "Savognin, Plang la Curvanera",
+            "destination": "Savognin, posta",
+            "stops": [
+              "Savognin, Plang la Curvanera",
+              "Savognin, Soras",
+              "Savognin, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "before": {
+        "line": "272",
+        "status": "default"
+      },
+      "after": {
+        "line": "272",
+        "status": "estimated",
+        "colors": [
+          "#FCB81C",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://oldiepost.ch/wp-content/uploads/2025/04/DIGI1559_FBW-50-U-bei-Arni-BE-am-6.8.2017-1024x768.jpg",
+        "document_sha256": "8ad2ab7935a08cb7d15533694eca1168a972793836b5751a54c51fbd8ffc91e3",
+        "operator": "7088",
+        "mode": "700",
+        "line": "272",
+        "route_id": "92-272-B-j27-1",
+        "placement": {
+          "primary_vehicle_sample": {
+            "hex": "#FCB81C",
+            "crop": [
+              266,
+              369,
+              829,
+              568
+            ],
+            "image_size": [
+              1024,
+              768
+            ],
+            "samples": 53097
+          },
+          "second_vehicle_sample": {
+            "hex": "#F7B522",
+            "crop": [
+              358,
+              369,
+              840,
+              599
+            ],
+            "image_size": [
+              1024,
+              768
+            ],
+            "samples": 44508
+          },
+          "service_name": "Historische Postautolinie Emmental",
+          "verified_course": "27212"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://oldiepost.ch/wp-content/uploads/2026/11/30.272.pdf",
+            "status": 200,
+            "sha256": "0caaa8d115ead7185899192ca5d0ffc86a840b722c517c4ca892f550da994df9"
+          },
+          {
+            "url": "https://oldiepost.ch/fahrplan/",
+            "status": 200,
+            "sha256": "cbe3d6e0ee0bdf33ae5684ae95d6dffdee7c89fc0e8681b54020c640d93b1297"
+          },
+          {
+            "url": "https://oldiepost.ch/extrafahrten-flotte/",
+            "status": 200,
+            "sha256": "69b34773976f4135449657254e0ae35236257c75d9a58aeb31eed98cc4320010"
+          },
+          {
+            "url": "https://oldiepost.ch/wp-content/uploads/2025/04/DIGI4550_FBW-von-Angelika-erreicht-Moosegg-am-1.7.2018-1024x768.jpg",
+            "sha256": "f860add5c0b367900cfb9f90f73965e9877b8d1ce456b3240b07815844a07398"
+          }
+        ],
+        "method": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet.",
+        "service_days": {
+          "first": "20270606",
+          "last": "20271003",
+          "active_days": 7
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-272-B.1.TA.3.j27",
+            "course": "27212",
+            "departure": "2027-06-06T10:15:00+02:00",
+            "station": "Langnau i.E., Bahnhof",
+            "destination": "Biglen, Bahnhof",
+            "stops": [
+              "Langnau i.E., Bahnhof",
+              "Emmenmatt, Bahnhof",
+              "Emmenmatt, Moosbad",
+              "Moosegg, Hotel",
+              "Waldhäusern BE, Kurhaus",
+              "Landiswil, Hinteregg",
+              "Arni BE, Dorf",
+              "Arnisäge BE, Post"
+            ]
+          },
+          {
+            "trip": ".ojp-92-272-B.1.TA.6.j27",
+            "course": "27213",
+            "departure": "2027-06-06T11:25:00+02:00",
+            "station": "Biglen, Bahnhof",
+            "destination": "Langnau i.E., Bahnhof",
+            "stops": [
+              "Biglen, Bahnhof",
+              "Biglen, Bären",
+              "Arnisäge BE, Post",
+              "Arni BE, Dorf",
+              "Landiswil, Hinteregg",
+              "Waldhäusern BE, Kurhaus",
+              "Moosegg, Hotel",
+              "Emmenmatt, Moosbad"
+            ]
+          }
+        ]
+      }
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "before": {
+        "line": "B",
+        "status": "default"
+      },
+      "after": {
+        "line": "B",
+        "status": "estimated",
+        "colors": [
+          "#CD9527",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://dvzo.ch/wp-content/uploads/2025/01/IMG_4262-1024x683.jpg",
+        "document_sha256": "5bd0811ec0a254477bf907c4d9955ee9a7124850f56cd4b938e13335845dbcf2",
+        "operator": "908",
+        "mode": "700",
+        "line": "B",
+        "route_id": "92-93-Y-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#CD9527",
+            "crop": [
+              369,
+              376,
+              717,
+              560
+            ],
+            "image_size": [
+              1024,
+              683
+            ],
+            "samples": 14467
+          },
+          "service_name": "Wanderexpress / Oldtimer-Postauto",
+          "operator_times": {
+            "Bauma Bahnhof": "09:30",
+            "Mühlrüti Hulftegg": "09:55"
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://dvzo.ch/wanderexpress/",
+            "status": 200,
+            "sha256": "74299df84f38e05823550741e2eefb42e2477989c09b7f3b44e1b7ed351f4aa9"
+          },
+          {
+            "url": "https://dvzo.ch/rundfahrten/",
+            "status": 200,
+            "sha256": "d39458a39b83b92c020d26ceffbfc88e1472aac1c40fb7a2ee288baac0b38359"
+          },
+          {
+            "url": "https://dvzo.ch/wp-content/uploads/2024/11/IMG_4138-1024x683.jpg",
+            "status": 200,
+            "sha256": "b1b6653aef25bceb4928ab52e990583fbfbd1ccf72fd40908423db5829059892"
+          }
+        ],
+        "method": "Der DVZO nennt Fahrplan und Halte der konkreten Kurse Bauma–Hulftegg im Jahr 2027. Das beschriftete Bild des Wanderexpress und das zweite Bild auf der Rundfahrtseite zeigen dieselbe gelbe Fahrzeugdarstellung. Die App übernimmt Gelb und Schwarz als Schätzung für den eigenständigen DVZO-Bus.",
+        "service_days": {
+          "first": "20270502",
+          "last": "20271031",
+          "active_days": 15
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-93-Y.1.TA.9.j27",
+            "course": "1",
+            "departure": "2027-05-02T09:30:00+02:00",
+            "station": "Bauma, Bahnhof",
+            "destination": "Mühlrüti, Hulftegg",
+            "stops": [
+              "Bauma, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Steg im Tösstal, Bahnhof",
+              "Steg im Tösstal, Chlital",
+              "Mühlrüti, Hulftegg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-93-Y.1.TA.6.j27",
+            "course": "2",
+            "departure": "2027-05-02T09:55:00+02:00",
+            "station": "Mühlrüti, Hulftegg",
+            "destination": "Bauma, Bahnhof",
+            "stops": [
+              "Mühlrüti, Hulftegg",
+              "Steg im Tösstal, Chlital",
+              "Steg im Tösstal, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Bauma, Bahnhof"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Tourismusbetreiber nennt Cre digl Lai als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de",
+            "status": 200,
+            "sha256": "9563fdcd9af25f93b871138d09b29057054b2e18be6d479de0fb695be7aa0471"
+          },
+          "finding": "Die interaktive Karte zeichnet Skilifte und Freizeitrouten ein und markiert den anderen, ausdrücklich Sportbus Savognin genannten Bus. Das rote Piktogramm für diesen Punkt ist kein Beleg für die Sommerkurse nach Radons, Tga Val Faller oder Septimer.",
+          "winter_map": {
+            "url": "https://winter.intermaps.com/savognin_bivio_albula?show=all",
+            "status": 200,
+            "sha256": "e27815586668bb99567ee86f9dd01a279bfcbe8bde4b538a8ea906871787c8b6"
+          },
+          "additional_radons_stop_map": {
+            "url": "https://www.valsurses.ch/sites/valsurses/files/2026-11/2026_plan_busradons_haltestelle.png",
+            "sha256": "edcfd7968bc5050662257eb4978ac9ad363534868653ad0e6c282501139a0cef"
+          }
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          "finding": "Der veröffentlichte Sommerfahrplan nennt Radons und Val Faller im Ausflugsprogramm. Für Radons verweist er zusätzlich auf einen eigenen Busfahrplan. Für Val Faller beginnt der geprüfte aktuelle GTFS-Teilweg in Mulegns, während die beschriebene Wanderbusfahrt in Savognin beginnt. Das Fahrzeugbild der Übersicht wird diesen Varianten deshalb nicht übertragen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de",
+            "status": 200,
+            "sha256": "9563fdcd9af25f93b871138d09b29057054b2e18be6d479de0fb695be7aa0471"
+          },
+          "finding": "Die interaktive Karte zeichnet Skilifte und Freizeitrouten ein und markiert den anderen, ausdrücklich Sportbus Savognin genannten Bus. Das rote Piktogramm für diesen Punkt ist kein Beleg für die Sommerkurse nach Radons, Tga Val Faller oder Septimer.",
+          "winter_map": {
+            "url": "https://winter.intermaps.com/savognin_bivio_albula?show=all",
+            "status": 200,
+            "sha256": "e27815586668bb99567ee86f9dd01a279bfcbe8bde4b538a8ea906871787c8b6"
+          },
+          "additional_radons_stop_map": {
+            "url": "https://www.valsurses.ch/sites/valsurses/files/2026-11/2026_plan_busradons_haltestelle.png",
+            "sha256": "edcfd7968bc5050662257eb4978ac9ad363534868653ad0e6c282501139a0cef"
+          }
+        },
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          "finding": "Der veröffentlichte Sommerfahrplan nennt Radons und Val Faller im Ausflugsprogramm. Für Radons verweist er zusätzlich auf einen eigenen Busfahrplan. Für Val Faller beginnt der geprüfte aktuelle GTFS-Teilweg in Mulegns, während die beschriebene Wanderbusfahrt in Savognin beginnt. Das Fahrzeugbild der Übersicht wird diesen Varianten deshalb nicht übertragen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+            "status": 200,
+            "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1"
+          },
+          "finding": "Der Gemeindeaushang für das Schuljahr 2026/27 belegt den Ortsbus St. Gallenkappel über Holz, Rüeterswil und Walde. Der örtliche Fahrplan setzt den Angebotsnamen schwarz auf Weiss. Die separate Plakette 624 ist weiterhin nicht belegt."
+        }
+      ],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Skibusseite zeigt das rote Fahrzeug mit weissem Namenszug ELSIGEN-METSCH. Das gültige Feld 31.231 führt die Fahrt ab Frutigen um 08.35 Uhr und nennt für Winterskibus-Kurse dieselbe Buchungsnummer wie die bebilderte Seite. Rot mit Weiss ist die Schätzung für das gezeigte Winterangebot. Die Darstellung der Sommerkurse bleibt zu prüfen."
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/30.492.pdf",
+            "status": 200,
+            "sha256": "d8f96c5abe129de5b76c0412daf5c6cf02d42ab23b88f671347be0e551b4be6a"
+          },
+          "finding": "Der amtliche Plan von 2025 bestätigt den Namen Bürgerbus sowie die Halte Gondiswil, Huttwil und Ufhusen in einem neutralen Standardlayout."
+        }
+      ],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aletscharena.ch/planen-buchen/angebote-erlebnisse/aletsch-express",
+            "status": 200,
+            "sha256": "bd3fb6d8b914e3043ceadc38f5d9d83b86e0591743bc74a92592d807e2ec02e3"
+          },
+          "finding": "Die Betreiberinformation führt den Aletsch Express als eigenständiges Sommerangebot. Auch das ältere amtliche Fahrplanfeld dokumentiert dieselbe Bezeichnung. Eine neue farbige Nummernplakette ist in diesen Quellen nicht ausgewiesen.",
+          "older_field": {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/12.641.pdf",
+            "status": 200,
+            "sha256": "5cae2dada1b90ef9f0074aad510b849727b7f7b64b5e42d19f7fd190c5e217e5"
+          }
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/en/horaires-an/",
+            "status": 200,
+            "sha256": "f88a90e51715d08f5d093e9f10dbdc38843fa36469bdd0d91cbb5efbbbc5b8d5"
+          },
+          "finding": "Die offiziellen T2-Tabellen zeigen Schwarz auf Weiss samstags, Rot sonntags und Blau an den letzten Sonntagen des Monats. Die drei Farben unterscheiden Fahrplantage derselben Linie. Eine feste Plakettenfarbe für alle T2-Kurse ist daraus nicht ableitbar.",
+          "day_charts": {
+            "WHITE": {
+              "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-blanc-2025.png",
+              "sha256": "c1a8c409438652b9d94f2e6e01ed9bf187972e1dc705a2e4e4600e737123d683"
+            },
+            "RED": {
+              "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-rouge-2025.png",
+              "sha256": "ae9cbde0fc98fce70435e52ad7a6635ddf943bf8c0390ee6d24c6127a7730733"
+            },
+            "BLUE": {
+              "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-bleu-2025.png",
+              "sha256": "3592a7000eeeb4f57dd48cc3fba4370f1021fd222810f9c2e9f9074094762b1f"
+            }
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://blonay-chamby.ch/riviera-belle-epoque/",
+            "sha256": "b56e085248d14ceeb384a73af7e35a87e15e291f176cb6c84fd8b5b38c1a7888"
+          },
+          "finding": "Das aktuelle Betreiberangebot Riviera Belle Epoque nennt Vevey ab 10.40 Uhr an den sechs im gültigen Fahrplan aufgeführten letzten Sonntagen von Mai bis Oktober 2027. Die genaue Fahrt ist damit eindeutig identifiziert. Die zusätzliche rote Titelfarbe im Flyer bezieht sich auf das separate Dampffestival im Mai.",
+          "dated_festival_flyer": {
+            "url": "https://blonay-chamby.ch/wp-content/uploads/2026/12/Flyer_FSV_2027_F_V4.pdf",
+            "status": 200,
+            "sha256": "1710fbafd38fc8ee7576652dec4888319c1b46fdfa18a3c795e91f1f7bd1bdab"
+          },
+          "service_days_verified": [
+            "20270530",
+            "20270627",
+            "20270725",
+            "20270829",
+            "20270926",
+            "20271031"
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die offizielle Angebotsseite identifiziert den Express Parc Naziunel von Zuoz über S-chanf nach Varusch. Das Bild der bedienten Parkhütte zeigt den gelben Zug mit dunklem Namenszug. Der ältere Fahrplan verwendet verschiedene Tabellenfarben für die beiden Richtungen. Deshalb dient Gelb mit Schwarz als Schätzung für das Fahrzeugangebot der Linie 619."
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://winter.intermaps.com/savognin_bivio_albula/data?lang=de",
+            "status": 200,
+            "sha256": "9563fdcd9af25f93b871138d09b29057054b2e18be6d479de0fb695be7aa0471"
+          },
+          "finding": "Die interaktive Karte zeichnet Skilifte und Freizeitrouten ein und markiert den anderen, ausdrücklich Sportbus Savognin genannten Bus. Das rote Piktogramm für diesen Punkt ist kein Beleg für die Sommerkurse nach Radons, Tga Val Faller oder Septimer.",
+          "winter_map": {
+            "url": "https://winter.intermaps.com/savognin_bivio_albula?show=all",
+            "status": 200,
+            "sha256": "e27815586668bb99567ee86f9dd01a279bfcbe8bde4b538a8ea906871787c8b6"
+          },
+          "additional_radons_stop_map": {
+            "url": "https://www.valsurses.ch/sites/valsurses/files/2026-11/2026_plan_busradons_haltestelle.png",
+            "sha256": "edcfd7968bc5050662257eb4978ac9ad363534868653ad0e6c282501139a0cef"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://kander-reisen.ch/busbetrieb/kandersteg-gasterntal/",
+            "status": 200,
+            "sha256": "7b536f26fbf418442f134adf83ab99654965bb83d3b97a70c994c2509acc6aa7"
+          },
+          "finding": "Die Kander-Reisen-Seite zeigt das Fahrzeug im Gasterntal und führt den Linienfahrplan. Foto und Logo dienen der Betreiberidentifikation. Eine farblich abgesetzte Plakette 240 bleibt offen.",
+          "route_photo": {
+            "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/13.avif",
+            "status": 200,
+            "sha256": "aca81b8b42af478d6d8096412044200861ec1be02bb06b67899155a2c28fcbdc"
+          },
+          "timetable": {
+            "url": "https://kander-reisen.ch/wp-content/uploads/Fahrplan-Kandersteg-Selden-2026-1.pdf",
+            "status": 200,
+            "sha256": "72cfadbd8ef39d72c5bf31fc43d6b98acfc53a18e004a7f24650eed06f7d7225"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://turtmanntal.ch/wp-content/uploads/2026/05/Bahn_und_Busfahrplan_2026.pdf",
+            "status": 200,
+            "sha256": "79844c10045827a9b65a64a816d384df499c4c37ab9c08fcc47fafecffe48b63"
+          },
+          "finding": "Die offiziellen Fahrpläne 2025 und 2026 zeigen den Bus Oberems–Gruben schwarz auf Weiss. Das kräftige Grün hinterlegt in beiden Plänen ausschliesslich die Saisontermine. Es gibt noch kein separates Zeichen für 2246.",
+          "older_edition": {
+            "url": "https://www.oberems.ch/images/pdf/Bahn_und_Busfahrplan_Hoch_2025.pdf",
+            "status": 200,
+            "sha256": "9df1e407a9937b0e8bc8744804d9fc2d81cfeed909ad2b0d78f4c0a9c60672f2"
+          },
+          "exception_timetable": {
+            "url": "https://www.oberems.ch/images/pdf/Busfahrplan%20bei%20Wind%20und%20Betriebseinstellung.pdf",
+            "status": 200,
+            "sha256": "15a2744ad6b5312f083cb6f8f949078be8a97ef9d06c82897bc54d4bbc917349"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-107-D-j27-1": {
+      "identity": [
+        "7080",
+        "700",
+        "107"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet."
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+            "sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52"
+          },
+          "finding": "Die aktuelle Betreiber-PDF belegt die Saison vom 17. Juni bis 26. September 2027 sowie Realp ab 09.15 Uhr via Furka und Gletsch. Dunkle Symbole unterscheiden im Kurskopf Dampf- und Dieseltraktion. Der rote Titel bezeichnet den gesamten Fahrplan."
+        }
+      ],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der DVZO nennt Fahrplan und Halte der konkreten Kurse Bauma–Hulftegg im Jahr 2027. Das beschriftete Bild des Wanderexpress und das zweite Bild auf der Rundfahrtseite zeigen dieselbe gelbe Fahrzeugdarstellung. Die App übernimmt Gelb und Schwarz als Schätzung für den eigenständigen DVZO-Bus."
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.oev-info.ch/sites/default/files/2026-05/Kanton%20St.%20Gallen%20Fahrplan%C3%A4nderungen%202027.pdf",
+            "status": 200,
+            "sha256": "64836a26abaff0d7c0e9a0730d4b19d4fc50f77cd7bf9109c33d4fa0e6bda974"
+          },
+          "finding": "Die kantonale Fahrplanmitteilung belegt die Verlängerung der regulären S3 nach Bregenz. Sie nennt keinen tatsächlich eingesetzten Betreiber für den Ersatzbus Lustenau–St. Margrethen zum hier geprüften Termin. Eine Neutralisierung aufgrund des Landes wäre damit weiterhin unbelegt.",
+          "official_oebb_building_notices": {
+            "url": "https://www.oebb.at/de/fahrplan/baustelleninformation",
+            "status": 200,
+            "sha256": "a9a34edbec638e5e72aaef66db08b4b864833c2de1b4d447c3c743e16601f0c0"
+          }
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Für die acht vorläufigen Darstellungen nach eigenen Plaketten suchen und 231 vor der Sommersaison erneut prüfen.",
+      "Die sechs Betreiberfahrten Riviera Belle Epoque gezielt mit dem Saisonprogramm und Stationsaushängen vergleichen.",
+      "Bei neuen saisonalen Veröffentlichungen und Baustellenmeldungen die dokumentierten Auslöser in der Prioritätenliste prüfen."
+    ]
+  },
+  "parallel_source_checks": {
+    "old_archive_requests": 180,
+    "old_archive_responses_by_status": {
+      "200": 106,
+      "404": 73,
+      "unavailable": 1
+    },
+    "old_timetable_issues_read": 106,
+    "distinct_fields_with_old_issues": 29,
+    "read_years": [
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "archive_candidates_with_saturated_field_number": [],
+    "traces": [
+      {
+        "year": 2023,
+        "field": "115",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/115.pdf",
+        "status": 200,
+        "sha256": "c0cea199b2e525c757a06328224bd3dd420712d3ed1cfa96fa148eb16930a779",
+        "pages": 1,
+        "title": "ANNÉE HORAIRE 2023 115 Blonay - Chamby - Chamby-Musée (Chemin de fer-musée) État: 7. Octobre 2022 – du 6.5.–29.10. ainsi que 29.5. 5 9 9 11 15 21 27 35 41 49 49 Blonay 10 10 11 10 11 10 11 20 12 10 14 10 14 45 15 25 16 10 17 10 17 10 Chamby 10 26 11 ",
+        "bounds": [
+          42.521,
+          41.269,
+          58.721,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1238,
+          "#231F20": 37,
+          "#A7A5A6": 20,
+          "#302C2D": 11,
+          "#6E6B6C": 11,
+          "#D7D7D7": 10,
+          "#2D292A": 8,
+          "#A09F9F": 4,
+          "#F9F9F9": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "116",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/116.pdf",
+        "status": 200,
+        "sha256": "454d8c5bc76cb98f19f33cae610139b5449b30d370e45cfb3818422035f320a5",
+        "pages": 1,
+        "title": "ANNÉE HORAIRE 2023 116 Chamby-Musée - Blonay - Vevey (Trains à vapeur) État: 26. Septembre 2022 25.6., 30.7., 27.8., 24.9., 29.10. 1728 1730 Chamby-Musée 15 10",
+        "bounds": [
+          42.521,
+          41.269,
+          58.721,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1234,
+          "#231F20": 37,
+          "#A7A5A6": 20,
+          "#6E6B6C": 12,
+          "#302C2D": 11,
+          "#D7D7D7": 10,
+          "#EFEEEE": 4,
+          "#2D292A": 2,
+          "#747272": 2
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "12.481",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/12.481.pdf",
+        "status": 200,
+        "sha256": "a3bb9d239e6689405c9a20073c208afd2886776055e50c6852b78f31cc4a0808",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet) Stand: 7. November 2022 – vom 17.12.–16.4. 48101 48103 48105 48107 48109 48111 48113 48115 48117 48119 48121 Leukerbad, Busterminal 08 30 08 50 09 10 09 30 09 50 10 10 10 30 10 50",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 2012,
+          "#231F20": 53,
+          "#A7A5A6": 16,
+          "#302C2D": 13,
+          "#676565": 12,
+          "#6E6B6C": 11,
+          "#383435": 11,
+          "#504C4D": 11,
+          "#605D5E": 10
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "12.580",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/12.580.pdf",
+        "status": 200,
+        "sha256": "900cf3955ad57403fe498fb80c9a39801e9fc7eed62fa4e0cff9d2b9a974c57b",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 12.580 Riffelalp Station - Riffelalp Hotel Stand: 7. November 2022 58002 58004 58006 58008 58010 58012 58014 58016 58018 58020 58022 Riffelalp, Station 11 34 11 58 12 22 12 46 13 10 13 34 13 58 14 22 14 46 15 10 15 34 Riffelalp, Hot",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1983,
+          "#231F20": 56,
+          "#302C2D": 13,
+          "#6E6B6C": 12,
+          "#A7A5A6": 11,
+          "#2D292A": 10,
+          "#838182": 5,
+          "#242021": 5,
+          "#A09F9F": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "12.641",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/12.641.pdf",
+        "status": 200,
+        "sha256": "5cae2dada1b90ef9f0074aad510b849727b7f7b64b5e42d19f7fd190c5e217e5",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 12.641 Riederalp - Bettmeralp (Aletsch-Express) Stand: 7. November 2022 – vom 10.6.–14.7., 16.8.–22.10. 64103 64107 64113 64119 64127 64131 64139 64145 64151 Riederalp West 08 45 09 45 10 45 11 45 13 45 14 45 15 45 16 45 17 45 Bettm",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 2031,
+          "#231F20": 49,
+          "#A7A5A6": 16,
+          "#302C2D": 13,
+          "#676565": 12,
+          "#6E6B6C": 11,
+          "#383435": 11,
+          "#504C4D": 11,
+          "#605D5E": 10
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "2246",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/2246.pdf",
+        "status": 200,
+        "sha256": "c0827a98fbaa1e053e8860b0f53a0883c6f13e61106d3ad91f66017ea42a946c",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 2246 Oberems - Gruben VS (Busbetrieb Turtmanntal) Stand: 25. November 2022 – vom 17.6.–17.9. Oberems, Seilbahn 08 10 10 10 14 10 17 00 Gruben VS 08 25 10 25 14 25 17 15 Gruben VS 08 35 10 35 14 35 17 20 Oberems, Seilbahn 08 50 10 50",
+        "bounds": [
+          42.521,
+          41.269,
+          64.121,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1519,
+          "#231F20": 47,
+          "#292626": 12,
+          "#A7A5A6": 10,
+          "#C6C5C5": 9,
+          "#868484": 9,
+          "#EFEFEF": 6,
+          "#474445": 4,
+          "#888686": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "30.272",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/30.272.pdf",
+        "status": 200,
+        "sha256": "4ecdef7df66ae747819b9a3cb4a50c58cbd4511181e202602f12682cb3875e40",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E. (Historische Postautolinie) Stand: 9. Februar 2023 14.5., 11.6., 9.7., 13.8., 27.8., 10.9., 8.10. 1’ 27213 27217 27221 Biglen, Bahnhof 11 25 16 25 1’ 27212 27216 27220 Langna",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1983,
+          "#231F20": 75,
+          "#FEFEFE": 11,
+          "#2D292A": 10,
+          "#A7A5A6": 10,
+          "#FDFDFD": 7,
+          "#DBDADA": 5,
+          "#F7F7F7": 5,
+          "#C3C2C2": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "30.492",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/30.492.pdf",
+        "status": 200,
+        "sha256": "51984968480645f97a6573b6a8b0a02b49158dd577b5ae3cb8f49b4ec283c782",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) Stand: 9. August 2023 1 3 5 7 9 11 13 15 17 19 21 23 25 27",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1958,
+          "#231F20": 67,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#FEFEFE": 7,
+          "#FDFDFD": 6,
+          "#EFEFEF": 6,
+          "#C6C5C5": 6,
+          "#DBDADA": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "30.616",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/30.616.pdf",
+        "status": 200,
+        "sha256": "bbbe31dc79c7be1e00986cdab14764966ea311a77f9c23f939e45ebb3a5b6a76",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 30.616 Schwarzenburg - Riffenmatt - Gurnigel (Natur- und Sportbus Gantrisch) Stand: 9. März 2023 vom 24.6.–22.10. 61551 61553 61555 Bern ab 08 36 10 36 15 36 61552 61554 61556 Gurnigel, Stierenhütte 10 00 15 00 17 30",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1965,
+          "#231F20": 77,
+          "#DEDEDE": 12,
+          "#A09F9F": 10,
+          "#FEFEFE": 8,
+          "#FDFDFD": 6,
+          "#2F2B2C": 5,
+          "#FCFBFC": 5,
+          "#A7A5A6": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "31.107",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/31.107.pdf",
+        "status": 200,
+        "sha256": "2e655c9708a34676ea28d12ffbebc094cfddc31b2bd75bf923455635505f40e6",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 31.107 Habkern Zäundli - Habkern Lombachalp-Roteschwand Stand: 12. Juli 2023 – vom 26.12.–26.3. 10703 10705 10707 10709 10711 Interlaken West, 09 04 10 04 12 04 14 04 15 04",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 2007,
+          "#231F20": 77,
+          "#A7A5A6": 20,
+          "#DEDEDE": 11,
+          "#A09F9F": 11,
+          "#2D292A": 10,
+          "#D7D7D7": 10,
+          "#A4A2A2": 6,
+          "#FEFEFE": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "31.159",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/31.159.pdf",
+        "status": 200,
+        "sha256": "7cb9a5c14f0b718ce84891b95b2d1df43273763222defb483d150ce621bfeed2",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 31.159 Hasliberg Bidmi - Wasserwend - Twing/Bort Stand: 7. November 2022 31 159 Hasliberg Twing/Bort - Wasserwend - Bidmi Stand: 7 November 2022",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 2000,
+          "#231F20": 67,
+          "#A7A5A6": 19,
+          "#A09F9F": 15,
+          "#DEDEDE": 11,
+          "#D7D7D7": 11,
+          "#2D292A": 8,
+          "#2F2B2C": 6,
+          "#FCFBFC": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "31.231",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/31.231.pdf",
+        "status": 200,
+        "sha256": "05cc7fc289de418d1864066c1e2bfd59bac68ff1d8979e54de5718b65867f829",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 31.231 Achseten - Elsigbach (Elsigenalp) Stand: 7. November 2022 – vom 11.12.–2.4. 231 233 235 237 Frutigen, Bahnhof 08 35 09 45 13 00 15 35 232 234 236 Achseten, Höchst/Skilift 10 15 13 45 16 15",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 2012,
+          "#231F20": 72,
+          "#A7A5A6": 27,
+          "#383435": 11,
+          "#676565": 11,
+          "#D7D7D7": 11,
+          "#FEFEFE": 6,
+          "#FAFAFA": 5,
+          "#333031": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "31.233",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/31.233.pdf",
+        "status": 200,
+        "sha256": "56d2fe83c7f96d6bd527ff406f5f15bd2f0bcb246b899fa6b5bb411cd8217e26",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 31.233 Adelboden - Gilbach - Geils (Hahnenmoos) (Sommer) Stand: 7. November 2022 – vom 17.6.–15.10. 83 85 87 89 91 93 95 97 Adelboden, Post 08 35 09 15 10 05 11 05 13 05 14 05 15 30 16 30 Adelboden,Gilbach, 08 42 09 22 10 12 11 12 1",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1989,
+          "#231F20": 79,
+          "#A7A5A6": 22,
+          "#D7D7D7": 11,
+          "#FEFEFE": 6,
+          "#333031": 6,
+          "#EFEFEF": 5,
+          "#FAFAFA": 4,
+          "#FDFDFD": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "31.234",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/31.234.pdf",
+        "status": 200,
+        "sha256": "f63688b01e2e0cb955c1e85ea02699df42eaed4d9e407c0d43e2bf32fa6937c6",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 31.234 Gilbach - Bergläger - Geils (Hahnenmoos) (Winter) Stand: 7. November 2022 – vom 11.12.–10.4. 1 3 5 7 9 11 13 15 17 19 21 Adelboden,Gilbach, des Alpes 08 45 09 15 09 40 10 25 11 10 11 37 12 45 Adelboden Bergläger 08 50 09 20 0",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 85,
+          "#A7A5A6": 21,
+          "#D7D7D7": 12,
+          "#999798": 11,
+          "#F6F6F6": 10,
+          "#C6C5C5": 8,
+          "#EFEFEF": 7,
+          "#FEFEFE": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "31.240",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/31.240.pdf",
+        "status": 200,
+        "sha256": "7cff7a26582beef96555e5333f9df7d50c3fc22d147fbd4ee15fc46d78b96659",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 31.240 Kandersteg - Selden Stand: 7. November 2022 – vom 3.6.–1.10. 1 3 5 7 11 15 19 Kandersteg, Bahnhof 07 50 08 50 09 50 10 50 12 50 15 50 16 50 Kandersteg, 07 55 08 55 09 55 10 55 12 55 15 55 16 55",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1987,
+          "#231F20": 72,
+          "#A7A5A6": 21,
+          "#D7D7D7": 11,
+          "#605D5E": 10,
+          "#504C4D": 10,
+          "#C6C5C5": 7,
+          "#FEFEFE": 6,
+          "#413E3E": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "60.421",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/60.421.pdf",
+        "status": 200,
+        "sha256": "1a1bfa44d1c8a4d66bd58c73d38fd90ab666fc33f69b65d7060ed77acdd2214c",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 60.421 Andermatt Bahnhof - Gemsstockbahn - Andermatt Bahnhof Stand: 7. November 2022 62101 62102 62103 62104 62105 62106 62107 62108 62109 62110 62111 Andermatt, Bahnhof 08 30 09 00 09 30 10 00 10 30 11 00 11 30 12 00 12 30 13 00 13",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1989,
+          "#231F20": 67,
+          "#676565": 11,
+          "#383435": 11,
+          "#A7A5A6": 11,
+          "#605D5E": 10,
+          "#504C4D": 10,
+          "#C6C5C5": 7,
+          "#EFEFEF": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "60.619",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/60.619.pdf",
+        "status": 200,
+        "sha256": "736b4b5371e9a3ec92011b921a47836ee40443aac6e605004afacbea19fed9e3",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli Stand: 7. November 2022 vom 12.12.–7.12. ohne 8.6., 15.8., 1.11. 19000 19002 19004 19006 19008 19010 19012 19014 19016 19018 19020 Unterägeri, Klinik Adelheid 06 20 07 08 07 2",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1967,
+          "#231F20": 76,
+          "#DEDEDE": 12,
+          "#A09F9F": 10,
+          "#454243": 6,
+          "#FDFDFD": 6,
+          "#383536": 5,
+          "#2F2B2C": 5,
+          "#474445": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "72.551",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/72.551.pdf",
+        "status": 200,
+        "sha256": "572efd5b221b755c5db91e42489f2b70401135546205d9f9cc1e8af5ee22dab0",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 72.551 Urnerboden - Linthal - (Urnerboden Sprinter) Stand: 7. November 2022 Urnerboden, Dorf 09 00 12 00 16 00 Linthal, Bahnhof 09 25 12 25 16 25",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 2032,
+          "#231F20": 38,
+          "#2D292A": 19,
+          "#383435": 11,
+          "#A7A5A6": 11,
+          "#A09F9F": 10,
+          "#676565": 10,
+          "#524F50": 8,
+          "#FCFBFC": 7
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "80.624",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/80.624.pdf",
+        "status": 200,
+        "sha256": "2b9a953abc4991a413ae9f40d95d72052be3cfd701dd18d6b2d103c72dc060ea",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 80.624 St. Gallenkappel - Rüeterswil - Walde SG Stand: 7. November 2022 62401 62403 62407 62409 62411 62413 62415 62417 62419 62421 St. Gallenkappel, Schule 07 29 11 29 12 01 13 20 15 19 15 49 16 29 17 01 18 01 St. Gallenkappel, Hol",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1933,
+          "#231F20": 92,
+          "#999798": 12,
+          "#F6F6F6": 8,
+          "#C6C5C5": 8,
+          "#FDFDFD": 7,
+          "#242021": 6,
+          "#EFEFEF": 6,
+          "#DBDADA": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.188",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.188.pdf",
+        "status": 200,
+        "sha256": "0267643a457249babc767e94f3baba51d0e4f8682f4973686292098b07550a3d",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.188 Sur - Alp Flix Stand: 7. November 2022 vom 27.5.–18.6., – vom 19.6.–22.10. 1 3 5 7 9 Bivio, posta ab 09 22 10 22 11 22 14 22 16 22",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1925,
+          "#231F20": 90,
+          "#DEDEDE": 13,
+          "#A09F9F": 11,
+          "#383536": 8,
+          "#FEFEFE": 6,
+          "#DFDEDF": 6,
+          "#EFEEEE": 5,
+          "#DBDADA": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.475",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.475.pdf",
+        "status": 200,
+        "sha256": "d24ae9755e1f0b1f3e3dec61729511d98e6733beb69da72bc42f7f42a5a0d35b",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.475 Rabius - Runcahez Val Sumvitg Stand: 7. November 2022 1 5 Chur ab 07 55 13 55 Rabius-Surrein an 08 57 14 57",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 58,
+          "#2D292A": 15,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#C6C5C5": 7,
+          "#A09F9F": 7,
+          "#FEFEFE": 5,
+          "#433F40": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.553",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.553.pdf",
+        "status": 200,
+        "sha256": "406ba32ca7c284f999babf718c66ab3709c19b537837b53b251e6390a82ce5ab",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.553 Wergenstein Dorf - Dumagns - Tguma Stand: 9. November 2022 55301 55303 55305 55307 55309 Andeer, posta ab 07 45 11 45 14 45 14 45",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1963,
+          "#231F20": 60,
+          "#2D292A": 12,
+          "#A09F9F": 11,
+          "#FCFBFC": 8,
+          "#DBDADA": 5,
+          "#656363": 5,
+          "#353132": 5,
+          "#8B8A8A": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.591",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.591.pdf",
+        "status": 200,
+        "sha256": "f0063badf4520e165171fc3d216b28762e3bc81c15719f9325f8691ab4fb5b3b",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.591 Bergün/Bravuogn - Latsch - Stugl/Stuls Stand: 4. Oktober 2022 59101 59103 59105 59107 59109 59111 Bergün/Bravuogn, posta 06 31 07 12 10 00 12 18 16 45",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1979,
+          "#231F20": 59,
+          "#676565": 12,
+          "#383435": 11,
+          "#A09F9F": 7,
+          "#2D292A": 6,
+          "#A7A5A6": 6,
+          "#DBDADA": 5,
+          "#DAD9D9": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.592",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.592.pdf",
+        "status": 200,
+        "sha256": "2a82308a381cb2f5580988fcdb5a856dae9c4b205a38ff51728f9425fdd0b176",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.592 Bergün/Bravuogn - Val Tuors (Rufbus) Stand: 7. November 2022 102 104 106 Chur ab 07 58 10 58 13 58 Bergün/Bravuogn an 09 13 12 13 15 13 101 103 107 Bergün/Bravuogn, Tuors Chants 09 45 12 50 16 10",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1959,
+          "#231F20": 66,
+          "#A09F9F": 9,
+          "#2D292A": 7,
+          "#242021": 6,
+          "#E6E6E6": 5,
+          "#DBDADA": 5,
+          "#DAD9D9": 5,
+          "#292626": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.593",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.593.pdf",
+        "status": 200,
+        "sha256": "5bf72fc1048c9ece6b7fc8cc4982c877f5c43f8c9ec93734a5b695ff75f97395",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus) Stand: 6. Januar 2023 301 303 305 307 St. Moritz ab 09 02 11 02 14 02 16 02 Preda an 09 29 11 29 14 29 16 29 302 304 306 308 St. Moritz, Schulhausplatz ab 07 39 12 39 14 39",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1956,
+          "#231F20": 66,
+          "#A09F9F": 7,
+          "#2D292A": 6,
+          "#DBDADA": 5,
+          "#DAD9D9": 5,
+          "#FCFBFC": 5,
+          "#E6E6E6": 4,
+          "#EFEEEE": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.619",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.619.pdf",
+        "status": 200,
+        "sha256": "a91bb0f8fd26b61f1a7a95ef5364cef60da8d4bfc3ba2b02ce087b9c45280f5c",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2023 90.619 Zuoz staziun - S-chanf staziun - Parc Naziunal - Varusch Stand: 20. April 2023 – vom 17.6.–22.10. 1 3 5 7 9 11 13 15",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1966,
+          "#231F20": 78,
+          "#DEDEDE": 12,
+          "#A09F9F": 11,
+          "#FDFDFD": 7,
+          "#EFEEEE": 5,
+          "#383536": 5,
+          "#292626": 5,
+          "#2F2B2C": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.621",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.621.pdf",
+        "status": 200,
+        "sha256": "2095dbe69da74d5bfa3a1136edfe1ec5e6b6cf4025f11e5210b33e75265f7f41",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 90.621 Furtschellasbahn - Furtschellasbahn (Winter-Ortsbus Sils) Stand: 9. November 2022 – vom 17.12.–6.4. 1’ 1 3 5 7 9 11 13 15 17 19 21 23 25 27 Sils/Segl Maria,Furtschellasb. 08 40 09 00 09 20 09 40 10 00 10 20 10 40 11 00 11 20 ",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 74,
+          "#383435": 11,
+          "#676565": 11,
+          "#A7A5A6": 11,
+          "#242021": 7,
+          "#FDFDFD": 6,
+          "#292626": 6,
+          "#FEFEFE": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "90.731",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/90.731.pdf",
+        "status": 200,
+        "sha256": "7884f133b050bf2dfcad4801fab24187550fd744ccd56781a5189c214ff3a8fd",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2023 90.731 Tirano - Lugano (Bernina-Express) Stand: 26. September 2022 3’ PE R 951 1625 5951 Ch 08 28",
+        "bounds": [
+          42.521,
+          41.269,
+          72.001,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1998,
+          "#231F20": 66,
+          "#676565": 12,
+          "#383435": 11,
+          "#2D292A": 8,
+          "#A7A5A6": 7,
+          "#DBDADA": 6,
+          "#C3C2C2": 6,
+          "#FEFEFE": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2023,
+        "field": "940",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/940.pdf",
+        "status": 200,
+        "sha256": "a544f8a7fa747ce1879cd591bae61329ebbfd236d838411bd816de1c19bb5e84",
+        "pages": 9,
+        "title": "FAHRPLANJAHR 2023 940 Chur - Thusis - St. Moritz Stand: 3. Oktober 2022 2 S S RE S S S 2 S 1 S RE S 1535 1573 4109 1575 1577 1579 1537 1117 1503 1119 1539 [Landquart] [Landquart] [Landquart] [Schiers] [Landquart]",
+        "bounds": [
+          42.521,
+          41.269,
+          58.721,
+          54.269
+        ],
+        "sample": {
+          "#FFFFFF": 1187,
+          "#231F20": 41,
+          "#292626": 14,
+          "#868484": 10,
+          "#C6C5C5": 8,
+          "#DBDADA": 4,
+          "#262223": 4,
+          "#EFEFEF": 4,
+          "#FEFEFE": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "115",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/115.pdf",
+        "status": 200,
+        "sha256": "56b74bbf2e6135208873654787cc1be8ca2d81aa3faaef6195c6d7b1e173bf97",
+        "pages": 1,
+        "title": "ANNÉE HORAIRE 2022 115 Blonay - Chamby - Chamby-Musée (Chemin de fer-musée) État: 7. Septembre 2021 – du 7.5.–30.10. ainsi que 6.6., 1.8. 5 9 9 11 13 17 23 25 31 35 43 Blonay 10 10 11 05 11 10 11 20 12 10 13 10 14 10 14 45 15 25 16 10 17 10 h b",
+        "bounds": [
+          42.432,
+          41.777,
+          58.632,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1265,
+          "#231F20": 43,
+          "#A7A5A6": 30,
+          "#D7D7D7": 19,
+          "#2D292A": 8,
+          "#A09F9F": 5,
+          "#4B4748": 3,
+          "#E9E9E9": 3,
+          "#FCFBFC": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "116",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/116.pdf",
+        "status": 200,
+        "sha256": "9884c24bc6bf1765f22638bf3cb124f3fff9b7808f836036fe40ebe39143c869",
+        "pages": 1,
+        "title": "ANNÉE HORAIRE 2022 116 Chamby-Musée - Blonay - Vevey (Trains à vapeur) État: 7. Septembre 2021 29.5., 26.6., 31.7., 28.8., 25.9., 30.10. 1728 1730 h b é",
+        "bounds": [
+          42.432,
+          41.777,
+          58.632,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1259,
+          "#231F20": 51,
+          "#A7A5A6": 30,
+          "#D7D7D7": 19,
+          "#CAC9C9": 5,
+          "#F8F8F8": 3,
+          "#413E3E": 3,
+          "#242021": 3,
+          "#FDFDFD": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "12.481",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/12.481.pdf",
+        "status": 200,
+        "sha256": "fadea38c81c072d189abb10208158e7253c298c0f705ab22d65587b1aab2d14b",
+        "pages": 3,
+        "title": "FAHRPLANJAHR 2022 12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet) Stand: 20. Oktober 2021 – vom 18.12.–18.4. 48101 48103 48105 48107 48109 48111 48113 48115 48117 48119 48121 Leukerbad, Busterminal 08 33 08 53 09 13 09 33 09 53 10 13 10 33 10 53",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2000,
+          "#231F20": 64,
+          "#A7A5A6": 25,
+          "#302C2D": 15,
+          "#6E6B6C": 11,
+          "#504C4D": 11,
+          "#D7D7D7": 11,
+          "#605D5E": 10,
+          "#C6C5C5": 8
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "12.580",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/12.580.pdf",
+        "status": 200,
+        "sha256": "67e6c4782f49f7905ade3d08b2988671abb16108c36efe137f5881c6617d9e1c",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 12.580 Riffelalp Station - Riffelalp Hotel Stand: 9. November 2021 58002 58004 58006 58008 58010 58012 58014 58016 58018 58020 58022 Riffelalp, Station 11 34 11 58 12 22 12 46 13 10 13 34 13 58 14 22 14 46 15 10 15 34 Riffelalp, Hot",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1971,
+          "#231F20": 66,
+          "#A7A5A6": 20,
+          "#D7D7D7": 11,
+          "#2D292A": 9,
+          "#4E4B4C": 6,
+          "#3C3839": 5,
+          "#A09F9F": 5,
+          "#242021": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "12.641",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/12.641.pdf",
+        "status": 200,
+        "sha256": "91b2b4242593807cd7429f47de5b4614e9aae6780d8650c34fec9f4d3b334232",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 12.641 Riederalp - Bettmeralp (Aletsch-Express) Stand: 9. November 2021 – vom 4.6.–8.7., 15.8.–23.10. 64103 64107 64113 64119 64127 64131 64139 64145 64151 Riederalp West 08 45 09 45 10 45 11 45 13 45 14 45 15 45 16 45 17 45 Bettmer",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2012,
+          "#231F20": 71,
+          "#A7A5A6": 25,
+          "#302C2D": 13,
+          "#D7D7D7": 13,
+          "#6E6B6C": 12,
+          "#999798": 10,
+          "#F6F6F6": 9,
+          "#C6C5C5": 8
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "2246",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/2246.pdf",
+        "status": 200,
+        "sha256": "278c44066b99751ec79f4389823d79ac1366cbce04e5dc53175d90c6fee6986e",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 2246 Oberems - Gruben VS (Busbetrieb Turtmanntal) Stand: 29. September 2021 – vom 18.6.–18.9. Oberems, Seilbahn 08 10 10 10 14 10 17 00 Gruben VS 08 25 10 25 14 25 17 15 Gruben VS 08 35 10 35 14 35 17 20 Oberems, Seilbahn 08 50 10 5",
+        "bounds": [
+          42.432,
+          41.777,
+          64.032,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1555,
+          "#231F20": 42,
+          "#A7A5A6": 11,
+          "#605D5E": 11,
+          "#504C4D": 10,
+          "#C6C5C5": 8,
+          "#262223": 5,
+          "#302C2D": 5,
+          "#3C3839": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "30.272",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/30.272.pdf",
+        "status": 200,
+        "sha256": "1da4160d72abdf778cd106064e27d3e0e28aa1f6a05a79e8fbaf5d32ba8a8d10",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E. (Historische Postautolinie) Stand: 10. November 2021 Sonntage 8.5., 12.6., 10.7., 14.8., 11.9., 25.9., 9.10.2022 27211 27215 27219 27223 27227 27231 i l h h f",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1987,
+          "#231F20": 70,
+          "#2D292A": 11,
+          "#A7A5A6": 11,
+          "#FEFEFE": 9,
+          "#FDFDFD": 6,
+          "#383536": 5,
+          "#A4A2A2": 5,
+          "#F5F4F5": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "30.492",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/30.492.pdf",
+        "status": 200,
+        "sha256": "342d9044868fdc4fb1918de08a4c1c4cfe5398678f9a5bc7ff1aeb5b4c7ccd28",
+        "pages": 3,
+        "title": "FAHRPLANJAHR 2022 30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) Stand: 9. November 2021 Montag–Freitag ohne allg. Feiertage 1 3 5 7 9 11 13 15 17 19 21",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1963,
+          "#231F20": 65,
+          "#605D5E": 11,
+          "#504C4D": 11,
+          "#C6C5C5": 8,
+          "#FEFEFE": 7,
+          "#EFEFEF": 7,
+          "#FDFDFD": 6,
+          "#383536": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "30.616",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/30.616.pdf",
+        "status": 200,
+        "sha256": "ff6db298fb58d2919b59d02c7c00b92136935eee73d34c95ed2e8739d446bbc9",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 30.616 Schwarzenburg - Riffenmatt - Gurnigel (Natur- und Sportbus Gantrisch) Stand: 8. November 2021 Samstage, Sonn- und allg. Feiertage vom 25.6.–23.10. 61551 61555 Bern ab 08 36 14 36 h b 61552 61556 Gurnigel, Stierenhütte 10 00 1",
+        "bounds": [
+          42.444,
+          41.777,
+          71.924,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1973,
+          "#231F20": 63,
+          "#383435": 11,
+          "#676565": 10,
+          "#FEFEFE": 7,
+          "#242021": 6,
+          "#FDFDFD": 6,
+          "#A7A5A6": 6,
+          "#FAFAFA": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "31.107",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/31.107.pdf",
+        "status": 200,
+        "sha256": "8891634cb6063c0ae8907fdaddc6b0a05c8b33496a2020a0494e6ddfddd8803c",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 31.107 Habkern Zäundli - Habkern Lombachalp-Roteschwand Stand: 15. November 2021 – vom 25.12.–27.3. 10703 10705 10707 10709 10711",
+        "bounds": [
+          42.444,
+          41.777,
+          71.924,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2014,
+          "#231F20": 70,
+          "#A7A5A6": 20,
+          "#2D292A": 11,
+          "#DEDEDE": 11,
+          "#A09F9F": 10,
+          "#D7D7D7": 10,
+          "#FEFEFE": 5,
+          "#F6F5F5": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "31.159",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/31.159.pdf",
+        "status": 200,
+        "sha256": "fd2c5e568a8f132ceb74444c886c45d4276ad82cb120324735e2efc176951dfa",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 31.159 Hasliberg Bidmi - Wasserwend - Twing/Bort Stand: 9. November 2021 31 159 H lib T i /B W d Bid i",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2002,
+          "#231F20": 68,
+          "#A7A5A6": 20,
+          "#A09F9F": 17,
+          "#DEDEDE": 15,
+          "#D7D7D7": 10,
+          "#2D292A": 10,
+          "#413E3E": 6,
+          "#EFEEEE": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "31.231",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/31.231.pdf",
+        "status": 200,
+        "sha256": "9134df9ea375a19ab44cf9d17e257491858354e82ba08cc0872b661b49d851dc",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 31.231 Achseten - Elsigbach (Elsigenalp) Stand: 18. November 2021 – vom 12.12.–3.4. 231 233 235 237 i h h f 232 234 236 h ö h / kilif",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2018,
+          "#231F20": 70,
+          "#A7A5A6": 27,
+          "#302C2D": 11,
+          "#6E6B6C": 11,
+          "#D7D7D7": 11,
+          "#2D292A": 5,
+          "#8B8A8A": 5,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "31.233",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/31.233.pdf",
+        "status": 200,
+        "sha256": "ebb8b67fe69fb58fb2836a2c62f8c03869426e85f689017089559516747577f9",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 31.233 Adelboden - Gilbach - Geils (Hahnenmoos) (Sommer) Stand: 9. November 2021 – vom 11.6.–16.10. 83 85 87 89 91 93 95 97 Adelboden, Post 08 35 09 15 10 05 11 05 13 05 14 05 15 30 16 30 d lb d ilb h",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1988,
+          "#231F20": 74,
+          "#A7A5A6": 22,
+          "#D7D7D7": 11,
+          "#FEFEFE": 8,
+          "#FDFDFD": 5,
+          "#333031": 5,
+          "#8B8A8A": 5,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "31.234",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/31.234.pdf",
+        "status": 200,
+        "sha256": "f92a1a9ef440aa0cb5cd5f74d629da70d1a20dde127fab4203c55484f047cd3a",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 31.234 Gilbach - Bergläger - Geils (Hahnenmoos) (Winter) Stand: 9. November 2021 vom 12.12.–17.12. 1 5 9 13 19 23 27 31 35 39 Adelboden,Gilbach, des Alpes 08 45 09 40 10 25 11 10 12 45 13 40 14 20 15 05 15 50 16 37",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1984,
+          "#231F20": 84,
+          "#A7A5A6": 22,
+          "#D0D0D0": 10,
+          "#D7D7D7": 10,
+          "#EFEFEF": 8,
+          "#BFBEBE": 8,
+          "#C6C5C5": 8,
+          "#FDFDFD": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "31.240",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/31.240.pdf",
+        "status": 200,
+        "sha256": "475d43389095bca020754787783b103b870e5240212184567b84e7a9ed0a8205",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 31.240 Kandersteg - Selden Stand: 9. November 2021 – vom 4.6.–2.10. 1 3 5 7 11 15 19 Kandersteg, Bahnhof 07 50 08 50 09 50 10 50 12 50 15 50 16 50 d",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 81,
+          "#A7A5A6": 21,
+          "#D7D7D7": 11,
+          "#999798": 10,
+          "#C6C5C5": 9,
+          "#EFEFEF": 8,
+          "#F6F6F6": 8,
+          "#2D292A": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "60.421",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/60.421.pdf",
+        "status": 200,
+        "sha256": "8363e076c293d3756e798eb98b1c9d349d4b0abcc1759ced2dd372f56a04fd04",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 60.421 Andermatt Bahnhof - Gemsstockbahn - Andermatt Bahnhof Stand: 9. November 2021 62101 62102 62103 62104 62105 62106 62107 62108 62109 62110 62111 Andermatt, Bahnhof 08 30 09 00 09 30 10 00 10 30 11 00 11 30 12 00 12 30 13 00 13",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1986,
+          "#231F20": 61,
+          "#302C2D": 13,
+          "#6E6B6C": 12,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#A7A5A6": 10,
+          "#C6C5C5": 7,
+          "#DBDADA": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "60.619",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/60.619.pdf",
+        "status": 200,
+        "sha256": "40afa1a2bdf4005b24ea8c8d7a6fcbf103479aeee154d342ce3248f64a005db2",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli Stand: 10. November 2021 Montag–Freitag ohne allg. Feiertage ohne 16.6., 15.8., 1.11., 8.12. 19000 19002 19004 19006 19008 19010 19012 19014 19016 19018 19020 Unterägeri, Klin",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1971,
+          "#231F20": 65,
+          "#383435": 11,
+          "#676565": 11,
+          "#242021": 7,
+          "#FDFDFD": 7,
+          "#292626": 6,
+          "#A7A5A6": 6,
+          "#DBDADA": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "72.551",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/72.551.pdf",
+        "status": 200,
+        "sha256": "28cdaca0dab12451dcb30c086308a75878c2eb5d1f21006ac4867b93b7a6cf69",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 72.551 Urnerboden - Linthal - (Urnerboden Sprinter) Stand: 22. Oktober 2021 Urnerboden, Dorf 09 00 12 00 16 00 Linthal, Bahnhof 09 25 12 25 16 25",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2030,
+          "#231F20": 39,
+          "#2D292A": 22,
+          "#302C2D": 13,
+          "#6E6B6C": 13,
+          "#A09F9F": 11,
+          "#A7A5A6": 10,
+          "#FAFAFA": 6,
+          "#3C3839": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "80.624",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/80.624.pdf",
+        "status": 200,
+        "sha256": "e93ed2a3c30f20b464fd54bbc81c1b12b6686ef8ba2fb17eee4c7ff3e8cda967",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 80.624 St. Gallenkappel - Rüeterswil - Walde SG Stand: 9. November 2021 62401 62403 62407 62409 62411 62413 62415 62417 62419 62421 St. Gallenkappel, Schule 07 29 11 29 12 01 13 20 15 19 15 49 16 29 17 01 18 01 St. Gallenkappel, Hol",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1925,
+          "#231F20": 86,
+          "#FDFDFD": 11,
+          "#D0D0D0": 10,
+          "#BFBEBE": 9,
+          "#242021": 8,
+          "#FEFEFE": 6,
+          "#DBDADA": 6,
+          "#EFEFEF": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "90.188",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.188.pdf",
+        "status": 200,
+        "sha256": "8e551b3a9ce696f190f9402ff6ff2c2cee959a9b57aed77e7e3d344951934d65",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 90.188 Sur - Alp Flix Stand: 18. Oktober 2021 1 3 5 7 9 11 Bivio, posta ab 09 15 10 15 11 15 14 10 15 15 16 15 Sur, plazza dalla posta an 09 26 10 26 11 26 14 21 15 26",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1923,
+          "#231F20": 90,
+          "#DEDEDE": 14,
+          "#A09F9F": 11,
+          "#FEFEFE": 6,
+          "#DBDADA": 6,
+          "#383536": 6,
+          "#DFDEDF": 6,
+          "#B3B2B2": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "90.553",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.553.pdf",
+        "status": 200,
+        "sha256": "59c0fc74b4e8ad964e13ac44a6b3f0c0899d14f1f03ec502897c6bd2c7ce83ff",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 90.553 Wergenstein Dorf - Dumagns - Tguma Stand: 11. Oktober 2021 55301 55303 55305 55307 55309 Andeer, posta ab 07 45 11 45 14 45 14 45",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1957,
+          "#231F20": 56,
+          "#2D292A": 13,
+          "#A09F9F": 12,
+          "#FEFEFE": 7,
+          "#FCFBFC": 7,
+          "#FDFDFD": 5,
+          "#DFDEDF": 5,
+          "#FAFAFA": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "90.591",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.591.pdf",
+        "status": 200,
+        "sha256": "0aa29b00d090759698867ddef8951e742365b1a6171adc707f460da6efe6d307",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 90.591 Bergün/Bravuogn - Latsch - Stugl/Stuls Stand: 3. Oktober 2021 Montag–Samstag ohne allg. Feiertage 59101 59103 59105 59107 59109 59111 ü /",
+        "bounds": [
+          42.444,
+          41.777,
+          71.924,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 56,
+          "#302C2D": 14,
+          "#6E6B6C": 11,
+          "#2D292A": 8,
+          "#A09F9F": 6,
+          "#DBDADA": 5,
+          "#413E3E": 5,
+          "#8C8A8B": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "90.592",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.592.pdf",
+        "status": 200,
+        "sha256": "ab4918df9c5d709c125903efb93eff36202f277f1da98d4be4a8b7a59457d979",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 90.592 Bergün/Bravuogn - Val Tuors (Rufbus) Stand: 9. November 2021 102 104 106 Chur ab 07 58 10 58 13 58 Bergün/Bravuogn an 09 13 12 13 15 13 101 103 107 Bergün/Bravuogn, Tuors Chants 09 45 12 50 16 10",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1960,
+          "#231F20": 65,
+          "#2D292A": 7,
+          "#FEFEFE": 6,
+          "#A09F9F": 6,
+          "#FDFDFD": 5,
+          "#DAD9D9": 5,
+          "#383536": 5,
+          "#242021": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "90.593",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.593.pdf",
+        "status": 200,
+        "sha256": "5ae38979d499638b0990398f975c35bcd2c091bc18619d0c3e8066593bc4c6eb",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2022 90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus) Stand: 11. Oktober 2021 301 303 305 307 St. Moritz ab 09 02 11 02 14 02 16 02 Preda an 09 29 11 29 14 29 16 29 302 304 306 308 St. Moritz, Schulhausplatz ab 07 39 09 39 12 39",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1951,
+          "#231F20": 61,
+          "#FEFEFE": 8,
+          "#FDFDFD": 7,
+          "#2D292A": 7,
+          "#A09F9F": 6,
+          "#242021": 5,
+          "#FBFBFB": 5,
+          "#2F2B2C": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2022,
+        "field": "90.621",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.621.pdf",
+        "status": 200,
+        "sha256": "da6a0195046ecc97aaefe0b1ec893f40eb13c3c952cf9b3156f5428c7d11ad95",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2022 90.621 Furtschellasbahn - Furtschellasbahn (Winter-Ortsbus Sils) Stand: 9. November 2021 – vom 18.12.–14.4. 1 3 5 7 9 11 13 15 17 19 21 23 25 27 Sils/Segl Maria,Furtschellasb. 08 40 09 00 09 20 09 40 10 00 10 20 10 40 11 00 11 20 11",
+        "bounds": [
+          42.444,
+          41.777,
+          71.924,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 68,
+          "#302C2D": 14,
+          "#6E6B6C": 11,
+          "#A7A5A6": 10,
+          "#242021": 7,
+          "#DBDADA": 6,
+          "#292626": 6,
+          "#FDFDFD": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "115",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/115.pdf",
+        "status": 200,
+        "sha256": "7896a37872493e7c4f1d21f42bbf481d63f38d5a06d542d6b1f122eeff626016",
+        "pages": 1,
+        "title": "ANNÉE HORAIRE 2021 115 Blonay - Chamby -Chamby-Musée (Chemin de fer-musée) État: 23. Février 2021 du 1.5.–31.10. sauf 13.5. 5 9 9 11 13 23 25 31 35 43 43 Blonay 10 10 11 05 11 10 11 20 12 10 14 10 14 45 15 25 16 10 17 10 17 10 Ch b 10 26 11 26 11 26 ",
+        "bounds": [
+          42.48,
+          41.47,
+          58.68,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1276,
+          "#231F20": 31,
+          "#A7A5A6": 20,
+          "#302C2D": 11,
+          "#6E6B6C": 11,
+          "#D7D7D7": 11,
+          "#2D292A": 8,
+          "#A09F9F": 5,
+          "#FCFBFC": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "116",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/116.pdf",
+        "status": 200,
+        "sha256": "84217f888968ade4184431a3a3eb011ade6be44fd1292e75eca8dd4adcf973e4",
+        "pages": 1,
+        "title": "ANNÉE HORAIRE 2021 116 Chamby-Musée - Blonay - Vevey (Trains à vapeur) État: 19. Novembre 2020 30.5., 27.6., 25.7., 29.8., 26.9., 31.10. 1728 1730 Ch b M é 15 10",
+        "bounds": [
+          42.48,
+          41.47,
+          58.68,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1270,
+          "#231F20": 39,
+          "#A7A5A6": 20,
+          "#302C2D": 11,
+          "#6E6B6C": 11,
+          "#D7D7D7": 11,
+          "#CAC9C9": 4,
+          "#413E3E": 3,
+          "#242021": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "12.481",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/12.481.pdf",
+        "status": 200,
+        "sha256": "b9352de2d52f9d336aabd7364188ef534a4691e47b290dbffe806f24069516d1",
+        "pages": 3,
+        "title": "FAHRPLANJAHR 2021 12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet) Stand: 8. November 2020 vom 19.12.–5.4. 48101 48103 48105 48107 48109 48111 48113 48115 48117 48119 48121 Leukerbad, Busterminal 08 33 08 53 09 13 09 33 09 53 10 13 10 33 10 53 11",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2011,
+          "#231F20": 52,
+          "#302C2D": 26,
+          "#6E6B6C": 22,
+          "#A7A5A6": 15,
+          "#504C4D": 12,
+          "#605D5E": 10,
+          "#C6C5C5": 8,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "12.580",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/12.580.pdf",
+        "status": 200,
+        "sha256": "ea03a2a730d9613b0daf62fa69fda28370cba70a81179333fb6a5bdb11b27c78",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 12.580 Riffelalp Station - Riffelalp Hotel Stand: 13. Oktober 2020 12.580 Riffelalp Hotel - Riffelalp Station Stand: 13. Oktober 2020",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 54,
+          "#302C2D": 16,
+          "#6E6B6C": 11,
+          "#A7A5A6": 10,
+          "#2D292A": 9,
+          "#4E4B4C": 6,
+          "#3C3839": 5,
+          "#A09F9F": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "12.641",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/12.641.pdf",
+        "status": 200,
+        "sha256": "b25710c233b19258e39c394978c00615c271e270c0a916caaa3135650de1f412",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 12.641 Riederalp - Bettmeralp (Aletsch-Express) Stand: 26. März 2021 – vom 19.6.–9.7., 16.8.–24.10. 64103 64109 64115 64121 64127 64133 64139 64145 64151 Riederalp West 08 45 09 45 10 45 11 45 13 45 14 45 15 45 16 45 17 45 Bettmeral",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2023,
+          "#231F20": 59,
+          "#302C2D": 24,
+          "#6E6B6C": 23,
+          "#A7A5A6": 15,
+          "#999798": 10,
+          "#F6F6F6": 9,
+          "#C6C5C5": 8,
+          "#242021": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "2246",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/2246.pdf",
+        "status": 200,
+        "sha256": "a585881dfbca381a1a09fa6336a56e4eda817d5c850937bc7fabf0cb5dac4762",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 2246 Oberems - Gruben VS (Busbetrieb Turtmanntal) Stand: 29. September 2020 vom 19.6.–26.9. Oberems, Seilbahn 08 10 08 10 10 10 14 10 17 00 Gruben VS 08 25 08 25 10 25 14 25 17 15",
+        "bounds": [
+          42.48,
+          41.47,
+          64.08,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1552,
+          "#231F20": 46,
+          "#605D5E": 12,
+          "#A7A5A6": 11,
+          "#504C4D": 10,
+          "#C6C5C5": 8,
+          "#EFEFEF": 6,
+          "#FEFEFE": 5,
+          "#474445": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "30.272",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/30.272.pdf",
+        "status": 200,
+        "sha256": "d6c5e111e1ba815886ae2acbb1cd8b898adfae158f71e69c3ec29fa5c5789421",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E. (Historische Postautolinie) Stand: 27. Oktober 2020 Sonntage 9.5., 13.6., 11.7., 8.8., 12.9., 26.9., 10.10.2021 27211 27215 27219 27223 27227 27231",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1984,
+          "#231F20": 70,
+          "#FEFEFE": 11,
+          "#2D292A": 10,
+          "#A7A5A6": 10,
+          "#FDFDFD": 6,
+          "#A4A2A2": 5,
+          "#DFDEDF": 4,
+          "#DBDADA": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "30.492",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/30.492.pdf",
+        "status": 200,
+        "sha256": "1b77e99ad29b7749e158dc0d2ed33fdf595f4cbb768ea1a4423d4b335f4f0609",
+        "pages": 5,
+        "title": "FAHRPLANJAHR 2021 30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) Stand: 7. November 2020 Montag–Freitag ohne allg. Feiertage 1 3 5 7 9 11 13 15 17 19 21 Ufh Kä i D f 06 30 07 50 08 50 09 50 10 50 12 50 13 50 14 50 15 50",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1960,
+          "#231F20": 65,
+          "#605D5E": 11,
+          "#504C4D": 11,
+          "#FEFEFE": 9,
+          "#C6C5C5": 7,
+          "#EFEFEF": 6,
+          "#FDFDFD": 6,
+          "#383536": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "30.616",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/30.616.pdf",
+        "status": 200,
+        "sha256": "1de8296af3f306b711b9ae608fd9e74e484c58fe5a3c1f1e28e4d4ae2ef870e8",
+        "pages": 1,
+        "title": ""
+      },
+      {
+        "year": 2021,
+        "field": "31.107",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/31.107.pdf",
+        "status": 200,
+        "sha256": "d2a3e2ad2a96e77e6a980d3a43ce8137554299757abefab978198be1daca0ca6",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 31.107 Habkern Zäundli - Lombachalp-Roteschwand Stand: 7. November 2020 vom 26.12.–28.3. 10703 10705 10707 10709 10711 I l k W 09 04 10 04 12 04 14 04 15 04",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2014,
+          "#231F20": 70,
+          "#A7A5A6": 20,
+          "#2D292A": 11,
+          "#DEDEDE": 11,
+          "#A09F9F": 10,
+          "#D7D7D7": 10,
+          "#FEFEFE": 5,
+          "#F6F5F5": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "31.159",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/31.159.pdf",
+        "status": 200,
+        "sha256": "ae9881dbaf6da63c3350ac119021d57a9f924a13427938e9bb4b000096d0ac19",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 31.159 Hasliberg Bidmi - Wasserwend - Twing/Bort Stand: 14. Oktober 2020 31.159 Hasliberg Twing/Bort - Wasserwend - Bidmi Stand: 14. Oktober 2020",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1999,
+          "#231F20": 68,
+          "#A7A5A6": 19,
+          "#A09F9F": 17,
+          "#DEDEDE": 13,
+          "#D7D7D7": 11,
+          "#2D292A": 9,
+          "#FCFBFC": 6,
+          "#FEFEFE": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "31.231",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/31.231.pdf",
+        "status": 200,
+        "sha256": "098a803eed42b8c7a5ef95053810f20858702fe9b19123c9a2eb927b072235b1",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 31.231 Achseten - Elsigbach (Elsigenalp) Stand: 5. August 2021 – vom 13.12.–5.4. 41 43 45 47 i h h f 46 48 50 h ö h / kilif",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 2018,
+          "#231F20": 70,
+          "#A7A5A6": 27,
+          "#302C2D": 11,
+          "#6E6B6C": 11,
+          "#D7D7D7": 11,
+          "#2D292A": 5,
+          "#8B8A8A": 5,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "31.233",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/31.233.pdf",
+        "status": 200,
+        "sha256": "d72a348909b1f1d4ae56ae914f880ab64a60f569782f80f7d1fcf74f549b3d78",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 31.233 Adelboden - Gilbach - Geils (Hahnenmoos) (Sommer) Stand: 7. November 2020 vom 12.6.–17.10. 83 85 87 89 91 93 95 97 Adelboden, Post 08 35 09 15 10 05 11 05 13 05 14 05 15 30 16 30 Ad lb d Gilb h 08 42 09 22 10 12 11 12 13 12 1",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1985,
+          "#231F20": 74,
+          "#A7A5A6": 21,
+          "#D7D7D7": 12,
+          "#FEFEFE": 10,
+          "#FAFAFA": 6,
+          "#333031": 6,
+          "#E5E5E5": 5,
+          "#FDFDFD": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "31.234",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/31.234.pdf",
+        "status": 200,
+        "sha256": "9f0d228b01d0db26e4248fc5c2bd5395f89ec809f88879a414a1ca8eee6a35d3",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 31.234 Gilbach - Bergläger - Geils (Hahnenmoos) (Winter) Stand: 5. Mai 2021 vom 13.12.–18.12., – vom 4.12.–11.12. 1 5 9 13 19 23 27 31 35 39 Adelboden,Gilbach, des Alpes 08 45 09 40 10 25 11 10 12 45 13 40 14 20 15 05 15 50 16 37",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1981,
+          "#231F20": 84,
+          "#A7A5A6": 21,
+          "#D7D7D7": 11,
+          "#D0D0D0": 10,
+          "#BFBEBE": 8,
+          "#EFEFEF": 7,
+          "#C6C5C5": 7,
+          "#FEFEFE": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "31.240",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/31.240.pdf",
+        "status": 200,
+        "sha256": "dc447f5c0ccb3302df11312f07d8832f0b7279d4ee13d68a94030c8a7720584b",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 31.240 Kandersteg - Selden Stand: 7. November 2020 5.6.–3.10. 1 3 5 7 11 15 19 Kandersteg, Bahnhof 07 50 08 50 09 50 10 50 12 50 15 50 16 50 K d 07 55 08 55 09 55 10 55 12 55 15 55 16 55",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1979,
+          "#231F20": 81,
+          "#A7A5A6": 20,
+          "#D7D7D7": 12,
+          "#999798": 11,
+          "#F6F6F6": 10,
+          "#C6C5C5": 8,
+          "#EFEFEF": 7,
+          "#FEFEFE": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "60.421",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/60.421.pdf",
+        "status": 200,
+        "sha256": "45ac037be8c1003724743171f7df3c4e566e11cf3d05909a15f1e8e12160116d",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 60.421 Andermatt Bahnhof - Gemsstockbahn - Andermatt Bahnhof Stand: 7. November 2020 62101 62102 62103 62104 62105 62106 62107 62108 62109 62110 62111 Andermatt, Bahnhof 08 30 09 00 09 30 10 00 10 30 11 00 11 30 12 00 12 30 13 00 13",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1989,
+          "#231F20": 61,
+          "#302C2D": 13,
+          "#6E6B6C": 11,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#A7A5A6": 10,
+          "#DBDADA": 6,
+          "#2D292A": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "60.619",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/60.619.pdf",
+        "status": 200,
+        "sha256": "54291d0d94aadab5ef8b7f7fd176fc570ce4cdcca2712ccf113b06d34db14226",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli Stand: 27. Oktober 2020 Montag–Freitag ohne allg. Feiertage ohne 3.6., 1.11., 8.12. 19000 19002 19004 19006 19008 19010 19012 19014 19016 19018 19020 Unterägeri, Klinik Adelhe",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1974,
+          "#231F20": 65,
+          "#383435": 11,
+          "#676565": 11,
+          "#242021": 7,
+          "#A7A5A6": 6,
+          "#DBDADA": 5,
+          "#292626": 5,
+          "#FDFDFD": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "72.551",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/72.551.pdf",
+        "status": 200,
+        "sha256": "249cf48f229050ce9752fffb534e567159a4c26b367441b0b157a762bd9b6c4e",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 72.551 Urnerboden - Linthal - (Urnerboden Sprinter) Stand: 7. November 2020 Urnerboden, Dorf 09 00 12 00 16 00 Linthal, Bahnhof 09 25 12 25 16 25",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2034,
+          "#231F20": 36,
+          "#2D292A": 21,
+          "#302C2D": 13,
+          "#6E6B6C": 13,
+          "#A09F9F": 11,
+          "#A7A5A6": 10,
+          "#524F50": 8,
+          "#2A2727": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "80.624",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/80.624.pdf",
+        "status": 200,
+        "sha256": "fd8a7c9564fe3c3bce16081da6972a5161a679cfa83a918669a66505e209d664",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 80.624 St. Gallenkappel - Rüeterswil - Walde SG Stand: 20. Oktober 2020 62401 62403 62407 62409 62411 62413 62415 62417 62419 62421 St. Gallenkappel, Schule 07 29 11 29 12 01 13 20 15 19 15 49 16 29 17 01 18 01 St. Gallenkappel, Hol",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1929,
+          "#231F20": 87,
+          "#D0D0D0": 11,
+          "#FDFDFD": 9,
+          "#BFBEBE": 9,
+          "#242021": 7,
+          "#DBDADA": 6,
+          "#C6C5C5": 6,
+          "#EFEFEF": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.188",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.188.pdf",
+        "status": 200,
+        "sha256": "598e8729e279b7af2dfa1986e929ea82a37d441f218a544854626ac1e876318b",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 90.188 Sur - Alp Flix Stand: 30. August 2021 1 3 5 5 7 9 Bivio, posta ab 09 15 10 15 11 15 14 10 15 15 16 15 Sur, plazza dalla posta an 09 26 10 26 11 26 14 21 15 26",
+        "bounds": [
+          42.432,
+          41.777,
+          71.912,
+          54.777
+        ],
+        "sample": {
+          "#FFFFFF": 1923,
+          "#231F20": 90,
+          "#DEDEDE": 14,
+          "#A09F9F": 11,
+          "#FEFEFE": 6,
+          "#DBDADA": 6,
+          "#383536": 6,
+          "#DFDEDF": 6,
+          "#B3B2B2": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.475",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.475.pdf",
+        "status": 200,
+        "sha256": "497ef266b7431414ce970766b1e4465a698670862e5b00fd6186f31b12ab76df",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 90.475 Rabius - Runcahez Val Sumvitg Stand: 25. Oktober 2020 1 5 Chur ab 07 56 13 56 Rabius-Surrein an 08 57 14 57 Disentis/Mustér ab 08 44 14 44",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1979,
+          "#231F20": 60,
+          "#2D292A": 16,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#C6C5C5": 7,
+          "#A09F9F": 6,
+          "#FDFDFD": 6,
+          "#292626": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.553",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.553.pdf",
+        "status": 200,
+        "sha256": "9fb0c09c08f6b9d8a39a558c4fc6d8ad58a73683d32d3613775750c9ffaa7bc2",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 90.553 Wergenstein Dorf - Dumagns - Tguma Stand: 26. Oktober 2020 55301 55303 55305 55307 55309 Andeer, posta ab 07 45 11 45 15 55 15 55 Wergenstein, Dorf an 08 20 12 20 16 30 16 30",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1958,
+          "#231F20": 55,
+          "#2D292A": 13,
+          "#A09F9F": 12,
+          "#FCFBFC": 8,
+          "#FEFEFE": 7,
+          "#D7D7D7": 4,
+          "#DBDADA": 4,
+          "#F7F7F7": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.591",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.591.pdf",
+        "status": 200,
+        "sha256": "25666deca0f4212f0a98db1b89642a91d1467f7559909ae947e3bd31829238d5",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 90.591 Bergün/Bravuogn - Latsch - Stugl/Stuls Stand: 23. September 2020 59101 59103 59105 59107 59109 59111 Bergün/Bravuogn, posta 06 24 07 10 10 00 12 18 16 45 Bergün/Bravuogn, staziun 06 26 07 12 10 02 12 20 16 47 18 17 Latsch 06 ",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 56,
+          "#302C2D": 14,
+          "#6E6B6C": 11,
+          "#2D292A": 8,
+          "#A09F9F": 6,
+          "#DBDADA": 5,
+          "#413E3E": 5,
+          "#8C8A8B": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.592",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.592.pdf",
+        "status": 200,
+        "sha256": "f24a1c10d9708d926bb80bd558b902107366997761d5b851e7a32d6541cd0eaa",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 90.592 Bergün/Bravuogn - Val Tuors (Rufbus) Stand: 7. November 2020 102 104 106 Chur ab 07 58 10 58 13 58 Bergün/Bravuogn an 09 14 12 14 15 14 101 103 107 Bergün/Bravuogn, Tuors Chants 09 45 12 50 16 10",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1961,
+          "#231F20": 64,
+          "#2D292A": 7,
+          "#EFEEEE": 6,
+          "#FEFEFE": 6,
+          "#A09F9F": 6,
+          "#D8D7D8": 5,
+          "#433F40": 5,
+          "#383536": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.593",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.593.pdf",
+        "status": 200,
+        "sha256": "4d7a80b5feba28a5b9756e58a4f7e7de2d59b2bf69df350d9df62a7a283ca7da",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus) Stand: 7. November 2020 301 303 305 307 St. Moritz ab 09 02 11 02 14 02 16 02 Preda an 09 28 11 29 14 28 16 28",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1952,
+          "#231F20": 60,
+          "#FEFEFE": 8,
+          "#2D292A": 7,
+          "#A09F9F": 6,
+          "#FCFBFC": 6,
+          "#FDFDFD": 6,
+          "#D8D7D8": 5,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.621",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.621.pdf",
+        "status": 200,
+        "sha256": "11c30b9721facfd5a36d6cf7f8bb1820a6a9ee1c6b9809efeaf60d1afad7cdc1",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 90.621 Furtschellasbahn - Furtschellasbahn (Winter-Ortsbus Sils) Stand: 4. November 2020 – vom 19.12.–11.4. 1 3 5 7 9 11 13 15 17 19 21 23 25 27 Sils/Segl Maria,Furtschellasb. 08 40 09 00 09 20 09 40 10 00 10 20 10 40 11 00 11 20 11",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 68,
+          "#302C2D": 14,
+          "#6E6B6C": 11,
+          "#A7A5A6": 10,
+          "#242021": 7,
+          "#DBDADA": 6,
+          "#292626": 6,
+          "#FDFDFD": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "90.731",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/90.731.pdf",
+        "status": 200,
+        "sha256": "990fef2e33b6f4a3ffa6ded4a6af7c22494818c74c1980571f19dfdaa276205d",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2021 90.731 Tirano - Lugano (Bernina-Express) Stand: 16. September 2020 PE R 951 1625 5951 Chur 08 32 D Pl t",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2001,
+          "#231F20": 64,
+          "#302C2D": 13,
+          "#6E6B6C": 11,
+          "#2D292A": 10,
+          "#DBDADA": 6,
+          "#A7A5A6": 6,
+          "#FEFEFE": 5,
+          "#A4A2A2": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2021,
+        "field": "940",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/940.pdf",
+        "status": 200,
+        "sha256": "0d463770940f8f8bddd42f3e1fcf4efb0ad7963482ad2e8fc946f70759ad32a8",
+        "pages": 8,
+        "title": "FAHRPLANJAHR 2021 940 Chur - Thusis - St. Moritz Stand: 23. Oktober 2020 2 S S R S S S 2 S 1 S 2 S 1535 1573 4109 1575 1577 1579 1537 1117 1503 1539 1121 Landquart Landquart Landquart [Schiers] [Landquart]",
+        "bounds": [
+          42.48,
+          41.47,
+          58.68,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1223,
+          "#231F20": 41,
+          "#292626": 14,
+          "#868484": 10,
+          "#C6C5C5": 9,
+          "#EFEFEF": 4,
+          "#DFDEDF": 3,
+          "#FDFDFD": 3,
+          "#615E5F": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "115",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/115.pdf",
+        "status": 200,
+        "sha256": "31ab59905bfe57f17922efa46ce1465a92fdad3e623f4682d7828783fcda00d0",
+        "pages": 2,
+        "title": "ANNÉE HORAIRE 2020 115 Blonay - Chamby -Chamby-Musée (Chemin de fer-musée) État: 3. Octobre 2019 , du 2.5.–25.10. ainsi que 1.06. 5 9 9 11 13 17 23 25 Blonay 10 10 11 05 11 10 11 20 12 10 13 10 14 10 14 45 Ch b 10 26 11 26 11 26 12 26 13 26 14 26 15 ",
+        "bounds": [
+          42.48,
+          41.47,
+          58.68,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1276,
+          "#231F20": 31,
+          "#A7A5A6": 20,
+          "#302C2D": 11,
+          "#6E6B6C": 11,
+          "#D7D7D7": 11,
+          "#2D292A": 8,
+          "#A09F9F": 5,
+          "#FCFBFC": 3
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "12.481",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/12.481.pdf",
+        "status": 200,
+        "sha256": "e651336c5e2c50cf609693c307a889b47a79e01f29274bd1d0b4259b8d1cfdb4",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 12.481 Leukerbad, Bahnhof-Torrent-Bahnen-Bahnhof (Ortsbus Ring-Jet) Stand: 23. Oktober 2019 Hauptsaison 21.12.–5.4. 48101 48102 48103 48104 48105 48106 48107 48108 48109 Leukerbad, Bahnhof 8 33 8 53 9 13 9 33 9 53 10 13 10 33 10 53 ",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2011,
+          "#231F20": 52,
+          "#302C2D": 26,
+          "#6E6B6C": 22,
+          "#A7A5A6": 15,
+          "#504C4D": 12,
+          "#605D5E": 10,
+          "#C6C5C5": 8,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "12.580",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/12.580.pdf",
+        "status": 200,
+        "sha256": "b7cbe4a060e3e7c4cf96253c1b49ac9f6ce6c4d9c956edf607660cf6be8479b7",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 12.580 Riffelalp Station - Riffelalp Hotel Stand: 7. November 2019 12.580 Riffelalp Hotel - Riffelalp Station Stand: 7. November 2019",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 54,
+          "#302C2D": 16,
+          "#6E6B6C": 11,
+          "#A7A5A6": 10,
+          "#2D292A": 9,
+          "#4E4B4C": 6,
+          "#3C3839": 5,
+          "#A09F9F": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "12.641",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/12.641.pdf",
+        "status": 200,
+        "sha256": "7f2fe223f492cf5b2b23b4bcc58ddeef61a696d1b41123c9ab0c50342ee163fa",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 12.641 Riederalp - Bettmeralp (Aletsch-Express) Stand: 7. November 2019 11.6.-10.7., 17.8.-25.10. 64103 64109 64115 64121 64127 64133 64139 64145 Riederalp West 8 45 9 45 10 45 11 45 13 45 14 45 15 45 16 45 Bettmeralp 9 05 10 05 11 ",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2023,
+          "#231F20": 59,
+          "#302C2D": 24,
+          "#6E6B6C": 23,
+          "#A7A5A6": 15,
+          "#999798": 10,
+          "#F6F6F6": 9,
+          "#C6C5C5": 8,
+          "#242021": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "30.272",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/30.272.pdf",
+        "status": 200,
+        "sha256": "3d784f117b63e8efb97ba8af0a43912ddf02732842fd22800fe2837e743e0793",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 30.272 Biglen - Arni - Moosegg - Emmenmatt (Historische Postautolinie) Stand: 15. Januar 2020 Sonntage 10.5., 14.6., 12.7., 9.8., 13.9., 27.9., 11.10.2020 27211 27215 27219 27223 27227 27231 Bi l B h h f 10 26 11 26 12 26 14 56 16 2",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1984,
+          "#231F20": 70,
+          "#FEFEFE": 11,
+          "#2D292A": 10,
+          "#A7A5A6": 10,
+          "#FDFDFD": 6,
+          "#A4A2A2": 5,
+          "#DFDEDF": 4,
+          "#DBDADA": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "30.492",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/30.492.pdf",
+        "status": 200,
+        "sha256": "93f03992d4e2102e159e7f75de2cdd58751d5eff3c62f83650ecff23d6c1d81b",
+        "pages": 4,
+        "title": "FAHRPLANJAHR 2020 30.492F Ufhusen - Gondiswil - Huttwil (Bürgerbus) Stand: 5. November 2019 Montag–Freitag ohne allg. Feiertage 1 3 5 7 9 11 13 15 Ufhusen, Käserei Dorf 6 30 7 50 8 50 9 50 10 50 12 50 Ufh Z llh 6 32 7 51 8 51 9 51 10 51 12 51",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1918,
+          "#231F20": 78,
+          "#C6C5C5": 17,
+          "#B5B3B4": 13,
+          "#605D5E": 11,
+          "#504C4D": 11,
+          "#FEFEFE": 9,
+          "#EFEFEF": 6,
+          "#FDFDFD": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "31.107",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/31.107.pdf",
+        "status": 200,
+        "sha256": "1e8585109388ce2c89b37aaa676c0f4a800b360c645f980edc02a3ac09a13de7",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 31.107 Habkern Zäundli - Lombachalp-Roteschwand Stand: 28. Januar 2020 vom 26.12.–29.3. 10703 10705 10707 10709 I l k W B h h f b 9 04 10 04 12 04 15 04",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2014,
+          "#231F20": 70,
+          "#A7A5A6": 20,
+          "#2D292A": 11,
+          "#DEDEDE": 11,
+          "#A09F9F": 10,
+          "#D7D7D7": 10,
+          "#FEFEFE": 5,
+          "#F6F5F5": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "31.159",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/31.159.pdf",
+        "status": 200,
+        "sha256": "4e7f62c11396a913c0182bb69bfae9f7b97ab5b3d1aedb681c84dbb506d89ac4",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 31.159 Hasliberg Bidmi – Wasserwendi – Twing/Bort Stand: 4. Februar 2020 31.159 Hasliberg Twing/Bort – Wasserwendi – Bidmi Stand: 4. Februar 2020",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1999,
+          "#231F20": 68,
+          "#A7A5A6": 19,
+          "#A09F9F": 17,
+          "#DEDEDE": 13,
+          "#D7D7D7": 11,
+          "#2D292A": 9,
+          "#FCFBFC": 6,
+          "#FEFEFE": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "31.231",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/31.231.pdf",
+        "status": 200,
+        "sha256": "a1c903062d042f26eb7da2b535d3fdca340372093182e5fbda31234f98a82e32",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 31.231 Achseten - Elsigbach (Elsigenalp) Stand: 7. November 2019 6.6.–25.10. 53 55 57 59 61 63 65 67 Frutigen, Bahnhof ab 8 33 9 33 10 33 11 33 12 33 13 33 14 33 15 33 Ad lb d P b 8 52 9 52 10 52 11 52 12 52 13 52 14 52 15 52",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2015,
+          "#231F20": 70,
+          "#A7A5A6": 26,
+          "#6E6B6C": 12,
+          "#D7D7D7": 12,
+          "#302C2D": 11,
+          "#FEFEFE": 6,
+          "#FAFAFA": 4,
+          "#2D292A": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "31.233",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/31.233.pdf",
+        "status": 200,
+        "sha256": "e4df9d8e60add404065af94e00c2595df727866010f9c6cb208553239dd184ae",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 31.233 Adelboden - Gilbach - Geils (Hahnenmoos) (Sommer) Stand: 7. November 2019 83 85 87 89 91 93 95 97 Adelboden, Post 8 35 9 15 10 05 11 05 13 05 14 05 15 30 16 30 Adelboden, Gilbach, des Alpes 8 42 9 22 10 12 11 12 13 12 14 12 1",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1985,
+          "#231F20": 74,
+          "#A7A5A6": 21,
+          "#D7D7D7": 12,
+          "#FEFEFE": 10,
+          "#FAFAFA": 6,
+          "#333031": 6,
+          "#E5E5E5": 5,
+          "#FDFDFD": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "31.234",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/31.234.pdf",
+        "status": 200,
+        "sha256": "2a56888f3a94d9d1d17b769173069746a6e6912e59c28f4c7b9609c18a40d991",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 31.234 Gilbach - Bergläger - Geils (Hahnenmoos) Stand: 7. November 2019 31.234 Geils (Hahnenmoos) - Bergläger - Gilbach Stand: 7. November 2019",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1981,
+          "#231F20": 84,
+          "#A7A5A6": 21,
+          "#D7D7D7": 11,
+          "#D0D0D0": 10,
+          "#BFBEBE": 8,
+          "#EFEFEF": 7,
+          "#C6C5C5": 7,
+          "#FEFEFE": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "31.240",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/31.240.pdf",
+        "status": 200,
+        "sha256": "febec3f726dfc548dc04b2fe73b9f855910e620dc701199f1b5c7b781183c2f5",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 31.240 Kandersteg - Selden Stand: 7. November 2019 6.6.–4.10. 1 3 5 7 11 15 19 Kandersteg, Bahnhof 7 50 8 50 9 50 10 50 12 50 15 50 16 50 K d 7 55 8 55 9 55 10 55 12 55 15 55 16 55",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1979,
+          "#231F20": 81,
+          "#A7A5A6": 20,
+          "#D7D7D7": 12,
+          "#999798": 11,
+          "#F6F6F6": 10,
+          "#C6C5C5": 8,
+          "#EFEFEF": 7,
+          "#FEFEFE": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "60.421",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/60.421.pdf",
+        "status": 200,
+        "sha256": "a248d927a0fa46f9345c72d4489dc2e9fb98e30d6af4ca2d6b2b4bd76596b90a",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 60.421 Andermatt Bahnhof - Gemsstockbahn - Andermatt Bahnhof Stand: 6. November 2019 62101 62102 62103 62104 62105 62106 62107 62108 Andermatt, Bahnhof 8 25 8 55 9 25 9 55 10 25 10 55 11 25 11 55 Andermatt, Bodenstrasse 1 8 26 8 56 ",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1989,
+          "#231F20": 61,
+          "#302C2D": 13,
+          "#6E6B6C": 11,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#A7A5A6": 10,
+          "#DBDADA": 6,
+          "#2D292A": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "60.619",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/60.619.pdf",
+        "status": 200,
+        "sha256": "a479b3609c9217edcf03b0c2f08531ce3ce65f86f399c0d6813e0bd4bcace471",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli Stand: 22. Oktober 2019 Montag–Freitag ohne allg. Feiertage ohne 11.6., 8.12. 19000 19002 19004 19006 19008 19010 19012 19014 Unterägeri, Klinik Adelheid 6 20 7 08 7 25 7 42 8",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1974,
+          "#231F20": 65,
+          "#383435": 11,
+          "#676565": 11,
+          "#242021": 7,
+          "#A7A5A6": 6,
+          "#DBDADA": 5,
+          "#292626": 5,
+          "#FDFDFD": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "72.551",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/72.551.pdf",
+        "status": 200,
+        "sha256": "d431ee94f2b87582658eff888a2be7d60b42ec3fa1b85fff45130f8abfe573df",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 72.551 Urnerboden - Linthal - (Urnerboden Sprinter) Stand: 5. November 2019 Urnerboden, Dorf 8 00 11 00 16 00 Linthal, Bahnhof 8 25 11 25 16 25",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2034,
+          "#231F20": 36,
+          "#2D292A": 21,
+          "#302C2D": 13,
+          "#6E6B6C": 13,
+          "#A09F9F": 11,
+          "#A7A5A6": 10,
+          "#524F50": 8,
+          "#2A2727": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "80.624",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/80.624.pdf",
+        "status": 200,
+        "sha256": "fd8a7c9564fe3c3bce16081da6972a5161a679cfa83a918669a66505e209d664",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2021 80.624 St. Gallenkappel - Rüeterswil - Walde SG Stand: 20. Oktober 2020 62401 62403 62407 62409 62411 62413 62415 62417 62419 62421 St. Gallenkappel, Schule 07 29 11 29 12 01 13 20 15 19 15 49 16 29 17 01 18 01 St. Gallenkappel, Hol",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1929,
+          "#231F20": 87,
+          "#D0D0D0": 11,
+          "#FDFDFD": 9,
+          "#BFBEBE": 9,
+          "#242021": 7,
+          "#DBDADA": 6,
+          "#C6C5C5": 6,
+          "#EFEFEF": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.188",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.188.pdf",
+        "status": 200,
+        "sha256": "556c60584ef805d6d80423c19f027430680363f8123366e3ca356bd6d7283752",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 90.188 Sur – Alp Flix Stand: 28. Mai 2020 1 3 5 5 7 9 Bivio, posta ab 9 15 10 15 11 15 14 10 15 15 16 15",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1924,
+          "#231F20": 89,
+          "#DEDEDE": 13,
+          "#A09F9F": 11,
+          "#FEFEFE": 6,
+          "#DBDADA": 6,
+          "#433F40": 6,
+          "#ECECEC": 6,
+          "#383536": 6
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.475",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.475.pdf",
+        "status": 200,
+        "sha256": "da9be096eaefa935e14b664fd177383e326f6eed4c4bc5aa6245ceb02d72ba33",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 90.475 Rabius - Runcahez Val Sumvitg Stand: 14. Oktober 2019 1 5 Chur ab 7 56 13 56 Disentis/Mustér ab 8 44 14 44 Rabius-Surrein, staziun 9 00 15 15",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1979,
+          "#231F20": 60,
+          "#2D292A": 16,
+          "#504C4D": 11,
+          "#605D5E": 10,
+          "#C6C5C5": 7,
+          "#A09F9F": 6,
+          "#FDFDFD": 6,
+          "#292626": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.553",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.553.pdf",
+        "status": 200,
+        "sha256": "1a8d4966e6f8133d8c212336894686164cbd89d45e1c12358f75b192239e6163",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 90.553 Wergenstein Dorf - Dumagns - Tguma Stand: 11. Oktober 2019 55301 55303 55305 55307 Andeer, posta ab 7 37 7 50 11 50 15 55 Wergenstein, Dorf 8 27 8 27 12 27 16 32",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1958,
+          "#231F20": 55,
+          "#2D292A": 13,
+          "#A09F9F": 12,
+          "#FCFBFC": 8,
+          "#FEFEFE": 7,
+          "#D7D7D7": 4,
+          "#DBDADA": 4,
+          "#F7F7F7": 4
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.591",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.591.pdf",
+        "status": 200,
+        "sha256": "443e30170ea53996dac8363286bfa580efef0746f154744e67001daf67b62ff2",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 90.591 Bergün/Bravuogn - Latsch - Stugl/Stuls Stand: 4. November 2019 59101 59103 59105 59107 59109 59111 Bergün/Bravuogn, posta 6 24 7 10 10 00 12 18 16 45 Bergün/Bravuogn, staziun 6 26 7 12 10 02 12 20 16 47 Latsch 6 36 7 22 10 12",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1982,
+          "#231F20": 56,
+          "#302C2D": 14,
+          "#6E6B6C": 11,
+          "#2D292A": 8,
+          "#A09F9F": 6,
+          "#DBDADA": 5,
+          "#413E3E": 5,
+          "#8C8A8B": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.592",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.592.pdf",
+        "status": 200,
+        "sha256": "b09d82ee1420e13fa34885b120bce83fc9f533f6e7359e0420460fd64c0f8191",
+        "pages": 1,
+        "title": "FAHRPLANJAHR 2020 90.592 Bergün/Bravuogn - Val Tuors (Rufbus) Stand: 25. September 2019 102 104 106 Chur ab 7 58 10 58 13 58 Bergün/Bravuogn, staziun 9 16 12 30 16 00",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1961,
+          "#231F20": 64,
+          "#2D292A": 7,
+          "#EFEEEE": 6,
+          "#FEFEFE": 6,
+          "#A09F9F": 6,
+          "#D8D7D8": 5,
+          "#433F40": 5,
+          "#383536": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.593",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.593.pdf",
+        "status": 200,
+        "sha256": "dbf6d5d774ba39d34afd48f2819dc0c171701c7e2cbf727a770d1baa8139d175",
+        "pages": 2,
+        "title": "FAHRPLANJAHR 2020 90.593 Bergün/Bravuogn - Preda - Albulapass - La Punt - Chamues-ch (Rufbus) Stand: 17. Oktober 2019 301 303 305 307 Preda, Hotel Kulm/Bahnhof 9 35 11 35 14 35 16 35 Preda, Lai da Palpuogna 9 40 11 40 14 40 16 40",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1952,
+          "#231F20": 60,
+          "#FEFEFE": 8,
+          "#2D292A": 7,
+          "#A09F9F": 6,
+          "#FCFBFC": 6,
+          "#FDFDFD": 6,
+          "#D8D7D8": 5,
+          "#413E3E": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "90.731",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.731.pdf",
+        "status": 200,
+        "sha256": "3cfbd8a6b281447455efc36f8b85c85fc242e0b4b374e067ac27cf3747648457",
+        "pages": 3,
+        "title": "FAHRPLANJAHR 2020 90.731 Tirano - Lugano (Bernina-Express) Stand: 3. Oktober 2019 PE PE PE PE R R PE 973 951 953 953 1625 1625 961 5951 Chur 8 32 8 32 8 32 D Pl t 9 50",
+        "bounds": [
+          42.48,
+          41.47,
+          71.96,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 2001,
+          "#231F20": 64,
+          "#302C2D": 13,
+          "#6E6B6C": 11,
+          "#2D292A": 10,
+          "#DBDADA": 6,
+          "#A7A5A6": 6,
+          "#FEFEFE": 5,
+          "#A4A2A2": 5
+        },
+        "saturation_ratio": 0.0
+      },
+      {
+        "year": 2020,
+        "field": "940",
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/940.pdf",
+        "status": 200,
+        "sha256": "daa2bc36183cd4a0f3e72efde1ef61c52761fb20324687f5aa620279930c8c9b",
+        "pages": 9,
+        "title": "FAHRPLANJAHR 2020 940 Chur - Thusis - St. Moritz Stand: 3. Oktober 2019 2 S 2 S R S S S 2 S 1 S 2 S 1541 1543 4109 1581 1503 1501 1545 1117 1505 1547 Landquart Landquart Landquart (Schiers) (Landquart)",
+        "bounds": [
+          42.48,
+          41.47,
+          58.68,
+          54.47
+        ],
+        "sample": {
+          "#FFFFFF": 1223,
+          "#231F20": 41,
+          "#292626": 14,
+          "#868484": 10,
+          "#C6C5C5": 9,
+          "#EFEFEF": 4,
+          "#DFDEDF": 3,
+          "#FDFDFD": 3,
+          "#615E5F": 3
+        },
+        "saturation_ratio": 0.0
+      }
+    ],
+    "archive_scope": "Ergänzung zu den bereits geprüften 126 Blättern für 2024–2026. Die Zusatzstichprobe misst die amtliche Feldnummer im gerenderten Kopf; eine fehlende farbige Feldnummer ersetzt keine Prüfung besonderer Grafiken auf späteren Seiten.",
+    "duplicate_map_data": true
+  },
+  "verification": {
+    "npm_test": "8/8",
+    "npm_run_check": "bestanden",
+    "queue_variants_checked": 85,
+    "runtime_lookup_paths_checked": 2,
+    "same_catalog_and_evidence_in_both_apps": true,
+    "operational_release": false
+  }
+}

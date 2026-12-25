@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-25T23:00:45+01:00",
+  "generated_at": "2026-12-25T23:15:35+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "1d266f5675fee388576f87c7a8a9ed28801da938",
-  "basis": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+  "based_on_review_commit": "8924718",
+  "basis": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 264,
   "required_new_confirmations_at_next_run": 0,
@@ -397,7 +397,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-584-A-j27-1": "default"
+        "92-584-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -418,11 +418,12 @@
       ],
       "rank": 4,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Cre digl Lai als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
     },
     {
       "operator": "637",
@@ -455,7 +456,7 @@
       ],
       "rank": 5,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
@@ -492,7 +493,7 @@
       ],
       "rank": 6,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -508,7 +509,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-588-A-j27-1": "default"
+        "92-588-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -529,11 +530,12 @@
       ],
       "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
     },
     {
       "operator": "7017",
@@ -565,7 +567,7 @@
       ],
       "rank": 8,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -618,7 +620,7 @@
       "new_this_run": false,
       "operator_name": "Autobusbetrieb LEE",
       "status_by_route": {
-        "92-231-A-j27-1": "default"
+        "92-231-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "RUB"
@@ -638,11 +640,13 @@
       ],
       "rank": 10,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+        "not_before": "2026-12-30",
+        "season_trigger": "Sommerangebot vor dem Beginn am 15. Mai 2027 auf Fahrzeug und separate Linienplakette prüfen."
+      },
+      "documented_obstacle": "Die Skibusseite zeigt das rote Fahrzeug mit weissem Namenszug ELSIGEN-METSCH. Das gültige Feld 31.231 führt die Fahrt ab Frutigen um 08.35 Uhr und nennt für Winterskibus-Kurse dieselbe Buchungsnummer wie die bebilderte Seite. Rot mit Weiss ist die Schätzung für das gezeigte Winterangebot. Die Darstellung der Sommerkurse bleibt zu prüfen."
     },
     {
       "operator": "7045",
@@ -674,7 +678,7 @@
       ],
       "rank": 11,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1071,7 +1075,7 @@
       ],
       "rank": 22,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-15"
@@ -1218,7 +1222,7 @@
       ],
       "rank": 26,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-10"
@@ -1255,7 +1259,7 @@
       ],
       "rank": 27,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-09"
@@ -1343,7 +1347,7 @@
       "new_this_run": false,
       "operator_name": "Alpintrans GmbH",
       "status_by_route": {
-        "91-619-j27-1": "default"
+        "91-619-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "T"
@@ -1363,11 +1367,12 @@
       ],
       "rank": 30,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
-      }
+      },
+      "documented_obstacle": "Die offizielle Angebotsseite identifiziert den Express Parc Naziunel von Zuoz über S-chanf nach Varusch. Das Bild der bedienten Parkhütte zeigt den gelben Zug mit dunklem Namenszug. Der ältere Fahrplan verwendet verschiedene Tabellenfarben für die beiden Richtungen. Deshalb dient Gelb mit Schwarz als Schätzung für das Fahrzeugangebot der Linie 619."
     },
     {
       "operator": "637",
@@ -1379,7 +1384,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-587-A-j27-1": "default"
+        "92-587-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1397,11 +1402,12 @@
       "source_bundle": "Busse Val Surses",
       "rank": 31,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
     },
     {
       "operator": "637",
@@ -1413,7 +1419,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-589-A-j27-1": "default"
+        "92-589-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1431,11 +1437,12 @@
       "source_bundle": "Busse Val Surses",
       "rank": 32,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
     },
     {
       "operator": "637",
@@ -1465,7 +1472,7 @@
       "source_bundle": "Busse Val Surses",
       "rank": 33,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -1612,7 +1619,7 @@
       ],
       "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-08"
@@ -1864,7 +1871,7 @@
       ],
       "rank": 44,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -2027,7 +2034,7 @@
       "new_this_run": false,
       "operator_name": "Trägerverein Historische Postautos",
       "status_by_route": {
-        "92-272-B-j27-1": "default"
+        "92-272-B-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2047,11 +2054,12 @@
       ],
       "rank": 49,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-16"
-      }
+      },
+      "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet."
     },
     {
       "operator": "7095",
@@ -2571,7 +2579,7 @@
       "priority_score": 0,
       "rank": 63,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-27"
@@ -2790,7 +2798,7 @@
       "new_this_run": false,
       "operator_name": "Dampfbahn-Verein Zürcher Oberland",
       "status_by_route": {
-        "92-93-Y-j27-1": "default"
+        "92-93-Y-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2807,11 +2815,12 @@
       "priority_score": 0,
       "rank": 70,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-11"
-      }
+      },
+      "documented_obstacle": "Der DVZO nennt Fahrplan und Halte der konkreten Kurse Bauma–Hulftegg im Jahr 2027. Das beschriftete Bild des Wanderexpress und das zweite Bild auf der Rundfahrtseite zeigen dieselbe gelbe Fahrzeugdarstellung. Die App übernimmt Gelb und Schwarz als Schätzung für den eigenständigen DVZO-Bus."
     },
     {
       "operator": "72",
@@ -3251,7 +3260,7 @@
       "priority_score": -7,
       "rank": 82,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
         "reason": "prove_actual_operator_and_country_for_interim_route",
         "not_before": "2027-02-07"
