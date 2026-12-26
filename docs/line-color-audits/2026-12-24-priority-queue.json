@@ -645,12 +645,12 @@
       ],
       "rank": 10,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-oberems-timetable-and-lauerz-school-source-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert."
+      "documented_obstacle": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert. Das aktuelle Eltern-ABC und die kommunalen Richtlinien bestätigen verschiedene Formen des Schülertransports und nennen das Auto-AG-Abonnement. Sie führen weder die Linie 41 noch ein eigenes Zeichen dafür auf."
     },
     {
       "operator": "11",
@@ -1168,7 +1168,7 @@
       "new_this_run": false,
       "operator_name": "Busbetrieb Oberems-Gruben",
       "status_by_route": {
-        "92-224-6-j27-1": "default"
+        "92-224-6-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1188,12 +1188,12 @@
       ],
       "rank": 25,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-oberems-timetable-and-lauerz-school-source-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
       },
-      "documented_obstacle": "Das amtliche Feld 2246 belegt den saisonalen Busbetrieb Oberems–Gruben. Das Betreiberangebot führt den Bus im Fahrplan auf. Ein eigenes Farbpaar für den Sommerbus ist noch offen. Das Fahrplanfeld benennt die Betriebseinheit ALPLIFT AG LTUO."
+      "documented_obstacle": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung."
     },
     {
       "operator": "7078",
