@@ -1,0 +1,2993 @@
+{
+  "checked_at": "2026-12-26T20:01:50+01:00",
+  "sample_years": [
+    2018,
+    2020,
+    2022,
+    2024,
+    2025,
+    2026
+  ],
+  "probed_edition_links": 90,
+  "readable_pdf_editions": 67,
+  "unreadable_or_missing_editions": 23,
+  "method": "Amtliche Archivdateien in sechs Jahrgängen pro Fahrplanfeld gesucht. Die ersten drei PDF-Seiten als Vektortext ausgelesen und Ausschnitte der passenden Überschriften in RGB gerendert. Die Farben der Tabellenbeschriftung mit der bereits dokumentierten Fahrgastdarstellung verglichen.",
+  "archive_entries": [
+    {
+      "field": "12.481",
+      "year": 2018,
+      "route": "92-481-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/12.481.pdf",
+      "status": 200,
+      "sha256": "014d1524af0d489823a54c4eb2e9274f7993e6dbabdac454b16067d7c06d468f",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "12.481",
+      "year": 2020,
+      "route": "92-481-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/12.481.pdf",
+      "status": 200,
+      "sha256": "e651336c5e2c50cf609693c307a889b47a79e01f29274bd1d0b4259b8d1cfdb4",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.481 Leukerbad, Bahnhof-Torrent-Bahnen-Bahnhof (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            354.86,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 6387,
+            "#231F20": 653,
+            "#FDFDFD": 81,
+            "#8D8B8B": 66,
+            "#C6C5C5": 63
+          }
+        },
+        {
+          "page": 2,
+          "text": "12.481 Leukerbad, Bahnhof-Torrent-Bahnen-Bahnhof (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            354.86,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 6387,
+            "#231F20": 653,
+            "#FDFDFD": 81,
+            "#8D8B8B": 66,
+            "#C6C5C5": 63
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.481",
+      "year": 2022,
+      "route": "92-481-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/12.481.pdf",
+      "status": 200,
+      "sha256": "fadea38c81c072d189abb10208158e7253c298c0f705ab22d65587b1aab2d14b",
+      "page_count": 3,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            283.34,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5205,
+            "#231F20": 590,
+            "#7F7D7E": 66,
+            "#FDFDFD": 42,
+            "#3E3B3C": 41
+          }
+        },
+        {
+          "page": 2,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            283.34,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5205,
+            "#231F20": 590,
+            "#7F7D7E": 66,
+            "#FDFDFD": 42,
+            "#3E3B3C": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.481",
+      "year": 2024,
+      "route": "92-481-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/12.481.pdf",
+      "status": 200,
+      "sha256": "f4af0a769fb57d7d7a50bcc10d681d6bbc70ac8ef906f45436de2a764af42a2e",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            283.43,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 578,
+            "#484546": 55,
+            "#B8B7B7": 41,
+            "#343031": 38
+          }
+        },
+        {
+          "page": 1,
+          "text": "12.481 Obere Maressen - Leukerbad (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            197.97,
+            283.43,
+            210.97
+          ],
+          "sample": {
+            "#FFFFFF": 5238,
+            "#231F20": 582,
+            "#7F7D7E": 70,
+            "#484546": 40,
+            "#343031": 39
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.481",
+      "year": 2025,
+      "route": "92-481-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/12.481.pdf",
+      "status": 200,
+      "sha256": "f25506982dc2ae0e53c26041f015cff65dea7482a15d21166392086053e92520",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            283.43,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 578,
+            "#484546": 55,
+            "#B8B7B7": 41,
+            "#343031": 38
+          }
+        },
+        {
+          "page": 2,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            283.43,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 578,
+            "#484546": 55,
+            "#B8B7B7": 41,
+            "#343031": 38
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.481",
+      "year": 2026,
+      "route": "92-481-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/12.481.pdf",
+      "status": 200,
+      "sha256": "9694e9e428a346075fe5b691e462a49183cb19bd240a36fd8db12c2de062b50f",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            283.43,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 578,
+            "#484546": 55,
+            "#B8B7B7": 41,
+            "#343031": 38
+          }
+        },
+        {
+          "page": 2,
+          "text": "12.481 Leukerbad - Obere Maressen (Ortsbus Ring-Jet)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            283.43,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 578,
+            "#484546": 55,
+            "#B8B7B7": 41,
+            "#343031": 38
+          }
+        }
+      ]
+    },
+    {
+      "field": "30.540",
+      "year": 2018,
+      "route": "92-540-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/30.540.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "30.540",
+      "year": 2020,
+      "route": "92-540-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/30.540.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "30.540",
+      "year": 2022,
+      "route": "92-540-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/30.540.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "30.540",
+      "year": 2024,
+      "route": "92-540-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/30.540.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "30.540",
+      "year": 2025,
+      "route": "92-540-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/30.540.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "30.540",
+      "year": 2026,
+      "route": "92-540-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/30.540.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "80.624",
+      "year": 2018,
+      "route": "92-624-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/80.624.pdf",
+      "status": 200,
+      "sha256": "c45b2d1bcdfcbc913a016310785b64658774f9f3005fd6804d3785b2bd23300b",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "80.624",
+      "year": 2020,
+      "route": "92-624-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/80.624.pdf",
+      "status": 200,
+      "sha256": "fd8a7c9564fe3c3bce16081da6972a5161a679cfa83a918669a66505e209d664",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "80.624 St. Gallenkappel - Rüeterswil - Walde SG",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            255.53,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 4251,
+            "#231F20": 523,
+            "#EFEFEF": 73,
+            "#FDFDFD": 69,
+            "#343031": 37
+          }
+        },
+        {
+          "page": 1,
+          "text": "80.624 Walde SG - Rüeterswil - St. Gallenkappel",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            214.99,
+            255.53,
+            227.99
+          ],
+          "sample": {
+            "#FFFFFF": 4264,
+            "#231F20": 509,
+            "#484546": 49,
+            "#FDFDFD": 48,
+            "#EFEFEF": 43
+          }
+        }
+      ]
+    },
+    {
+      "field": "80.624",
+      "year": 2022,
+      "route": "92-624-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/80.624.pdf",
+      "status": 200,
+      "sha256": "e93ed2a3c30f20b464fd54bbc81c1b12b6686ef8ba2fb17eee4c7ff3e8cda967",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "80.624 St. Gallenkappel - Rüeterswil - Walde SG",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            255.48,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 4574,
+            "#231F20": 521,
+            "#EFEFEF": 61,
+            "#FDFDFD": 59,
+            "#B8B7B7": 42
+          }
+        },
+        {
+          "page": 1,
+          "text": "80.624 Walde SG - Rüeterswil - St. Gallenkappel",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            215.35,
+            255.48,
+            228.35
+          ],
+          "sample": {
+            "#FFFFFF": 4253,
+            "#231F20": 526,
+            "#EFEFEF": 61,
+            "#FDFDFD": 56,
+            "#484546": 45
+          }
+        }
+      ]
+    },
+    {
+      "field": "80.624",
+      "year": 2024,
+      "route": "92-624-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/80.624.pdf",
+      "status": 200,
+      "sha256": "44865bb3724843f0ebbbc368fe8282a311e29dfa40a659ca76df9e8f8537e0f1",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "80.624 St. Gallenkappel - Rüeterswil - Walde SG",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            255.57,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 4576,
+            "#231F20": 525,
+            "#EFEFEF": 63,
+            "#FDFDFD": 62,
+            "#484546": 39
+          }
+        },
+        {
+          "page": 1,
+          "text": "80.624 Walde SG - Rüeterswil - St. Gallenkappel",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            204.52,
+            255.57,
+            217.52
+          ],
+          "sample": {
+            "#FFFFFF": 4591,
+            "#231F20": 513,
+            "#EFEFEF": 45,
+            "#FDFDFD": 44,
+            "#484546": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "80.624",
+      "year": 2025,
+      "route": "92-624-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/80.624.pdf",
+      "status": 200,
+      "sha256": "145a8d87e0a250f9dee55a7c5c83cab38f1e8272aad33b65edec80749068233e",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "80.624 St. Gallenkappel - Rüeterswil - Walde SG",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            255.57,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 4575,
+            "#231F20": 525,
+            "#EFEFEF": 63,
+            "#FDFDFD": 62,
+            "#484546": 39
+          }
+        },
+        {
+          "page": 1,
+          "text": "80.624 Walde SG - Rüeterswil - St. Gallenkappel",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            204.31,
+            255.57,
+            217.31
+          ],
+          "sample": {
+            "#FFFFFF": 4270,
+            "#231F20": 513,
+            "#EFEFEF": 45,
+            "#FDFDFD": 44,
+            "#484546": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "80.624",
+      "year": 2026,
+      "route": "92-624-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/80.624.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.318",
+      "year": 2018,
+      "route": "92-318-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/60.318.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.318",
+      "year": 2020,
+      "route": "92-318-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/60.318.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.318",
+      "year": 2022,
+      "route": "92-318-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/60.318.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.318",
+      "year": 2024,
+      "route": "92-318-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/60.318.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.318",
+      "year": 2025,
+      "route": "92-318-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/60.318.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.318",
+      "year": 2026,
+      "route": "92-318-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.318.pdf",
+      "status": 200,
+      "sha256": "e62fa2c7fddf785f55aea1f09dc98554b30ba902992a0d6718045d64b83889bb",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.318 Ennetbürgen Schule - Honegg",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            207.08,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 3498,
+            "#231F20": 413,
+            "#EFEFEF": 33,
+            "#7F7D7E": 31,
+            "#FDFDFD": 29
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.318 Honegg - Ennetbürgen Schule",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            170.16,
+            207.08,
+            183.16
+          ],
+          "sample": {
+            "#FFFFFF": 3258,
+            "#231F20": 393,
+            "#B8B7B7": 35,
+            "#343031": 33,
+            "#7F7D7E": 31
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.619",
+      "year": 2018,
+      "route": "92-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/60.619.pdf",
+      "status": 200,
+      "sha256": "0a8645ca6bd8eb986a1030be7ea9977edaad2b4084d141dfb1a6b0ceda5ba83f",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "60.619",
+      "year": 2020,
+      "route": "92-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/60.619.pdf",
+      "status": 200,
+      "sha256": "a479b3609c9217edcf03b0c2f08531ce3ce65f86f399c0d6813e0bd4bcace471",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            284.29,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 4973,
+            "#231F20": 463,
+            "#FDFDFD": 74,
+            "#565353": 56,
+            "#4B494A": 53
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.619 Chlösterli - Zentrum - Unterägeri Klinik Adelheid",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            216.67,
+            284.29,
+            229.67
+          ],
+          "sample": {
+            "#FFFFFF": 4957,
+            "#231F20": 468,
+            "#8D8B8B": 70,
+            "#FDFDFD": 55,
+            "#838081": 46
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.619",
+      "year": 2022,
+      "route": "92-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/60.619.pdf",
+      "status": 200,
+      "sha256": "40afa1a2bdf4005b24ea8c8d7a6fcbf103479aeee154d342ce3248f64a005db2",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            287.38,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5248,
+            "#231F20": 616,
+            "#7F7D7E": 82,
+            "#EFEFEF": 55,
+            "#B8B7B7": 53
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.619 Chlösterli - Zentrum - Unterägeri Klinik Adelheid",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            237.74,
+            287.38,
+            250.74
+          ],
+          "sample": {
+            "#FFFFFF": 5255,
+            "#231F20": 617,
+            "#7F7D7E": 81,
+            "#B8B7B7": 64,
+            "#EFEFEF": 61
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.619",
+      "year": 2024,
+      "route": "92-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/60.619.pdf",
+      "status": 200,
+      "sha256": "6170a2416fca7e5bf06a2c5c7ab50d26147c2d899fccfebacce4c149105e5150",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            287.47,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 5248,
+            "#231F20": 636,
+            "#B8B7B7": 70,
+            "#EFEFEF": 69,
+            "#FDFDFD": 68
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.619 Chlösterli - Zentrum - Unterägeri Klinik Adelheid",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            202.12,
+            287.47,
+            215.12
+          ],
+          "sample": {
+            "#FFFFFF": 4860,
+            "#231F20": 637,
+            "#B8B7B7": 91,
+            "#565353": 79,
+            "#EFEFEF": 68
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.619",
+      "year": 2025,
+      "route": "92-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/60.619.pdf",
+      "status": 200,
+      "sha256": "0ea99dd835db2de76fe5a456425ef6784f2c9dcf8be424049165582ff7ca3a15",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            287.47,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5248,
+            "#231F20": 636,
+            "#B8B7B7": 70,
+            "#EFEFEF": 69,
+            "#FDFDFD": 68
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.619 Chlösterli - Zentrum - Unterägeri Klinik Adelheid",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            201.91,
+            287.47,
+            214.91
+          ],
+          "sample": {
+            "#FFFFFF": 5229,
+            "#231F20": 637,
+            "#B8B7B7": 91,
+            "#565353": 79,
+            "#EFEFEF": 68
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.619",
+      "year": 2026,
+      "route": "92-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.619.pdf",
+      "status": 200,
+      "sha256": "1a9c1c20743044a500ffcdb20f0856960580578f55983cce96b60fa50a3f175e",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.619 Unterägeri Klinik Adelheid - Zentrum - Chlösterli",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            287.47,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5248,
+            "#231F20": 636,
+            "#B8B7B7": 70,
+            "#EFEFEF": 69,
+            "#FDFDFD": 68
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.619 Chlösterli - Zentrum - Unterägeri Klinik Adelheid",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            212.23,
+            287.47,
+            225.23
+          ],
+          "sample": {
+            "#FFFFFF": 4859,
+            "#231F20": 637,
+            "#B8B7B7": 91,
+            "#565353": 79,
+            "#EFEFEF": 68
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.641",
+      "year": 2018,
+      "route": "92-641-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/12.641.pdf",
+      "status": 200,
+      "sha256": "92b49fb3c66e0617f2c254ad3912c4ba0b6d08fc73212d946a8667044466c51e",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "12.641",
+      "year": 2020,
+      "route": "92-641-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/12.641.pdf",
+      "status": 200,
+      "sha256": "7f2fe223f492cf5b2b23b4bcc58ddeef61a696d1b41123c9ab0c50342ee163fa",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.641 Riederalp - Bettmeralp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            254.27,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 4348,
+            "#231F20": 410,
+            "#FDFDFD": 56,
+            "#C6C5C5": 40,
+            "#4B494A": 37
+          }
+        },
+        {
+          "page": 1,
+          "text": "12.641 Bettmeralp - Riederalp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            196.27,
+            254.27,
+            209.27
+          ],
+          "sample": {
+            "#FFFFFF": 4351,
+            "#231F20": 416,
+            "#FDFDFD": 91,
+            "#4B494A": 62,
+            "#DEDEDE": 34
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.641",
+      "year": 2022,
+      "route": "92-641-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/12.641.pdf",
+      "status": 200,
+      "sha256": "91b2b4242593807cd7429f47de5b4614e9aae6780d8650c34fec9f4d3b334232",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.641 Riederalp - Bettmeralp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            256.48,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 4625,
+            "#231F20": 525,
+            "#7F7D7E": 59,
+            "#B8B7B7": 43,
+            "#3E3B3C": 35
+          }
+        },
+        {
+          "page": 1,
+          "text": "12.641 Bettmeralp - Riederalp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            144.55,
+            256.48,
+            157.55
+          ],
+          "sample": {
+            "#FFFFFF": 4622,
+            "#231F20": 527,
+            "#7F7D7E": 48,
+            "#484546": 37,
+            "#FDFDFD": 37
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.641",
+      "year": 2024,
+      "route": "92-641-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/12.641.pdf",
+      "status": 200,
+      "sha256": "3d7df810478f4e2fc615bb1d01a03bf732698dd4cbe8e94fe175cefb1410db4e",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.641 Riederalp - Bettmeralp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            256.57,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 4613,
+            "#231F20": 541,
+            "#B8B7B7": 51,
+            "#565353": 39,
+            "#7F7D7E": 37
+          }
+        },
+        {
+          "page": 1,
+          "text": "12.641 Bettmeralp - Riederalp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            139.65,
+            256.57,
+            152.65
+          ],
+          "sample": {
+            "#FFFFFF": 4292,
+            "#231F20": 541,
+            "#B8B7B7": 60,
+            "#565353": 48,
+            "#EFEFEF": 35
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.641",
+      "year": 2025,
+      "route": "92-641-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/12.641.pdf",
+      "status": 200,
+      "sha256": "7922c0607a398b2e2c14d639ac8769b9bdb8d06078d29d36d9aae737f9c9ba71",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.641 Riederalp - Bettmeralp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            256.57,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 4614,
+            "#231F20": 541,
+            "#B8B7B7": 51,
+            "#565353": 39,
+            "#7F7D7E": 37
+          }
+        },
+        {
+          "page": 1,
+          "text": "12.641 Bettmeralp - Riederalp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            146.64,
+            256.57,
+            159.64
+          ],
+          "sample": {
+            "#FFFFFF": 4614,
+            "#231F20": 541,
+            "#B8B7B7": 60,
+            "#565353": 48,
+            "#EFEFEF": 36
+          }
+        }
+      ]
+    },
+    {
+      "field": "12.641",
+      "year": 2026,
+      "route": "92-641-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/12.641.pdf",
+      "status": 200,
+      "sha256": "b4fb4cccb64e788ce604ce6ac07de96ba43bf4002948f7a1f2e2ac7cbcd2a533",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "12.641 Riederalp - Bettmeralp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            256.57,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 4614,
+            "#231F20": 541,
+            "#B8B7B7": 51,
+            "#565353": 39,
+            "#7F7D7E": 37
+          }
+        },
+        {
+          "page": 1,
+          "text": "12.641 Bettmeralp - Riederalp (Aletsch-Express)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            146.64,
+            256.57,
+            159.64
+          ],
+          "sample": {
+            "#FFFFFF": 4614,
+            "#231F20": 541,
+            "#B8B7B7": 60,
+            "#565353": 48,
+            "#EFEFEF": 36
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.391",
+      "year": 2018,
+      "route": "92-391-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/60.391.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.391",
+      "year": 2020,
+      "route": "92-391-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/60.391.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.391",
+      "year": 2022,
+      "route": "92-391-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/60.391.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.391",
+      "year": 2024,
+      "route": "92-391-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/60.391.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "60.391",
+      "year": 2025,
+      "route": "92-391-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/60.391.pdf",
+      "status": 200,
+      "sha256": "85e10febc7e4ff7d5802e6a5f24e0d0ee3c663b3a80e884af7d271f8a5d63055",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.391 Alpnach Dorf – Alp Lütholdsmatt",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            220.08,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 3903,
+            "#231F20": 451,
+            "#B8B7B7": 40,
+            "#EFEFEF": 39,
+            "#FDFDFD": 29
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.391 Alp Lütholdsmatt - Alpnach Dorf",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            163.51,
+            218.4,
+            176.51
+          ],
+          "sample": {
+            "#FFFFFF": 3598,
+            "#231F20": 429,
+            "#B8B7B7": 37,
+            "#484546": 37,
+            "#EFEFEF": 32
+          }
+        }
+      ]
+    },
+    {
+      "field": "60.391",
+      "year": 2026,
+      "route": "92-391-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.391.pdf",
+      "status": 200,
+      "sha256": "70880895388d3ddedabfdb4c29144019fb732205630973ad808fa62e40373959",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "60.391 Alpnach Dorf – Alp Lütholdsmatt",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            220.08,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 3903,
+            "#231F20": 451,
+            "#B8B7B7": 40,
+            "#EFEFEF": 39,
+            "#FDFDFD": 29
+          }
+        },
+        {
+          "page": 1,
+          "text": "60.391 Alp Lütholdsmatt - Alpnach Dorf",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            177.36,
+            218.4,
+            190.36
+          ],
+          "sample": {
+            "#FFFFFF": 3598,
+            "#231F20": 429,
+            "#B8B7B7": 37,
+            "#484546": 37,
+            "#EFEFEF": 32
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.593",
+      "year": 2018,
+      "route": "92-593-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/90.593.pdf",
+      "status": 200,
+      "sha256": "4c18582179b07ed2ba03d3d55ba306721699383d04dcab25dfef9c2df38f2e29",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "90.593",
+      "year": 2020,
+      "route": "92-593-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.593.pdf",
+      "status": 200,
+      "sha256": "dbf6d5d774ba39d34afd48f2819dc0c171701c7e2cbf727a770d1baa8139d175",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.593 Bergün/Bravuogn - Preda - Albulapass - La Punt - Chamues-ch (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            381.13,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 7081,
+            "#231F20": 620,
+            "#FDFDFD": 66,
+            "#999798": 60,
+            "#F3F3F3": 59
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.593 Chamues-ch - La Punt - Albulapass - Preda - Bergün/Bravuogn (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            243.07,
+            381.13,
+            256.07
+          ],
+          "sample": {
+            "#FFFFFF": 7555,
+            "#231F20": 631,
+            "#999798": 70,
+            "#FDFDFD": 63,
+            "#8D8B8B": 58
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.593",
+      "year": 2022,
+      "route": "92-593-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.593.pdf",
+      "status": 200,
+      "sha256": "5ae38979d499638b0990398f975c35bcd2c091bc18619d0c3e8066593bc4c6eb",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            301.7,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5705,
+            "#231F20": 598,
+            "#7F7D7E": 45,
+            "#B8B7B7": 41,
+            "#343031": 37
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.593",
+      "year": 2024,
+      "route": "92-593-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/90.593.pdf",
+      "status": 200,
+      "sha256": "3ce54a727d56c265c756398e6031a6a51cc6bbacfcc1ab98376fafa1629d6540",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            301.79,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 5712,
+            "#231F20": 598,
+            "#B8B7B7": 53,
+            "#343031": 47,
+            "#7F7D7E": 45
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.593",
+      "year": 2025,
+      "route": "92-593-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/90.593.pdf",
+      "status": 200,
+      "sha256": "d845d198779fd3f897257248477148f3980e93881ae973d30569a70c93e1970e",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            301.79,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5712,
+            "#231F20": 598,
+            "#B8B7B7": 53,
+            "#343031": 47,
+            "#7F7D7E": 45
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.593",
+      "year": 2026,
+      "route": "92-593-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/90.593.pdf",
+      "status": 200,
+      "sha256": "ac90e06f50651b9ad507b8ebaccc9cdee8317d284a8ab0eea8a8728cdd442dbc",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.593 Preda - Albulapass - La Punt - Chamues-ch (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            301.79,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5712,
+            "#231F20": 598,
+            "#B8B7B7": 53,
+            "#343031": 47,
+            "#7F7D7E": 45
+          }
+        }
+      ]
+    },
+    {
+      "field": "116",
+      "year": 2018,
+      "route": "91-T3-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/116.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "116",
+      "year": 2020,
+      "route": "91-T3-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/116.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "116",
+      "year": 2022,
+      "route": "91-T3-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/116.pdf",
+      "status": 200,
+      "sha256": "9884c24bc6bf1765f22638bf3cb124f3fff9b7808f836036fe40ebe39143c869",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "116 Chamby-Musée - Blonay - Vevey (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            279.08,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5215,
+            "#231F20": 545,
+            "#7F7D7E": 81,
+            "#3E3B3C": 44,
+            "#8D8B8B": 35
+          }
+        },
+        {
+          "page": 1,
+          "text": "116 Vevey - Blonay - Chamby-Musée (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            172.15,
+            279.08,
+            185.15
+          ],
+          "sample": {
+            "#FFFFFF": 4866,
+            "#231F20": 545,
+            "#7F7D7E": 62,
+            "#484546": 51,
+            "#3E3B3C": 49
+          }
+        }
+      ]
+    },
+    {
+      "field": "116",
+      "year": 2024,
+      "route": "91-T3-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/116.pdf",
+      "status": 200,
+      "sha256": "a4557d07f8f7527309fb94009fbdfcd056de6f72c0aca464da06a26fee3c73ba",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "116 Chamby-Musée - Blonay - Vevey (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            279.17,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 5206,
+            "#231F20": 556,
+            "#7F7D7E": 69,
+            "#3E3B3C": 45,
+            "#B8B7B7": 40
+          }
+        },
+        {
+          "page": 1,
+          "text": "116 Vevey - Blonay - Chamby-Musée (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            167.25,
+            279.17,
+            180.25
+          ],
+          "sample": {
+            "#FFFFFF": 5230,
+            "#231F20": 552,
+            "#7F7D7E": 67,
+            "#3E3B3C": 43,
+            "#484546": 40
+          }
+        }
+      ]
+    },
+    {
+      "field": "116",
+      "year": 2025,
+      "route": "91-T3-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/116.pdf",
+      "status": 200,
+      "sha256": "d0394d54de32e41e9472c438382c8ca37814ffb42e14f4b9dddc7062dafee28f",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "116 Chamby-Musée - Blonay - Vevey (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            279.17,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5207,
+            "#231F20": 556,
+            "#7F7D7E": 69,
+            "#3E3B3C": 45,
+            "#B8B7B7": 40
+          }
+        },
+        {
+          "page": 1,
+          "text": "116 Vevey - Blonay - Chamby-Musée (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            167.04,
+            279.17,
+            180.04
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 552,
+            "#7F7D7E": 67,
+            "#3E3B3C": 43,
+            "#484546": 40
+          }
+        }
+      ]
+    },
+    {
+      "field": "116",
+      "year": 2026,
+      "route": "91-T3-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/116.pdf",
+      "status": 200,
+      "sha256": "93819a4cbc1373ec83f316547e0b9544f8df1f17bcfedeae2bda4cb3d22ae671",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "116 Chamby-Musée - Blonay - Vevey (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            279.17,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5207,
+            "#231F20": 556,
+            "#7F7D7E": 69,
+            "#3E3B3C": 45,
+            "#B8B7B7": 40
+          }
+        },
+        {
+          "page": 1,
+          "text": "116 Vevey - Blonay - Chamby-Musée (Trains à vapeur)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            167.04,
+            279.17,
+            180.04
+          ],
+          "sample": {
+            "#FFFFFF": 5231,
+            "#231F20": 552,
+            "#7F7D7E": 67,
+            "#3E3B3C": 43,
+            "#484546": 40
+          }
+        }
+      ]
+    },
+    {
+      "field": "115",
+      "year": 2018,
+      "route": "91-T2-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/115.pdf",
+      "status": 200,
+      "sha256": "43076df6dba8a57b6b396c4d756f00ae4a482c00a520892c86572bdead44066e",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "115",
+      "year": 2020,
+      "route": "91-T2-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/115.pdf",
+      "status": 200,
+      "sha256": "31ab59905bfe57f17922efa46ce1465a92fdad3e623f4682d7828783fcda00d0",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "115 Blonay - Chamby -Chamby-Musée (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            308.86,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 5508,
+            "#231F20": 528,
+            "#8D8B8B": 63,
+            "#C6C5C5": 56,
+            "#838081": 43
+          }
+        },
+        {
+          "page": 1,
+          "text": "115 Chamby-Musée - Chamby - Blonay (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            231.07,
+            310.98,
+            244.07
+          ],
+          "sample": {
+            "#FFFFFF": 6027,
+            "#231F20": 485,
+            "#8D8B8B": 60,
+            "#FDFDFD": 60,
+            "#4B494A": 45
+          }
+        }
+      ]
+    },
+    {
+      "field": "115",
+      "year": 2022,
+      "route": "91-T2-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/115.pdf",
+      "status": 200,
+      "sha256": "56b74bbf2e6135208873654787cc1be8ca2d81aa3faaef6195c6d7b1e173bf97",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "115 Blonay - Chamby - Chamby-Musée (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            313.53,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5927,
+            "#231F20": 660,
+            "#7F7D7E": 86,
+            "#484546": 57,
+            "#B8B7B7": 46
+          }
+        },
+        {
+          "page": 1,
+          "text": "115 Chamby-Musée - Chamby - Blonay (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            231.5,
+            313.53,
+            244.5
+          ],
+          "sample": {
+            "#FFFFFF": 5513,
+            "#231F20": 671,
+            "#7F7D7E": 102,
+            "#484546": 55,
+            "#8D8B8B": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "115",
+      "year": 2024,
+      "route": "91-T2-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/115.pdf",
+      "status": 200,
+      "sha256": "c0e7a578d464b074c9e717cad42a7cdcc031ba4a307e80e9650a308affc3d730",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "115 Blonay - Chamby - Chamby-Musée (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            313.62,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 5878,
+            "#231F20": 695,
+            "#7F7D7E": 97,
+            "#B8B7B7": 57,
+            "#8D8B8B": 47
+          }
+        },
+        {
+          "page": 1,
+          "text": "115 Chamby-Musée - Chamby - Blonay (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            167.25,
+            313.62,
+            180.25
+          ],
+          "sample": {
+            "#FFFFFF": 5891,
+            "#231F20": 690,
+            "#7F7D7E": 104,
+            "#8D8B8B": 53,
+            "#B8B7B7": 51
+          }
+        }
+      ]
+    },
+    {
+      "field": "115",
+      "year": 2025,
+      "route": "91-T2-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/115.pdf",
+      "status": 200,
+      "sha256": "af8a866dd4266baab21b94040fab9e6bb288355c7f6f9f6687ab3a4266e848f1",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "115 Blonay - Chamby - Chamby-Musée (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            313.62,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5878,
+            "#231F20": 695,
+            "#7F7D7E": 97,
+            "#B8B7B7": 57,
+            "#8D8B8B": 47
+          }
+        },
+        {
+          "page": 1,
+          "text": "115 Chamby-Musée - Chamby - Blonay (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            167.04,
+            313.62,
+            180.04
+          ],
+          "sample": {
+            "#FFFFFF": 5891,
+            "#231F20": 690,
+            "#7F7D7E": 104,
+            "#8D8B8B": 53,
+            "#B8B7B7": 51
+          }
+        }
+      ]
+    },
+    {
+      "field": "115",
+      "year": 2026,
+      "route": "91-T2-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/115.pdf",
+      "status": 200,
+      "sha256": "d118db98f35b2fc52422166c436a9da2b4f0ea44ad684c1378980319013ad56f",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "115 Blonay - Chamby - Chamby-Musée (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            313.62,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5878,
+            "#231F20": 695,
+            "#7F7D7E": 97,
+            "#B8B7B7": 57,
+            "#8D8B8B": 47
+          }
+        },
+        {
+          "page": 1,
+          "text": "115 Chamby-Musée - Chamby - Blonay (Chemin de fer-musée)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            167.04,
+            313.62,
+            180.04
+          ],
+          "sample": {
+            "#FFFFFF": 5891,
+            "#231F20": 690,
+            "#7F7D7E": 104,
+            "#8D8B8B": 53,
+            "#B8B7B7": 51
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.619",
+      "year": 2018,
+      "route": "91-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/90.619.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "90.619",
+      "year": 2020,
+      "route": "91-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.619.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "90.619",
+      "year": 2022,
+      "route": "91-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.619.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "90.619",
+      "year": 2024,
+      "route": "91-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/90.619.pdf",
+      "status": 200,
+      "sha256": "900427e52c5f96644da2c3a0121012deeaed1c184f579f34651263937ce2b629",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.619 Zuoz staziun - S-chanf staziun - Parc Naziunal - Varusch",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            319.44,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 6213,
+            "#231F20": 616,
+            "#3E3B3C": 57,
+            "#343031": 50,
+            "#FDFDFD": 49
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.619 S-chanf Varusch - Parc Naziunal - staziun - Zuoz staziun",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            208.29,
+            319.44,
+            221.29
+          ],
+          "sample": {
+            "#FFFFFF": 5788,
+            "#231F20": 615,
+            "#3E3B3C": 55,
+            "#7F7D7E": 53,
+            "#343031": 42
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.619",
+      "year": 2025,
+      "route": "91-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/90.619.pdf",
+      "status": 200,
+      "sha256": "87f3a0f416620ed0325e338fc1578282fb57fde2582a366fb8bda628101706d4",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.619 Zuoz staziun - S-chanf staziun - Parc Naziunal - Varusch",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            319.44,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 6213,
+            "#231F20": 616,
+            "#3E3B3C": 57,
+            "#343031": 50,
+            "#FDFDFD": 49
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.619 S-chanf Varusch - Parc Naziunal - staziun - Zuoz staziun",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            218.16,
+            319.44,
+            231.16
+          ],
+          "sample": {
+            "#FFFFFF": 5788,
+            "#231F20": 615,
+            "#3E3B3C": 55,
+            "#7F7D7E": 53,
+            "#343031": 42
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.619",
+      "year": 2026,
+      "route": "91-619-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/90.619.pdf",
+      "status": 200,
+      "sha256": "dbbb957b31ad392b7d56506f75ba7017ed2028496682799403ea9d111b96a6c6",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.619 Zuoz staziun - S-chanf staziun - Parc Naziunal - Varusch",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            319.44,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 6213,
+            "#231F20": 616,
+            "#3E3B3C": 57,
+            "#343031": 50,
+            "#FDFDFD": 49
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.619 S-chanf Varusch - Parc Naziunal - staziun - Zuoz staziun",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            218.16,
+            319.44,
+            231.16
+          ],
+          "sample": {
+            "#FFFFFF": 5788,
+            "#231F20": 615,
+            "#3E3B3C": 55,
+            "#7F7D7E": 53,
+            "#343031": 42
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.188",
+      "year": 2018,
+      "route": "92-188-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/90.188.pdf",
+      "status": 200,
+      "sha256": "e0115626f936b362a9cd2323fb88310848eec23c84618b2f67ace1f7e89ba00e",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "90.188",
+      "year": 2020,
+      "route": "92-188-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.188.pdf",
+      "status": 200,
+      "sha256": "556c60584ef805d6d80423c19f027430680363f8123366e3ca356bd6d7283752",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.188 Sur – Alp Flix",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            137.68,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 2053,
+            "#231F20": 175,
+            "#484546": 22,
+            "#343031": 15,
+            "#FDFDFD": 14
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.188 Alp Flix – Sur",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            217.63,
+            137.68,
+            230.63
+          ],
+          "sample": {
+            "#FFFFFF": 2059,
+            "#231F20": 169,
+            "#484546": 16,
+            "#B8B7B7": 15,
+            "#FDFDFD": 14
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.188",
+      "year": 2022,
+      "route": "92-188-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.188.pdf",
+      "status": 200,
+      "sha256": "8e551b3a9ce696f190f9402ff6ff2c2cee959a9b57aed77e7e3d344951934d65",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.188 Sur - Alp Flix",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            135.95,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 2147,
+            "#231F20": 165,
+            "#484546": 22,
+            "#B8B7B7": 20,
+            "#C6C5C5": 17
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.188 Alp Flix - Sur",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            238.39,
+            135.95,
+            251.39
+          ],
+          "sample": {
+            "#FFFFFF": 2138,
+            "#231F20": 177,
+            "#EFEFEF": 22,
+            "#FDFDFD": 21,
+            "#7F7D7E": 18
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.188",
+      "year": 2024,
+      "route": "92-188-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/90.188.pdf",
+      "status": 200,
+      "sha256": "8e5797dd766ac1329392fabd1a554fc54e7482edd198617eaf92dc897324315a",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.188 Sur - Alp Flix",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            136.04,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 2160,
+            "#231F20": 169,
+            "#484546": 19,
+            "#EFEFEF": 16,
+            "#C6C5C5": 15
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.188",
+      "year": 2025,
+      "route": "92-188-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/90.188.pdf",
+      "status": 200,
+      "sha256": "7100d195bdcb571a285e17a96e1c38d8b4bc7594c11576e1dc39ace7dbbe0be7",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.188 Sur - Alp Flix",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            136.04,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 2159,
+            "#231F20": 169,
+            "#484546": 19,
+            "#EFEFEF": 16,
+            "#C6C5C5": 15
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.188",
+      "year": 2026,
+      "route": "92-188-A-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/90.188.pdf",
+      "status": 200,
+      "sha256": "2d7c2d4e135b6bde3920a69ef3ddcbe6bbcafafebd2fda69a9c80f44f3e0adc5",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.188 Sur - Alp Flix",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            136.04,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 2159,
+            "#231F20": 169,
+            "#484546": 19,
+            "#EFEFEF": 16,
+            "#C6C5C5": 15
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.188 Alp Flix - Sur",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            251.52,
+            136.04,
+            264.52
+          ],
+          "sample": {
+            "#FFFFFF": 2020,
+            "#231F20": 171,
+            "#7F7D7E": 19,
+            "#FDFDFD": 15,
+            "#8D8B8B": 15
+          }
+        }
+      ]
+    },
+    {
+      "field": "2246",
+      "year": 2018,
+      "route": "92-224-6-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/2246.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "2246",
+      "year": 2020,
+      "route": "92-224-6-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/2246.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "field": "2246",
+      "year": 2022,
+      "route": "92-224-6-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/2246.pdf",
+      "status": 200,
+      "sha256": "278c44066b99751ec79f4389823d79ac1366cbce04e5dc53175d90c6fee6986e",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "2246 Oberems - Gruben VS (Busbetrieb Turtmanntal)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            275.05,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 5037,
+            "#231F20": 587,
+            "#B8B7B7": 63,
+            "#7F7D7E": 62,
+            "#565353": 46
+          }
+        }
+      ]
+    },
+    {
+      "field": "2246",
+      "year": 2024,
+      "route": "92-224-6-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/2246.pdf",
+      "status": 200,
+      "sha256": "fc365ea8fe0216763db5597799bd1097552f311c7b80a27d83be13c2d6d129af",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "2246 Oberems - Gruben VS (Busbetrieb Turtmanntal)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            275.14,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 5037,
+            "#231F20": 587,
+            "#7F7D7E": 64,
+            "#B8B7B7": 57,
+            "#565353": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "2246",
+      "year": 2025,
+      "route": "92-224-6-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/2246.pdf",
+      "status": 200,
+      "sha256": "6b19da635d9151758ca86cac137483e03c7c3ed6d21c667fdbec1046391539e3",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "2246 Oberems - Gruben VS (Busbetrieb Turtmanntal)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            275.14,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5037,
+            "#231F20": 587,
+            "#7F7D7E": 64,
+            "#B8B7B7": 57,
+            "#565353": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "2246",
+      "year": 2026,
+      "route": "92-224-6-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/2246.pdf",
+      "status": 200,
+      "sha256": "e67414ee50bb0a33a4b49978dca277736d45aecc54677b33580473ce126b8106",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "2246 Oberems - Gruben VS (Busbetrieb Turtmanntal)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            275.14,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 5037,
+            "#231F20": 587,
+            "#7F7D7E": 64,
+            "#B8B7B7": 57,
+            "#565353": 41
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.592",
+      "year": 2018,
+      "route": "92-592-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/90.592.pdf",
+      "status": 200,
+      "sha256": "e39c739c2b298ddddc60ab9cc7373d24d57bb1a7b2e5f7c3e79caea01030dca6",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "90.592",
+      "year": 2020,
+      "route": "92-592-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/90.592.pdf",
+      "status": 200,
+      "sha256": "b09d82ee1420e13fa34885b120bce83fc9f533f6e7359e0420460fd64c0f8191",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.592 Bergün/Bravuogn - Val Tuors (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            240.82,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 4116,
+            "#231F20": 362,
+            "#999798": 42,
+            "#FDFDFD": 36,
+            "#F3F3F3": 28
+          }
+        },
+        {
+          "page": 1,
+          "text": "90.592 Val Tuors - Bergün/Bravuogn (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            176.59,
+            240.82,
+            189.59
+          ],
+          "sample": {
+            "#FFFFFF": 4404,
+            "#231F20": 348,
+            "#FDFDFD": 43,
+            "#999798": 41,
+            "#4B494A": 35
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.592",
+      "year": 2022,
+      "route": "92-592-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/90.592.pdf",
+      "status": 200,
+      "sha256": "ab4918df9c5d709c125903efb93eff36202f277f1da98d4be4a8b7a59457d979",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.592 Bergün/Bravuogn - Val Tuors (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            243.03,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 4325,
+            "#231F20": 467,
+            "#A4A2A2": 34,
+            "#3E3B3C": 32,
+            "#B8B7B7": 31
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.592",
+      "year": 2024,
+      "route": "92-592-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/90.592.pdf",
+      "status": 200,
+      "sha256": "ba443fb139d88b71f827718c315e23713c85dbc143a6575115f977bfb087a82e",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.592 Bergün/Bravuogn - Val Tuors (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            243.12,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 4334,
+            "#231F20": 472,
+            "#A4A2A2": 37,
+            "#676565": 32,
+            "#3E3B3C": 30
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.592",
+      "year": 2025,
+      "route": "92-592-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/90.592.pdf",
+      "status": 200,
+      "sha256": "3ee0b4c3b6f5a220456859e49d00af359549b81f9be9e166c4fdc4760439c5b5",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.592 Bergün/Bravuogn - Val Tuors (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            243.12,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 4334,
+            "#231F20": 472,
+            "#A4A2A2": 37,
+            "#676565": 32,
+            "#3E3B3C": 30
+          }
+        }
+      ]
+    },
+    {
+      "field": "90.592",
+      "year": 2026,
+      "route": "92-592-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/90.592.pdf",
+      "status": 200,
+      "sha256": "951b50da578d6ace0360e45729069c1346de6840884f6e49b1d1947eedda45a9",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "90.592 Bergün/Bravuogn - Val Tuors (Rufbus)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            243.12,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 4334,
+            "#231F20": 472,
+            "#A4A2A2": 37,
+            "#676565": 32,
+            "#3E3B3C": 30
+          }
+        }
+      ]
+    },
+    {
+      "field": "30.272",
+      "year": 2018,
+      "route": "92-272-B-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/30.272.pdf",
+      "status": 200,
+      "sha256": "f9a0ab108fe92e0b4ab1311fbb34beecb1f83bd136aef95ac9b33a049b24ba31",
+      "page_count": 1,
+      "sampled_headings": []
+    },
+    {
+      "field": "30.272",
+      "year": 2020,
+      "route": "92-272-B-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/30.272.pdf",
+      "status": 200,
+      "sha256": "3d784f117b63e8efb97ba8af0a43912ddf02732842fd22800fe2837e743e0793",
+      "page_count": 2,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "30.272 Biglen - Arni - Moosegg - Emmenmatt   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            41.47,
+            354.97,
+            54.47
+          ],
+          "sample": {
+            "#FFFFFF": 6454,
+            "#231F20": 594,
+            "#8D8B8B": 85,
+            "#BCBABB": 51,
+            "#838081": 50
+          }
+        },
+        {
+          "page": 1,
+          "text": "30.272 Emmenmatt - Moosegg - Arni - Biglen   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.48,
+            243.31,
+            354.97,
+            256.31
+          ],
+          "sample": {
+            "#FFFFFF": 6946,
+            "#231F20": 572,
+            "#8D8B8B": 90,
+            "#BCBABB": 57,
+            "#FDFDFD": 47
+          }
+        }
+      ]
+    },
+    {
+      "field": "30.272",
+      "year": 2022,
+      "route": "92-272-B-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/30.272.pdf",
+      "status": 200,
+      "sha256": "1da4160d72abdf778cd106064e27d3e0e28aa1f6a05a79e8fbaf5d32ba8a8d10",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E.   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            41.78,
+            418.24,
+            54.78
+          ],
+          "sample": {
+            "#FFFFFF": 8049,
+            "#231F20": 1010,
+            "#EFEFEF": 117,
+            "#FDFDFD": 113,
+            "#3E3B3C": 65
+          }
+        },
+        {
+          "page": 1,
+          "text": "30.272 Langnau i.E. - Emmenmatt - Moosegg - Arni - Biglen   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.43,
+            253.99,
+            418.24,
+            266.99
+          ],
+          "sample": {
+            "#FFFFFF": 8058,
+            "#231F20": 1003,
+            "#EFEFEF": 118,
+            "#FDFDFD": 118,
+            "#3E3B3C": 65
+          }
+        }
+      ]
+    },
+    {
+      "field": "30.272",
+      "year": 2024,
+      "route": "92-272-B-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/30.272.pdf",
+      "status": 200,
+      "sha256": "6b264a6991c886dd2ffcdff2452bea8ed052434af9280a5172a810b952b95e24",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E.   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.27,
+            418.33,
+            54.27
+          ],
+          "sample": {
+            "#FFFFFF": 8149,
+            "#231F20": 945,
+            "#484546": 87,
+            "#EFEFEF": 66,
+            "#FDFDFD": 62
+          }
+        }
+      ]
+    },
+    {
+      "field": "30.272",
+      "year": 2025,
+      "route": "92-272-B-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/30.272.pdf",
+      "status": 200,
+      "sha256": "6f2b8c710bee1395cb88c1a1b1c8271e812ed768c463c2a58bbe4f3c4944d4e9",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E.   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            418.33,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 8149,
+            "#231F20": 945,
+            "#484546": 87,
+            "#EFEFEF": 66,
+            "#FDFDFD": 62
+          }
+        }
+      ]
+    },
+    {
+      "field": "30.272",
+      "year": 2026,
+      "route": "92-272-B-j27-1",
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/30.272.pdf",
+      "status": 200,
+      "sha256": "7e3c527e84a0c1bcf68559e0d2e598b1cb40c4c8207baa587f868b4dd872d045",
+      "page_count": 1,
+      "sampled_headings": [
+        {
+          "page": 1,
+          "text": "30.272 Biglen - Arni - Moosegg - Emmenmatt - Langnau i.E.   (Historische Postautolinie)",
+          "font_pt": 10.0,
+          "foreground": [
+            "#231F20"
+          ],
+          "rect_pt": [
+            42.52,
+            41.06,
+            418.33,
+            54.06
+          ],
+          "sample": {
+            "#FFFFFF": 8149,
+            "#231F20": 945,
+            "#484546": 87,
+            "#EFEFEF": 66,
+            "#FDFDFD": 62
+          }
+        }
+      ]
+    }
+  ],
+  "historical_route_findings": {
+    "92-481-j27-1": "Das Blatt 2020 führt den Ring-Jet als Bahnhof–Torrent-Bahnen–Bahnhof. Ab dem geprüften Blatt 2022 erscheint die Verbindung zu den Oberen Maressen. Der alte Ring-Jet-Beleg erhält damit einen zeitlich und räumlich eingegrenzten Geltungsbereich.",
+    "92-593-A-j27-1": "Das Feld 90.593 reichte 2020 über Preda hinaus bis Bergün. Ab dem geprüften Blatt 2022 beginnt der dargestellte Korridor in Preda. Ältere Darstellungen des Abschnitts Bergün–Preda ergänzen die Historie des Rufbusses.",
+    "92-272-B-j27-1": "Das Feld 30.272 führt 2018 über Biglen und Moosegg bis Emmenmatt. Im Blatt 2020 ist Arni ausgewiesen. Ab der geprüften Ausgabe 2024 reicht das Feld bis Langnau. Der Trägerverein bleibt als Betreiber genannt.",
+    "91-T2-j27-1": "Feld 115 bestätigt den Abschnitt Blonay–Chamby für alle sechs geprüften Ausgaben seit 2018. Die Überschriften sind im allgemeinen, weissen Fahrplandruck gehalten.",
+    "91-T3-A-j27-1": "Feld 116 nennt Chamby-Musée, Blonay, Vevey und den Namen Riviera Belle Epoque in den lesbaren Ausgaben 2022 bis 2026. Der getrennte Beleg für Feld 115 bestätigt einen anderen Streckenabschnitt des Museumsangebots."
+  },
+  "conclusion": "Die Feldüberschriften verwenden weissen Grund und schwarze oder dunkelgraue Schrift für alle untersuchten Angebote. Sie wurden als Fahrplan- und Kontinuitätsbelege eingeordnet. Die separate Nummernplakette bleibt für die abgeglichenen Fälle offen. 404-Antworten sind fehlende Archivdateien an der geprüften Adresse."
+}

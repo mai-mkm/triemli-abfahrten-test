@@ -314,7 +314,8 @@
       },
       "documented_obstacle": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
       "latest_supplemental_findings": "Der offizielle Aushang 2025/26 zeigt den zusätzlichen Wintershuttle Leukerbad–Flaschen in Orange mit weisser Schrift. Der Hinweis nennt die gemeinsam bedienten Halte des regulären Ortsbusses. Die beiden gültigen 481-Fahrwege enden im Ortsgebiet und bedienen Flaschen nicht. Der Aushang bestätigt die schon für 2026/27 belegte Trennung beider Angebote."
@@ -923,7 +924,10 @@
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "geometry_scope": "operating_map_linked_for_2026_summer_service",
       "route_geometry_status": "confirmed",
-      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json"
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
+      ]
     },
     {
       "operator": "371",
@@ -966,6 +970,9 @@
       "latest_supplemental_findings": "Die Nummern der blauen Punkte auf dem offiziellen Chaulin-Plan bezeichnen Besucherorte am Museumsdepot. Der MOB-Netzplan weist am Bahnhof Blonay den roten R35 aus und führt den Museumszug T2 ohne eigene Plakette. Rot vom R35 und Blau von den Kartenpunkten geben deshalb keinen Farbwert für den T2.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
       ]
     },
     {
@@ -1010,6 +1017,9 @@
       "latest_supplemental_findings": "Vier Originalfassungen aus 2025 und 2026 sowie die aktuellen deutschen und englischen Betreiberseiten zeigen Riviera Belle-Epoque ab Vevey um 10.40 Uhr. Die ältere Dezember-2024-Fassung nennt 10.36 Uhr. Das im MOB-Netzplan blau gezeigte Belle-Epoque-Angebot ist der eigenständige R30 Montreux–Zweisimmen.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
       ]
     },
     {
@@ -1362,6 +1372,9 @@
       "latest_supplemental_findings": "Die SBB bestätigt am 6. Juni 2027 die beiden Kurse 27212 und 27213 des historischen Busangebots zwischen Langnau und Biglen. Die Erstauskunft vom öffentlichen Stationsdienst lieferte im Sommerfenster keine passende Zeile. Die SBB-Auskunft bestätigt die öffentliche Liniennummer 272 in beiden Richtungen.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
       ]
     },
     {
