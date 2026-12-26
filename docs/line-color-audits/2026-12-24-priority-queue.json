@@ -996,7 +996,8 @@
       ],
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-blonay-riviera-vehicle-number-versus-public-line-label.json"
       ]
     },
     {
@@ -1044,7 +1045,8 @@
       ],
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-blonay-riviera-vehicle-number-versus-public-line-label.json"
       ]
     },
     {

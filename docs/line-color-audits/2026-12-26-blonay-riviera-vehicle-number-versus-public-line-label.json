@@ -1,0 +1,136 @@
+{
+  "checked_at": "2026-12-26T20:40:42+01:00",
+  "line_and_current_variant": [
+    "T3",
+    "91-T3-A-j27-1"
+  ],
+  "station_pair": "Vevey–Blonay–Chamby-Musée",
+  "latest_official_product_schedule": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-exact-operator-timetable-style.json",
+  "original_french_german_and_archive_pages": [
+    {
+      "source": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "html_sha256": "9c7944c136364457a166486a79d346fb6275f796cd9479e901865591645bacdf",
+      "possible_assets": {
+        "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/slide-prov2-e1683100253914.jpg": {
+          "label": "",
+          "caption": "",
+          "srcset": "",
+          "class": ""
+        },
+        "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg": {
+          "label": "",
+          "caption": "",
+          "srcset": "https://blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg 2560w, https://blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-1280x846.jpg 1280w, https://blonay-chamby.ch/wp-content/uploads/2023/05/",
+          "class": "wp-image-32735"
+        }
+      }
+    },
+    {
+      "source": "https://blonay-chamby.ch/de/riviera-belle-epoque-de/",
+      "html_sha256": "3e42d61ae27ede90387ee86992698811dc29363a5e211081ed81dca5625bde36",
+      "possible_assets": {
+        "https://beta.blonay-chamby.ch/wp-content/uploads/2024/09/slide-prov2-e1683100253914.jpg": {
+          "label": "",
+          "caption": "",
+          "srcset": "https://blonay-chamby.ch/wp-content/uploads/2024/09/slide-prov2-e1683100253914.jpg 1598w, https://blonay-chamby.ch/wp-content/uploads/2024/09/slide-prov2-e1683100253914-1280x615.jpg 1280w, https://blonay-chamby",
+          "class": "wp-image-34240"
+        },
+        "https://beta.blonay-chamby.ch/wp-content/uploads/2024/09/DSC4085-scaled-1.jpg": {
+          "label": "",
+          "caption": "",
+          "srcset": "https://blonay-chamby.ch/wp-content/uploads/2024/09/DSC4085-scaled-1.jpg 2560w, https://blonay-chamby.ch/wp-content/uploads/2024/09/DSC4085-scaled-1-1280x846.jpg 1280w, https://blonay-chamby.ch/wp-content/uploa",
+          "class": "wp-image-34241"
+        }
+      }
+    },
+    {
+      "source": "https://web.archive.org/web/20241208021113id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "html_sha256": "440ff6bd2baff6f76f8371d8fd03b531feffe52147b0c06ac5d5e256acf23cda",
+      "possible_assets": {
+        "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/slide-prov2-e1683100253914.jpg": {
+          "label": "",
+          "caption": "",
+          "srcset": "",
+          "class": ""
+        },
+        "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg": {
+          "label": "",
+          "caption": "",
+          "srcset": "https://blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg 2560w, https://blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-1280x846.jpg 1280w, https://blonay-chamby.ch/wp-content/uploads/2023/05/",
+          "class": "wp-image-32735"
+        }
+      }
+    }
+  ],
+  "original_operator_images": [
+    {
+      "indexed_asset": "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/slide-prov2-e1683100253914.jpg",
+      "source": "https://blonay-chamby.ch/wp-content/uploads/2023/05/slide-prov2-e1683100253914.jpg",
+      "sha256": "ce070e0a2b7386ccab8732a0907785e2930704e637781b25ca7bcf6aef53e52a",
+      "width": 1598,
+      "height": 768
+    },
+    {
+      "indexed_asset": "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg",
+      "source": "https://blonay-chamby.ch/wp-content/uploads/2023/05/DSC4085-scaled.jpg",
+      "sha256": "af7ea0d18926c326cc7b00cd9bbd71252b23ca63278ff112c84f63e49b22ec8e",
+      "width": 2560,
+      "height": 1692
+    },
+    {
+      "indexed_asset": "https://beta.blonay-chamby.ch/wp-content/uploads/2024/09/slide-prov2-e1683100253914.jpg",
+      "source": "https://blonay-chamby.ch/wp-content/uploads/2024/09/slide-prov2-e1683100253914.jpg",
+      "sha256": "ce070e0a2b7386ccab8732a0907785e2930704e637781b25ca7bcf6aef53e52a",
+      "width": 1598,
+      "height": 768
+    },
+    {
+      "indexed_asset": "https://beta.blonay-chamby.ch/wp-content/uploads/2024/09/DSC4085-scaled-1.jpg",
+      "source": "https://blonay-chamby.ch/wp-content/uploads/2024/09/DSC4085-scaled-1.jpg",
+      "sha256": "af7ea0d18926c326cc7b00cd9bbd71252b23ca63278ff112c84f63e49b22ec8e",
+      "width": 2560,
+      "height": 1692
+    }
+  ],
+  "distinct_image_count": 2,
+  "original_native_crop": {
+    "image_sha256": "ce070e0a2b7386ccab8732a0907785e2930704e637781b25ca7bcf6aef53e52a",
+    "pixel_bounds": [
+      1190,
+      190,
+      1410,
+      310
+    ],
+    "visible_vehicle_front_marker": "105",
+    "type": "locomotive inventory number"
+  },
+  "museum_original_vehicle_record": {
+    "source": "https://blonay-chamby.ch/project/g-2x2-2-105-suddeutsche-eisenbahn-gesellschaft/",
+    "sha256": "45acd973559ccd2b8a1a23d806efd6057147638c8c44aca9a61e042a489c2090",
+    "title": "G 2×2/2 105 Süddeutsche Eisenbahn Gesellschaft | Chemin de fer-musée Blonay-Chamby",
+    "passages": [
+      "G 2×2/2 105 Süddeutsche Eisenbahn Gesellschaft",
+      "Catégorie Locomotives à vapeur"
+    ]
+  },
+  "reference_for_distinct_electric_vehicle_also_numbered_105": {
+    "title": "BCFe 4/4 105 Chemins de fer Electriques Veveysans",
+    "url": "https://blonay-chamby.ch/project/bcfe-4-4-105-chemins-de-fer-electriques-veveysans/",
+    "subtype": "project"
+  },
+  "regular_t2_timetable_colour_controls": {
+    "source": "https://blonay-chamby.ch/horaires-tarifs/",
+    "asset_names": [
+      "horaire-blanc-2025.png",
+      "horaire-rouge-2025.png",
+      "horaire-bleu-2025.png"
+    ],
+    "previous_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json"
+  },
+  "finding": "Der Betreiber verwendet in der französischen und deutschen Ausgabe dieselben zwei Fotos. Das goldfarbene Schild auf schwarzem Grund trägt 105. Im Originalinventar des Museums bezeichnet 105 die abgebildete Dampflokomotive. Auf dem zweiten Foto ist keine eigenständige T3-Plakette erkennbar. Die Farben der drei T2-Fahrplantabellen gliedern das Betriebsprogramm. Die T2- und T3-Linienplaketten bleiben offen.",
+  "catalogue_status": "default",
+  "effective_app_colors": [
+    "#FFFFFF",
+    "#000000"
+  ]
+}
