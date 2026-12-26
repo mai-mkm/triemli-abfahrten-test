@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T19:06:27+01:00",
+  "generated_at": "2026-12-26T19:10:57+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "654d9994c2c202f126dba4035727faab07296716",
-  "basis": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+  "based_on_review_commit": "cdade27458843225c8333db6f5888de324bf3d92",
+  "basis": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -1358,7 +1358,9 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Der archivierte Originalaushang der Stadt bestätigt den Bechtelisnacht-Rundkurs anhand aller 30 aufeinanderfolgenden Halte und acht Abfahrten ab Bahnhof. Weiss mit dunkelgrauer Schrift ist die aus dem Aushang abgeleitete Schätzung. Der aktuelle Sonderfahrplan oder eine nummerierte Plakette für den 18. Januar 2027 steht aus.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
+      "latest_supplemental_findings": "Das Thurgauer ÖV-Konzept verwendet 820 im kantonalen Nachtnetz für Strecken zwischen Schaffhausen, Stein am Rhein, Kreuzlingen und Romanshorn. Für den Bechtelisnacht-Rundkurs 820 in Frauenfeld gilt der separate städtische Aushang. Ein Farbwert aus den Nachtlinien wäre einer anderen Verbindung zugeordnet."
     },
     {
       "operator": "835",
@@ -1427,7 +1429,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945."
+      "documented_obstacle": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
+      "latest_supplemental_findings": "Das Thurgauer ÖV-Konzept nennt unter 945 den älteren Abschnitt Hohentannen–Schweizersholz. Die exakte Stationsauskunft am 26. Dezember 2026 ordnet die heutige 945 dem Rundkurs ab Arbon Bahnhof Ost und dem Kürzel RBL zu. Die Fahrgastinformation der TGA bezeichnet denselben Rundkurs als ARTOUR. Die ältere Thurgauer Nummer gehört zu einer anderen Verbindung. Die indigo gestaltete aktuelle TGA-Fahrplantabelle bleibt die Schätzgrundlage."
     },
     {
       "operator": "72",
