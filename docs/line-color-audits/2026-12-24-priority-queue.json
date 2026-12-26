@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:50:58+01:00",
+  "generated_at": "2026-12-26T18:54:57+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "12d8f1cd86badf64fe226b5f5bf2faf81b027058",
-  "basis": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
+  "based_on_review_commit": "e754c3703b325278d16532860e142ac18d355dc1",
+  "basis": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -393,7 +393,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
       },
-      "documented_obstacle": "Der Tourismusbetreiber nennt Cre digl Lai als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+      "documented_obstacle": "Der Tourismusbetreiber nennt Cre digl Lai als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
     },
     {
       "operator": "637",
@@ -431,7 +433,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
       },
-      "documented_obstacle": "Der Tourismusbetreiber ordnet die durchgehende Fahrt Savognin–Radons dem Bike- und Wanderbus zu. Der eigens beschriebene Nachmittagsbus Tigignas–Radons hat einen anderen Fahrplan. Für die durchgehende Linie 585 ist der gelbe Streifen mit dunkler Beschriftung des Bike- und Wanderbusses ein Farbindiz. Eine eigene Linienplakette für 585 oder ein farbverbindlicher Saisonbeleg 2027 steht aus."
+      "documented_obstacle": "Der Tourismusbetreiber ordnet die durchgehende Fahrt Savognin–Radons dem Bike- und Wanderbus zu. Der eigens beschriebene Nachmittagsbus Tigignas–Radons hat einen anderen Fahrplan. Für die durchgehende Linie 585 ist der gelbe Streifen mit dunkler Beschriftung des Bike- und Wanderbusses ein Farbindiz. Eine eigene Linienplakette für 585 oder ein farbverbindlicher Saisonbeleg 2027 steht aus.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
     },
     {
       "operator": "637",
@@ -507,7 +511,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
       },
-      "documented_obstacle": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+      "documented_obstacle": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
     },
     {
       "operator": "7017",
@@ -1045,7 +1051,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
       },
-      "documented_obstacle": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+      "documented_obstacle": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
     },
     {
       "operator": "637",
