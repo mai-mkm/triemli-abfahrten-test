@@ -1,0 +1,181 @@
+{
+  "checked_at": "2026-12-26T19:06:27+01:00",
+  "review_baseline": "654d9994c2c202f126dba4035727faab07296716",
+  "scope": "Historische Originalfassungen des Fahrgastangebots Riviera Belle-Epoque und Abgrenzung von den regelmässigen MOB/MVR-Linien und der Besucherkarte.",
+  "catalogue_identities": {
+    "91-T2-j27-1": {
+      "first_service_day": "2027-05-01",
+      "days": 54,
+      "course_examples": [
+        "9",
+        "12"
+      ],
+      "operator_id": "371"
+    },
+    "91-T3-A-j27-1": {
+      "first_service_day": "2027-05-30",
+      "days": 6,
+      "course_examples": [
+        "1716",
+        "1721"
+      ],
+      "operator_id": "371"
+    }
+  },
+  "archive_and_current_language_versions": [
+    {
+      "source": "https://web.archive.org/web/20241208021113id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "original": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "timestamp": "20241208021113",
+      "sha256": "440ff6bd2baff6f76f8371d8fd03b531feffe52147b0c06ac5d5e256acf23cda",
+      "http_status": 200,
+      "matches_archive_digest": true,
+      "title": "Riviera Belle-Epoque | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Profitez d’une belle journée pour flâner sur la Riviera avant d’embarquer à bord du train à vapeur avec voiture salon-bar au départ de Vevey à 10 h 36."
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20250617191356id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "original": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "timestamp": "20250617191356",
+      "sha256": "e442b82c43b4377bd17de596a56a526b8ed0734d3a43fa430679fc8cb8a1398a",
+      "http_status": 200,
+      "matches_archive_digest": true,
+      "title": "Riviera Belle-Epoque | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Profitez d’une belle journée pour flâner sur la Riviera avant d’embarquer à bord du train à vapeur avec voiture salon-bar au départ de Vevey à 10 h 40.",
+        "10h40"
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20251216171206id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "original": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "timestamp": "20251216171206",
+      "sha256": "99e1177e3c8c3cd23b759858446e353b386a5ca012d29abe2276dff176d73082",
+      "http_status": 200,
+      "matches_archive_digest": true,
+      "title": "Riviera Belle-Epoque | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Profitez d’une belle journée pour flâner sur la Riviera avant d’embarquer à bord du train à vapeur avec voiture salon-bar au départ de Vevey à 10 h 40.",
+        "10h40"
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20260606010058id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "original": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "timestamp": "20260606010058",
+      "sha256": "8cc231141f174dc16b75fb0b686b7815c22231e0150608819a282aa4d33c9783",
+      "http_status": 200,
+      "matches_archive_digest": true,
+      "title": "Riviera Belle-Epoque | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Profitez d’une belle journée pour flâner sur la Riviera avant d’embarquer à bord du train à vapeur avec voiture salon-bar au départ de Vevey à 10 h 40.",
+        "10h40"
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20260809154529id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "original": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "timestamp": "20260809154529",
+      "sha256": "bbaf5a81d0fc30593d39e963360a5a22182d7ac40af5dee2897fe08c3225d65e",
+      "http_status": 200,
+      "matches_archive_digest": true,
+      "title": "Riviera Belle-Epoque | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Profitez d’une belle journée pour flâner sur la Riviera avant d’embarquer à bord du train à vapeur avec voiture salon-bar au départ de Vevey à 10 h 40.",
+        "10h40"
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20261117101553id_/https://blonay-chamby.ch/riviera-belle-epoque/",
+      "original": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "timestamp": "20261117101553",
+      "sha256": "e8fcd50adff0822ffe1d673917cef1d7bc45f2d782e2f74d06021c091b3404fb",
+      "http_status": 200,
+      "matches_archive_digest": true,
+      "title": "",
+      "explicit_departure_text": []
+    },
+    {
+      "source": "https://blonay-chamby.ch/en/riviera-belle-epoque-en/",
+      "original": "https://blonay-chamby.ch/en/riviera-belle-epoque-en/",
+      "sha256": "1b6f0c87deb485972101c03a46e977eb68d0435f536fef079b25d4d8524da1d4",
+      "http_status": 200,
+      "title": "Riviera Belle-Epoque EN | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Take advantage of a beautiful day to stroll along the Riviera before boarding the steam train with a lounge-bar car departing from Vevey at 10:40 AM.",
+        "10:40 AM"
+      ]
+    },
+    {
+      "source": "https://blonay-chamby.ch/de/riviera-belle-epoque-de/",
+      "original": "https://blonay-chamby.ch/de/riviera-belle-epoque-de/",
+      "sha256": "3e42d61ae27ede90387ee86992698811dc29363a5e211081ed81dca5625bde36",
+      "http_status": 200,
+      "title": "Riviera Belle-Epoque  DE | Chemin de fer-musée Blonay-Chamby",
+      "explicit_departure_text": [
+        "Genießen Sie einen schönen Tag, um an der Riviera zu schlendern, bevor Sie um 10:40 Uhr an Bord des Dampfzugs mit Salon-Bar von Vevey gehen.",
+        "10h40"
+      ]
+    }
+  ],
+  "linked_map_sources": {
+    "operator_location_symbol": {
+      "source": "https://blonay-chamby.ch/wp-content/uploads/2023/05/map_position.png",
+      "status": 200,
+      "sha256": "3bec37ac09578b59fd00357014be181229b059cfc34a3279f5d2d2e4c6b59fe5",
+      "size": [
+        3508,
+        2481
+      ],
+      "meaning": "Umriss der Schweiz mit rotem Lagepunkt des Museums."
+    },
+    "inside_museum_site": {
+      "source": "https://beta.blonay-chamby.ch/wp-content/uploads/2023/05/plan-Chaulin-3.png",
+      "status": 200,
+      "sha256": "99cb006acab8c4e8ff31990bb3ce0a168f7de12ca460bc2fa634488faa172903",
+      "original_size": [
+        1024,
+        1111
+      ],
+      "meaning": "Blaue Nummern 1 bis 10 auf der Besucherkarte bezeichnen Einrichtungen innerhalb des Museumsareals."
+    },
+    "official_mob_fare_zone_and_line_map": {
+      "publisher_source": "https://www.mob.ch/fr/pages/carte-du-reseau",
+      "url": "https://images.contenthub.dev/h24dbpy2mqzk/4a0dc967d7dd6bcafe6e66652b4bece9/plan-de-zones.jpg",
+      "http_status": 200,
+      "sha256": "4a0dc967d7dd6bcafe6e66652b4bece986c283acc76f9000775b8a0813116b9c",
+      "original_dimensions": [
+        3510,
+        4967
+      ],
+      "legend_and_route_checks": [
+        {
+          "line": "R35",
+          "label": "Vevey–Les Pléiades",
+          "display": "Rote Plakette und rote Strecke über Blonay"
+        },
+        {
+          "line": "R30",
+          "label": "Montreux–Zweisimmen (Panoramic, Belle Epoque, Regio)",
+          "display": "Blaue Plakette und blaue Strecke über Chamby"
+        }
+      ]
+    },
+    "tourism_association_hiking_map": {
+      "source": "https://static.mycity.travel/manage/uploads/6/24/442399/2/plan-de-randonnees-montreux-vevey-et-lavaux.pdf",
+      "sha256": "928c1692b37962d818c7f1f98a4973cd830b0e22c50f8fc39094f95216479e24",
+      "asset_context": "https://www.montreuxriviera.com/de/PA403/karten-and-broschuren",
+      "meaning": "Die Legende verwendet ein rotes generisches Dampflok-Symbol für «Trains touristiques». Die abgebildeten farbigen Wander- und Velowege haben eigene Zuordnungen."
+    }
+  },
+  "findings": {
+    "91-T2-j27-1": "Die Nummern der blauen Punkte auf dem offiziellen Chaulin-Plan bezeichnen Besucherorte am Museumsdepot. Der MOB-Netzplan weist am Bahnhof Blonay den roten R35 aus und führt den Museumszug T2 ohne eigene Plakette. Rot vom R35 und Blau von den Kartenpunkten geben deshalb keinen Farbwert für den T2.",
+    "91-T3-A-j27-1": "Vier Originalfassungen aus 2025 und 2026 sowie die aktuellen deutschen und englischen Betreiberseiten zeigen Riviera Belle-Epoque ab Vevey um 10.40 Uhr. Die ältere Dezember-2024-Fassung nennt 10.36 Uhr. Das im MOB-Netzplan blau gezeigte Belle-Epoque-Angebot ist der eigenständige R30 Montreux–Zweisimmen."
+  },
+  "prior_exact_calendar_and_current_style": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-exact-operator-timetable-style.json",
+  "new_confirmed_palettes": 0,
+  "open_cases": 45,
+  "open_variants": 46
+}

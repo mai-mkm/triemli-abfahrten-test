@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:54:57+01:00",
+  "generated_at": "2026-12-26T19:06:27+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "e754c3703b325278d16532860e142ac18d355dc1",
-  "basis": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+  "based_on_review_commit": "654d9994c2c202f126dba4035727faab07296716",
+  "basis": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -937,8 +937,11 @@
         "not_before": "2027-04-10"
       },
       "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt R T2 9 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+      "latest_supplemental_findings": "Die Nummern der blauen Punkte auf dem offiziellen Chaulin-Plan bezeichnen Besucherorte am Museumsdepot. Der MOB-Netzplan weist am Bahnhof Blonay den roten R35 aus und führt den Museumszug T2 ohne eigene Plakette. Rot vom R35 und Blau von den Kartenpunkten geben deshalb keinen Farbwert für den T2.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ]
     },
     {
       "operator": "371",
@@ -978,8 +981,11 @@
       },
       "documented_obstacle": "Feld 116 und GTFS bestätigen vier Kursnummern an sechs Verkehrstagen. Das Originalangebot zeigt die genaue 10.40-Uhr-Fahrt ab Vevey als schwarze Schrift auf dem weissen Seitenhintergrund. Die gleichen Farben erscheinen bei den Tarifen und im Kalender. Ein eigenes Linienzeichen T3 steht aus.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt R T3 1716 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+      "latest_supplemental_findings": "Vier Originalfassungen aus 2025 und 2026 sowie die aktuellen deutschen und englischen Betreiberseiten zeigen Riviera Belle-Epoque ab Vevey um 10.40 Uhr. Die ältere Dezember-2024-Fassung nennt 10.36 Uhr. Das im MOB-Netzplan blau gezeigte Belle-Epoque-Angebot ist der eigenständige R30 Montreux–Zweisimmen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ]
     },
     {
       "operator": "617",
