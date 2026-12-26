@@ -1683,7 +1683,8 @@
         "audit": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json"
       },
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-hrdf-christmas-release-and-open-route-color-check.json"
       ]
     },
     {
@@ -2104,7 +2105,8 @@
       "latest_supplemental_findings": "Die ZVV-Fahrplanauskunft beantwortet beide Anfragen mit SVC_LOC für den eingetragenen Fahrweg Oberkempttal. Für diese Fahrten bleibt die ZVV-Linienplakette derzeit unbelegt. Die SBB-Einträge sind Soll-Daten. Aus beiden Quellen zusammen lässt sich die effektive Durchführung weder bestätigen noch widerlegen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-hrdf-christmas-release-and-open-route-color-check.json"
       ]
     },
     {
