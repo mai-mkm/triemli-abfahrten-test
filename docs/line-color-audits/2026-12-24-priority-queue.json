@@ -798,8 +798,11 @@
       },
       "documented_obstacle": "Zwei öffentliche Bilder zeigen gelbe Haltestellenschilder an der gemeinsam genutzten Haltestelle Räbwier. Die Stationsabfragen zeigen Linie 511 von PostAuto. Das amtliche Feld 12.517 weist den Rufbus Stalden-Gspon zu und nennt den Anschluss an PostAuto. Eine eigene Plakette für 517 ist weiterhin offen.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
-      "latest_supplemental_findings": "Beide Kantonsnetzpläne zeigen Gelb auf der Verbindung Bahnhof Stalden-Saas–Staldenried sowie die schwarzen Seilbahnabschnitte. Die Haltefolge des Rufbusses 517 führt von Z’Furrersch Hüs innerhalb Staldenrieds nach Räbwier. Die gezeichnete regionale Verbindung liefert keinen Farbwert für eine Plakette dieses Ortsangebots."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-staldenried-rufbus-official-fields-and-cableway-replacement-controls.json",
+      "latest_supplemental_findings": "Die amtlichen Felder 12.517 von 2017 bis 2026 bestätigen das eigenständige Rufbusangebot und den Anschluss an PostAuto. Die vier heute verwendeten Halte sind als eigene Folge ab der Ausgabe 2022 sichtbar. Seit 2020 ist die Überschrift in der allgemeinen Fahrplantypografie #231F20 auf Weiss gesetzt. Die separaten kommunalen Aushänge von 2018 und April bis Mai 2024 betreffen befristete Ersatzbusse für die beiden Luftseilbahnabschnitte bis Gspon. Eine eigene Linienplakette für den regulären Rufbus bleibt unbelegt. Die App verwendet weiterhin Weiss mit schwarzer Schrift.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
+      ]
     },
     {
       "operator": "3002",

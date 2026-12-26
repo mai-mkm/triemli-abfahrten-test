@@ -1,0 +1,758 @@
+{
+  "checked_at": "2026-12-26T19:59:09+01:00",
+  "route_id": "92-517-A-j27-1",
+  "operator_gtfs_id": "280",
+  "route_type": "700",
+  "line": "517",
+  "official_annual_fields_2017_2026": [
+    {
+      "year": 2017,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2017/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "b43e092d6c47e8cb6db8bca59c464074f4453e03213330e026ca517921dc3cfd",
+      "page": 1,
+      "found": [
+        "12.517",
+        "Stalden VS–Staldenried (Rufbus)",
+        "Anschluss an Postauto und",
+        "zur Kirche ab 6 58–Rebwyer an 7 06",
+        "Rebwyer ab 7 22–zur Kirche an 7 30",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#000000",
+          "rect": [
+            36.7,
+            239.27,
+            68.56,
+            251.26
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1264,
+            "#000000": 145,
+            "#DBDBDB": 18,
+            "#060606": 18
+          }
+        },
+        {
+          "text": "(Rufbus)",
+          "fg": "#000000",
+          "rect": [
+            182.1,
+            239.27,
+            220.86,
+            251.26
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1379,
+            "#000000": 102,
+            "#545454": 80,
+            "#C7C7C7": 15
+          }
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2018/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "9195376041013b13b51ed10ce60d2f838c4c64f8b2b6b3c53d85aed6e350eeb1",
+      "page": 1,
+      "found": [
+        "12.517",
+        "12.517",
+        "Stalden VS–Staldenried (Rufbus)",
+        "Anschluss an Postauto und",
+        "zur Kirche ab 6 58–Rebwyer an 7 06",
+        "Rebwyer ab 7 22–zur Kirche an 7 30",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#000000",
+          "rect": [
+            82.18,
+            20.12,
+            111.52,
+            32.12
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1247,
+            "#000000": 49,
+            "#DBDBDB": 12,
+            "#D3D3D3": 12
+          }
+        },
+        {
+          "text": "12.517",
+          "fg": "#000000",
+          "rect": [
+            36.7,
+            45.56,
+            68.55,
+            57.56
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1264,
+            "#000000": 145,
+            "#DBDBDB": 18,
+            "#060606": 18
+          }
+        },
+        {
+          "text": "(Rufbus)",
+          "fg": "#000000",
+          "rect": [
+            182.14,
+            45.56,
+            220.86,
+            57.56
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1301,
+            "#000000": 180,
+            "#767676": 82,
+            "#C7C7C7": 15
+          }
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2019/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "ac74c974ff999ad6f89e3ab9e6451331bd73dfaa5f91204654bfd77aa6a0d760",
+      "page": 1,
+      "found": [
+        "12.517",
+        "12.517",
+        "Stalden VS–Staldenried (Rufbus)",
+        "Anschluss an Postauto und",
+        "zur Kirche ab 6 58–Rebwyer an 7 06",
+        "Rebwyer ab 7 22–zur Kirche an 7 30",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#000000",
+          "rect": [
+            82.18,
+            20.12,
+            111.52,
+            32.12
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1247,
+            "#000000": 49,
+            "#DBDBDB": 12,
+            "#D3D3D3": 12
+          }
+        },
+        {
+          "text": "12.517",
+          "fg": "#000000",
+          "rect": [
+            36.7,
+            45.56,
+            68.55,
+            57.56
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1264,
+            "#000000": 145,
+            "#DBDBDB": 18,
+            "#060606": 18
+          }
+        },
+        {
+          "text": "(Rufbus)",
+          "fg": "#000000",
+          "rect": [
+            182.14,
+            45.56,
+            220.86,
+            57.56
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 1301,
+            "#000000": 180,
+            "#767676": 82,
+            "#C7C7C7": 15
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2020/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "dca4dd05253b4fef8ce2d76ce33a1a498e39f8e113eeeeac7f96b1b5c08c2a26",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "12.517 Staldenried - Stalden VS (Rufbus)",
+        "Anschluss an Postauto und Luftseilbahn",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.48,
+            39.47,
+            73.96,
+            56.47
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2054,
+            "#231F20": 38,
+            "#A7A5A6": 16,
+            "#2D292A": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            69.96,
+            39.47,
+            223.91,
+            56.47
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8409,
+            "#231F20": 795,
+            "#676565": 43,
+            "#5D5A5A": 41
+          }
+        },
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.48,
+            86.99,
+            73.96,
+            103.99
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2054,
+            "#231F20": 38,
+            "#A7A5A6": 16,
+            "#2D292A": 15
+          }
+        },
+        {
+          "text": "Staldenried - Stalden VS (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            69.96,
+            86.99,
+            223.91,
+            103.99
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8441,
+            "#231F20": 744,
+            "#676565": 59,
+            "#5D5A5A": 48
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "c50942a9f0eaf5d2446e9314d033a0ddb350817d9b3fb8eaee4cb6c059e7b907",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "12.517 Staldenried - Stalden VS (Rufbus)",
+        "Anschluss an Postauto und Luftseilbahn",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.48,
+            39.47,
+            73.96,
+            56.47
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2054,
+            "#231F20": 38,
+            "#A7A5A6": 16,
+            "#2D292A": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            69.96,
+            39.47,
+            225.99,
+            56.47
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8329,
+            "#231F20": 1017,
+            "#524F50": 51,
+            "#8D8B8B": 46
+          }
+        },
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.48,
+            86.99,
+            73.96,
+            103.99
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2054,
+            "#231F20": 38,
+            "#A7A5A6": 16,
+            "#2D292A": 15
+          }
+        },
+        {
+          "text": "Staldenried - Stalden VS (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            69.96,
+            86.99,
+            225.99,
+            103.99
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8335,
+            "#231F20": 1032,
+            "#FAFAFA": 58,
+            "#8D8B8B": 46
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2022/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "4f455277a82b3d0936cc1209fa456f04f3d9152e681edb6d1d811aaba62add04",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "Z'Furrersch Hüs",
+        "Staldenried, Niderried",
+        "Staldenried, Bätzia",
+        "Staldenried, Räbwier",
+        "Anschluss an Postauto",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.43,
+            39.78,
+            73.91,
+            56.78
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2043,
+            "#231F20": 50,
+            "#A7A5A6": 26,
+            "#2D292A": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            69.91,
+            39.78,
+            225.94,
+            56.78
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8342,
+            "#231F20": 1004,
+            "#8A8788": 45,
+            "#FDFDFD": 44
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2023/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "f5854c981fbf9e81050618d50c17906272980338fd63473e1ec99398db87f9cd",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "Z'Furrersch Hüs",
+        "Staldenried, Niderried",
+        "Staldenried, Bätzia",
+        "Staldenried, Räbwier",
+        "Anschluss an Postauto",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.52,
+            39.27,
+            74.0,
+            56.27
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2045,
+            "#231F20": 50,
+            "#2D292A": 16,
+            "#A09F9F": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            70.0,
+            39.27,
+            226.03,
+            56.27
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8332,
+            "#231F20": 1056,
+            "#FAFAFA": 49,
+            "#565353": 40
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "5a346333e4dfd022cd4fa85f2e534f6c1296c7fad59896ce41591e691cac8ff7",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "Staldenried, Z'Furrersch Hüs",
+        "Staldenried, Niderried",
+        "Staldenried, Bätzia",
+        "Staldenried, Räbwier",
+        "Anschluss an Postauto",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.52,
+            39.27,
+            74.0,
+            56.27
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2045,
+            "#231F20": 50,
+            "#2D292A": 16,
+            "#A09F9F": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            70.0,
+            39.27,
+            226.03,
+            56.27
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8332,
+            "#231F20": 1056,
+            "#FAFAFA": 49,
+            "#565353": 40
+          }
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "6a53ef26cf00c08ea77daae0ff02eb6a1f2a2ca8e82269e9bb0ae89cb8347b1d",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "Staldenried, Z'Furrersch Hüs",
+        "Staldenried, Niderried",
+        "Staldenried, Bätzia",
+        "Staldenried, Räbwier",
+        "Anschluss an Postauto",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.52,
+            39.06,
+            74.0,
+            56.06
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2045,
+            "#231F20": 50,
+            "#2D292A": 16,
+            "#A09F9F": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            70.0,
+            39.06,
+            226.03,
+            56.06
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8329,
+            "#231F20": 1052,
+            "#FAFAFA": 49,
+            "#524F50": 42
+          }
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "source": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/12.517.pdf",
+      "status": 200,
+      "sha256": "ad7b77337d4e8f337626555167170072153ff5d347d06369f25ea565cb04c2ac",
+      "page": 1,
+      "found": [
+        "12.517 Stalden VS - Staldenried (Rufbus)",
+        "Staldenried, Z'Furrersch Hüs",
+        "Staldenried, Niderried",
+        "Staldenried, Bätzia",
+        "Staldenried, Räbwier",
+        "Anschluss an Postauto",
+        "LSG, Staldenried"
+      ],
+      "title_samples": [
+        {
+          "text": "12.517",
+          "fg": "#231F20",
+          "rect": [
+            40.52,
+            39.06,
+            74.0,
+            56.06
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 2045,
+            "#231F20": 50,
+            "#2D292A": 16,
+            "#A09F9F": 15
+          }
+        },
+        {
+          "text": "Stalden VS - Staldenried (Rufbus)",
+          "fg": "#231F20",
+          "rect": [
+            70.0,
+            39.06,
+            226.03,
+            56.06
+          ],
+          "most_pixels_2x": {
+            "#FFFFFF": 8329,
+            "#231F20": 1052,
+            "#FAFAFA": 49,
+            "#524F50": 42
+          }
+        }
+      ]
+    }
+  ],
+  "current_field": {
+    "source": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf",
+    "sha256": "2d9140783c808c6a568d716942282407c7fafa5faa6a46faa8fecb30354123bd",
+    "timetable_year": 2027,
+    "ordered_stops": [
+      "Staldenried, Z'Furrersch Hüs",
+      "Staldenried, Niderried",
+      "Staldenried, Bätzia",
+      "Staldenried, Räbwier"
+    ]
+  },
+  "original_municipal_replacement_controls": [
+    {
+      "original": "http://www.staldenried.ch:80/lssg-fahrplan-ersatzbetrieb-sommer-2018.pdf",
+      "source": "https://web.archive.org/web/20180613191325id_/http://www.staldenried.ch:80/lssg-fahrplan-ersatzbetrieb-sommer-2018.pdf",
+      "recorded_archive_digest": "K2S7DOZOKGXDCIH7XMJTSX5V3EZ32GL5",
+      "status": 200,
+      "sha256": "40a2794ef5c9e9cf4d42b8fa44138c3f705d78668b41bdb3cae3cc8acec59a85",
+      "indexed_original_verified": true,
+      "pages": [
+        {
+          "page": 1,
+          "matches": [
+            {
+              "text": "Fahrplan Stalden - Staldenried",
+              "style": [
+                {
+                  "color": "#000000",
+                  "region_pt": [
+                    33.74,
+                    28.5,
+                    189.75,
+                    39.3
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Fahrplan Staldenried - Gspon",
+              "style": [
+                {
+                  "color": "#000000",
+                  "region_pt": [
+                    33.74,
+                    302.77,
+                    184.94,
+                    313.57
+                  ]
+                }
+              ]
+            }
+          ],
+          "year_signs": [
+            "2018"
+          ],
+          "native_text_length": 5722,
+          "mentions_postauto": false
+        },
+        {
+          "page": 2,
+          "matches": [
+            {
+              "text": "– Gspon der Bus-Ersatzbetrieb gestartet.  ",
+              "style": [
+                {
+                  "color": "#000000",
+                  "region_pt": [
+                    70.94,
+                    147.3,
+                    308.02,
+                    165.13
+                  ]
+                }
+              ]
+            }
+          ],
+          "year_signs": [
+            "2018"
+          ],
+          "native_text_length": 948,
+          "mentions_postauto": false
+        }
+      ]
+    },
+    {
+      "original": "https://staldenried.ch/wp-content/uploads/2024/02/2024-03-04_Ersatzfahrplan_Laufwerksrevision_Gspon_rev.pdf",
+      "source": "https://web.archive.org/web/20250504045241id_/https://staldenried.ch/wp-content/uploads/2024/02/2024-03-04_Ersatzfahrplan_Laufwerksrevision_Gspon_rev.pdf",
+      "recorded_archive_digest": "O26LAEDECIBPTNYQ3BTGTP3ORY4SK3SG",
+      "status": 200,
+      "sha256": "40ce102b66213607afa2283897ef1fc41f5321a7956c22f52f3c1ea2313c8a6a",
+      "indexed_original_verified": true,
+      "pages": [
+        {
+          "page": 1,
+          "matches": [
+            {
+              "text": "Busfahrplan Staldenried - Gspon 22. April - 03. Mai 2024 ",
+              "style": [
+                {
+                  "color": "#000000",
+                  "region_pt": [
+                    59.52,
+                    149.15,
+                    428.68,
+                    168.86
+                  ]
+                }
+              ]
+            }
+          ],
+          "year_signs": [
+            "2024"
+          ],
+          "native_text_length": 890,
+          "mentions_postauto": false
+        }
+      ]
+    },
+    {
+      "original": "https://staldenried.ch/wp-content/uploads/2024/02/2024-04-03_Ersatzfahrplan_Laufwerksrevision_Stalden-Staldenried.pdf",
+      "source": "https://web.archive.org/web/20250504091003id_/https://staldenried.ch/wp-content/uploads/2024/02/2024-04-03_Ersatzfahrplan_Laufwerksrevision_Stalden-Staldenried.pdf",
+      "recorded_archive_digest": "RWBP7GEYRSTVUZQRKKJBTQ5D77KRD2YA",
+      "status": 200,
+      "sha256": "f22f3d4cd49f681cdea6307eda91e97ab42b91491871db6b65adf070433d733f",
+      "indexed_original_verified": true,
+      "pages": [
+        {
+          "page": 1,
+          "matches": [
+            {
+              "text": "Busfahrplan Stalden - Staldenried 08. April 2024 - 19. April 2024",
+              "style": [
+                {
+                  "color": "#000000",
+                  "region_pt": [
+                    59.52,
+                    147.81,
+                    460.82,
+                    162.66
+                  ]
+                }
+              ]
+            }
+          ],
+          "year_signs": [
+            "2024"
+          ],
+          "native_text_length": 1641,
+          "mentions_postauto": false
+        }
+      ]
+    }
+  ],
+  "method": "Alle zehn offiziellen Fahrplanfelder auf der ersten Seite geprüft. Den Text aus den PDF-Zeichenobjekten ermittelt und die Ausschnitte mit den Überschriften zweifach aufgelöst in RGB gerendert. Die kommunalen PDF-Originale mit den Prüfsummen der archivierten Indexeinträge abgeglichen.",
+  "finding": "Die amtlichen Felder 12.517 von 2017 bis 2026 bestätigen das eigenständige Rufbusangebot und den Anschluss an PostAuto. Die vier heute verwendeten Halte sind als eigene Folge ab der Ausgabe 2022 sichtbar. Seit 2020 ist die Überschrift in der allgemeinen Fahrplantypografie #231F20 auf Weiss gesetzt. Die separaten kommunalen Aushänge von 2018 und April bis Mai 2024 betreffen befristete Ersatzbusse für die beiden Luftseilbahnabschnitte bis Gspon. Eine eigene Linienplakette für den regulären Rufbus bleibt unbelegt. Die App verwendet weiterhin Weiss mit schwarzer Schrift.",
+  "catalogue_status": "default",
+  "effective_catalogue_colors": [
+    "#FFFFFF",
+    "#000000"
+  ]
+}
