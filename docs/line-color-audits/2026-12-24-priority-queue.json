@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:02:49+01:00",
+  "generated_at": "2026-12-26T18:11:05+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "4bbfebfbe3b877a342eb287f5ccb317e86a11feb",
-  "basis": "docs/line-color-audits/2026-12-26-frauenfeld-official-bechtelisnacht-archive-and-route-style.json",
+  "based_on_review_commit": "7c0a6846c06c220b9af8361c66c1a4dad84ec9cd",
+  "basis": "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 297,
   "required_new_confirmations_at_next_run": 0,
@@ -312,7 +312,10 @@
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung."
+      "documented_obstacle": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
+      ]
     },
     {
       "operator": "636",
@@ -540,7 +543,10 @@
         "not_before": "2026-12-30",
         "follow_up": "Am tatsächlichen Linienkurs oder in einem nummerierten Aushang der Gemeinde eine eigenständige Darstellung von 624 bestätigen."
       },
-      "documented_obstacle": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen."
+      "documented_obstacle": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
+      ]
     },
     {
       "operator": "812",
@@ -801,7 +807,10 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-15"
       },
-      "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt."
+      "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
+      ]
     },
     {
       "operator": "3205",
