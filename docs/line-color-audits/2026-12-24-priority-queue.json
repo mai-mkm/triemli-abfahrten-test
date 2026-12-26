@@ -1429,12 +1429,12 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 29,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-brunet-tmr-original-timetables-2024-2026.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
       },
-      "documented_obstacle": "Der von Val de Bagnes und Verbier Tourisme herausgegebene Sommerplan zeigt auf Seite 2 den Korridor Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet sowohl auf der Karte als auch als konkrete Fahrplantabelle. Der Streckenstrich ist kräftig rot, die Richtungsüberschriften weiss auf einem etwas helleren Rot. Der 2027-Fahrplan belegt dieselbe Verbindung. Die Tabellendarstellung dient als Schätzung, bis der Betreiber die eigene Nummernplakette oder den Saisonplan 2027 zeigt.",
+      "documented_obstacle": "Der offizielle Sommerfahrplan 2026 von Verbier Tourisme und Val de Bagnes zeigt die Namensplakette Fionnay – cabane Brunet und die exakte Richtungsüberschrift in Weiss auf rotem Grund. Der häufigste gerenderte Farbwert unmittelbar um die Überschrift ist #ED2C28. Der amtliche Fahrplan ordnet dieselben fünf Kernhalte 2027 der TMR-Linie 256 zu. Die Betreiberseite und die Sommerpläne zeigen das Angebot unter seinem Namen. Eine eigene Plakette mit der Nummer 256 bleibt unbelegt. Die App-Farbe ist eine Schätzung aus dem jüngsten belegten Saisonfahrplan. Die Kartenfarbe von 2023 ist separat erfasst.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
       "latest_supplemental_findings": "Der ältere Kantonsplan zeichnet den saisonalen Busweg Lourtier–Fionnay–Mauvoisin gestrichelt in Gelb. Die aktuelle Navette 256 fährt als eigenes Angebot zur Cabane Brunet. Die gemeinsame Region reicht für eine Übertragung der Farbe nicht aus.",
       "geometry_scope": "archived_operating_map_for_the_brunet_route",
