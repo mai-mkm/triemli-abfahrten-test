@@ -899,11 +899,12 @@
       ],
       "rank": 17,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-10"
-      }
+      },
+      "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
     },
     {
       "operator": "371",
@@ -936,11 +937,12 @@
       ],
       "rank": 18,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-09"
-      }
+      },
+      "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
     },
     {
       "operator": "617",
@@ -1592,12 +1594,12 @@
       "priority_score": 0,
       "rank": 34,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-17"
       },
-      "documented_obstacle": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7."
+      "documented_obstacle": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
     },
     {
       "operator": "160",
@@ -1626,12 +1628,12 @@
       "priority_score": 0,
       "rank": 35,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-27"
       },
-      "documented_obstacle": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten."
+      "documented_obstacle": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
     },
     {
       "operator": "3042",
@@ -2113,12 +2115,12 @@
       "priority_score": -7,
       "rank": 48,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-01-14"
       },
-      "documented_obstacle": "Die Fasnachtsfahrten des Betreibers erscheinen als E. Ihre Verläufe stützen jeweils Blau mit Weiss als Schätzung. Eine eigene Plakette für den jeweiligen Anlasskurs ist noch offen.",
+      "documented_obstacle": "Für den AAGS-Kurs E 900 Greppen–Vitznau–Weggis ist im Fahrplan ein Übergang von zehn Minuten auf das Fasnachtsschiff nach Luzern belegt. Für den anderen AAGS-Korridor Brunnen–Steinen liegen separate Fahrtdaten vor. Die blau-weisse Schätzung aus den Vergleichslinien bleibt bis zur eigenen Darstellung beider Sonderfahrten bestehen.",
       "documented_obstacles_by_route": {
         "92-E-G-j27-1": "Brunnen über Ibach und Schwyz nach Steinen. Teile der Strecke stimmen mit der blau-weissen Linie 508 überein.",
         "92-E-H-j27-1": "Greppen über Vitznau nach Weggis. Teile der Strecke stimmen mit der blau-weissen Linie 502 überein."
