@@ -513,7 +513,7 @@
       "new_this_run": false,
       "operator_name": "Gemeinde St. Gallenkappel",
       "status_by_route": {
-        "92-624-j27-1": "default"
+        "92-624-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -533,12 +533,13 @@
       ],
       "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-st-gallenkappel-624-original-vehicle-assignment.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
+        "not_before": "2026-12-30",
+        "follow_up": "Am tatsächlichen Linienkurs oder in einem nummerierten Aushang der Gemeinde eine eigenständige Darstellung von 624 bestätigen."
       },
-      "documented_obstacle": "Das Feld 80.624 nennt in den Originalen 2024 und 2027 die Gemeinde St. Gallenkappel mit dem Kürzel BBO und Waespi-Reisen als Betrieb. Beide Aushänge führen 624 schwarz auf Weiss im Standard-Jahresfahrplan. Die OpenStreetMap-Relationen mit BBO und älterer GTFS-Referenz bestätigen die Haltefolge und enthalten keine Linienfarbe."
+      "documented_obstacle": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen."
     },
     {
       "operator": "812",
