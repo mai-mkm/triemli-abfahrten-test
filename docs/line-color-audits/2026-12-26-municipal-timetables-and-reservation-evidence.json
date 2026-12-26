@@ -1,0 +1,744 @@
+{
+  "checked_at": "2026-12-26T03:41:29+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 18511,
+  "active_review_time_seconds": null,
+  "review_baseline": "c9c7399276d5bc0b6b33c35846605cc75ffaf3ef",
+  "previous_review": "docs/line-color-audits/2026-12-26-rhine-valley-ev-badge-in-both-directions.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 54,
+    "initial_variants": 55,
+    "variants_with_new_operator_evidence": 5,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 54,
+    "open_variants": 55,
+    "active_fallback_counts": {
+      "estimated": 42,
+      "default": 13
+    },
+    "weekly_confirmed": 293,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://quellenhof-leukerbad.ch/wp-content/uploads/2021/09/ortsbus.pdf",
+            "sha256": "ecf93bc032c9aae28c50561390292dff6dc0d343ca0c98b74a5f71ce2f93c3fc"
+          },
+          "confirmation": [
+            {
+              "url": "https://www.tp-info.ch/sites/default/files/fap/2024/pdf/12.481.pdf",
+              "sha256": "f4af0a769fb57d7d7a50bcc10d681d6bbc70ac8ef906f45436de2a764af42a2e"
+            },
+            {
+              "url": "https://www.tp-info.ch/sites/default/files/fap/2025/pdf/12.481.pdf",
+              "sha256": "f25506982dc2ae0e53c26041f015cff65dea7482a15d21166392086053e92520"
+            }
+          ],
+          "finding": "Der Ring-Jet wird unter diesem Fahrgastnamen in den Ausgaben 2021, 2024 und 2025 weitergeführt. Die neu geprüften alten Fahrgastblätter zeigen den Namen als normalen Text. Die früher dokumentierten gelbgrünen Anzeigen liefern weiterhin die stärkste Farbschätzung."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+            "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1"
+          },
+          "confirmation": [
+            {
+              "url": "https://www.esgo.ch/orstbusstgallenkappel/958",
+              "sha256": "c52395c42dbbe76ce14d19b002747f9678acf3e61f36b65832395c25aa60f01d"
+            },
+            {
+              "url": "https://www.eschenbach.ch/dienstleistungen/117061",
+              "sha256": "ad1af96038a995cb21f757e0ba56468e999a22a82aab50ada1829f00a557dcea"
+            },
+            {
+              "url": "https://www.esgo.ch/_docn/465637/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2025.pdf",
+              "sha256": "7da5353874fc6010a723cb6695a114ca47bdb931e7c1e5bafd34782909f94b43"
+            }
+          ],
+          "printed_validity": "ab 1. August 2026, Schuljahr 2026/27",
+          "operator_as_described_by_municipality": "Gemeinde in Zusammenarbeit mit Waespi",
+          "checks": [
+            "62401 Holz 06:30 → Oberricken 06:41",
+            "62402 Oberricken 06:42 → Schule 06:55"
+          ],
+          "document_page": 1,
+          "title_color": "#000000",
+          "document_background": "#FFFFFF",
+          "finding": "Die Schule publiziert den aktuell gültigen Originalaushang. Benennung, acht Halte und zwei Abfahrten stimmen überein. Das Blatt zeigt den Ortsbus als schwarzen Titel auf Papierweiss und enthält keine Nummernplakette. Die ältere Ausgabe verwendet denselben einfachen Titel. Der Rückfallwert Weiss mit Schwarz stimmt mit dieser allgemeinen Darstellungsweise überein."
+        },
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=St.+Gallenkappel%2C+Holz_I8594375~Walde+SG%2C+Oberricken_I8594382&day=2026-12-28&time=06_27&moment=dep"
+          },
+          "examined_course": "62401",
+          "public_number": "B 624",
+          "visible_icons": [
+            "picto:bus-right",
+            "sa-sb"
+          ],
+          "finding": "Die SBB zeigt 624 als gewöhnliche Busnummer und den Zusatz Spezialbillette. Das blaue Verkehrsmittelpiktogramm ist von der Nummer getrennt. Der Tarifhinweis bestätigt die Kombination von Schul- und Ortsbusverkehr ohne klares Farbsignal."
+        }
+      ],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Staldenried%2C+Z%27Furrersch+H%C3%BCs_I8571035~Staldenried%2C+R%C3%A4bwier_I8571142&day=2026-12-26&time=06_49&moment=dep"
+          },
+          "examined_course": "101",
+          "observed_journey": "26. Dezember 2026, 06:52–07:00, Staldenried Z’Furrersch Hüs–Räbwier",
+          "public_number": "B 517",
+          "visible_icons": [
+            "picto:bus-right",
+            "sa-rr"
+          ],
+          "reservation_text": "Reservierung 24 Stunden im Voraus, Anschluss an Postauto",
+          "finding": "Die SBB führt 517 ausdrücklich als eigenen reservierungspflichtigen Rufbus mit Anschluss an PostAuto. Dies ist kein Beleg für die gelbe PostAuto-Regel auf dem Rufbus selbst. Der weisse Rückfallwert bleibt bestehen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=16_15&moment=dep"
+          },
+          "examined_course": "2981",
+          "observed_journey": "14. März 2027, 16:18, Samedan–Pontresina",
+          "public_number": "EXT 15",
+          "native_icon_name": "ext-15",
+          "native_icon_width_css_px": 0,
+          "finding": "Die SBB fordert für die richtige RhB-Fahrt eine eigene EXT-15-Plakette an. Im Verbindungsresultat und in den Fahrtdetails bleibt das Element ohne sichtbare Fläche. Die Prüfung bestätigt den Kurs und keine daraus ableitbare eigene Farbe."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.ilef.ch/_docn/6372446/20251120_SRB_Sparpaket_2026_-_Kuendigung_Ruftaxi_Oberkempttal_Einstellung_des_Betriebs_per_30._Juni_2026.pdf",
+            "sha256": "9fe92f072b7209ac0b2fa53ca000ce975cc43e19d8498a04fe66c80b0d6b0b23"
+          },
+          "dated_decision": "2025-11-20",
+          "decision_number": "SRB 2025-254",
+          "effective_end_date_in_decision": "2026-06-30",
+          "published_legacy_reference": "Buslinie 654",
+          "parties_for_identification": [
+            "Stadt Illnau-Effretikon",
+            "Effi-Taxi GmbH",
+            "Verkehrsbetriebe Glattal AG"
+          ],
+          "same_corridor": [
+            "Effretikon, Bahnhof",
+            "Effretikon, Oberkempttal"
+          ],
+          "supplementary_sources": [
+            {
+              "url": "https://www.ilef.ch/aktuellesinformationen/2651351?_display-mode=a11y",
+              "sha256": "ac406cfe4b8e546e3d9423006d006cf1f1814e6dde729fee5a93d466e72719a3"
+            },
+            {
+              "url": "https://www.effi-taxi.ch/",
+              "sha256": "5c56780fc674d82e9dcae71ef22701d9cdb640f45c9cc065a7adcc5f2374bad8"
+            }
+          ],
+          "finding": "Der Stadtrat beschloss die Einstellung des Ruftaxis per 30. Juni 2026. Die Ausführung wurde der Effi-Taxi GmbH zugeordnet. Die Gemeinde bezeichnet den damaligen Lauf als Buslinie 654. Der Beschluss enthält keine Linienplakette."
+        },
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Effretikon%2C+Bahnhof_I8575918~Effretikon%2C+Oberkempttal_I8595082&day=2026-12-28&time=06_20&moment=dep"
+          },
+          "examined_course": "616",
+          "observed_journey": "28. Dezember 2026, 06:23–06:28, Effretikon Bahnhof–Oberkempttal",
+          "public_number": "B E",
+          "reservation_text": "Ruftaxi bei Effi-Taxi, Bestellung mindestens eine Stunde vor Abfahrt",
+          "visible_icons": [
+            "picto:bus-right",
+            "sa-rr"
+          ],
+          "finding": "Der veröffentlichte zukünftige Fahrplan führt denselben bestellpflichtigen Dienst unter der Kennung E und nennt Effi-Taxi. Die Fahrplananzeige bestätigt eine geplante Verbindung; die tatsächliche Bedienung und eine Aufhebung des früheren Einstellungsbeschlusses sind offen. Das blau-weisse Buspiktogramm ist ein allgemeines Verkehrsmittelbild."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": {
+    "new_visual_or_original_document_checks": 5,
+    "different_current_rail_or_bus_presentations_confirmed": 0
+  },
+  "following_pass": {
+    "documented_obstacles_by_route": {
+      "92-E-C-j27-1": "Der Stadtratsbeschluss SRB 2025-254 nennt die Einstellung des Effi-Taxi-Ruftaxis per 30. Juni 2026 unter der früheren Kennung 654. SBB und der aktuelle amtliche Feed führen dieselbe Strecke unter E, inklusive Effi-Taxi und Bestellhinweis. Zu klären sind der tatsächliche Betrieb und eine allfällige neue Vereinbarung, bevor der Eintrag archiviert oder eine Farbe übernommen wird.",
+      "92-624-j27-1": "Der vom Schul- und Gemeindeverzeichnis verlinkte Originalaushang 2026/27 bestätigt Waespi, Halte und zeitrichtige Kurse in beiden Richtungen. Der Titel Ortsbus St. Gallenkappel steht schwarz auf weissem Blatt. Die SBB zeigt die gewöhnliche Busnummer B 624. Eine separate Plakette ist in den geprüften Quellen nicht vorhanden.",
+      "92-517-A-j27-1": "Der SBB-Fahrtdetailtext bestätigt 517 als reservierungspflichtigen Rufbus mit Anschluss an PostAuto. Das allgemeine blaue Buspiktogramm ist getrennt von der ungestalteten Nummer B 517. Das Betreiberfahrplanfeld der Luftseilbahn enthält keine Plakette für diesen Ortsbus.",
+      "91-15-F-j27-1": "Der amtlich bestätigte Zusatzkurs 2981 ist in der SBB-Auskunft als EXT 15 bezeichnet. Die Grafik ist auch in den Fahrtdetails 0 Pixel breit. Der originale Marathonfahrplan 2027 ist weiterhin die priorisierte Quelle für diese konkrete Plakette."
+    }
+  },
+  "verification": {
+    "node_tests_passed": 50,
+    "npm_run_check": true,
+    "base_and_review_preserve_all_55_variants": true,
+    "runtime_route_lookups_per_test_app": 4734,
+    "runtime_lookup_mismatches": 0,
+    "catalog_and_evidence_byte_identical": true
+  }
+}

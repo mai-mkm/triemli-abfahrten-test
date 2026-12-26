@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T03:17:35+01:00",
+  "generated_at": "2026-12-26T03:41:29+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "0a2e91f02700f110bbd3fe1d7858d9bff31b07cd",
-  "basis": "docs/line-color-audits/2026-12-26-rhine-valley-ev-badge-in-both-directions.json",
+  "based_on_review_commit": "c9c7399276d5bc0b6b33c35846605cc75ffaf3ef",
+  "basis": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 293,
   "required_new_confirmations_at_next_run": 0,
@@ -308,7 +308,7 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
@@ -534,11 +534,12 @@
       ],
       "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
-      }
+      },
+      "documented_obstacle": "Der vom Schul- und Gemeindeverzeichnis verlinkte Originalaushang 2026/27 bestätigt Waespi, Halte und zeitrichtige Kurse in beiden Richtungen. Der Titel Ortsbus St. Gallenkappel steht schwarz auf weissem Blatt. Die SBB zeigt die gewöhnliche Busnummer B 624. Eine separate Plakette ist in den geprüften Quellen nicht vorhanden."
     },
     {
       "operator": "7078",
@@ -823,12 +824,12 @@
       "priority_score": 3,
       "rank": 15,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Amtlicher Fahrplan und öffentliche Auskunft belegen den Rufbus von Stalden-Gspon. Der kommunal veröffentlichte Fahrplan betrifft die Luftseilbahn und liefert für den Rufbus keine Farbzuordnung. Weiss mit Schwarz bleibt der Rückfallwert."
+      "documented_obstacle": "Der SBB-Fahrtdetailtext bestätigt 517 als reservierungspflichtigen Rufbus mit Anschluss an PostAuto. Das allgemeine blaue Buspiktogramm ist getrennt von der ungestalteten Nummer B 517. Das Betreiberfahrplanfeld der Luftseilbahn enthält keine Plakette für diesen Ortsbus."
     },
     {
       "operator": "3002",
@@ -1858,7 +1859,7 @@
       ],
       "rank": 43,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1868,7 +1869,7 @@
           "not_before": "2027-02-21"
         }
       },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
+      "documented_obstacle": "Der amtlich bestätigte Zusatzkurs 2981 ist in der SBB-Auskunft als EXT 15 bezeichnet. Die Grafik ist auch in den Fahrtdetails 0 Pixel breit. Der originale Marathonfahrplan 2027 ist weiterhin die priorisierte Quelle für diese konkrete Plakette."
     },
     {
       "operator": "72",
@@ -1982,10 +1983,10 @@
       },
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
-      "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
+      "documented_obstacle": "Der Stadtratsbeschluss SRB 2025-254 nennt die Einstellung des Effi-Taxi-Ruftaxis per 30. Juni 2026 unter der früheren Kennung 654. SBB und der aktuelle amtliche Feed führen dieselbe Strecke unter E, inklusive Effi-Taxi und Bestellhinweis. Zu klären sind der tatsächliche Betrieb und eine allfällige neue Vereinbarung, bevor der Eintrag archiviert oder eine Farbe übernommen wird.",
       "rank": 46,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
