@@ -402,6 +402,9 @@
       "latest_supplemental_findings": "Die SBB bestätigt B 584 Kurs 1 von Savognin nach Cre digl Lai am 15. Mai 2027. Das Bild des Betreiberangebots bleibt die bisherige Farbgrundlage.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ]
     },
     {
@@ -442,7 +445,10 @@
       },
       "documented_obstacle": "Der Tourismusbetreiber ordnet die durchgehende Fahrt Savognin–Radons dem Bike- und Wanderbus zu. Der eigens beschriebene Nachmittagsbus Tigignas–Radons hat einen anderen Fahrplan. Für die durchgehende Linie 585 ist der gelbe Streifen mit dunkler Beschriftung des Bike- und Wanderbusses ein Farbindiz. Eine eigene Linienplakette für 585 oder ein farbverbindlicher Saisonbeleg 2027 steht aus.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
-      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "637",
@@ -482,7 +488,10 @@
       },
       "documented_obstacle": "Tourismus Val Surses führt Tga im Val Faller ausdrücklich als Haltestelle des Bike- und Wanderbusses. Das regionale Veranstaltungsangebot bestätigt den benannten Dienst. Der neue amtliche Fahrplan führt dieselbe Endhaltestelle mit einem verkürzten Lauf ab Mulegns. Das gelbe Band der Angebotsgrafik liefert ein Farbindiz. Eine eigene Nummernplakette 586 bleibt zu prüfen.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
-      "latest_supplemental_findings": "Die SBB bestätigt B 586 Kurs 1 von Mulegns nach Tga Val Faller im selben Saisonbeginn am 22. Mai 2027. Der Fahrweg bleibt vom separaten Bivio-Shuttle unterscheidbar."
+      "latest_supplemental_findings": "Die SBB bestätigt B 586 Kurs 1 von Mulegns nach Tga Val Faller im selben Saisonbeginn am 22. Mai 2027. Der Fahrweg bleibt vom separaten Bivio-Shuttle unterscheidbar.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "637",
@@ -522,7 +531,10 @@
       },
       "documented_obstacle": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
-      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "7017",
@@ -562,7 +574,8 @@
       },
       "documented_obstacle": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
       "latest_supplemental_findings": "Die SBB bestätigt den Schulbus 62401 am 28. Dezember 2026 bis Walde SG, Oberricken. Seine gezeigte Nummer ist 624. Die Buspiktogramme geben keinen zusätzlichen Farbwert für das nach Nummer und Fahrweg abgeglichene Angebot."
@@ -810,7 +823,8 @@
       "latest_supplemental_findings": "Die amtlichen Felder 12.517 von 2017 bis 2026 bestätigen das eigenständige Rufbusangebot und den Anschluss an PostAuto. Die vier heute verwendeten Halte sind als eigene Folge ab der Ausgabe 2022 sichtbar. Seit 2020 ist die Überschrift in der allgemeinen Fahrplantypografie #231F20 auf Weiss gesetzt. Die separaten kommunalen Aushänge von 2018 und April bis Mai 2024 betreffen befristete Ersatzbusse für die beiden Luftseilbahnabschnitte bis Gspon. Eine eigene Linienplakette für den regulären Rufbus bleibt unbelegt. Die App verwendet weiterhin Weiss mit schwarzer Schrift.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ]
     },
     {
@@ -1105,7 +1119,10 @@
       },
       "documented_obstacle": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
-      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen."
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "637",
@@ -1140,7 +1157,10 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
       },
-      "documented_obstacle": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen."
+      "documented_obstacle": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "637",
@@ -1177,7 +1197,10 @@
       },
       "documented_obstacle": "Bivio-La Foppa und Mulegns-Val Faller haben im amtlichen Fahrplan denselben Sommerfahrkalender, denselben Tourismusbetreiber und dieselben Fahrthinweise. Das Sommerportal in Bivio verweist auf das gemeinsame Wanderbusangebot. Die Gelb-Schwarz-Schätzung für 599 stützt sich auf dieses Angebot und die veröffentlichte Gestaltung des verbundenen Pendeldiensts. Die Unterlagen weisen keine eigene Plakette für 599 aus.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
-      "latest_supplemental_findings": "Die SBB bestätigt den Hin- und Rückkurs der 599 am 22. Mai 2027 für Bivio, La Foppa Septimer. Der Tourismus beschreibt La Foppa bereits in der archivierten Sommerfassung als Ausflugsziel in Bivio. Das dort erwähnte PostAuto ist die Anreise nach Bivio. Im nationalen Fahrplan bleibt die lokale 599 dem Tourismus Val Surses Savognin Bivio zugeordnet. Das allgemeine SBB-Bussymbol liefert keine eigene Linienfarbe."
+      "latest_supplemental_findings": "Die SBB bestätigt den Hin- und Rückkurs der 599 am 22. Mai 2027 für Bivio, La Foppa Septimer. Der Tourismus beschreibt La Foppa bereits in der archivierten Sommerfassung als Ausflugsziel in Bivio. Das dort erwähnte PostAuto ist die Anreise nach Bivio. Im nationalen Fahrplan bleibt die lokale 599 dem Tourismus Val Surses Savognin Bivio zugeordnet. Das allgemeine SBB-Bussymbol liefert keine eigene Linienfarbe.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "7005",
@@ -1505,7 +1528,10 @@
       },
       "documented_obstacle": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
-      "latest_supplemental_findings": "Das Thurgauer ÖV-Konzept nennt unter 945 den älteren Abschnitt Hohentannen–Schweizersholz. Die exakte Stationsauskunft am 26. Dezember 2026 ordnet die heutige 945 dem Rundkurs ab Arbon Bahnhof Ost und dem Kürzel RBL zu. Die Fahrgastinformation der TGA bezeichnet denselben Rundkurs als ARTOUR. Die ältere Thurgauer Nummer gehört zu einer anderen Verbindung. Die indigo gestaltete aktuelle TGA-Fahrplantabelle bleibt die Schätzgrundlage."
+      "latest_supplemental_findings": "Das Thurgauer ÖV-Konzept nennt unter 945 den älteren Abschnitt Hohentannen–Schweizersholz. Die exakte Stationsauskunft am 26. Dezember 2026 ordnet die heutige 945 dem Rundkurs ab Arbon Bahnhof Ost und dem Kürzel RBL zu. Die Fahrgastinformation der TGA bezeichnet denselben Rundkurs als ARTOUR. Die ältere Thurgauer Nummer gehört zu einer anderen Verbindung. Die indigo gestaltete aktuelle TGA-Fahrplantabelle bleibt die Schätzgrundlage.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "72",
@@ -1815,7 +1841,10 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der Betreiber verlinkt die schwarz-weisse Shuttlebus-Grafik unmittelbar beim Fahrplan desselben Winterangebots. Die Schrift «SHUTTLE» und die weisse Fläche dahinter sind klar erkennbar. Das bestimmt die Schätzung für die App genauer als die blauen Tabellenköpfe, die Verkehrstage unterscheiden. Die eigentliche öffentliche Nummer 43 fehlt in der Grafik und bleibt als eigene Plakette offen."
+      "documented_obstacle": "Der Betreiber verlinkt die schwarz-weisse Shuttlebus-Grafik unmittelbar beim Fahrplan desselben Winterangebots. Die Schrift «SHUTTLE» und die weisse Fläche dahinter sind klar erkennbar. Das bestimmt die Schätzung für die App genauer als die blauen Tabellenköpfe, die Verkehrstage unterscheiden. Die eigentliche öffentliche Nummer 43 fehlt in der Grafik und bleibt als eigene Plakette offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ]
     },
     {
       "operator": "792",
@@ -2117,6 +2146,9 @@
       "latest_supplemental_findings": "Der ältere Kantonsnetzplan zeigt zwischen Le Trétien und Les Marécottes das schwarze reguläre Bahntrassee. Die Plakette der erst für 2027 geplanten Ersatzbuslinie EV3 ist dort nicht ausgewiesen.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ]
     },
     {
@@ -2158,6 +2190,9 @@
       "latest_supplemental_findings": "Der ältere Kantonsnetzplan zeigt zwischen Finhaut und Martigny das schwarze reguläre Bahntrassee. Ein konkretes Zeichen für den separat geplanten Ersatzbus EV4 bleibt offen.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ]
     },
     {
