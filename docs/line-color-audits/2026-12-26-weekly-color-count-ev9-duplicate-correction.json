@@ -1,0 +1,614 @@
+{
+  "checked_at": "2026-12-26T12:36:00+01:00",
+  "prior_review_commit": "7fdbf1313a43b9b6e6798b1dab5e22bf11b25757",
+  "unchanged_colour_cases": 41,
+  "additional_weekly_count_before_review": 261,
+  "previous_manual_credit": 37,
+  "corrected_manual_credit": 36,
+  "previous_week_total": 298,
+  "corrected_week_total": 297,
+  "weekly_goal": 200,
+  "open_cases": 46,
+  "open_route_variants": 47,
+  "finding": "Der Winterthur–Pfungen-Kurs der SBB-Linie EV9 erhielt den passenden Originalnachweis. Dieselbe Plakette gilt bereits bei zwei anderen Routen desselben Betreibers. Die Strecke ist geprüft. Sie erzeugt keinen zusätzlichen Wochenpunkt.",
+  "public_source": "https://icons.app.sbb.ch/icons/ev-9.svg",
+  "route_assignment_audit": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+  "counting_method": "Gegliedert nach Fahrplanjahr, belegtem Betreiber, Verkehrsmittel und öffentlicher Nummer. Bei gleicher öffentlicher Nummer zählt eine unterscheidbare Farbdarstellung einmal. Die beiden GTFS-IDs 602 und 603 führen dieselbe Bergbahnen Adelboden AG. Die GTFS-Untergruppe 715 ist ein Bus und zählt mit der regulären Busvariante gemeinsam, sofern dasselbe Linienzeichen gilt.",
+  "entries": [
+    {
+      "route": "92-349-j27-1",
+      "operator_id": "222",
+      "gtfs_mode": "700",
+      "public_line": "349",
+      "background_and_text": [
+        "#FFFFFF",
+        "#231F20"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1d266f5675fee388576f87c7a8a9ed28801da938"
+    },
+    {
+      "route": "92-79-j27-1",
+      "operator_id": "7055",
+      "gtfs_mode": "700",
+      "public_line": "79",
+      "background_and_text": [
+        "#FFFFFF",
+        "#221F1F"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1d266f5675fee388576f87c7a8a9ed28801da938"
+    },
+    {
+      "route": "91-T4-j27-1",
+      "operator_id": "83",
+      "gtfs_mode": "106",
+      "public_line": "T4",
+      "background_and_text": [
+        "#C51A1B",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1d266f5675fee388576f87c7a8a9ed28801da938"
+    },
+    {
+      "route": "92-551-A-j27-1",
+      "operator_id": "7027",
+      "gtfs_mode": "700",
+      "public_line": "551",
+      "background_and_text": [
+        "#F7941D",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "2976e4d3bb1802abb8b5803a107b82d9ad081b3e"
+    },
+    {
+      "route": "92-231-A-j27-1",
+      "operator_id": "7038",
+      "gtfs_mode": "715",
+      "public_line": "231",
+      "background_and_text": [
+        "#9C9E9D",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "42c9d7ea20fb7b7e3268330a83bd6c67d77b34cd"
+    },
+    {
+      "route": "92-107-D-j27-1",
+      "operator_id": "7080",
+      "gtfs_mode": "700",
+      "public_line": "107",
+      "background_and_text": [
+        "#FFFFFF",
+        "#231F20"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "ec1e12fe5f3794628030245a9786ae3d5e65c01d"
+    },
+    {
+      "route": "92-621-A-j27-1",
+      "operator_id": "3183",
+      "gtfs_mode": "700",
+      "public_line": "621",
+      "background_and_text": [
+        "#FFFFFF",
+        "#676C6E"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "35c19c37e11ca5d9a6436204d5831c055b19b973"
+    },
+    {
+      "route": "92-591-A-j27-1",
+      "operator_id": "7078",
+      "gtfs_mode": "700",
+      "public_line": "591",
+      "background_and_text": [
+        "#4E769C",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "396aa38f82003c6f691b4c0db2b8a7f3e377e8fd"
+    },
+    {
+      "route": "92-591-B-j27-1",
+      "operator_id": "7078",
+      "gtfs_mode": "715",
+      "public_line": "591",
+      "background_and_text": [
+        "#4E769C",
+        "#FFFFFF"
+      ],
+      "credit": 0,
+      "examples_already_counted_under_same_identity_and_colour": [
+        {
+          "route": "92-591-A-j27-1",
+          "source_stage": "manual_review"
+        }
+      ],
+      "latest_manual_commit_for_route": "396aa38f82003c6f691b4c0db2b8a7f3e377e8fd"
+    },
+    {
+      "route": "91-42-F-j27-1",
+      "operator_id": "82",
+      "gtfs_mode": "109",
+      "public_line": "S42",
+      "background_and_text": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "dd304670d642c33fae4f12b169f5401b859839d1"
+    },
+    {
+      "route": "92-90-j27-1",
+      "operator_id": "7046",
+      "gtfs_mode": "700",
+      "public_line": "90",
+      "background_and_text": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "71390bf3643e03cbc20131585cd61e1a06abbdc2"
+    },
+    {
+      "route": "92-554-A-j27-1",
+      "operator_id": "856",
+      "gtfs_mode": "715",
+      "public_line": "554",
+      "background_and_text": [
+        "#C65A12",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "5842de2a3c0ba8e9185258e3fffae90a8b6c5033"
+    },
+    {
+      "route": "92-258-A-j27-1",
+      "operator_id": "835",
+      "gtfs_mode": "700",
+      "public_line": "258",
+      "background_and_text": [
+        "#FFFFFF",
+        "#1D1D1B"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "2976e4d3bb1802abb8b5803a107b82d9ad081b3e"
+    },
+    {
+      "route": "92-240-j27-1",
+      "operator_id": "7025",
+      "gtfs_mode": "700",
+      "public_line": "240",
+      "background_and_text": [
+        "#F59800",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "42c9d7ea20fb7b7e3268330a83bd6c67d77b34cd"
+    },
+    {
+      "route": "92-492-C-j27-1",
+      "operator_id": "7045",
+      "gtfs_mode": "715",
+      "public_line": "492",
+      "background_and_text": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "c397977865be076e9200449e20c8f4b563f38d68"
+    },
+    {
+      "route": "92-159-A-j27-1",
+      "operator_id": "7070",
+      "gtfs_mode": "700",
+      "public_line": "159",
+      "background_and_text": [
+        "#EFD100",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "2976e4d3bb1802abb8b5803a107b82d9ad081b3e"
+    },
+    {
+      "route": "92-422-D-j27-1",
+      "operator_id": "7095",
+      "gtfs_mode": "700",
+      "public_line": "422",
+      "background_and_text": [
+        "#FFFFFF",
+        "#00904C"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1788e76f7d3365643cda13e56798cb3950f2c65b"
+    },
+    {
+      "route": "92-226-j27-1",
+      "operator_id": "7094",
+      "gtfs_mode": "700",
+      "public_line": "226",
+      "background_and_text": [
+        "#BCD7EE",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "27114059f4a2ea72a5cc4d21cb3693dd0bf5dd63"
+    },
+    {
+      "route": "92-227-j27-1",
+      "operator_id": "7094",
+      "gtfs_mode": "700",
+      "public_line": "227",
+      "background_and_text": [
+        "#BCD7EE",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "27114059f4a2ea72a5cc4d21cb3693dd0bf5dd63"
+    },
+    {
+      "route": "92-228-j27-1",
+      "operator_id": "7094",
+      "gtfs_mode": "700",
+      "public_line": "228",
+      "background_and_text": [
+        "#BCD7EE",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "27114059f4a2ea72a5cc4d21cb3693dd0bf5dd63"
+    },
+    {
+      "route": "92-475-A-j27-1",
+      "operator_id": "7047",
+      "gtfs_mode": "700",
+      "public_line": "475",
+      "background_and_text": [
+        "#FFFFFF",
+        "#92268F"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "9920fdf3a5bbe3485c5733287e5e6ae644cda287"
+    },
+    {
+      "route": "92-188-B-j27-1",
+      "operator_id": "654",
+      "gtfs_mode": "700",
+      "public_line": "188",
+      "background_and_text": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1788e76f7d3365643cda13e56798cb3950f2c65b"
+    },
+    {
+      "route": "92-189-A-j27-1",
+      "operator_id": "654",
+      "gtfs_mode": "700",
+      "public_line": "189",
+      "background_and_text": [
+        "#FFFFFF",
+        "#0F766E"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1788e76f7d3365643cda13e56798cb3950f2c65b"
+    },
+    {
+      "route": "92-421-D-j27-1",
+      "operator_id": "7095",
+      "gtfs_mode": "700",
+      "public_line": "421",
+      "background_and_text": [
+        "#FFFFFF",
+        "#BE1E2D"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1788e76f7d3365643cda13e56798cb3950f2c65b"
+    },
+    {
+      "route": "92-423-B-j27-1",
+      "operator_id": "7095",
+      "gtfs_mode": "700",
+      "public_line": "423",
+      "background_and_text": [
+        "#FFFFFF",
+        "#009BDF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "1788e76f7d3365643cda13e56798cb3950f2c65b"
+    },
+    {
+      "route": "92-553-A-j27-1",
+      "operator_id": "7081",
+      "gtfs_mode": "700",
+      "public_line": "553",
+      "background_and_text": [
+        "#25ACDF",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "ff8e49214b15af54c6e3e87faaf57d35e6157086"
+    },
+    {
+      "route": "92-557-A-j27-1",
+      "operator_id": "7081",
+      "gtfs_mode": "700",
+      "public_line": "557",
+      "background_and_text": [
+        "#25ACDF",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "ff8e49214b15af54c6e3e87faaf57d35e6157086"
+    },
+    {
+      "route": "92-393-A-j27-1",
+      "operator_id": "7065",
+      "gtfs_mode": "700",
+      "public_line": "393",
+      "background_and_text": [
+        "#ED1C24",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "6f7e1aaa91c38d84833c02934c9d404918adfb3b"
+    },
+    {
+      "route": "92-394-A-j27-1",
+      "operator_id": "7065",
+      "gtfs_mode": "700",
+      "public_line": "394",
+      "background_and_text": [
+        "#ED1C24",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "6f7e1aaa91c38d84833c02934c9d404918adfb3b"
+    },
+    {
+      "route": "92-233-A-j27-1",
+      "operator_id": "602",
+      "gtfs_mode": "700",
+      "public_line": "233",
+      "background_and_text": [
+        "#ACA700",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "42c9d7ea20fb7b7e3268330a83bd6c67d77b34cd"
+    },
+    {
+      "route": "92-234-A-j27-1",
+      "operator_id": "602",
+      "gtfs_mode": "700",
+      "public_line": "234",
+      "background_and_text": [
+        "#F59800",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "42c9d7ea20fb7b7e3268330a83bd6c67d77b34cd"
+    },
+    {
+      "route": "92-233-B-j27-1",
+      "operator_id": "603",
+      "gtfs_mode": "700",
+      "public_line": "233",
+      "background_and_text": [
+        "#ACA700",
+        "#FFFFFF"
+      ],
+      "credit": 0,
+      "examples_already_counted_under_same_identity_and_colour": [
+        {
+          "route": "92-233-A-j27-1",
+          "source_stage": "manual_review"
+        }
+      ],
+      "latest_manual_commit_for_route": "42c9d7ea20fb7b7e3268330a83bd6c67d77b34cd"
+    },
+    {
+      "route": "92-700-j27-1",
+      "operator_id": "138",
+      "gtfs_mode": "715",
+      "public_line": "700",
+      "background_and_text": [
+        "#FFFFFF",
+        "#1F92D1"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "28b91e87d207901d3c4a0695b16305c6db9b55e6"
+    },
+    {
+      "route": "92-616-j27-1",
+      "operator_id": "7049",
+      "gtfs_mode": "700",
+      "public_line": "616",
+      "background_and_text": [
+        "#ACA700",
+        "#FFFFFF"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "257c5a9565f4f4f4d6b919a35c2683efd928b7e3"
+    },
+    {
+      "route": "92-NT-A-j27-1",
+      "operator_id": "797",
+      "gtfs_mode": "700",
+      "public_line": "NT",
+      "background_and_text": [
+        "#FFFFFF",
+        "#231F20"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "4f9e59ca61c8bff4ca3d41891970e7a4add0a6f7"
+    },
+    {
+      "route": "92-EV9-B-j27-1",
+      "operator_id": "7231",
+      "gtfs_mode": "700",
+      "public_line": "EV9",
+      "background_and_text": [
+        "#E84E10",
+        "#000000"
+      ],
+      "credit": 0,
+      "examples_already_counted_under_same_identity_and_colour": [
+        {
+          "route": "92-EV9-C-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-EV9-D-j27-1",
+          "source_stage": "baseline"
+        }
+      ],
+      "latest_manual_commit_for_route": "0a2e91f02700f110bbd3fe1d7858d9bff31b07cd"
+    },
+    {
+      "route": "92-EV-N-j27-1",
+      "operator_id": "7000",
+      "gtfs_mode": "700",
+      "public_line": "EV",
+      "background_and_text": [
+        "#E84E10",
+        "#000000"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "c9c7399276d5bc0b6b33c35846605cc75ffaf3ef"
+    },
+    {
+      "route": "92-A0C-B-j27-1",
+      "operator_id": "7257",
+      "gtfs_mode": "700",
+      "public_line": "EV1",
+      "background_and_text": [
+        "#F36E2B",
+        "#231F20"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "32f1b1b8455c4929e68653d917752e1c87df8030"
+    },
+    {
+      "route": "92-A0C-C-j27-1",
+      "operator_id": "7257",
+      "gtfs_mode": "700",
+      "public_line": "EV2",
+      "background_and_text": [
+        "#F36E2B",
+        "#231F20"
+      ],
+      "credit": 1,
+      "examples_already_counted_under_same_identity_and_colour": [],
+      "latest_manual_commit_for_route": "32f1b1b8455c4929e68653d917752e1c87df8030"
+    },
+    {
+      "route": "92-A02-T-j27-1",
+      "operator_id": "7231",
+      "gtfs_mode": "700",
+      "public_line": "EV1",
+      "background_and_text": [
+        "#E84E10",
+        "#000000"
+      ],
+      "credit": 0,
+      "examples_already_counted_under_same_identity_and_colour": [
+        {
+          "route": "92-A01-T-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A02-4-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A02-8-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A02-9-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A02-L-j27-1",
+          "source_stage": "baseline"
+        }
+      ],
+      "latest_manual_commit_for_route": "ffb733597d46254989275886c11ab0a3160dfba7"
+    },
+    {
+      "route": "92-EV2-W-j27-1",
+      "operator_id": "7231",
+      "gtfs_mode": "700",
+      "public_line": "EV2",
+      "background_and_text": [
+        "#E84E10",
+        "#000000"
+      ],
+      "credit": 0,
+      "examples_already_counted_under_same_identity_and_colour": [
+        {
+          "route": "92-A01-Q-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A02-Q-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A04-9-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A04-T-j27-1",
+          "source_stage": "baseline"
+        },
+        {
+          "route": "92-A05-B-j27-1",
+          "source_stage": "baseline"
+        }
+      ],
+      "latest_manual_commit_for_route": "ffb733597d46254989275886c11ab0a3160dfba7"
+    }
+  ],
+  "route_changes": {}
+}
