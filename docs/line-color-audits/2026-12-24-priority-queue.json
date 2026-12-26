@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T06:03:10+01:00",
+  "generated_at": "2026-12-26T06:26:56+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "396aa38f82003c6f691b4c0db2b8a7f3e377e8fd",
-  "basis": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+  "based_on_review_commit": "c1b3a8d7715f2ddf68c73d3c120fdfffc99f1d6b",
+  "basis": "docs/line-color-audits/2026-12-26-val-surses-planned-bus-alpin-and-holiday-service-review.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 295,
   "required_new_confirmations_at_next_run": 0,
@@ -421,7 +421,7 @@
       ],
       "rank": 4,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-surses-planned-bus-alpin-and-holiday-service-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"

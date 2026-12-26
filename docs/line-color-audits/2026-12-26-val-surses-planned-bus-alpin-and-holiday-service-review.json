@@ -1,0 +1,745 @@
+{
+  "checked_at": "2026-12-26T06:26:56+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 28438,
+  "active_review_time_seconds": null,
+  "review_baseline": "c1b3a8d7715f2ddf68c73d3c120fdfffc99f1d6b",
+  "previous_review": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Den kommunal angekündigten Wechsel des Val-Surses-Wanderbusses zu Bus alpin mit den bekannten amtlichen Strecken und saisonalen Angeboten abgeglichen.",
+    "Die am 26. Dezember im Referenzfeed geplanten offenen Verbindungen und zwei zeitnahe Abfragen der Linie 619 geprüft."
+  ],
+  "summary": {
+    "initial_cases": 51,
+    "initial_variants": 52,
+    "variants_with_new_operator_evidence": 1,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 51,
+    "open_variants": 52,
+    "active_fallback_counts": {
+      "estimated": 39,
+      "default": 13
+    },
+    "weekly_confirmed": 295,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+            "sha256": "739434deb739f891a7e315fed35f3741dd84f41948dd373697ad4a6f0b18350e"
+          },
+          "finding": "Die Gemeinde nennt Tigignas–Radons in dem für Sommer 2027 geplanten Wechsel zu Bus alpin. Weitere drei touristische Buslinien sind angekündigt. Der derzeit sichtbare Projektstand benennt ihre Kennungen und Farben nicht.",
+          "expected_alp_flix_comparison": "Der bestehende Bus alpin auf die Alp Flix führt Linie 188. Die dortige Darstellung wird nicht auf 585 übertragen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "public_val_surses_2027_integration_notice": {
+      "municipal_source": {
+        "url": "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "sha256": "739434deb739f891a7e315fed35f3741dd84f41948dd373697ad4a6f0b18350e"
+      },
+      "planned_start": "Sommersaison 2027",
+      "planned_integrations": 4,
+      "explicit_section": "Tigignas–Radons",
+      "catalogue_candidate_on_this_section": {
+        "route_id": "92-585-A-j27-1",
+        "line": "585",
+        "operator": "Tourismus Val Surses Savognin Bivio AG"
+      },
+      "list_of_all_four_published_in_notice": false,
+      "excluded_public_offer": "Sportbus Savognin",
+      "existing_member_control": {
+        "url": "https://busalpin.ch/",
+        "sha256": "a76bb27ec87eb67161a4e14cb22a049f81b423effc054578c46cb1bca5673795",
+        "line": "188",
+        "offer": "Alp Flix",
+        "page": "https://busalpin.ch/regionen/alp-flix/sommer"
+      },
+      "winter_mobility_comparison": {
+        "url": "https://www.valsurses.ch/de/transport-ort",
+        "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1",
+        "finding": "Die touristische Mobilitätsseite führt den Winterbus nach Radons im Wintersportangebot. Die Gemeinde beschreibt das Projekt für den Bike- und Wanderbus im Sommer."
+      },
+      "review_trigger": "Die neue Bus-alpin-Angebotsseite oder die amtliche Buchungs- und Fahrgastpublikation zur Inbetriebnahme prüfen. Vier konkret genannte Linien oder Teillinien über Halte, Fahrzeiten und Betreiberzuordnung abgleichen. Erst dann die veröffentlichte Darstellung auswerten.",
+      "impact_on_color_catalogue": "Die kommunale Absichtserklärung enthält keine Farbwerte. Die laufenden Schätzungen bleiben bestehen."
+    },
+    "active_reference_calendar": {
+      "feed_release": "20261219",
+      "date": "2026-12-26",
+      "pending_route_variants_scheduled": 7,
+      "routes": [
+        {
+          "route_id": "91-38-C-j27-1",
+          "line": "38",
+          "operator": "Rhätische Bahn",
+          "timetable_trips": 11,
+          "silhouette_codes": [
+            "2141",
+            "2145",
+            "2149",
+            "2150",
+            "2153",
+            "2154"
+          ]
+        },
+        {
+          "route_id": "92-43-j27-1",
+          "line": "43",
+          "operator": "Sesselbahn Fatschel - Triemel",
+          "timetable_trips": 18,
+          "silhouette_codes": [
+            "4301",
+            "4302",
+            "4303",
+            "4304",
+            "4305",
+            "4306"
+          ]
+        },
+        {
+          "route_id": "92-435-A-j27-1",
+          "line": "435",
+          "operator": "Bus Ostschweiz",
+          "timetable_trips": 37,
+          "silhouette_codes": [
+            "51435",
+            "51436",
+            "51437",
+            "51438",
+            "51439",
+            "51440"
+          ]
+        },
+        {
+          "route_id": "92-481-j27-1",
+          "line": "481",
+          "operator": "Auto Leuk-Leukerbad",
+          "timetable_trips": 64,
+          "silhouette_codes": [
+            "48101",
+            "48102",
+            "48103",
+            "48104",
+            "48105",
+            "48106"
+          ]
+        },
+        {
+          "route_id": "92-517-A-j27-1",
+          "line": "517",
+          "operator": "Stalden-Gspon",
+          "timetable_trips": 1,
+          "silhouette_codes": [
+            "101"
+          ]
+        },
+        {
+          "route_id": "92-619-j27-1",
+          "line": "619",
+          "operator": "Zugerland Verkehrsbetriebe",
+          "timetable_trips": 25,
+          "silhouette_codes": [
+            "19700",
+            "19701",
+            "19702",
+            "19703",
+            "19704",
+            "19705"
+          ]
+        },
+        {
+          "route_id": "92-945-j27-1",
+          "line": "945",
+          "operator": "Regionalbus Lenzburg",
+          "timetable_trips": 16,
+          "silhouette_codes": [
+            "94502",
+            "94504",
+            "94506",
+            "94508",
+            "94510",
+            "94512"
+          ]
+        }
+      ]
+    },
+    "unteraegeri_service_day_stationboard_samples": {
+      "planned_departures": [
+        {
+          "route_id": "92-619-j27-1",
+          "course": "19700",
+          "checked_at": "2026-12-26T06:11:49+01:00",
+          "scheduled_departure": "2026-12-26T06:18:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Klinik+Adelheid&datetime=2026-12-26+06%3A15&limit=32",
+          "sha256": "b9907481d525245836433b2b4685ef99fb926d8b5c4f1b76d341c5ae3d9e4746",
+          "matching_course": [
+            {
+              "course_name": "019700",
+              "number": "619",
+              "category": "B",
+              "operator": "ZVB",
+              "destination": "Unterägeri, Zentrum",
+              "departure": "2026-12-26T06:18:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        },
+        {
+          "route_id": "92-619-j27-1",
+          "course": "19701",
+          "checked_at": "2026-12-26T06:26:00+01:00",
+          "scheduled_departure": "2026-12-26T06:33:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-26+06%3A30&limit=32",
+          "sha256": "69ed4ef537f1fe7493e64239873cab5cd56ab099b0cf2523acedcaadd490323f",
+          "matching_course": [
+            {
+              "course_name": "019701",
+              "number": "619",
+              "category": "B",
+              "operator": "ZVB",
+              "destination": "Unterägeri, Klinik Adelheid",
+              "departure": "2026-12-26T06:33:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        }
+      ],
+      "finding": "Die kurz vor Abfahrt abgerufene Tafel bestätigt zwei geplante 619-Kurse. Keiner der beiden abgerufenen Datensätze liefert zu diesem Zeitpunkt eine Echtzeitabfahrt."
+    }
+  }
+}
