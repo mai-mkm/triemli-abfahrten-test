@@ -315,7 +315,8 @@
       "documented_obstacle": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
-        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
       "latest_supplemental_findings": "Der offizielle Aushang 2025/26 zeigt den zusätzlichen Wintershuttle Leukerbad–Flaschen in Orange mit weisser Schrift. Der Hinweis nennt die gemeinsam bedienten Halte des regulären Ortsbusses. Die beiden gültigen 481-Fahrwege enden im Ortsgebiet und bedienen Flaschen nicht. Der Aushang bestätigt die schon für 2026/27 belegte Trennung beider Angebote."
@@ -725,7 +726,10 @@
       "documented_obstacle": "Die Online-Auskunft zeigt Kurs 30459 als EC 3 von Zürich HB nach Basel SBB (19.59–20.52, Gleis 13). Das angeforderte EC-3-Symbol hat weder Zeichenfläche noch SVG-Farbfüllungen. Die kontrollierten IR-37-, IR-36- sowie IC-3-Zeichen desselben Resultats werden dagegen mit 59 × 20 Pixeln in Rot und Weiss gerendert. Damit bleibt die CI-Farbe für den konkreten EC 3 eine Schätzung.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-      "latest_supplemental_findings": "Die SBB liefert für Zürich HB–Basel SBB genau den EC 3 mit Kursnummer 30459. Das angeforderte EC-3-SVG hat weiterhin keinen verwertbaren Farbwert, wie der frühere Vektorvergleich zeigt."
+      "latest_supplemental_findings": "Die SBB liefert für Zürich HB–Basel SBB genau den EC 3 mit Kursnummer 30459. Das angeforderte EC-3-SVG hat weiterhin keinen verwertbaren Farbwert, wie der frühere Vektorvergleich zeigt.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "138",
@@ -763,7 +767,10 @@
       "documented_obstacle": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-      "latest_supplemental_findings": "Die SBB-Auskunft bestätigt am 27. Dezember die Linie 435 in beiden Richtungen mit den Kursen 51435 und 51436. In der Darstellung ist das allgemeine Buspiktogramm abrufbar. Die Quellen für weissen Hintergrund mit schwarzer Schrift bleiben die Vergleichsplaketten der benachbarten Linien."
+      "latest_supplemental_findings": "Die SBB-Auskunft bestätigt am 27. Dezember die Linie 435 in beiden Richtungen mit den Kursen 51435 und 51436. In der Darstellung ist das allgemeine Buspiktogramm abrufbar. Die Quellen für weissen Hintergrund mit schwarzer Schrift bleiben die Vergleichsplaketten der benachbarten Linien.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "280",
@@ -802,7 +809,8 @@
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-staldenried-rufbus-official-fields-and-cableway-replacement-controls.json",
       "latest_supplemental_findings": "Die amtlichen Felder 12.517 von 2017 bis 2026 bestätigen das eigenständige Rufbusangebot und den Anschluss an PostAuto. Die vier heute verwendeten Halte sind als eigene Folge ab der Ausgabe 2022 sichtbar. Seit 2020 ist die Überschrift in der allgemeinen Fahrplantypografie #231F20 auf Weiss gesetzt. Die separaten kommunalen Aushänge von 2018 und April bis Mai 2024 betreffen befristete Ersatzbusse für die beiden Luftseilbahnabschnitte bis Gspon. Eine eigene Linienplakette für den regulären Rufbus bleibt unbelegt. Die App verwendet weiterhin Weiss mit schwarzer Schrift.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ]
     },
     {
@@ -842,7 +850,8 @@
       },
       "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
       "latest_supplemental_findings": "Der archivierte Kantonsplan zeigt bei Riederalp und Bettmeralp die senkrechten schwarzen Seilbahnverbindungen und die gelben regionalen Buslinien im Tal. Das konkrete Aletsch-Express-Angebot zwischen Riederalp West und Bettmeralp besitzt dort keine eigene Nummernplakette."
@@ -972,7 +981,8 @@
         "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
       ],
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ]
     },
     {
@@ -1019,7 +1029,8 @@
         "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
       ],
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ]
     },
     {
@@ -1455,7 +1466,10 @@
       "latest_supplemental_findings": "Der ältere Kantonsplan zeichnet den saisonalen Busweg Lourtier–Fionnay–Mauvoisin gestrichelt in Gelb. Die aktuelle Navette 256 fährt als eigenes Angebot zur Cabane Brunet. Die gemeinsame Region reicht für eine Übertragung der Farbe nicht aus.",
       "geometry_scope": "archived_operating_map_for_the_brunet_route",
       "route_geometry_status": "confirmed",
-      "geometry_source_record": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json"
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "873",
@@ -1539,7 +1553,10 @@
       },
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt EXT 19 2618 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 19 2618 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "72",
@@ -1638,7 +1655,10 @@
           "#FFFFFF"
         ],
         "audit": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json"
-      }
+      },
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "72",
@@ -1686,7 +1706,10 @@
       },
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt EXT 4 2907 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 4 2907 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "104",
@@ -1827,7 +1850,10 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Die Betreiber-Webauskunft zeigt bei allen vier Silvesterkursen die grüne Plakette mit weisser Nummer. Die Start- und Zielhalte sowie die Zeiten aller vier Kurse bestätigen dieselbe GTFS-Routenkennung. Grün und Weiss stammen aus der gemeinsamen CSS-Grundfarbe, während etwa 107 eine eigene Regel aufweist. Die App-Schätzung ist auf das tatsächlich angezeigte Farbpaar gestützt. Ein separates Linienzeichen oder eine speziell für 16 deklarierte Farbe bleibt offen.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "908",
@@ -1907,7 +1933,10 @@
       },
       "documented_obstacle": "Der amtlich bestätigte Zusatzkurs 2981 ist in der SBB-Auskunft als EXT 15 bezeichnet. Die Grafik ist auch in den Fahrtdetails 0 Pixel breit. Der originale Marathonfahrplan 2027 ist weiterhin die priorisierte Quelle für diese konkrete Plakette.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt EXT 15 2981 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 15 2981 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "72",
@@ -1952,7 +1981,10 @@
       },
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt EXT 2 2101 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 2 2101 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "72",
@@ -1997,7 +2029,10 @@
       },
       "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die Seite wurde erreicht. Innerhalb des Prüfintervalls wurde kein auswertbarer Ergebnisdatensatz empfangen."
+      "latest_supplemental_findings": "Die Seite wurde erreicht. Innerhalb des Prüfintervalls wurde kein auswertbarer Ergebnisdatensatz empfangen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ]
     },
     {
       "operator": "773",
@@ -2039,7 +2074,8 @@
       ],
       "latest_supplemental_findings": "Die ZVV-Fahrplanauskunft beantwortet beide Anfragen mit SVC_LOC für den eingetragenen Fahrweg Oberkempttal. Für diese Fahrten bleibt die ZVV-Linienplakette derzeit unbelegt. Die SBB-Einträge sind Soll-Daten. Aus beiden Quellen zusammen lässt sich die effektive Durchführung weder bestätigen noch widerlegen.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ]
     },
     {
