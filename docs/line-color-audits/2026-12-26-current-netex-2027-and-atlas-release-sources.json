@@ -1,0 +1,1524 @@
+{
+  "checked_at": "2026-12-26T12:47:19+01:00",
+  "review_base_commit": "8ef19d1ffaa2c80062b6c4fb326c467565367ace",
+  "scope": "Den aktuellen NeTEx-Export als unabhängige Quelle der Linienidentität und der Darstellungsfelder prüfen. Den veröffentlichten Status des atlas-V3-Exports lesen.",
+  "findings": [
+    "Die aktuelle Ausgabe vom 19. Dezember enthält 3’889 Linien in der Service-Datei und 468 Betreiber in der Resource-Datei. Für alle 47 offenen Varianten existiert dieselbe öffentliche Linienbezeichnung beim selben Betreiber. Die drei geprüften XML-Dateien liefern keine Darstellungsfarben.",
+    "EC3, T2, T3, EV3 und EV4 haben eigene Linienobjekte. Der Eintrag stützt Identität und Verkehrsmittel. Für das eigene Farbpaar bleibt ein öffentlicher Betreiberbeleg erforderlich.",
+    "Die öffentlichen Katalogsuchen auf Deutsch, Englisch und Französisch zeigen Linien und Teillinien als V2. Der angekündigte V3-Integrations-CSV und der Produktions-CSV waren im geprüften Angebot nicht verlinkt."
+  ],
+  "new_confirmed_cases": 0,
+  "weekly_confirmed": 297,
+  "remaining_cases": 46,
+  "remaining_variants": 47,
+  "netex": {
+    "checked_at": "2026-12-26T12:46:53+01:00",
+    "catalogue": "https://data.opentransportdata.swiss/de/dataset/timetablenetex_2027",
+    "archive_url": "https://data.opentransportdata.swiss/dataset/cb2375dc-0de6-4f75-9d25-d16a7569f67c/resource/bd15c76b-46c1-4832-9721-e5cfac4cfd27/download/prod_netex_tt_1.10_che_ski_2027_oev-schweiz__1_1_202612190212.zip",
+    "archive_timestamp": "202612190212",
+    "archive_total_bytes": 332218338,
+    "reference_pending_variants": 47,
+    "matched_variants_by_operator_and_public_code": 47,
+    "documents": {
+      "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_RESOURCE_1_1_202612190212.xml": {
+        "member_crc32": "52838656",
+        "element_counts": {
+          "Operator": 468
+        },
+        "visual_elements_sample": [],
+        "same_operator_and_public_code": {}
+      },
+      "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml": {
+        "member_crc32": "28eb1e41",
+        "element_counts": {
+          "Line": 3889
+        },
+        "visual_elements_sample": [],
+        "same_operator_and_public_code": {
+          "93-T7-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:104.CC.T7",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "T7",
+              "ShortName": "T7",
+              "TransportMode": "funicular",
+              "PublicCode": "T7",
+              "OperatorRef": "ch:1:Operator:104",
+              "presentation_elements": []
+            }
+          ],
+          "91-3-S-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:11.EC.EC3",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "EC3",
+              "ShortName": "3",
+              "TransportMode": "rail",
+              "PublicCode": "EC3",
+              "OperatorRef": "ch:1:Operator:11",
+              "presentation_elements": []
+            }
+          ],
+          "92-435-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:138.B.435",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "435",
+              "ShortName": "435",
+              "TransportMode": "bus",
+              "PublicCode": "435",
+              "OperatorRef": "ch:1:Operator:138",
+              "presentation_elements": []
+            }
+          ],
+          "93-T1-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:160.CC.T1",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "T1",
+              "ShortName": "T1",
+              "TransportMode": "funicular",
+              "PublicCode": "T1",
+              "OperatorRef": "ch:1:Operator:160",
+              "presentation_elements": []
+            }
+          ],
+          "92-517-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:280.B.517",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "517",
+              "ShortName": "517",
+              "TransportMode": "bus",
+              "PublicCode": "517",
+              "OperatorRef": "ch:1:Operator:280",
+              "presentation_elements": []
+            }
+          ],
+          "92-641-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:3002.B.641",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "641",
+              "ShortName": "641",
+              "TransportMode": "bus",
+              "PublicCode": "641",
+              "OperatorRef": "ch:1:Operator:3002",
+              "presentation_elements": []
+            }
+          ],
+          "92-43-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:3042.B.43",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "43",
+              "ShortName": "43",
+              "TransportMode": "bus",
+              "PublicCode": "43",
+              "OperatorRef": "ch:1:Operator:3042",
+              "presentation_elements": []
+            }
+          ],
+          "92-391-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:3205.B.391",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "391",
+              "ShortName": "391",
+              "TransportMode": "bus",
+              "PublicCode": "391",
+              "OperatorRef": "ch:1:Operator:3205",
+              "presentation_elements": []
+            }
+          ],
+          "92-593-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:3257.RUB.593",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "593",
+              "ShortName": "593",
+              "TransportMode": "bus",
+              "PublicCode": "593",
+              "OperatorRef": "ch:1:Operator:3257",
+              "presentation_elements": []
+            }
+          ],
+          "91-T2-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:371.R.T2",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "T2",
+              "ShortName": "T2",
+              "TransportMode": "rail",
+              "PublicCode": "T2",
+              "OperatorRef": "ch:1:Operator:371",
+              "presentation_elements": []
+            }
+          ],
+          "91-T3-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:371.R.T3",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "T3",
+              "ShortName": "T3",
+              "TransportMode": "rail",
+              "PublicCode": "T3",
+              "OperatorRef": "ch:1:Operator:371",
+              "presentation_elements": []
+            }
+          ],
+          "91-619-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:617.T.619",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "619",
+              "ShortName": "619",
+              "TransportMode": "tram",
+              "PublicCode": "619",
+              "OperatorRef": "ch:1:Operator:617",
+              "presentation_elements": []
+            }
+          ],
+          "92-540-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:636.B.540",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "540",
+              "ShortName": "540",
+              "TransportMode": "bus",
+              "PublicCode": "540",
+              "OperatorRef": "ch:1:Operator:636",
+              "presentation_elements": []
+            }
+          ],
+          "92-584-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.584",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "584",
+              "ShortName": "584",
+              "TransportMode": "bus",
+              "PublicCode": "584",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "92-585-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.585",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "585",
+              "ShortName": "585",
+              "TransportMode": "bus",
+              "PublicCode": "585",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "92-586-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.586",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "586",
+              "ShortName": "586",
+              "TransportMode": "bus",
+              "PublicCode": "586",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "92-587-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.587",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "587",
+              "ShortName": "587",
+              "TransportMode": "bus",
+              "PublicCode": "587",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "92-588-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.588",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "588",
+              "ShortName": "588",
+              "TransportMode": "bus",
+              "PublicCode": "588",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "92-589-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.589",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "589",
+              "ShortName": "589",
+              "TransportMode": "bus",
+              "PublicCode": "589",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "92-599-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:637.B.599",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "599",
+              "ShortName": "599",
+              "TransportMode": "bus",
+              "PublicCode": "599",
+              "OperatorRef": "ch:1:Operator:637",
+              "presentation_elements": []
+            }
+          ],
+          "91-580-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7005.T.580",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "580",
+              "ShortName": "580",
+              "TransportMode": "tram",
+              "PublicCode": "580",
+              "OperatorRef": "ch:1:Operator:7005",
+              "presentation_elements": []
+            }
+          ],
+          "92-624-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7017.B.624",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "624",
+              "ShortName": "624",
+              "TransportMode": "bus",
+              "PublicCode": "624",
+              "OperatorRef": "ch:1:Operator:7017",
+              "presentation_elements": []
+            }
+          ],
+          "92-188-A-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7052.B.188",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "188",
+              "ShortName": "188",
+              "TransportMode": "bus",
+              "PublicCode": "188",
+              "OperatorRef": "ch:1:Operator:7052",
+              "presentation_elements": []
+            }
+          ],
+          "92-224-6-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7067.B.2246",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "2246",
+              "ShortName": "224",
+              "TransportMode": "bus",
+              "PublicCode": "2246",
+              "OperatorRef": "ch:1:Operator:7067",
+              "presentation_elements": []
+            }
+          ],
+          "92-592-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7078.RUB.592",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "592",
+              "ShortName": "592",
+              "TransportMode": "bus",
+              "PublicCode": "592",
+              "OperatorRef": "ch:1:Operator:7078",
+              "presentation_elements": []
+            }
+          ],
+          "92-272-B-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7088.B.272",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "272",
+              "ShortName": "272",
+              "TransportMode": "bus",
+              "PublicCode": "272",
+              "OperatorRef": "ch:1:Operator:7088",
+              "presentation_elements": []
+            }
+          ],
+          "91-15-F-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:72.EXT.15",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "15",
+              "ShortName": "15",
+              "TransportMode": "rail",
+              "PublicCode": "15",
+              "OperatorRef": "ch:1:Operator:72",
+              "presentation_elements": []
+            }
+          ],
+          "91-19-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:72.EXT.19",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "19",
+              "ShortName": "19",
+              "TransportMode": "rail",
+              "PublicCode": "19",
+              "OperatorRef": "ch:1:Operator:72",
+              "presentation_elements": []
+            }
+          ],
+          "91-2-D-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:72.EXT.2",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "2",
+              "ShortName": "2",
+              "TransportMode": "rail",
+              "PublicCode": "2",
+              "OperatorRef": "ch:1:Operator:72",
+              "presentation_elements": []
+            }
+          ],
+          "91-3-V-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:72.EXT.3",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "3",
+              "ShortName": "3",
+              "TransportMode": "rail",
+              "PublicCode": "3",
+              "OperatorRef": "ch:1:Operator:72",
+              "presentation_elements": []
+            }
+          ],
+          "91-38-C-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:72.EXT.38",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "38",
+              "ShortName": "38",
+              "TransportMode": "rail",
+              "PublicCode": "38",
+              "OperatorRef": "ch:1:Operator:72",
+              "presentation_elements": []
+            }
+          ],
+          "91-4-B-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:72.EXT.4",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "4",
+              "ShortName": "4",
+              "TransportMode": "rail",
+              "PublicCode": "4",
+              "OperatorRef": "ch:1:Operator:72",
+              "presentation_elements": []
+            }
+          ],
+          "92-EV3-V-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7257.B.EV3",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "EV3",
+              "ShortName": "EV3",
+              "TransportMode": "bus",
+              "PublicCode": "EV3",
+              "OperatorRef": "ch:1:Operator:7257",
+              "presentation_elements": []
+            }
+          ],
+          "92-A0C-D-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:7257.B.EV4",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "EV4",
+              "ShortName": "A0C",
+              "TransportMode": "bus",
+              "PublicCode": "EV4",
+              "OperatorRef": "ch:1:Operator:7257",
+              "presentation_elements": []
+            }
+          ],
+          "92-E-C-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:773.B.E",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "E",
+              "ShortName": "E",
+              "TransportMode": "bus",
+              "PublicCode": "E",
+              "OperatorRef": "ch:1:Operator:773",
+              "presentation_elements": []
+            }
+          ],
+          "92-16-H-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:792.B.16",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "16",
+              "ShortName": "16",
+              "TransportMode": "bus",
+              "PublicCode": "16",
+              "OperatorRef": "ch:1:Operator:792",
+              "presentation_elements": []
+            }
+          ],
+          "92-820-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:797.B.820",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "820",
+              "ShortName": "820",
+              "TransportMode": "bus",
+              "PublicCode": "820",
+              "OperatorRef": "ch:1:Operator:797",
+              "presentation_elements": []
+            }
+          ],
+          "92-E-K-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:807.B.E",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "E",
+              "ShortName": "E",
+              "TransportMode": "bus",
+              "PublicCode": "E",
+              "OperatorRef": "ch:1:Operator:807",
+              "presentation_elements": []
+            }
+          ],
+          "92-318-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:812.B.318",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "318",
+              "ShortName": "318",
+              "TransportMode": "bus",
+              "PublicCode": "318",
+              "OperatorRef": "ch:1:Operator:812",
+              "presentation_elements": []
+            }
+          ],
+          "92-256-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:835.B.256",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "256",
+              "ShortName": "256",
+              "TransportMode": "bus",
+              "PublicCode": "256",
+              "OperatorRef": "ch:1:Operator:835",
+              "presentation_elements": []
+            }
+          ],
+          "92-619-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:839.B.619",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "619",
+              "ShortName": "619",
+              "TransportMode": "bus",
+              "PublicCode": "619",
+              "OperatorRef": "ch:1:Operator:839",
+              "presentation_elements": []
+            }
+          ],
+          "92-41-E-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:841.B.41",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "41",
+              "ShortName": "41",
+              "TransportMode": "bus",
+              "PublicCode": "41",
+              "OperatorRef": "ch:1:Operator:841",
+              "presentation_elements": []
+            }
+          ],
+          "92-E-G-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:841.B.E",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "E",
+              "ShortName": "E",
+              "TransportMode": "bus",
+              "PublicCode": "E",
+              "OperatorRef": "ch:1:Operator:841",
+              "presentation_elements": []
+            }
+          ],
+          "92-E-H-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:841.B.E",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "E",
+              "ShortName": "E",
+              "TransportMode": "bus",
+              "PublicCode": "E",
+              "OperatorRef": "ch:1:Operator:841",
+              "presentation_elements": []
+            }
+          ],
+          "92-481-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:855.B.481",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "481",
+              "ShortName": "481",
+              "TransportMode": "bus",
+              "PublicCode": "481",
+              "OperatorRef": "ch:1:Operator:855",
+              "presentation_elements": []
+            }
+          ],
+          "92-945-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:873.B.945",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "945",
+              "ShortName": "945",
+              "TransportMode": "bus",
+              "PublicCode": "945",
+              "OperatorRef": "ch:1:Operator:873",
+              "presentation_elements": []
+            }
+          ],
+          "92-93-Y-j27-1": [
+            {
+              "netex_line_id": "ch:2:Line:908.B.B",
+              "source_document": "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202612190212.xml",
+              "Name": "B",
+              "ShortName": "93",
+              "TransportMode": "bus",
+              "PublicCode": "B",
+              "OperatorRef": "ch:1:Operator:908",
+              "presentation_elements": []
+            }
+          ]
+        }
+      },
+      "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_COMMON_1_1_202612190212.xml": {
+        "member_crc32": "671b432f",
+        "element_counts": {},
+        "visual_elements_sample": [],
+        "same_operator_and_public_code": {}
+      }
+    },
+    "elapsed_seconds": 18.316
+  },
+  "atlas": {
+    "checked_at": "2026-12-26T12:29:55+01:00",
+    "source_checks": {
+      "cookbook": {
+        "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+        "sha256": "2e1725b0001beac7c1218aec3e0026e02e1e414f759eef2f064462b4d4544ec8",
+        "headings": [
+          "Linien und Teillinien (Swiss Line Directory)",
+          "Kurzbeschreibung",
+          "Fachliche Beschreibung"
+        ],
+        "published_dataset_links": [
+          [
+            "https://atlas.app.sbb.ch/",
+            "atlas"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/line-v2",
+            "https://data.opentransportdata.swiss/dataset/line-v2"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/subline-v2",
+            "https://data.opentransportdata.swiss/dataset/subline-v2"
+          ],
+          [
+            "https://developer.sbb.ch/apis/atlas/information",
+            "https://developer.sbb.ch/apis/atlas/information"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "mastermetadata_csv": {
+        "url": "https://data.opentransportdata.swiss/de/dataset/?groups=mastermetadata&res_format=CSV",
+        "sha256": "975b73c9fd84152aba6666359adbd0f2d27c2e022d9c7819451ee467a06e899b",
+        "headings": [
+          "Organisationen",
+          "Gruppen",
+          "Formate",
+          "Keywords",
+          "10 Datensätze gefunden",
+          "Sektoren und Sektorengruppen",
+          "Fahrplanfeldnummern",
+          "Bereiche und Haltekanten",
+          "Teillinien SLNID",
+          "Dienststellen",
+          "Linien SLNID",
+          "Geschäftsorganisationen",
+          "Swiss Journey ID (SJYID) 2026",
+          "Grossraumprofile Autotunnelzüge BLS",
+          "Verkehrsmittel- und Hinweislisten"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/de/dataset/sectors-and-sector-groups-v2",
+            "Sektoren und Sektorengruppen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/sectors-and-sector-groups-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/timetable-field-number-v2",
+            "Fahrplanfeldnummern"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/timetable-field-number-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/traffic-point-v2",
+            "Bereiche und Haltekanten"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/traffic-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "Teillinien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/service-point-v2",
+            "Dienststellen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/service-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "Linien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/business-organisation-v2",
+            "Geschäftsorganisationen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/business-organisation-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/list-sjyid-2026-v2",
+            "Swiss Journey ID (SJYID) 2026"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/list-sjyid-2026-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/atzgf",
+            "Grossraumprofile Autotunnelzüge BLS"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/atzgf",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/vm-liste",
+            "Verkehrsmittel- und Hinweislisten"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/vm-liste",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/vm-liste",
+            "XLSX"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "english_public_index": {
+        "url": "https://data.opentransportdata.swiss/en/dataset/?q=Swiss+Line+Directory",
+        "sha256": "cfd84e07fada4557e6c7302b08a5ade7ae9560ac819addd7e8ed06948cc796f4",
+        "headings": [
+          "Organizations",
+          "Groups",
+          "Formats",
+          "Keywords",
+          "20 datasets found for \"Swiss Line Directory\"",
+          "Lines SLNID",
+          "Sublines SLNID",
+          "GA and Half Fare Travelcard",
+          "Open Journey Planner 2020",
+          "Service Points",
+          "Stops at stop place",
+          "Number of trains on the sections of the railway network",
+          "Timetable Draft from 2026 (NeTEx)",
+          "Business organisations with event data",
+          "Timetable Draft from 2021 (GTFS)",
+          "Timetable 2026 (NeTEx)",
+          "Attributes event information",
+          "Timetable Draft 54 from 2021 (HRDF) Format 5.4",
+          "DDA export dataset",
+          "Timetable 2026 (GTFS2020)",
+          "Timetable 2027 (NeTEx)",
+          "Event data Public Transport (SIRI-SX / VDV736)",
+          "GTFS Realtime",
+          "Timetable 2027 (GTFS2020)",
+          "GTFS Realtime - Service Alerts"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/en/dataset/line-v2",
+            "Lines SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/line-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/subline-v2",
+            "Sublines SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/subline-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/ga-hta-liste1",
+            "GA and Half Fare Travelcard"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/ga-hta-liste1",
+            "XLSX"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/ojp2020",
+            "Open Journey Planner 2020"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/ojp2020",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/service-point-v2",
+            "Service Points"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/service-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/halte",
+            "Stops at stop place"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/halte",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/zugzahlen",
+            "Number of trains on the sections of the railway network"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/zugzahlen",
+            "XLSX"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-draft-netex",
+            "Timetable Draft from 2026 (NeTEx)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-draft-netex",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/go-siri-sx",
+            "Business organisations with event data"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/go-siri-sx",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-draft-gtfs",
+            "Timetable Draft from 2021 (GTFS)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-draft-gtfs",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/ereignisinformationen",
+            "Attributes event information"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/ereignisinformationen",
+            "XLSX"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-54-draft-hrdf",
+            "Timetable Draft 54 from 2021 (HRDF) Format 5.4"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-54-draft-hrdf",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/behig-export-dataset",
+            "DDA export dataset"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/behig-export-dataset",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+            "Timetable 2026 (GTFS2020)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/siri-sx",
+            "Event data Public Transport (SIRI-SX / VDV736)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/siri-sx",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/gtfsrt",
+            "GTFS Realtime"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/gtfsrt",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020",
+            "Timetable 2027 (GTFS2020)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/gtfs-sa",
+            "GTFS Realtime - Service Alerts"
+          ],
+          [
+            "https://data.opentransportdata.swiss/en/dataset/gtfs-sa",
+            "API"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "french_public_index": {
+        "url": "https://data.opentransportdata.swiss/fr/dataset/?q=r%C3%A9pertoire+des+lignes",
+        "sha256": "17ff5cdff493bacf80056ee8401d247a571c9faec80d32435575134e81978314",
+        "headings": [
+          "Organisations",
+          "Groupes",
+          "Formats",
+          "Keywords",
+          "22 jeux de données trouvés pour \"répertoire des lignes\"",
+          "Lignes SLNID",
+          "Numéros de lignes et tableaux-horaires",
+          "Lignes partielles SLNID",
+          "Nombre de trains sur les tronçons des réseaux ferroviaires",
+          "Exportation de l’ensemble de données LHand",
+          "Abonnement général et demi-tarif",
+          "Projet d'horaire à partir de 2026 (NeTEx)",
+          "Projet d'horaire à partir de 2021 (GTFS)",
+          "Projet d'horaire 54 à partir de 2021 (HRDF) Format 5.4",
+          "Informations sur les événements des transports publics (SIRI-SX / VDV736)",
+          "Organisations commerciales avec données d’événements",
+          "Arrêts aux stations",
+          "Open Journey Planner 2020",
+          "Attributs Informations sur l'événement",
+          "(Beta) Bus longue distance",
+          "GTFS Realtime",
+          "GTFS Realtime - Service Alerts",
+          "Horaire 2026 (NeTEx)",
+          "Horaire 2026 (GTFS2020)",
+          "Services"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/line-v2",
+            "Lignes SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/line-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-field-number-v2",
+            "Numéros de lignes et tableaux-horaires"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-field-number-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/subline-v2",
+            "Lignes partielles SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/subline-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/zugzahlen",
+            "Nombre de trains sur les tronçons des réseaux ferroviaires"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/zugzahlen",
+            "XLSX"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/behig-export-dataset",
+            "Exportation de l’ensemble de données LHand"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/behig-export-dataset",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/ga-hta-liste1",
+            "Abonnement général et demi-tarif"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/ga-hta-liste1",
+            "XLSX"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-draft-netex",
+            "Projet d'horaire à partir de 2026 (NeTEx)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-draft-netex",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-draft-gtfs",
+            "Projet d'horaire à partir de 2021 (GTFS)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-draft-gtfs",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-54-draft-hrdf",
+            "Projet d'horaire 54 à partir de 2021 (HRDF) Format 5.4"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-54-draft-hrdf",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/siri-sx",
+            "Informations sur les événements des transports publics (SIRI-SX / VDV736)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/siri-sx",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/go-siri-sx",
+            "Organisations commerciales avec données d’événements"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/go-siri-sx",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/halte",
+            "Arrêts aux stations"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/halte",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/ojp2020",
+            "Open Journey Planner 2020"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/ojp2020",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/ereignisinformationen",
+            "Attributs Informations sur l'événement"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/ereignisinformationen",
+            "XLSX"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/netex-fernbus",
+            "(Beta) Bus longue distance"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/netex-fernbus",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/gtfsrt",
+            "GTFS Realtime"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/gtfsrt",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/gtfs-sa",
+            "GTFS Realtime - Service Alerts"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/gtfs-sa",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-2026-gtfs2020",
+            "Horaire 2026 (GTFS2020)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/timetable-2026-gtfs2020",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/service-point-v2",
+            "Services"
+          ],
+          [
+            "https://data.opentransportdata.swiss/fr/dataset/service-point-v2",
+            "CSV"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "separate_german_v3_search": {
+        "url": "https://data.opentransportdata.swiss/de/dataset/?q=V3",
+        "sha256": "b02e484a2b6828a95a4e5da649201e08fba95ad84b97fe8b4ec72ddf31fdd596",
+        "headings": [
+          "Organisationen",
+          "Gruppen",
+          "Formate",
+          "Keywords",
+          "61 Datensätze gefunden für \"V3\"",
+          "Teillinien SLNID",
+          "Linien SLNID",
+          "Lichtsignalanlagen (Strassenverkehr) – statische Daten",
+          "Verkehrszähler (Strassenverkehr) - statische Daten",
+          "RDS-TMC location table & matching VnCH",
+          "Schalter - Barrierefreiheit",
+          "Sektoren und Sektorengruppen",
+          "Toiletten - Barrierefreiheit",
+          "Parkplatz - Barrierefreiheit",
+          "Haltestellen - Barrierefreiheit",
+          "Haltekanten - Barrierefreiheit",
+          "Referenzpunkt - Barrierefreiheit",
+          "Bereiche und Haltekanten",
+          "Verbindungen - Barrierefreiheit",
+          "Swiss Journey ID (SJYID) 2026",
+          "Geschäftsorganisationen",
+          "Train Formation Service (Zugkomposition)",
+          "Standorte und Verfügbarkeit von Shared Mobility Angeboten",
+          "Halte an Haltestellen",
+          "Attribute Ereignisinformation"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "Teillinien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "Linien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/trafficlights-road-static",
+            "Lichtsignalanlagen (Strassenverkehr) – statische Daten"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/trafficlights-road-static",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/trafficcounters",
+            "Verkehrszähler (Strassenverkehr) - statische Daten"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/trafficcounters",
+            "XML"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/rds-tmc",
+            "RDS-TMC location table & matching VnCH"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/rds-tmc",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/rds-tmc",
+            "gpkg"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/contact-point-v2",
+            "Schalter - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/contact-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/sectors-and-sector-groups-v2",
+            "Sektoren und Sektorengruppen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/sectors-and-sector-groups-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/toilet-v2",
+            "Toiletten - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/toilet-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/parking-lot-v2",
+            "Parkplatz - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/parking-lot-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/stop-point-v2",
+            "Haltestellen - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/stop-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/platform-v2",
+            "Haltekanten - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/platform-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/reference-point-v2",
+            "Referenzpunkt - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/reference-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/traffic-point-v2",
+            "Bereiche und Haltekanten"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/traffic-point-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/relation-v2",
+            "Verbindungen - Barrierefreiheit"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/relation-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/list-sjyid-2026-v2",
+            "Swiss Journey ID (SJYID) 2026"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/list-sjyid-2026-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/business-organisation-v2",
+            "Geschäftsorganisationen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/business-organisation-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/formations",
+            "Train Formation Service (Zugkomposition)"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/formations",
+            "API"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/sharedmobility",
+            "Standorte und Verfügbarkeit von Shared Mobility Angeboten"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/sharedmobility",
+            "JSON"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/halte",
+            "Halte an Haltestellen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/halte",
+            "ZIP"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/ereignisinformationen",
+            "Attribute Ereignisinformation"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/ereignisinformationen",
+            "XLSX"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "slnid_public_index": {
+        "url": "https://data.opentransportdata.swiss/de/dataset/?q=SLNID",
+        "sha256": "79c5c68983318299c42e599aa7d1029beaa10812123f526a58ff03127252b202",
+        "headings": [
+          "Organisationen",
+          "Gruppen",
+          "Formate",
+          "Keywords",
+          "2 Datensätze gefunden für \"SLNID\"",
+          "Linien SLNID",
+          "Teillinien SLNID"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "Linien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "CSV"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "Teillinien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "CSV"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "line_v2": {
+        "url": "https://data.opentransportdata.swiss/de/dataset/line-v2",
+        "sha256": "32970f525760d13efd74f7ede9484ac7c9994840bc20ed8221cd35a0bb63f0ed",
+        "headings": [
+          "Linien SLNID",
+          "Geschäftsstelle SKI",
+          "Sozial",
+          "Linien SLNID",
+          "Daten und Ressourcen"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2#content",
+            "Überspringen zum Hauptinhalt"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "Linien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "Datensatz"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/line-v2",
+            "Entdecke"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/3c358979-9dba-473a-9448-3d9b9dd800c1/download/actual-date-line.csv",
+            "Herunterladen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/6350a222-375b-43e6-bb6a-b2e3cee8037c/download/full-line.csv",
+            "Herunterladen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/22a811d1-8ace-4156-8778-be21138674d6/resource/4e71d543-fc47-4701-a88e-ad86e2f4bc5d/download/timetable-years-line.csv",
+            "Herunterladen"
+          ]
+        ],
+        "scheduled_release_passages": []
+      },
+      "subline_v2": {
+        "url": "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+        "sha256": "c9a41d46958b50251ad548abe6d7287ceb2e8176ad6370339fca363f78dfba42",
+        "headings": [
+          "Teillinien SLNID",
+          "Geschäftsstelle SKI",
+          "Sozial",
+          "Teillinien SLNID",
+          "Daten und Ressourcen"
+        ],
+        "published_dataset_links": [
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2#content",
+            "Überspringen zum Hauptinhalt"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "Teillinien SLNID"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "Datensatz"
+          ],
+          [
+            "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+            "Entdecke"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/5605951a-0d40-44a6-b31a-730a2f503160/resource/98f51c0c-eca0-4e2c-8b66-3c9be849b5a0/download/actual-date-subline.csv",
+            "Herunterladen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/5605951a-0d40-44a6-b31a-730a2f503160/resource/9049ab28-c9dd-4661-b53f-c9f0002561ad/download/full-subline.csv",
+            "Herunterladen"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/5605951a-0d40-44a6-b31a-730a2f503160/resource/334d1d76-4100-47c3-a00c-2d2f7336b919/download/timetable-years-subline.csv",
+            "Herunterladen"
+          ]
+        ],
+        "scheduled_release_passages": []
+      }
+    },
+    "directory_links": [
+      [
+        "https://atlas.app.sbb.ch/",
+        "atlas"
+      ],
+      [
+        "https://data.opentransportdata.swiss/dataset/line-v2",
+        "https://data.opentransportdata.swiss/dataset/line-v2"
+      ],
+      [
+        "https://data.opentransportdata.swiss/dataset/subline-v2",
+        "https://data.opentransportdata.swiss/dataset/subline-v2"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/line-v2",
+        "CSV"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/line-v2",
+        "Datensatz"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/line-v2",
+        "Entdecke"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/line-v2",
+        "Linien SLNID"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/line-v2#content",
+        "Überspringen zum Hauptinhalt"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+        "CSV"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+        "Datensatz"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+        "Entdecke"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+        "Teillinien SLNID"
+      ],
+      [
+        "https://data.opentransportdata.swiss/de/dataset/subline-v2#content",
+        "Überspringen zum Hauptinhalt"
+      ],
+      [
+        "https://data.opentransportdata.swiss/en/dataset/line-v2",
+        "CSV"
+      ],
+      [
+        "https://data.opentransportdata.swiss/en/dataset/line-v2",
+        "Lines SLNID"
+      ],
+      [
+        "https://data.opentransportdata.swiss/en/dataset/subline-v2",
+        "CSV"
+      ],
+      [
+        "https://data.opentransportdata.swiss/en/dataset/subline-v2",
+        "Sublines SLNID"
+      ],
+      [
+        "https://data.opentransportdata.swiss/fr/dataset/line-v2",
+        "CSV"
+      ],
+      [
+        "https://data.opentransportdata.swiss/fr/dataset/line-v2",
+        "Lignes SLNID"
+      ],
+      [
+        "https://data.opentransportdata.swiss/fr/dataset/subline-v2",
+        "CSV"
+      ],
+      [
+        "https://data.opentransportdata.swiss/fr/dataset/subline-v2",
+        "Lignes partielles SLNID"
+      ],
+      [
+        "https://developer.sbb.ch/apis/atlas/information",
+        "https://developer.sbb.ch/apis/atlas/information"
+      ]
+    ],
+    "possible_v3_release_links": []
+  },
+  "route_changes": {}
+}
