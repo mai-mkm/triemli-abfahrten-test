@@ -1,0 +1,537 @@
+{
+  "checked_at": "2026-12-26T11:56:21+01:00",
+  "review_baseline": "0f8e8078287555097e20dea7c2eb8286694aa684",
+  "scope": "Vollständige Kursgruppe der nationalen E-Route mit den öffentlich abrufbaren Fahrten und dem Fahrplanjahr vergleichen.",
+  "route_id": "92-E-K-j27-1",
+  "operator_id": "807",
+  "operator": "Automobildienst SZU",
+  "public_line": "E",
+  "national_reference_archive_crcs": {
+    "trips.txt": "7549596e",
+    "calendar.txt": "a7280eed",
+    "calendar_dates.txt": "8243d777"
+  },
+  "official_operator_reference": {
+    "url": "https://szu.ch/de/unterwegs/zimmerbergbus/",
+    "final_url": "https://www.szu.ch/de/willkommen/",
+    "sha256": "ec90296972a559656a29a3651b5272a1e04057203b0fecab91ebf0ad8be180cf",
+    "title": "Sihltal Zürich Uetliberg Bahn SZU – Fahrplan, News und Freizeitideen"
+  },
+  "previous_route_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+  "schedule_and_public_observations": {
+    "1": {
+      "destination": "Horgen, Heubach",
+      "origin": "Hirzel, Spitzen",
+      "local_time": "2027-01-04T13:15",
+      "calendar_day_count": 36,
+      "first_journey_day": "2027-01-04",
+      "last_journey_day": "2027-09-03",
+      "days_by_weekday": {
+        "monday": 9,
+        "tuesday": 9,
+        "thursday": 9,
+        "friday": 9
+      },
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8573565&datetime=2027-01-04+13%3A12&limit=36",
+      "source_sha256": "4c07b0dfd42547f0acdc61c03383783555b428efca10155a7f0be5794ccc9f9a",
+      "observed_scheduled_courses": [
+        {
+          "name": "000001",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Horgen, Heubach",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.1.j27",
+            "date": "2027-01-04"
+          },
+          "departure": "2027-01-04T13:15:00+0100"
+        }
+      ],
+      "stops": [
+        [
+          1,
+          "ch:1:sloid:73565::51",
+          "13:15:00",
+          "13:15:00"
+        ],
+        [
+          2,
+          "ch:1:sloid:7447::50",
+          "13:16:00",
+          "13:16:00"
+        ],
+        [
+          3,
+          "ch:1:sloid:73563::50",
+          "13:18:00",
+          "13:18:00"
+        ],
+        [
+          4,
+          "ch:1:sloid:3972::50",
+          "13:19:00",
+          "13:19:00"
+        ],
+        [
+          5,
+          "ch:1:sloid:73561::50",
+          "13:20:00",
+          "13:20:00"
+        ],
+        [
+          6,
+          "ch:1:sloid:73560::50",
+          "13:21:00",
+          "13:21:00"
+        ],
+        [
+          7,
+          "ch:1:sloid:81674::50",
+          "13:22:00",
+          "13:22:00"
+        ],
+        [
+          8,
+          "ch:1:sloid:73559::50",
+          "13:24:00",
+          "13:24:00"
+        ],
+        [
+          9,
+          "ch:1:sloid:73558::50",
+          "13:24:00",
+          "13:24:00"
+        ],
+        [
+          10,
+          "ch:1:sloid:3754::50",
+          "13:25:00",
+          "13:25:00"
+        ],
+        [
+          11,
+          "ch:1:sloid:3896::50",
+          "13:27:00",
+          "13:27:00"
+        ],
+        [
+          12,
+          "ch:1:sloid:73557::50",
+          "13:29:00",
+          "13:29:00"
+        ],
+        [
+          13,
+          "ch:1:sloid:73556::50",
+          "13:30:00",
+          "13:30:00"
+        ],
+        [
+          14,
+          "ch:1:sloid:88985::51",
+          "13:32:00",
+          "13:32:00"
+        ]
+      ]
+    },
+    "2": {
+      "destination": "Horgen, Heubach",
+      "origin": "Hirzel, Spitzen",
+      "local_time": "2027-01-18T13:15",
+      "calendar_day_count": 115,
+      "first_journey_day": "2026-12-14",
+      "last_journey_day": "2027-12-10",
+      "days_by_weekday": {
+        "monday": 27,
+        "tuesday": 30,
+        "thursday": 29,
+        "friday": 29
+      },
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8573565&datetime=2027-01-18+13%3A12&limit=36",
+      "source_sha256": "729be027afe31bfb0d8d74ad09ca7ef7daf19e61482166255902b76fa9f51ed0",
+      "observed_scheduled_courses": [
+        {
+          "name": "000002",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Horgen, Heubach",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.2.j27",
+            "date": "2027-01-18"
+          },
+          "departure": "2027-01-18T13:15:00+0100"
+        }
+      ],
+      "stops": [
+        [
+          1,
+          "ch:1:sloid:73565::51",
+          "13:15:00",
+          "13:15:00"
+        ],
+        [
+          2,
+          "ch:1:sloid:7447::50",
+          "13:16:00",
+          "13:16:00"
+        ],
+        [
+          3,
+          "ch:1:sloid:73563::50",
+          "13:18:00",
+          "13:18:00"
+        ],
+        [
+          4,
+          "ch:1:sloid:3972::50",
+          "13:19:00",
+          "13:19:00"
+        ],
+        [
+          5,
+          "ch:1:sloid:73561::50",
+          "13:20:00",
+          "13:20:00"
+        ],
+        [
+          6,
+          "ch:1:sloid:73560::50",
+          "13:21:00",
+          "13:21:00"
+        ],
+        [
+          7,
+          "ch:1:sloid:81674::50",
+          "13:22:00",
+          "13:22:00"
+        ],
+        [
+          8,
+          "ch:1:sloid:73559::50",
+          "13:24:00",
+          "13:24:00"
+        ],
+        [
+          9,
+          "ch:1:sloid:73558::50",
+          "13:24:00",
+          "13:24:00"
+        ],
+        [
+          10,
+          "ch:1:sloid:3754::50",
+          "13:25:00",
+          "13:25:00"
+        ],
+        [
+          11,
+          "ch:1:sloid:3896::50",
+          "13:27:00",
+          "13:27:00"
+        ],
+        [
+          12,
+          "ch:1:sloid:73557::50",
+          "13:29:00",
+          "13:29:00"
+        ],
+        [
+          13,
+          "ch:1:sloid:73556::50",
+          "13:30:00",
+          "13:30:00"
+        ],
+        [
+          14,
+          "ch:1:sloid:88985::51",
+          "13:32:00",
+          "13:32:00"
+        ]
+      ]
+    },
+    "38001": {
+      "destination": "Horgen, Bahnhof",
+      "origin": "Hirzel, Spitzen",
+      "local_time": "2027-01-04T06:57",
+      "calendar_day_count": 190,
+      "first_journey_day": "2026-12-14",
+      "last_journey_day": "2027-12-10",
+      "days_by_weekday": {
+        "monday": 36,
+        "tuesday": 39,
+        "wednesday": 39,
+        "thursday": 38,
+        "friday": 38
+      },
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8573565&datetime=2027-01-04+06%3A54&limit=36",
+      "source_sha256": "e7672e354003aaec38d88066ecd0ae4c8c5b7189d7566745e7a600dba53926de",
+      "observed_scheduled_courses": [
+        {
+          "name": "038001",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Horgen, Bahnhof",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.6.j27",
+            "date": "2027-01-04"
+          },
+          "departure": "2027-01-04T06:57:00+0100"
+        }
+      ],
+      "stops": [
+        [
+          1,
+          "ch:1:sloid:73565::51",
+          "06:57:00",
+          "06:57:00"
+        ],
+        [
+          2,
+          "ch:1:sloid:7447::50",
+          "06:58:00",
+          "06:58:00"
+        ],
+        [
+          3,
+          "ch:1:sloid:73563::50",
+          "07:00:00",
+          "07:00:00"
+        ],
+        [
+          4,
+          "ch:1:sloid:3972::50",
+          "07:01:00",
+          "07:01:00"
+        ],
+        [
+          5,
+          "ch:1:sloid:73561::50",
+          "07:02:00",
+          "07:02:00"
+        ],
+        [
+          6,
+          "ch:1:sloid:73560::50",
+          "07:03:00",
+          "07:03:00"
+        ],
+        [
+          7,
+          "ch:1:sloid:81674::50",
+          "07:04:00",
+          "07:04:00"
+        ],
+        [
+          8,
+          "ch:1:sloid:73559::50",
+          "07:06:00",
+          "07:06:00"
+        ],
+        [
+          9,
+          "ch:1:sloid:73558::50",
+          "07:06:00",
+          "07:06:00"
+        ],
+        [
+          10,
+          "ch:1:sloid:3754::50",
+          "07:07:00",
+          "07:07:00"
+        ],
+        [
+          11,
+          "ch:1:sloid:3896::50",
+          "07:09:00",
+          "07:09:00"
+        ],
+        [
+          12,
+          "ch:1:sloid:73557::50",
+          "07:11:00",
+          "07:11:00"
+        ],
+        [
+          13,
+          "ch:1:sloid:73556::50",
+          "07:12:00",
+          "07:12:00"
+        ],
+        [
+          14,
+          "ch:1:sloid:73555::50",
+          "07:14:00",
+          "07:14:00"
+        ],
+        [
+          15,
+          "ch:1:sloid:73553::53",
+          "07:15:00",
+          "07:15:00"
+        ],
+        [
+          16,
+          "ch:1:sloid:73552::50",
+          "07:17:00",
+          "07:17:00"
+        ],
+        [
+          17,
+          "ch:1:sloid:3855::56",
+          "07:19:00",
+          "07:19:00"
+        ]
+      ]
+    },
+    "38002": {
+      "destination": "Wädenswil, Hintere Rüti Ost",
+      "origin": "Horgen, Bahnhof",
+      "local_time": "2027-01-04T07:19",
+      "calendar_day_count": 192,
+      "first_journey_day": "2026-12-14",
+      "last_journey_day": "2027-12-10",
+      "days_by_weekday": {
+        "monday": 37,
+        "tuesday": 39,
+        "wednesday": 39,
+        "thursday": 39,
+        "friday": 38
+      },
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8503855&datetime=2027-01-04+07%3A16&limit=36",
+      "source_sha256": "6bfc20c488a7c9450b67baec6712a8a7ac718f59024c36eb4d781776727d526d",
+      "observed_scheduled_courses": [
+        {
+          "name": "038002",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Wädenswil, Hintere Rüti Ost",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.8.j27",
+            "date": "2027-01-04"
+          },
+          "departure": "2027-01-04T07:19:00+0100"
+        }
+      ],
+      "stops": [
+        [
+          1,
+          "ch:1:sloid:3855::56",
+          "07:19:00",
+          "07:19:00"
+        ],
+        [
+          2,
+          "ch:1:sloid:77912::51",
+          "07:21:00",
+          "07:21:00"
+        ],
+        [
+          3,
+          "ch:1:sloid:90663::51",
+          "07:23:00",
+          "07:23:00"
+        ],
+        [
+          4,
+          "ch:1:sloid:90661::51",
+          "07:24:00",
+          "07:24:00"
+        ],
+        [
+          5,
+          "ch:1:sloid:90652::51",
+          "07:25:00",
+          "07:25:00"
+        ],
+        [
+          6,
+          "ch:1:sloid:90653::51",
+          "07:27:00",
+          "07:27:00"
+        ],
+        [
+          7,
+          "ch:1:sloid:90657::52",
+          "07:29:00",
+          "07:29:00"
+        ],
+        [
+          8,
+          "ch:1:sloid:3990::51",
+          "07:34:00",
+          "07:34:00"
+        ],
+        [
+          9,
+          "ch:1:sloid:95520::51",
+          "07:36:00",
+          "07:36:00"
+        ]
+      ]
+    }
+  },
+  "midday_heubach_course_calendars_overlap": 0,
+  "midday_heubach_service_days_total": 151,
+  "morning_common_calendar_days": 190,
+  "new_verified_palette_count": 0,
+  "open_variants": 47,
+  "runtime_case_checks": [
+    {
+      "course": "1",
+      "destination": "Horgen, Heubach",
+      "scheduledDeparture": "2027-01-04T13:15:00+0100",
+      "standardActualPublicPayload": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojpLocalTripReference": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    },
+    {
+      "course": "2",
+      "destination": "Horgen, Heubach",
+      "scheduledDeparture": "2027-01-18T13:15:00+0100",
+      "standardActualPublicPayload": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojpLocalTripReference": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    },
+    {
+      "course": "38001",
+      "destination": "Horgen, Bahnhof",
+      "scheduledDeparture": "2027-01-04T06:57:00+0100",
+      "standardActualPublicPayload": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojpLocalTripReference": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    },
+    {
+      "course": "38002",
+      "destination": "Wädenswil, Hintere Rüti Ost",
+      "scheduledDeparture": "2027-01-04T07:19:00+0100",
+      "standardActualPublicPayload": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojpLocalTripReference": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    }
+  ],
+  "finding": "Die öffentlich abrufbaren Fahrplandaten weisen vier Kursnummern als E aus. 38001 fährt um 06.57 Uhr von Hirzel, Spitzen nach Horgen, Bahnhof. 38002 fährt dort um 07.19 Uhr nach Wädenswil, Hintere Rüti Ost. Die Kurse 1 und 2 bedienen an unterschiedlichen Betriebstagen um 13.15 Uhr auch Horgen, Heubach. Alle vier erscheinen unter derselben Routenkennung. Weiss mit Schwarz bleibt die Schätzung aus den ZVV-Vergleichslinien. Eine eigene E-Plakette für die drei Fahrwege steht aus."
+}

@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T11:33:11+01:00",
+  "generated_at": "2026-12-26T11:56:21+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "e29da5c0961c6563cd377a24561f032e9ef2d50c",
-  "basis": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+  "based_on_review_commit": "0f8e8078287555097e20dea7c2eb8286694aa684",
+  "basis": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -2011,12 +2011,13 @@
       "priority_score": -4,
       "rank": 45,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die vollständige Haltefolge eines aktuellen E-Kurses stimmt mit einem regulären Kurs der Linie 155 überein und im Vorjahr mit der Linie 150. Amtliche Zürcher GTFS-Farbspalten der E-Routen sind leer. Weiss mit Schwarz ist auf dieser zusätzlichen Grundlage die wahrscheinlichste Darstellung."
+      "documented_obstacle": "Die öffentlich abrufbaren Fahrplandaten weisen vier Kursnummern als E aus. 38001 fährt um 06.57 Uhr von Hirzel, Spitzen nach Horgen, Bahnhof. 38002 fährt dort um 07.19 Uhr nach Wädenswil, Hintere Rüti Ost. Die Kurse 1 und 2 bedienen an unterschiedlichen Betriebstagen um 13.15 Uhr auch Horgen, Heubach. Alle vier erscheinen unter derselben Routenkennung. Weiss mit Schwarz bleibt die Schätzung aus den ZVV-Vergleichslinien. Eine eigene E-Plakette für die drei Fahrwege steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json"
     },
     {
       "operator": "841",
