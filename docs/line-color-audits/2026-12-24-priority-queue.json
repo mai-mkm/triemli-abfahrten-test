@@ -588,7 +588,7 @@
       "new_this_run": false,
       "operator_name": "Zugerland Verkehrsbetriebe",
       "status_by_route": {
-        "92-619-j27-1": "default"
+        "92-619-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -608,12 +608,13 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-passenger-timetable-colour.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
+        "not_before": "2026-12-30",
+        "follow_up": "Das eigene Linienzeichen für den Ortsverkehr prüfen. Bei einer eigenständigen Darstellung der Rückfahrt zuerst Chlösterli und Klinik über die tatsächliche Fahrtzuordnung unterscheiden."
       },
-      "documented_obstacle": "Das aktuelle Jahresfahrplanfeld belegt die Klinik- und Chlösterli-Fahrten der 619. Der ZVB-Netzplan und die Klinikinformation liefern kein eindeutig zugeordnetes Linienzeichen für diesen Ortsverkehr."
+      "documented_obstacle": "Das Chlösterli veröffentlicht die Zeiten dieses Angebots in dunkelgrüner Schrift. Der aktuelle Fahrplan bestätigt für dieselbe Linie und dasselbe Ziel unter anderem die Kurse 19002 und 19018 um 06.33 und 11.35 Uhr. Weiss mit dunkelgrüner Schrift ist für Fahrten mit Ziel Chlösterli damit eine begründete Schätzung. Ein eigenes Linienzeichen 619 bleibt offen. Der Rückfallwert gilt auch für gemeinsam verwendete Ziele wie Unterägeri Zentrum und für Fahrten zur Klinik Adelheid."
     },
     {
       "operator": "841",
