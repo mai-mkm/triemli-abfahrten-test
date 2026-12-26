@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:42:35+01:00",
+  "generated_at": "2026-12-26T18:50:58+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "1d5991fc33606e7ecb5cfad5498a4e40fc2cbe65",
-  "basis": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+  "based_on_review_commit": "12d8f1cd86badf64fe226b5f5bf2faf81b027058",
+  "basis": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -353,7 +353,9 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Die amtlichen Originalaufnahmen der eingerichteten Haltestellen, insbesondere Niederried Dorf, zeigen den jeweiligen Haltestellennamen, das Kallnacher Wappen und den Marti-Schriftzug. Die Tabelle ist ein gesonderter Aushang. Eine eigenständige nummerierte Linienplakette lässt sich auch in der Originalauflösung nicht belegen. Hellblau mit dunklem Blau aus dem aktuellen Fahrgastflyer bleibt die Schätzung; die technische Netzgrafik zeichnet die Verbindung rot.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
+      "latest_supplemental_findings": "Der Libero-Gesamtplan führt Kerzers–Golaten als schwarzen Abschnitt mit Weiterführung in Richtung Wileroltigen. Kallnach liegt in diesem Ausschnitt separat an der Bahnstrecke. Die Fahrplanauskunft zeigt am 28. Dezember in Golaten den 540 von Ernst Marti. Die zeitgleichen Stichproben der PostAuto-Linie 551 umgehen Golaten. Dies entspricht dem in der Gemeindevorlage festgehaltenen Wegfall der früheren PostAuto-Bedienung. Der Frimobil-Ausschnitt erfasst Kerzers und die angrenzenden Linien. Eine eigene Darstellung für den vollständigen Bürgerbus Kallnach–Golaten–Kerzers fehlt in den acht geprüften Plänen."
     },
     {
       "operator": "637",
@@ -1302,7 +1304,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-16"
       },
-      "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet."
+      "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
+      "latest_supplemental_findings": "Der Libero-Gesamtplan zeigt im Emmental mehrere schwarze Netzabschnitte und die Halte Biglen, Arnisäge, Landiswil, Moosegg, Emmenmatt und Langnau. Der gerenderte Bereich enthält keine eigene Nummer oder durchgehende Farbdarstellung für die historische Verbindung 272. Die Dokumentation des Trägervereins bleibt die Grundlage für die bisherige Schätzung aus der tatsächlichen Fahrzeugdarstellung."
     },
     {
       "operator": "797",

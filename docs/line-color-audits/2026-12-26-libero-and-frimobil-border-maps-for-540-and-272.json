@@ -1,0 +1,748 @@
+{
+  "checked_at": "2026-12-26T18:50:58+01:00",
+  "review_baseline": "12d8f1cd86badf64fe226b5f5bf2faf81b027058",
+  "timetable_year": 2027,
+  "purpose": "Linienzeichen und Liniengeometrie auf den offiziellen Tarifgrenzkarten von Libero, Frimobil und TPF abgleichen.",
+  "public_indices": [
+    "https://www.mylibero.ch/de/zonenplan/biel",
+    "https://www.mylibero.ch/de/zonenplan/bern",
+    "https://frimobil.ch/plans-de-zones",
+    "https://www.tpf.ch/fr/horaires-et-reseaux/plans-du-reseau/reseaux-tpf"
+  ],
+  "method": "Die Original-PDFs wurden auf die exakten öffentlichen Nummern durchsucht. An den relevanten Endpunkten wurden die Netzstriche separat gerendert und mit der amtlichen Haltefolge verglichen. Die gleichnamige Ortsangabe Niederried ausserhalb des Kallnach-Ausschnitts wurde geografisch ausgeschlossen.",
+  "official_maps": [
+    {
+      "label": "Libero Lyss 2027",
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/LNP-Lyss-2027_0.pdf",
+      "content_sha256": "75eca9d6959790ac4a310fd8b0a5abf3a412debc18588f2f7b7084d39e7620f8",
+      "http_status": 200,
+      "bytes": 1626113,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            1207.6,
+            858.9
+          ],
+          "place_hits": {
+            "540": [
+              "Kerzers"
+            ],
+            "272": []
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "zeitweise verkehrende Buslinie",
+            "regelmässig verkehrende Buslinie",
+            "©Gültig ab 15.12.2024"
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "Libero Bielersee 2027",
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/LNP-Bielersee-2027_0.pdf",
+      "content_sha256": "b33222e7c10f16f7aad99c7b23fc3d772e478b823859c46db3b6ada16edcde66",
+      "http_status": 200,
+      "bytes": 1991527,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            1190.6,
+            841.9
+          ],
+          "place_hits": {
+            "540": [
+              "Kallnach",
+              "Kerzers"
+            ],
+            "272": []
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "©Gültig ab / Valable à partir du",
+            "Zeitweise verkehrende Buslinie",
+            "LIBERO-Fahrausweise gültig."
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "Libero Frienisberg 2027",
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/LNP-Frienisberg-2027_0.pdf",
+      "content_sha256": "a29dc02024937af6f59e5eff38f0fb73a62f70250132903bf14f456076c56c06",
+      "http_status": 200,
+      "bytes": 1963809,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            1190.6,
+            841.9
+          ],
+          "place_hits": {
+            "540": [
+              "Kallnach",
+              "Kerzers"
+            ],
+            "272": []
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "©Gültig ab 13.12.2026"
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "Libero Bern West 2027",
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/LNP-Bern-West-2027_0.pdf",
+      "content_sha256": "19af22d2f3e158db445d782917c1d07854f99dd0fc053c318191b0582de68c89",
+      "http_status": 200,
+      "bytes": 1984945,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            1190.6,
+            841.9
+          ],
+          "place_hits": {
+            "540": [
+              "Kerzers"
+            ],
+            "272": []
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "©Gültig ab 13.12.2026"
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "Libero Langnau 2027",
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/LNP-Langnau-2027_0.pdf",
+      "content_sha256": "8c87fde2c177bb81e6208fd9c53c93d5f542fc1925a9f8d248fa5f09e707c11e",
+      "http_status": 200,
+      "bytes": 2029016,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            1190.6,
+            841.9
+          ],
+          "place_hits": {
+            "540": [],
+            "272": [
+              "Langnau",
+              "Emmenmatt",
+              "Landiswil",
+              "Biglen"
+            ]
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "©Gültig ab 13.12.2026",
+            "zeitweise verkehrende Buslinie",
+            "Fahrausweise sind nicht gültig"
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "Libero Gesamtzonenplan 2027",
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/Libero-Gesamtzonenplan-2027_0.pdf",
+      "content_sha256": "3c58ab1fd6829d87e1d435c5fc1d75aca9d957fc4797a154314bfc2ee2608ff9",
+      "http_status": 200,
+      "bytes": 2010231,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            1190.6,
+            1683.8
+          ],
+          "place_hits": {
+            "540": [
+              "Kallnach",
+              "Niederried",
+              "Golaten",
+              "Kerzers"
+            ],
+            "272": [
+              "Langnau",
+              "Emmenmatt",
+              "Moosegg",
+              "Landiswil",
+              "Arni",
+              "Biglen"
+            ]
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "Gurtenbahn: nur Abo gültig",
+            "nur Abo gültig",
+            "©Gültig ab / Valable à partir du 13.12.2026",
+            "nur Abo gültig",
+            "LIBERO-Fahrausweise gültig."
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "2027_PLAN_FRIMOBIL.pdf",
+      "url": "https://frimobil.ch/fileadmin/user_upload/public/Plan_de_zones/2027_PLAN_FRIMOBIL.pdf",
+      "content_sha256": "5345d27c017da6fb72f4521efc4ccd32e04967659f73d7fa51477ca604658c4d",
+      "http_status": 200,
+      "bytes": 821623,
+      "pages": [
+        {
+          "page": 1,
+          "area": [
+            0.0,
+            0.0,
+            892.9,
+            1190.6
+          ],
+          "place_hits": {
+            "540": [
+              "Kerzers"
+            ],
+            "272": []
+          },
+          "symbol_hits": {
+            "540": 0,
+            "272": 0
+          },
+          "scope_lines": [
+            "Gültig ab 13.12.2026",
+            "Für Reisen innerhalb der blauen Zonen sind die Frimobil-Fahrausweise nicht gültig."
+          ],
+          "number_marks": []
+        }
+      ]
+    },
+    {
+      "label": "Plan%20des%20bus%20r%C3%A9gionaux.pdf",
+      "url": "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires%20et%20plans/Plans%20du%20r%C3%A9seau/2027/Plan%20des%20bus%20r%C3%A9gionaux.pdf",
+      "content_sha256": "9411c09931e7bba1a9c379b6b8b9a002851333bcb3bf976a707dd2883c23aedd",
+      "http_status": 200,
+      "bytes": 2694359,
+      "pages": []
+    }
+  ],
+  "rendered_region_540": {
+    "libero": {
+      "url": "https://www.mylibero.ch/sites/default/files/2026-12/Libero-Gesamtzonenplan-2027_0.pdf",
+      "sha256": "3c58ab1fd6829d87e1d435c5fc1d75aca9d957fc4797a154314bfc2ee2608ff9",
+      "page": 1,
+      "clip": [
+        199.62527465820312,
+        502.07135009765625,
+        366.1402893066406,
+        658.8604125976562
+      ],
+      "nearby_names": {
+        "Kallnach": [
+          [
+            299.7942810058594,
+            542.0713500976562,
+            324.1402893066406,
+            555.4553833007812
+          ]
+        ],
+        "Niederried": [],
+        "Golaten": [
+          [
+            315.29669189453125,
+            609.3051147460938,
+            338.0537109375,
+            622.6891479492188
+          ]
+        ],
+        "Kerzers": [
+          [
+            235.62527465820312,
+            611.4763793945312,
+            256.457275390625,
+            624.8604125976562
+          ]
+        ],
+        "Fräschels": [
+          [
+            279.56427001953125,
+            561.2793579101562,
+            305.8702392578125,
+            574.6633911132812
+          ]
+        ],
+        "Müntschemier": [
+          [
+            240.98191833496094,
+            587.4854125976562,
+            281.8829040527344,
+            600.8694458007812
+          ]
+        ]
+      }
+    },
+    "frimobil": {
+      "url": "https://frimobil.ch/fileadmin/user_upload/public/Plan_de_zones/2027_PLAN_FRIMOBIL.pdf",
+      "sha256": "5345d27c017da6fb72f4521efc4ccd32e04967659f73d7fa51477ca604658c4d",
+      "page": 1,
+      "clip": [
+        568.5255737304688,
+        105.03543090820312,
+        754.79345703125,
+        253.23208618164062
+      ],
+      "nearby_names": {
+        "Kallnach": [],
+        "Niederried": [],
+        "Golaten": [],
+        "Kerzers": [
+          [
+            648.5255737304688,
+            175.03543090820312,
+            669.79345703125,
+            183.23208618164062
+          ]
+        ],
+        "Fräschels": [
+          [
+            661.3016967773438,
+            138.16104125976562,
+            688.4342651367188,
+            146.35769653320312
+          ]
+        ],
+        "Müntschemier": [
+          [
+            577.4457397460938,
+            143.80105590820312,
+            617.733642578125,
+            151.99771118164062
+          ]
+        ]
+      }
+    }
+  },
+  "rendered_region_272": {
+    "url": "https://www.mylibero.ch/sites/default/files/2026-12/Libero-Gesamtzonenplan-2027_0.pdf",
+    "content_sha256": "3c58ab1fd6829d87e1d435c5fc1d75aca9d957fc4797a154314bfc2ee2608ff9",
+    "crops": {
+      "272": {
+        "clip": [
+          635.8226928710938,
+          592.5962524414062,
+          866.9535522460938,
+          712.9325561523438
+        ],
+        "stop_label_bounds": {
+          "Langnau": [
+            [
+              814.7591552734375,
+              674.543212890625,
+              840.9535522460938,
+              687.9325561523438
+            ]
+          ],
+          "Emmenmatt": [
+            [
+              735.9246215820312,
+              665.5443115234375,
+              770.5537109375,
+              678.9283447265625
+            ]
+          ],
+          "Moosegg": [
+            [
+              728.91357421875,
+              629.3071899414062,
+              755.4785766601562,
+              642.6912231445312
+            ]
+          ],
+          "Landiswil": [
+            [
+              690.8965454101562,
+              617.5962524414062,
+              717.7141723632812,
+              630.9802856445312
+            ]
+          ],
+          "Biglen": [
+            [
+              661.8226928710938,
+              669.2052612304688,
+              679.7426147460938,
+              682.5892944335938
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "additional_timetable_sources": {
+    "checked_at": "2026-12-26T18:49:51+01:00",
+    "samples": [
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Golaten%2C+Dorf&datetime=2026-12-28+06%3A00&limit=28",
+        "date": "2026-12-28 06:00",
+        "requested_stop": "Golaten, Dorf",
+        "sha256": "561f1b9c000ce6bc3fa977308dc45b06a51154a24c815997b31966539138aabe",
+        "stop": {
+          "id": "8587802",
+          "name": "Golaten, Dorf"
+        },
+        "public_bus_course_count": 24,
+        "observed_bus_lines": [
+          "540"
+        ],
+        "relevant_course_examples": [
+          {
+            "name": "052301",
+            "number": "540",
+            "category": "B",
+            "operator": "Ernst Marti AG",
+            "to": "Kerzers, Bahnhof",
+            "trip": {
+              "id": ".ojp-92-540-A.1.TA.10.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T06:30:00+0100",
+            "stops": [
+              "Golaten, Dorf",
+              "Kerzers, Schwimmbad",
+              "Kerzers, Bahnhof"
+            ]
+          },
+          {
+            "name": "052300",
+            "number": "540",
+            "category": "B",
+            "operator": "Ernst Marti AG",
+            "to": "Kallnach, Bahnhof",
+            "trip": {
+              "id": ".ojp-92-540-A.1.TA.24.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T06:52:00+0100",
+            "stops": [
+              "Golaten, Dorf",
+              "Golaten, Lache",
+              "Niederried b. K., Bodenacher",
+              "Niederried b. Kallnach, Dorf",
+              "Kallnach, Krosenrain",
+              "Kallnach, Buttenrain",
+              "Kallnach, Mitteldorf",
+              "Kallnach, Bahnhof"
+            ]
+          }
+        ]
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Golaten%2C+Dorf&datetime=2026-12-28+12%3A00&limit=20",
+        "date": "2026-12-28 12:00",
+        "requested_stop": "Golaten, Dorf",
+        "sha256": "0d1fd87032479bf5f79b3a3fb2b42669e6ab4784ed992e5ba90900af25fa2865",
+        "stop": {
+          "id": "8587802",
+          "name": "Golaten, Dorf"
+        },
+        "public_bus_course_count": 20,
+        "observed_bus_lines": [
+          "540"
+        ],
+        "relevant_course_examples": [
+          {
+            "name": "052311",
+            "number": "540",
+            "category": "B",
+            "operator": "Ernst Marti AG",
+            "to": "Kerzers, Bahnhof",
+            "trip": {
+              "id": ".ojp-92-540-A.1.TA.4.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T12:30:00+0100",
+            "stops": [
+              "Golaten, Dorf",
+              "Kerzers, Schwimmbad",
+              "Kerzers, Bahnhof"
+            ]
+          },
+          {
+            "name": "052310",
+            "number": "540",
+            "category": "B",
+            "operator": "Ernst Marti AG",
+            "to": "Kallnach, Bahnhof",
+            "trip": {
+              "id": ".ojp-92-540-A.1.TA.14.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T12:52:00+0100",
+            "stops": [
+              "Golaten, Dorf",
+              "Golaten, Lache",
+              "Niederried b. K., Bodenacher",
+              "Niederried b. Kallnach, Dorf",
+              "Kallnach, Krosenrain",
+              "Kallnach, Buttenrain",
+              "Kallnach, Mitteldorf",
+              "Kallnach, Bahnhof"
+            ]
+          }
+        ]
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=G%C3%BCmmenen%2C+Bahnhof&datetime=2026-12-28+12%3A00&limit=26",
+        "date": "2026-12-28 12:00",
+        "requested_stop": "Gümmenen, Bahnhof",
+        "sha256": "5e07b7684fbbbb163a0bfd0b05c05659c551e2d03ae50f55d35f8b3df15e13f5",
+        "stop": {
+          "id": "8571453",
+          "name": "Gümmenen, Bahnhof"
+        },
+        "public_bus_course_count": 26,
+        "observed_bus_lines": [
+          "520",
+          "548",
+          "550",
+          "551"
+        ],
+        "relevant_course_examples": [
+          {
+            "name": "055115",
+            "number": "551",
+            "category": "B",
+            "operator": "PAG",
+            "to": "Kerzers, Bahnhof",
+            "trip": {
+              "id": ".ojp-96-889.1.TA.31.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T12:28:00+0100",
+            "stops": [
+              "Gümmenen, Bahnhof",
+              "Rizenbach, Ofenhausstrasse",
+              "Rizenbach, Lerchenhubel",
+              "Biberen, Bernstrasse",
+              "Ferenbalm, Dorf",
+              "Ferenbalm, Rütimatt",
+              "Ferenbalm, Jerisberghof",
+              "Ferenbalm, Jerisberg",
+              "Gurbrü, Schulhaus",
+              "Wileroltigen, Kindergarten",
+              "Wileroltigen, Mösli",
+              "Wileroltigen, Dorf",
+              "Kerzers, Schwimmbad",
+              "Kerzers, Reservoirweg",
+              "Kerzers, Alte Oele"
+            ]
+          }
+        ]
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Kallnach%2C+Bahnhof&datetime=2026-12-28+06%3A11&limit=18",
+        "date": "2026-12-28 06:11",
+        "requested_stop": "Kallnach, Bahnhof",
+        "sha256": "b3bbe4c23463915e7c444713fe4d9f237d0db63e3d3bf903fc3b1e9c8497a3a8",
+        "stop": {
+          "id": "8580935",
+          "name": "Kallnach, Bahnhof"
+        },
+        "public_bus_course_count": 13,
+        "observed_bus_lines": [
+          "361",
+          "540"
+        ],
+        "relevant_course_examples": [
+          {
+            "name": "052301",
+            "number": "540",
+            "category": "B",
+            "operator": "Ernst Marti AG",
+            "to": "Kerzers, Bahnhof",
+            "trip": {
+              "id": ".ojp-92-540-A.1.TA.10.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T06:20:00+0100",
+            "stops": [
+              "Kallnach, Bahnhof",
+              "Kallnach, Mitteldorf",
+              "Kallnach, Buttenrain",
+              "Kallnach, Krosenrain",
+              "Niederried b. Kallnach, Dorf",
+              "Niederried b. K., Bodenacher",
+              "Golaten, Lache",
+              "Golaten, Dorf",
+              "Kerzers, Schwimmbad",
+              "Kerzers, Bahnhof"
+            ]
+          }
+        ]
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Kerzers%2C+Bahnhof&datetime=2026-12-28+06%3A32&limit=35",
+        "date": "2026-12-28 06:32",
+        "requested_stop": "Kerzers, Bahnhof",
+        "sha256": "20227a56f73798e027f93a582c28f0d0ec3817b875603293abc60dad8416d8be",
+        "stop": {
+          "id": "8504782",
+          "name": "Kerzers, Bahnhof"
+        },
+        "public_bus_course_count": 35,
+        "observed_bus_lines": [
+          "122",
+          "540",
+          "551"
+        ],
+        "relevant_course_examples": [
+          {
+            "name": "052300",
+            "number": "540",
+            "category": "B",
+            "operator": "Ernst Marti AG",
+            "to": "Kallnach, Bahnhof",
+            "trip": {
+              "id": ".ojp-92-540-A.1.TA.24.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T06:45:00+0100",
+            "stops": [
+              "Kerzers, Bahnhof",
+              "Kerzers, Schwimmbad",
+              "Golaten, Dorf",
+              "Golaten, Lache",
+              "Niederried b. K., Bodenacher",
+              "Niederried b. Kallnach, Dorf",
+              "Kallnach, Krosenrain",
+              "Kallnach, Buttenrain",
+              "Kallnach, Mitteldorf",
+              "Kallnach, Bahnhof"
+            ]
+          },
+          {
+            "name": "055104",
+            "number": "551",
+            "category": "B",
+            "operator": "PAG",
+            "to": "Gümmenen, Bahnhof",
+            "trip": {
+              "id": ".ojp-96-889.1.TA.261.j27",
+              "date": "2026-12-28"
+            },
+            "departure": "2026-12-28T07:04:00+0100",
+            "stops": [
+              "Kerzers, Bahnhof",
+              "Kerzers, Käserei",
+              "Kerzers, Spittelgässli",
+              "Kerzers, Alte Oele",
+              "Kerzers, Reservoirweg",
+              "Kerzers, Schwimmbad",
+              "Wileroltigen, Dorf",
+              "Wileroltigen, Mösli",
+              "Wileroltigen, Kindergarten",
+              "Gurbrü, Schulhaus",
+              "Ferenbalm, Jerisberg",
+              "Ferenbalm, Jerisberghof",
+              "Ferenbalm, Rütimatt",
+              "Ferenbalm, Dorf",
+              "Biberen, Bernstrasse"
+            ]
+          }
+        ]
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Moosegg%2C+Hotel&datetime=2027-06-06+10%3A10&limit=12",
+        "date": "2027-06-06 10:10",
+        "requested_stop": "Moosegg, Hotel",
+        "sha256": "8d673de98d0c135630dc954e462af6e45b4e3a1e3685825fe3d91f91731ba9df",
+        "stop": {
+          "id": "8508774",
+          "name": "Moosegg, Hotel"
+        },
+        "public_bus_course_count": 0,
+        "observed_bus_lines": [],
+        "relevant_course_examples": []
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Langnau+i.E.%2C+Bahnhof&datetime=2027-06-06+10%3A10&limit=38",
+        "date": "2027-06-06 10:10",
+        "requested_stop": "Langnau i.E., Bahnhof",
+        "sha256": "52d9eba023f9d41e1ab3a96e9f07bce14effad941df56834ae7cad6fb5762903",
+        "stop": {
+          "id": "8576664",
+          "name": "Langnau i.E., Bahnhof"
+        },
+        "public_bus_course_count": 0,
+        "observed_bus_lines": [],
+        "relevant_course_examples": []
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Biglen%2C+Bahnhof&datetime=2027-06-06+14%3A00&limit=28",
+        "date": "2027-06-06 14:00",
+        "requested_stop": "Biglen, Bahnhof",
+        "sha256": "7ad99eaf7531fab62025c4c2d37f0dfc6e6df8fdb397825f540a7e255f567255",
+        "stop": {
+          "id": "8571748",
+          "name": "Biglen, Bahnhof"
+        },
+        "public_bus_course_count": 0,
+        "observed_bus_lines": [],
+        "relevant_course_examples": []
+      }
+    ]
+  },
+  "municipal_trial_approval": "https://kallnach.ch/assets/uploads/Dokumente/Botschaft-GV-28.11.2026.pdf",
+  "operator_current_272": "https://oldiepost.ch/",
+  "findings": {
+    "92-540-A-j27-1": "Der Libero-Gesamtplan führt Kerzers–Golaten als schwarzen Abschnitt mit Weiterführung in Richtung Wileroltigen. Kallnach liegt in diesem Ausschnitt separat an der Bahnstrecke. Die Fahrplanauskunft zeigt am 28. Dezember in Golaten den 540 von Ernst Marti. Die zeitgleichen Stichproben der PostAuto-Linie 551 umgehen Golaten. Dies entspricht dem in der Gemeindevorlage festgehaltenen Wegfall der früheren PostAuto-Bedienung. Der Frimobil-Ausschnitt erfasst Kerzers und die angrenzenden Linien. Eine eigene Darstellung für den vollständigen Bürgerbus Kallnach–Golaten–Kerzers fehlt in den acht geprüften Plänen.",
+    "92-272-B-j27-1": "Der Libero-Gesamtplan zeigt im Emmental mehrere schwarze Netzabschnitte und die Halte Biglen, Arnisäge, Landiswil, Moosegg, Emmenmatt und Langnau. Der gerenderte Bereich enthält keine eigene Nummer oder durchgehende Farbdarstellung für die historische Verbindung 272. Die Dokumentation des Trägervereins bleibt die Grundlage für die bisherige Schätzung aus der tatsächlichen Fahrzeugdarstellung."
+  },
+  "new_confirmed_palettes": 0,
+  "open_cases": 45,
+  "open_variants": 46
+}
