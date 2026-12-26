@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T02:07:56+01:00",
+  "generated_at": "2026-12-26T02:12:21+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "b85f53f19e6ac0e7bf3e1d794a9efaacdd1a376f",
-  "basis": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+  "based_on_review_commit": "6f7e1aaa91c38d84833c02934c9d404918adfb3b",
+  "basis": "docs/line-color-audits/2026-12-26-afa-kander-and-engstligental-numbered-plaques.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 282,
+  "confirmed_before_next_run": 286,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 66,
-  "open_route_count": 67,
-  "first_wave_cases": 66,
+  "open_case_count": 61,
+  "open_route_count": 62,
+  "first_wave_cases": 61,
   "reserve_cases": 0,
-  "existing_official_timetable_field_candidates": 35,
+  "existing_official_timetable_field_candidates": 31,
   "gtfs_classification": {
-    "übriger Linienbestand": 56,
+    "übriger Linienbestand": 51,
     "GTFS-Extraverkehr": 6,
     "GTFS-Ersatzverkehr": 4
   },
@@ -613,44 +613,6 @@
       "documented_obstacle": "Der Betreiber stellt den Urnerboden Sprinter mit eigenem grünen Schriftband und weissem Namen dar. Abfahrt Linthal 08.30 und Streckenname stimmen im Betreiberangebot und im gültigen Fahrplan überein. Das Foto zeigt ein seitlich am Fahrzeug angebrachtes Zeichen des Angebots. Das Paar bleibt bis zum Nachweis einer Nummernplakette als Schätzung geführt."
     },
     {
-      "operator": "7038",
-      "mode": "715",
-      "line": "231",
-      "open_routes": [
-        "92-231-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Autobusbetrieb LEE",
-      "status_by_route": {
-        "92-231-A-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-231-A-j27-1": {
-          "first": "20261213",
-          "last": "20271017",
-          "active_days": 263
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "31.231"
-      ],
-      "rank": 10,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30",
-        "season_trigger": "Sommerangebot vor dem Beginn am 15. Mai 2027 auf Fahrzeug und separate Linienplakette prüfen."
-      },
-      "documented_obstacle": "Die Skibusseite zeigt das rote Fahrzeug mit weissem Namenszug ELSIGEN-METSCH. Das gültige Feld 31.231 führt die Fahrt ab Frutigen um 08.35 Uhr und nennt für Winterskibus-Kurse dieselbe Buchungsnummer wie die bebilderte Seite. Rot mit Weiss ist die Schätzung für das gezeigte Winterangebot. Die Darstellung der Sommerkurse bleibt zu prüfen."
-    },
-    {
       "operator": "7070",
       "mode": "700",
       "line": "159",
@@ -678,7 +640,7 @@
       "official_timetable_fields": [
         "31.159"
       ],
-      "rank": 11,
+      "rank": 10,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
       "next_review": {
@@ -715,7 +677,7 @@
       "official_timetable_fields": [
         "90.591"
       ],
-      "rank": 12,
+      "rank": 11,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
       "next_review": {
@@ -752,7 +714,7 @@
       "official_timetable_fields": [
         "90.591"
       ],
-      "rank": 13,
+      "rank": 12,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
       "next_review": {
@@ -789,7 +751,7 @@
       "official_timetable_fields": [
         "60.318"
       ],
-      "rank": 14,
+      "rank": 13,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
       "next_review": {
@@ -828,7 +790,7 @@
         "12.258"
       ],
       "documented_obstacle": "Der aktuelle Verbier-Winterfahrplan bezeichnet den Lunabus Val de Bagnes in sehr dunkler Schrift auf weissem Grund. Abfahrten, Abschnitt und Namensdarstellung passen zu 258. Die farbigen Plaketten im benachbarten Abschnitt gehören zu einem anderen Ortsangebot. Die benannte Darstellung liefert eine Schätzung für 258, für die eigene Nummernpalette fehlt weiterhin ein Beleg.",
-      "rank": 15,
+      "rank": 14,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
       "next_review": {
@@ -864,7 +826,7 @@
       "official_timetable_fields": [
         "60.619"
       ],
-      "rank": 16,
+      "rank": 15,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
       "next_review": {
@@ -902,7 +864,7 @@
         "https://passepartout.ch/wp-content/uploads/2026/12/Agglo_Luzern_A4_quer_26-web-4.pdf",
         "https://passepartout.ch/wp-content/uploads/2026/12/Liniennetz_und_Tarifzonen_Detailliert_Passepartout_A0_26-print-ohne-EZ.pdf"
       ],
-      "rank": 17,
+      "rank": 16,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
       "next_review": {
@@ -937,7 +899,7 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 18,
+      "rank": 17,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -972,7 +934,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 19,
+      "rank": 18,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
       "next_review": {
@@ -1006,7 +968,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 20,
+      "rank": 19,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
       "next_review": {
@@ -1043,7 +1005,7 @@
       "official_timetable_fields": [
         "12.641"
       ],
-      "rank": 21,
+      "rank": 20,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
       "next_review": {
@@ -1080,7 +1042,7 @@
       "official_timetable_fields": [
         "60.391"
       ],
-      "rank": 22,
+      "rank": 21,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
       "next_review": {
@@ -1117,7 +1079,7 @@
       "official_timetable_fields": [
         "90.593"
       ],
-      "rank": 23,
+      "rank": 22,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -1155,7 +1117,7 @@
         "115",
         "116"
       ],
-      "rank": 24,
+      "rank": 23,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
       "next_review": {
@@ -1192,84 +1154,12 @@
         "115",
         "116"
       ],
-      "rank": 25,
+      "rank": 24,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-09"
-      }
-    },
-    {
-      "operator": "602",
-      "mode": "700",
-      "line": "233",
-      "open_routes": [
-        "92-233-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bergbahnen Adelboden AG",
-      "status_by_route": {
-        "92-233-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-233-A-j27-1": {
-          "first": "20270612",
-          "last": "20271024",
-          "active_days": 135
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.233"
-      ],
-      "rank": 26,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-22"
-      }
-    },
-    {
-      "operator": "602",
-      "mode": "700",
-      "line": "234",
-      "open_routes": [
-        "92-234-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bergbahnen Adelboden AG",
-      "status_by_route": {
-        "92-234-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-234-A-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.234"
-      ],
-      "rank": 27,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
       }
     },
     {
@@ -1300,7 +1190,7 @@
       "official_timetable_fields": [
         "90.619"
       ],
-      "rank": 28,
+      "rank": 25,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -1335,7 +1225,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 29,
+      "rank": 26,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -1370,7 +1260,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 30,
+      "rank": 27,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -1405,7 +1295,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 31,
+      "rank": 28,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -1441,7 +1331,7 @@
       "official_timetable_fields": [
         "12.580"
       ],
-      "rank": 32,
+      "rank": 29,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
       "next_review": {
@@ -1449,43 +1339,6 @@
         "not_before": "2027-05-30"
       },
       "documented_obstacle": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu."
-    },
-    {
-      "operator": "7025",
-      "mode": "700",
-      "line": "240",
-      "open_routes": [
-        "92-240-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Busbetrieb Kandersteg - Gasterntal",
-      "status_by_route": {
-        "92-240-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-240-j27-1": {
-          "first": "20270529",
-          "last": "20271003",
-          "active_days": 128
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.240"
-      ],
-      "rank": 33,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-08"
-      },
-      "documented_obstacle": "Auf den Bildern der Kander-Reisen-Streckenseite tragen zwei Busse die Frontbeschriftung Gasterntal auf Weiss. Die Vordergrundfarbe des deutlicher lesbaren Schilds ist im Foto dunkel rotbraun. Das amtliche Feld 31.240 und der KISC-Fahrgastlink bestätigen den benannten Bus von Kandersteg nach Selden. Das Foto gibt eine begründbare Schätzung. Die numerische Plakette 240 und eine Farbvorlage für den aktuellen Wagen stehen aus."
     },
     {
       "operator": "7049",
@@ -1515,7 +1368,7 @@
       "official_timetable_fields": [
         "30.616"
       ],
-      "rank": 34,
+      "rank": 30,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -1551,7 +1404,7 @@
       "official_timetable_fields": [
         "90.188"
       ],
-      "rank": 35,
+      "rank": 31,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
       "next_review": {
@@ -1587,7 +1440,7 @@
       "official_timetable_fields": [
         "2246"
       ],
-      "rank": 36,
+      "rank": 32,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
       "next_review": {
@@ -1624,7 +1477,7 @@
       "official_timetable_fields": [
         "90.592"
       ],
-      "rank": 37,
+      "rank": 33,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -1661,7 +1514,7 @@
       "official_timetable_fields": [
         "30.272"
       ],
-      "rank": 38,
+      "rank": 34,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -1698,7 +1551,7 @@
       "existing_map_candidates": [
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-vereinfacht.pdf"
       ],
-      "rank": 39,
+      "rank": 35,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
       "next_review": {
@@ -1731,7 +1584,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 40,
+      "rank": 36,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
       "next_review": {
@@ -1766,7 +1619,7 @@
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
       "documented_obstacle": "Die offiziellen SBB-Ausgaben 2026 und 2027 verwenden das weisse S42-Zeichen mit schwarzer Nummer. Die beiden SOB-Sonderkurse besitzen dieselbe öffentliche Kennung und enthalten neun Halte des zusammenhängenden SBB-Laufs. Der direkte Nachweis im Fahrgastzeichen dieser beiden Sonderkurse ist noch offen. Weiss und Schwarz sind deshalb als wahrscheinlichste Darstellung vermerkt.",
-      "rank": 41,
+      "rank": 37,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -1800,7 +1653,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 42,
+      "rank": 38,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
       "next_review": {
@@ -1834,7 +1687,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 43,
+      "rank": 39,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
       "next_review": {
@@ -1875,7 +1728,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 44,
+      "rank": 40,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -1922,7 +1775,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 45,
+      "rank": 41,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -1968,7 +1821,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 46,
+      "rank": 42,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2007,7 +1860,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 47,
+      "rank": 43,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
       "next_review": {
@@ -2041,7 +1894,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 48,
+      "rank": 44,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
       "next_review": {
@@ -2075,7 +1928,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 49,
+      "rank": 45,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
       "next_review": {
@@ -2083,39 +1936,6 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Die begründete Darstellung ist aus der Fahrgastinformation abgeleitet. Der amtliche Nachweis einer festen Linienplakette steht aus."
-    },
-    {
-      "operator": "603",
-      "mode": "700",
-      "line": "233",
-      "open_routes": [
-        "92-233-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bergbahnen Adelboden AG",
-      "status_by_route": {
-        "92-233-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-233-B-j27-1": {
-          "first": "20270612",
-          "last": "20271024",
-          "active_days": 135
-        }
-      },
-      "priority_score": 0,
-      "rank": 50,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-22"
-      }
     },
     {
       "operator": "792",
@@ -2142,7 +1962,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 51,
+      "rank": 46,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
       "next_review": {
@@ -2176,7 +1996,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 52,
+      "rank": 47,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
       "next_review": {
@@ -2214,7 +2034,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 53,
+      "rank": 48,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2257,7 +2077,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 54,
+      "rank": 49,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2300,7 +2120,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 55,
+      "rank": 50,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
       "next_review": {
@@ -2341,7 +2161,7 @@
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
       "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
-      "rank": 56,
+      "rank": 51,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
       "next_review": {
@@ -2378,7 +2198,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 57,
+      "rank": 52,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2416,7 +2236,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 58,
+      "rank": 53,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2451,7 +2271,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 59,
+      "rank": 54,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -2485,7 +2305,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 60,
+      "rank": 55,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -2520,7 +2340,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 61,
+      "rank": 56,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2554,7 +2374,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 62,
+      "rank": 57,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2587,7 +2407,7 @@
         }
       },
       "priority_score": -4,
-      "rank": 63,
+      "rank": 58,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
       "next_review": {
@@ -2621,7 +2441,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 64,
+      "rank": 59,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -2655,7 +2475,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 65,
+      "rank": 60,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
       "next_review": {
@@ -2696,7 +2516,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 66,
+      "rank": 61,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
       "next_review": {

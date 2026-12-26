@@ -1,0 +1,1828 @@
+{
+  "checked_at": "2026-12-26T02:12:21+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 13163,
+  "active_review_time_seconds": null,
+  "review_baseline": "6f7e1aaa91c38d84833c02934c9d404918adfb3b",
+  "previous_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Fünf aktuelle GTFS-Varianten mit den nummerierten Plaketten des amtlich verlinkten Regionalplans Kander- und Engstligental abgeglichen.",
+    "Zwei Varianten der durchgehenden öffentlichen Linie 233 über Amt, tatsächliches Transportunternehmen, Fahrtziel und identische Kursnummer demselben Wochenfall zugeordnet."
+  ],
+  "summary": {
+    "initial_cases": 66,
+    "initial_variants": 67,
+    "variants_with_new_operator_evidence": 5,
+    "new_confirmed_color_cases": 4,
+    "closed_queue_records": 5,
+    "new_estimates": 0,
+    "open_cases": 61,
+    "open_variants": 62,
+    "active_fallback_counts": {
+      "estimated": 46,
+      "default": 16
+    },
+    "weekly_confirmed": 286,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "routes": [
+        "92-231-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "routes": [
+        "92-233-A-j27-1"
+      ],
+      "same_counted_case_as": "2027 Bergbahnen Adelboden AG / Portenier | Bus | 233"
+    },
+    {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "routes": [
+        "92-234-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "routes": [
+        "92-240-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "routes": [
+        "92-233-B-j27-1"
+      ],
+      "same_counted_case_as": "2027 Bergbahnen Adelboden AG / Portenier | Bus | 233"
+    }
+  ],
+  "route_changes": {
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "before": {
+        "line": "231",
+        "status": "estimated",
+        "colors": [
+          "#B42529",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "231",
+        "status": "official_badge",
+        "colors": [
+          "#9C9E9D",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#B42529",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/Skibus-3.avif",
+        "document_sha256": "b0b61776071bb4eafe684a3463b82a71986f4b2d2712ce3e37a2bd78282255d2",
+        "operator": "7038",
+        "mode": "715",
+        "line": "231",
+        "route_id": "92-231-A-j27-1",
+        "placement": {
+          "documented_vehicle_text": "ELSIGEN-METSCH",
+          "sample_px": [
+            300,
+            976,
+            624,
+            1088
+          ],
+          "chromatic_samples": 23798,
+          "current_winter_departure": "Frutigen, Bahnhof 08:35",
+          "annual_field": "31.231",
+          "seasonal_limit": "Die öffentlich bebilderte Betreiberseite beschreibt den Winter-Skibus."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://kander-reisen.ch/busbetrieb/elsigen-metsch",
+            "status": 200,
+            "sha256": "8787a28d9a23a299382295bc4254207decb1d66a211725a38f37fb4c15ddba63"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.231.pdf",
+            "status": 200,
+            "sha256": "9c9a2f981f61bea4c255f0fccfea6fcd5011d96e78ea05202f21c4226f04747e"
+          },
+          {
+            "url": "https://elsigen-metsch.ch/anreisewinter/",
+            "status": 200,
+            "sha256": "7bb3e8d1ad4dd31ff98f319340223dfd6e12485561ceeca5959ae5a1c9c4fd0b"
+          }
+        ],
+        "method": "Die Skibusseite zeigt das rote Fahrzeug mit weissem Namenszug ELSIGEN-METSCH. Das gültige Feld 31.231 führt die Fahrt ab Frutigen um 08.35 Uhr und nennt für Winterskibus-Kurse dieselbe Buchungsnummer wie die bebilderte Seite. Rot mit Weiss ist die Schätzung für das gezeigte Winterangebot. Die Darstellung der Sommerkurse bleibt zu prüfen.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271017",
+          "active_days": 263
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-231-A.1.TA.10.j27",
+            "course": "231",
+            "departure": "2026-12-26T08:35:00+01:00",
+            "station": "Frutigen, Bahnhof",
+            "destination": "Achseten, Höchst/Skilift",
+            "stops": [
+              "Frutigen, Bahnhof",
+              "Frutigen, Marktplatz",
+              "Achseten, Höchst/Skilift"
+            ]
+          },
+          {
+            "trip": ".ojp-92-231-A.1.TA.20.j27",
+            "course": "232",
+            "departure": "2026-12-26T10:15:00+01:00",
+            "station": "Achseten, Höchst/Skilift",
+            "destination": "Frutigen, Bahnhof",
+            "stops": [
+              "Achseten, Höchst/Skilift",
+              "Achseten, Elsigbach/Luftseilb.",
+              "Frutigen, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/Skibus-3.avif",
+        "document_sha256": "b0b61776071bb4eafe684a3463b82a71986f4b2d2712ce3e37a2bd78282255d2",
+        "operator": "7038",
+        "mode": "715",
+        "line": "231",
+        "route_id": "92-231-A-j27-1",
+        "placement": {
+          "documented_vehicle_text": "ELSIGEN-METSCH",
+          "sample_px": [
+            300,
+            976,
+            624,
+            1088
+          ],
+          "chromatic_samples": 23798,
+          "current_winter_departure": "Frutigen, Bahnhof 08:35",
+          "annual_field": "31.231",
+          "seasonal_limit": "Die öffentlich bebilderte Betreiberseite beschreibt den Winter-Skibus."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://kander-reisen.ch/busbetrieb/elsigen-metsch",
+            "status": 200,
+            "sha256": "8787a28d9a23a299382295bc4254207decb1d66a211725a38f37fb4c15ddba63"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.231.pdf",
+            "status": 200,
+            "sha256": "9c9a2f981f61bea4c255f0fccfea6fcd5011d96e78ea05202f21c4226f04747e"
+          },
+          {
+            "url": "https://elsigen-metsch.ch/anreisewinter/",
+            "status": 200,
+            "sha256": "7bb3e8d1ad4dd31ff98f319340223dfd6e12485561ceeca5959ae5a1c9c4fd0b"
+          }
+        ],
+        "method": "Die Skibusseite zeigt das rote Fahrzeug mit weissem Namenszug ELSIGEN-METSCH. Das gültige Feld 31.231 führt die Fahrt ab Frutigen um 08.35 Uhr und nennt für Winterskibus-Kurse dieselbe Buchungsnummer wie die bebilderte Seite. Rot mit Weiss ist die Schätzung für das gezeigte Winterangebot. Die Darstellung der Sommerkurse bleibt zu prüfen.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271017",
+          "active_days": 263
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-231-A.1.TA.10.j27",
+            "course": "231",
+            "departure": "2026-12-26T08:35:00+01:00",
+            "station": "Frutigen, Bahnhof",
+            "destination": "Achseten, Höchst/Skilift",
+            "stops": [
+              "Frutigen, Bahnhof",
+              "Frutigen, Marktplatz",
+              "Achseten, Höchst/Skilift"
+            ]
+          },
+          {
+            "trip": ".ojp-92-231-A.1.TA.20.j27",
+            "course": "232",
+            "departure": "2026-12-26T10:15:00+01:00",
+            "station": "Achseten, Höchst/Skilift",
+            "destination": "Frutigen, Bahnhof",
+            "stops": [
+              "Achseten, Höchst/Skilift",
+              "Achseten, Elsigbach/Luftseilb.",
+              "Frutigen, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_current_numbered_regional_network_badge",
+        "url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+        "document_sha256": "b8fd08eda8dc82cfbc4128dcac9d4d2123c14af187c7e9f005c47f65f7e82ca0",
+        "operator": "7038",
+        "mode": "715",
+        "line": "231",
+        "route_id": "92-231-A-j27-1",
+        "placement": {
+          "label": "231",
+          "regional_network": "Kander- und Engstligental",
+          "source_valid_from": "2026-12-13",
+          "matched_route_variant": "Achseten Kirche – Elsigbach – Höchst; Winterfahrten mit Verlängerung ab bzw. bis Frutigen",
+          "marked_official_number_boxes": [
+            {
+              "line": "231",
+              "clip": [
+                478.43280029296875,
+                410.25982666015625,
+                502.7746887207031,
+                438.5116271972656
+              ],
+              "label_box": [
+                484.43280029296875,
+                416.25982666015625,
+                496.7746887207031,
+                432.5116271972656
+              ],
+              "palette": {
+                "#FFFFFF": 26628,
+                "#9C9E9D": 5694,
+                "#11120C": 461,
+                "#EBEBEB": 105,
+                "#D7D8D7": 102,
+                "#D0D1D1": 73,
+                "#E4E5E4": 71,
+                "#FDFDFD": 47,
+                "#B4B6B5": 41,
+                "#EDEDED": 25,
+                "#E1E1E0": 24,
+                "#747571": 23
+              }
+            }
+          ],
+          "number_box_foreground": "#FFFFFF",
+          "chosen_number_box_background": "#9C9E9D",
+          "operator_references_in_current_public_timetable": [
+            "Autobusbetrieb LEE",
+            "Luftseilbahn Elsigenalpbahnen AG"
+          ],
+          "selected_matching_timetable_rows": [
+            "Fahrplan 31.231 Winter 2026/27, Kurs 231, Frutigen Bahnhof 08:35",
+            "Fahrplan 31.231 Winter 2026/27, Kurs 232, Achseten Höchst/Skilift 10:15"
+          ],
+          "line_geometry_used_only_for_route_assignment": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.231.pdf",
+            "sha256": "9c9a2f981f61bea4c255f0fccfea6fcd5011d96e78ea05202f21c4226f04747e"
+          }
+        ],
+        "method": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 231 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Fahrplanfeld 31.231 belegt den gemeinsamen Linienweg und die aktuelle Winterverlängerung bis Frutigen. Die Nummernplakette zeigt Weiss auf Grau. Der frühere rote Schätzwert stammte von der Lackierung des Winterskibusses.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271017",
+          "active_days": 263
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-231-A.1.TA.10.j27",
+            "course": "231",
+            "departure": "2026-12-26T08:35:00+01:00",
+            "station": "Frutigen, Bahnhof",
+            "destination": "Achseten, Höchst/Skilift",
+            "stops": [
+              "Frutigen, Bahnhof",
+              "Frutigen, Marktplatz",
+              "Achseten, Höchst/Skilift"
+            ]
+          },
+          {
+            "trip": ".ojp-92-231-A.1.TA.20.j27",
+            "course": "232",
+            "departure": "2026-12-26T10:15:00+01:00",
+            "station": "Achseten, Höchst/Skilift",
+            "destination": "Frutigen, Bahnhof",
+            "stops": [
+              "Achseten, Höchst/Skilift",
+              "Achseten, Elsigbach/Luftseilb.",
+              "Frutigen, Bahnhof"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-13",
+            "2027-10-17"
+          ]
+        ]
+      }
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "before": {
+        "line": "233",
+        "status": "default"
+      },
+      "after": {
+        "line": "233",
+        "status": "official_badge",
+        "colors": [
+          "#ACA700",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_current_numbered_regional_network_badge",
+        "url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+        "document_sha256": "b8fd08eda8dc82cfbc4128dcac9d4d2123c14af187c7e9f005c47f65f7e82ca0",
+        "operator": "602",
+        "mode": "700",
+        "line": "233",
+        "route_id": "92-233-A-j27-1",
+        "placement": {
+          "label": "233",
+          "regional_network": "Kander- und Engstligental",
+          "source_valid_from": "2026-12-13",
+          "matched_route_variant": "Adelboden Post – Gilbach des Alpes, erstes Teilstück der öffentlichen Sommerlinie Adelboden – Gilbach – Geils",
+          "marked_official_number_boxes": [
+            {
+              "line": "233",
+              "clip": [
+                323.8584289550781,
+                473.8412780761719,
+                351.15423583984375,
+                498.0251159667969
+              ],
+              "label_box": [
+                329.8584289550781,
+                479.8412780761719,
+                345.15423583984375,
+                492.0251159667969
+              ],
+              "palette": {
+                "#FFFFFF": 14423,
+                "#ACA700": 5049,
+                "#82003C": 4362,
+                "#615C00": 4261,
+                "#A3BAC3": 1176,
+                "#11120C": 781,
+                "#86823B": 157,
+                "#D3DEE2": 143,
+                "#50504C": 120,
+                "#DFDFDE": 116,
+                "#B5688B": 100,
+                "#CECB68": 100
+              }
+            },
+            {
+              "line": "233",
+              "clip": [
+                320.00738525390625,
+                767.7098999023438,
+                344.19122314453125,
+                795.0057373046875
+              ],
+              "label_box": [
+                326.00738525390625,
+                773.7098999023438,
+                338.19122314453125,
+                789.0057373046875
+              ],
+              "palette": {
+                "#FFFFFF": 19301,
+                "#ACA700": 6804,
+                "#F59800": 3333,
+                "#11120C": 661,
+                "#9C9E9D": 470,
+                "#FCE6C3": 177,
+                "#B0AC0E": 128,
+                "#BAB62C": 119,
+                "#B1AC10": 71,
+                "#C7C454": 68,
+                "#D2D077": 56,
+                "#C4C04A": 55
+              }
+            }
+          ],
+          "number_box_foreground": "#FFFFFF",
+          "chosen_number_box_background": "#ACA700",
+          "operator_references_in_current_public_timetable": [
+            "Bergbahnen Adelboden AG",
+            "E. PORTENIER, AG"
+          ],
+          "selected_matching_timetable_rows": [
+            "Kurs 83 am 12. Juni 2027, Adelboden Post 08:35",
+            "Kurs 84 am 12. Juni 2027, Gilbach des Alpes 09:06"
+          ],
+          "line_geometry_used_only_for_route_assignment": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.233.pdf",
+            "sha256": "8183a24f4405dc20aec9fc5b67b80b1d0311bbc5e1f8bdb6bb62b4f5ea3b05a7"
+          }
+        ],
+        "method": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 233 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Der Kurswechsel zwischen den Datensätzen 602 und 603 erfolgt am selben Halt Gilbach. Der amtliche Fahrplan führt beide Teilstücke mit derselben Kursnummer als durchgehende Fahrt der Linie 233.",
+        "service_days": {
+          "first": "20270612",
+          "last": "20271024",
+          "active_days": 135
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-233-A.1.TA.7.j27",
+            "course": "83",
+            "departure": "2027-06-12T08:35:00+02:00",
+            "station": "Adelboden, Post",
+            "destination": "Adelboden, Gilbach des Alpes",
+            "stops": [
+              "Adelboden, Post",
+              "Adelboden, Gilbach des Alpes"
+            ]
+          },
+          {
+            "trip": ".ojp-92-233-A.1.TA.14.j27",
+            "course": "84",
+            "departure": "2027-06-12T09:06:00+02:00",
+            "station": "Adelboden, Gilbach des Alpes",
+            "destination": "Adelboden, Post",
+            "stops": [
+              "Adelboden, Gilbach des Alpes",
+              "Adelboden, Post"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2027-06-12",
+            "2027-10-24"
+          ]
+        ]
+      }
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "before": {
+        "line": "234",
+        "status": "default"
+      },
+      "after": {
+        "line": "234",
+        "status": "official_badge",
+        "colors": [
+          "#F59800",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_current_numbered_regional_network_badge",
+        "url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+        "document_sha256": "b8fd08eda8dc82cfbc4128dcac9d4d2123c14af187c7e9f005c47f65f7e82ca0",
+        "operator": "602",
+        "mode": "700",
+        "line": "234",
+        "route_id": "92-234-A-j27-1",
+        "placement": {
+          "label": "234",
+          "regional_network": "Kander- und Engstligental",
+          "source_valid_from": "2026-12-13",
+          "matched_route_variant": "Gilbach des Alpes – Bergläger – Geils; eigener Winterverkehr",
+          "marked_official_number_boxes": [
+            {
+              "line": "234",
+              "clip": [
+                333.57391357421875,
+                588.6508178710938,
+                357.8697509765625,
+                615.9466552734375
+              ],
+              "label_box": [
+                339.57391357421875,
+                594.6508178710938,
+                351.8697509765625,
+                609.9466552734375
+              ],
+              "palette": {
+                "#FFFFFF": 19675,
+                "#F59800": 6042,
+                "#ACA700": 3536,
+                "#11120C": 700,
+                "#9C9E9D": 627,
+                "#F9C877": 182,
+                "#CECB68": 164,
+                "#FCE6C3": 99,
+                "#60605C": 74,
+                "#CFCFCE": 73,
+                "#FDF1DD": 69,
+                "#FBD599": 68
+              }
+            },
+            {
+              "line": "234",
+              "clip": [
+                335.2135009765625,
+                767.7098999023438,
+                359.50933837890625,
+                795.0057373046875
+              ],
+              "label_box": [
+                341.2135009765625,
+                773.7098999023438,
+                353.50933837890625,
+                789.0057373046875
+              ],
+              "palette": {
+                "#FFFFFF": 21550,
+                "#F59800": 7096,
+                "#ACA700": 2437,
+                "#11120C": 284,
+                "#FCE6C3": 178,
+                "#F9C877": 137,
+                "#B0AC0E": 124,
+                "#FACF88": 71,
+                "#FEF8EE": 69,
+                "#C4C04A": 54,
+                "#BFC0BE": 38,
+                "#6F706C": 37
+              }
+            }
+          ],
+          "number_box_foreground": "#FFFFFF",
+          "chosen_number_box_background": "#F59800",
+          "operator_references_in_current_public_timetable": [
+            "Bergbahnen Adelboden AG",
+            "E. PORTENIER, AG"
+          ],
+          "selected_matching_timetable_rows": [
+            "Kurs 1 am 26. Dezember 2026, Gilbach des Alpes 08:45",
+            "Kurs 2 am 26. Dezember 2026, Geils 08:30"
+          ],
+          "line_geometry_used_only_for_route_assignment": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.234.pdf",
+            "sha256": "2b046c19e713846ec6cef2530acf66c91f9c716ae78b73decafd113f2e0ca4af"
+          }
+        ],
+        "method": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 234 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Der amtliche Winterfahrplan und die orange Nummernplakette bei Gilbach und Geils stimmen für den konkreten Winterverkehr überein. Die Sommerlinie 233 ist im selben Netzplan separat mit der olivgrünen Nummer eingezeichnet.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-234-A.1.TA.31.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Adelboden, Geils",
+            "destination": "Adelboden, Gilbach des Alpes",
+            "stops": [
+              "Adelboden, Geils",
+              "Adelboden, Bergläger",
+              "Adelboden, Gilbach des Alpes"
+            ]
+          },
+          {
+            "trip": ".ojp-92-234-A.1.TA.17.j27",
+            "course": "1",
+            "departure": "2026-12-26T08:45:00+01:00",
+            "station": "Adelboden, Gilbach des Alpes",
+            "destination": "Adelboden, Geils",
+            "stops": [
+              "Adelboden, Gilbach des Alpes",
+              "Adelboden, Bergläger",
+              "Adelboden, Geils"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-13",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "before": {
+        "line": "240",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#846871"
+        ]
+      },
+      "after": {
+        "line": "240",
+        "status": "official_badge",
+        "colors": [
+          "#F59800",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#846871"
+      ],
+      "before_evidence": {
+        "type": "estimated_from_named_vehicle_destination_panel",
+        "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/gasterntal_006.avif",
+        "document_sha256": "5aaf6e1cf56db27ede024c8144c35e6b0a2604fc6a4f28083bb2aa247c2e70bc",
+        "operator": "7025",
+        "mode": "700",
+        "line": "240",
+        "route_id": "92-240-j27-1",
+        "placement": {
+          "photo_size": [
+            800,
+            800
+          ],
+          "front_label": "Gasterntal",
+          "foreground_sample_bbox": [
+            471,
+            359,
+            700,
+            402
+          ],
+          "foreground_sample_median": "#846871",
+          "physical_background": "Weisse Beschriftungsfläche auf zwei Fahrzeugen der Strecke."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/gasterntal_005.avif",
+            "sha256": "d4085d1ebce6f423290149c96ca2b073b2bc3dc495f5f524e4af2563fe8ae34a"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.240.pdf",
+            "sha256": "0cd402626e1bdf5f6ff6ffc6b44d589bf87ca884a98bf742810e27ef8c6c3de4"
+          },
+          {
+            "url": "https://www.kisc.ch/programme-adventure/bus-selden",
+            "sha256": "ce758712f593ad3ab56647759be6f938dd1f41e947fa8998165bc8602b90dd1f"
+          },
+          {
+            "url": "https://kander-reisen.ch/busbetrieb/kandersteg-gasterntal/",
+            "sha256": "7b536f26fbf418442f134adf83ab99654965bb83d3b97a70c994c2509acc6aa7"
+          }
+        ],
+        "method": "Auf den Bildern der Kander-Reisen-Streckenseite tragen zwei Busse die Frontbeschriftung Gasterntal auf Weiss. Die Vordergrundfarbe des deutlicher lesbaren Schilds ist im Foto dunkel rotbraun. Das amtliche Feld 31.240 und der KISC-Fahrgastlink bestätigen den benannten Bus von Kandersteg nach Selden. Das Foto gibt eine begründbare Schätzung. Die numerische Plakette 240 und eine Farbvorlage für den aktuellen Wagen stehen aus.",
+        "service_days": {
+          "first": "20270529",
+          "last": "20271003",
+          "active_days": 128
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-240.1.TA.4.j27",
+            "course": "3",
+            "departure": "2027-05-29T08:50:00+02:00",
+            "station": "Kandersteg, Bahnhof",
+            "destination": "Selden, Gasthaus Steinbock",
+            "stops": [
+              "Kandersteg, Bahnhof",
+              "Kandersteg, Kasernement Bären",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Selden, Gasthaus Steinbock"
+            ]
+          },
+          {
+            "trip": ".ojp-92-240.1.TA.8.j27",
+            "course": "4",
+            "departure": "2027-05-29T09:10:00+02:00",
+            "station": "Selden, Gasthaus Steinbock",
+            "destination": "Kandersteg, Bahnhof",
+            "stops": [
+              "Selden, Gasthaus Steinbock",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Kandersteg, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_from_named_vehicle_destination_panel",
+        "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/gasterntal_006.avif",
+        "document_sha256": "5aaf6e1cf56db27ede024c8144c35e6b0a2604fc6a4f28083bb2aa247c2e70bc",
+        "operator": "7025",
+        "mode": "700",
+        "line": "240",
+        "route_id": "92-240-j27-1",
+        "placement": {
+          "photo_size": [
+            800,
+            800
+          ],
+          "front_label": "Gasterntal",
+          "foreground_sample_bbox": [
+            471,
+            359,
+            700,
+            402
+          ],
+          "foreground_sample_median": "#846871",
+          "physical_background": "Weisse Beschriftungsfläche auf zwei Fahrzeugen der Strecke."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/gasterntal_005.avif",
+            "sha256": "d4085d1ebce6f423290149c96ca2b073b2bc3dc495f5f524e4af2563fe8ae34a"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.240.pdf",
+            "sha256": "0cd402626e1bdf5f6ff6ffc6b44d589bf87ca884a98bf742810e27ef8c6c3de4"
+          },
+          {
+            "url": "https://www.kisc.ch/programme-adventure/bus-selden",
+            "sha256": "ce758712f593ad3ab56647759be6f938dd1f41e947fa8998165bc8602b90dd1f"
+          },
+          {
+            "url": "https://kander-reisen.ch/busbetrieb/kandersteg-gasterntal/",
+            "sha256": "7b536f26fbf418442f134adf83ab99654965bb83d3b97a70c994c2509acc6aa7"
+          }
+        ],
+        "method": "Auf den Bildern der Kander-Reisen-Streckenseite tragen zwei Busse die Frontbeschriftung Gasterntal auf Weiss. Die Vordergrundfarbe des deutlicher lesbaren Schilds ist im Foto dunkel rotbraun. Das amtliche Feld 31.240 und der KISC-Fahrgastlink bestätigen den benannten Bus von Kandersteg nach Selden. Das Foto gibt eine begründbare Schätzung. Die numerische Plakette 240 und eine Farbvorlage für den aktuellen Wagen stehen aus.",
+        "service_days": {
+          "first": "20270529",
+          "last": "20271003",
+          "active_days": 128
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-240.1.TA.4.j27",
+            "course": "3",
+            "departure": "2027-05-29T08:50:00+02:00",
+            "station": "Kandersteg, Bahnhof",
+            "destination": "Selden, Gasthaus Steinbock",
+            "stops": [
+              "Kandersteg, Bahnhof",
+              "Kandersteg, Kasernement Bären",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Selden, Gasthaus Steinbock"
+            ]
+          },
+          {
+            "trip": ".ojp-92-240.1.TA.8.j27",
+            "course": "4",
+            "departure": "2027-05-29T09:10:00+02:00",
+            "station": "Selden, Gasthaus Steinbock",
+            "destination": "Kandersteg, Bahnhof",
+            "stops": [
+              "Selden, Gasthaus Steinbock",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Kandersteg, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_current_numbered_regional_network_badge",
+        "url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+        "document_sha256": "b8fd08eda8dc82cfbc4128dcac9d4d2123c14af187c7e9f005c47f65f7e82ca0",
+        "operator": "7025",
+        "mode": "700",
+        "line": "240",
+        "route_id": "92-240-j27-1",
+        "placement": {
+          "label": "240",
+          "regional_network": "Kander- und Engstligental",
+          "source_valid_from": "2026-12-13",
+          "matched_route_variant": "Kandersteg Bahnhof – Kasernement Bären – Neubrücke/Waldhaus – Selden Gasthaus Steinbock",
+          "marked_official_number_boxes": [
+            {
+              "line": "240",
+              "clip": [
+                806.0275268554688,
+                753.5184936523438,
+                830.3546142578125,
+                780.8143310546875
+              ],
+              "label_box": [
+                812.0275268554688,
+                759.5184936523438,
+                824.3546142578125,
+                774.8143310546875
+              ],
+              "palette": {
+                "#FFFFFF": 24547,
+                "#F59800": 6782,
+                "#11120C": 214,
+                "#F8C165": 57,
+                "#FCE0B4": 55,
+                "#F6A41D": 51,
+                "#FCE8C8": 33,
+                "#FEF8F0": 29,
+                "#F59A05": 29,
+                "#F7B343": 27,
+                "#FEFDFC": 19,
+                "#F59B08": 17
+              }
+            },
+            {
+              "line": "240",
+              "clip": [
+                706.1447143554688,
+                507.4129638671875,
+                730.4718017578125,
+                534.7088012695312
+              ],
+              "label_box": [
+                712.1447143554688,
+                513.4129638671875,
+                724.4718017578125,
+                528.7088012695312
+              ],
+              "palette": {
+                "#FFFFFF": 18991,
+                "#F59800": 6820,
+                "#82003C": 2941,
+                "#11120C": 1654,
+                "#20211C": 147,
+                "#FAD496": 125,
+                "#FBDAA5": 123,
+                "#F0E1E8": 122,
+                "#30312C": 120,
+                "#646561": 109,
+                "#3A3B36": 107,
+                "#F7B343": 83
+              }
+            }
+          ],
+          "number_box_foreground": "#FFFFFF",
+          "chosen_number_box_background": "#F59800",
+          "operator_references_in_current_public_timetable": [
+            "Busbetrieb Kandersteg - Gasterntal",
+            "Kander-Reisen"
+          ],
+          "selected_matching_timetable_rows": [
+            "Fahrplan 31.240 Sommer 2027, Kurs 3, Kandersteg Bahnhof 08:50",
+            "Fahrplan 31.240 Sommer 2027, Kurs 4, Selden Gasthaus Steinbock 09:10"
+          ],
+          "line_geometry_used_only_for_route_assignment": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.240.pdf",
+            "sha256": "0cd402626e1bdf5f6ff6ffc6b44d589bf87ca884a98bf742810e27ef8c6c3de4"
+          }
+        ],
+        "method": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 240 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Die farbige Plakette steht an beiden Enden der Verbindung. Die Betreiberangaben und die Abfahrten im Jahresfahrplan stimmen mit der verwendeten Routenkennung überein.",
+        "service_days": {
+          "first": "20270529",
+          "last": "20271003",
+          "active_days": 128
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-240.1.TA.4.j27",
+            "course": "3",
+            "departure": "2027-05-29T08:50:00+02:00",
+            "station": "Kandersteg, Bahnhof",
+            "destination": "Selden, Gasthaus Steinbock",
+            "stops": [
+              "Kandersteg, Bahnhof",
+              "Kandersteg, Kasernement Bären",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Selden, Gasthaus Steinbock"
+            ]
+          },
+          {
+            "trip": ".ojp-92-240.1.TA.8.j27",
+            "course": "4",
+            "departure": "2027-05-29T09:10:00+02:00",
+            "station": "Selden, Gasthaus Steinbock",
+            "destination": "Kandersteg, Bahnhof",
+            "stops": [
+              "Selden, Gasthaus Steinbock",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Kandersteg, Bahnhof"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2027-05-29",
+            "2027-10-03"
+          ]
+        ]
+      }
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "before": {
+        "line": "233",
+        "status": "default"
+      },
+      "after": {
+        "line": "233",
+        "status": "official_badge",
+        "colors": [
+          "#ACA700",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_current_numbered_regional_network_badge",
+        "url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+        "document_sha256": "b8fd08eda8dc82cfbc4128dcac9d4d2123c14af187c7e9f005c47f65f7e82ca0",
+        "operator": "603",
+        "mode": "700",
+        "line": "233",
+        "route_id": "92-233-B-j27-1",
+        "placement": {
+          "label": "233",
+          "regional_network": "Kander- und Engstligental",
+          "source_valid_from": "2026-12-13",
+          "matched_route_variant": "Gilbach des Alpes – Bergläger – Geils, zweites Teilstück der öffentlichen Sommerlinie Adelboden – Gilbach – Geils",
+          "marked_official_number_boxes": [
+            {
+              "line": "233",
+              "clip": [
+                323.8584289550781,
+                473.8412780761719,
+                351.15423583984375,
+                498.0251159667969
+              ],
+              "label_box": [
+                329.8584289550781,
+                479.8412780761719,
+                345.15423583984375,
+                492.0251159667969
+              ],
+              "palette": {
+                "#FFFFFF": 14423,
+                "#ACA700": 5049,
+                "#82003C": 4362,
+                "#615C00": 4261,
+                "#A3BAC3": 1176,
+                "#11120C": 781,
+                "#86823B": 157,
+                "#D3DEE2": 143,
+                "#50504C": 120,
+                "#DFDFDE": 116,
+                "#B5688B": 100,
+                "#CECB68": 100
+              }
+            },
+            {
+              "line": "233",
+              "clip": [
+                320.00738525390625,
+                767.7098999023438,
+                344.19122314453125,
+                795.0057373046875
+              ],
+              "label_box": [
+                326.00738525390625,
+                773.7098999023438,
+                338.19122314453125,
+                789.0057373046875
+              ],
+              "palette": {
+                "#FFFFFF": 19301,
+                "#ACA700": 6804,
+                "#F59800": 3333,
+                "#11120C": 661,
+                "#9C9E9D": 470,
+                "#FCE6C3": 177,
+                "#B0AC0E": 128,
+                "#BAB62C": 119,
+                "#B1AC10": 71,
+                "#C7C454": 68,
+                "#D2D077": 56,
+                "#C4C04A": 55
+              }
+            }
+          ],
+          "number_box_foreground": "#FFFFFF",
+          "chosen_number_box_background": "#ACA700",
+          "operator_references_in_current_public_timetable": [
+            "Bergbahnen Adelboden AG",
+            "E. PORTENIER, AG"
+          ],
+          "selected_matching_timetable_rows": [
+            "Kurs 83 am 12. Juni 2027, Gilbach des Alpes 08:42",
+            "Kurs 84 am 12. Juni 2027, Geils 08:55"
+          ],
+          "line_geometry_used_only_for_route_assignment": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.233.pdf",
+            "sha256": "8183a24f4405dc20aec9fc5b67b80b1d0311bbc5e1f8bdb6bb62b4f5ea3b05a7"
+          }
+        ],
+        "method": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 233 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Die Plaketten bei Adelboden Post und Adelboden Geils haben dieselbe Farbgestaltung. Die zwei amtlichen Datensätze teilen Ausführung, öffentliche Nummer und Farbdarstellung. Sie werden einmal zum Wochenziel gezählt.",
+        "service_days": {
+          "first": "20270612",
+          "last": "20271024",
+          "active_days": 135
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-233-B.1.TA.5.j27",
+            "course": "83",
+            "departure": "2027-06-12T08:42:00+02:00",
+            "station": "Adelboden, Gilbach des Alpes",
+            "destination": "Adelboden, Geils",
+            "stops": [
+              "Adelboden, Gilbach des Alpes",
+              "Adelboden, Bergläger",
+              "Adelboden, Geils"
+            ]
+          },
+          {
+            "trip": ".ojp-92-233-B.1.TA.13.j27",
+            "course": "84",
+            "departure": "2027-06-12T08:55:00+02:00",
+            "station": "Adelboden, Geils",
+            "destination": "Adelboden, Gilbach des Alpes",
+            "stops": [
+              "Adelboden, Geils",
+              "Adelboden, Bergläger",
+              "Adelboden, Gilbach des Alpes"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2027-06-12",
+            "2027-10-24"
+          ]
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 231 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Fahrplanfeld 31.231 belegt den gemeinsamen Linienweg und die aktuelle Winterverlängerung bis Frutigen. Die Nummernplakette zeigt Weiss auf Grau. Der frühere rote Schätzwert stammte von der Lackierung des Winterskibusses."
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 233 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Der Kurswechsel zwischen den Datensätzen 602 und 603 erfolgt am selben Halt Gilbach. Der amtliche Fahrplan führt beide Teilstücke mit derselben Kursnummer als durchgehende Fahrt der Linie 233."
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 234 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Der amtliche Winterfahrplan und die orange Nummernplakette bei Gilbach und Geils stimmen für den konkreten Winterverkehr überein. Die Sommerlinie 233 ist im selben Netzplan separat mit der olivgrünen Nummer eingezeichnet."
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 240 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Die farbige Plakette steht an beiden Enden der Verbindung. Die Betreiberangaben und die Abfahrten im Jahresfahrplan stimmen mit der verwendeten Routenkennung überein."
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle Netzplan Kander- und Engstligental weist der öffentlich nummerierten Linie 233 eine beschriftete Linienplakette zu. Hintergrund und Schrift wurden direkt an der gerenderten Plakette geprüft. Die Plaketten bei Adelboden Post und Adelboden Geils haben dieselbe Farbgestaltung. Die zwei amtlichen Datensätze teilen Ausführung, öffentliche Nummer und Farbdarstellung. Sie werden einmal zum Wochenziel gezählt."
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": "Aktueller Betreiberlinienplan, je Linie gerenderte Nummernplaketten und zugehörige amtliche Sommer- und Winterfahrpläne. Linienfahrten bei abweichender GTFS-Organisation anhand identischer Kursnummern und Umsteigehalte verbunden.",
+  "following_pass": [
+    "Zugängliche regionale Netzpläne weiterer kleiner Betreiber nach den exakten Jahresfahrplanfeldern suchen.",
+    "Die Darstellung von geplanten Zusatzkursen und Ersatzverkehren auf aktuellen Betreiberseiten prüfen."
+  ],
+  "validation": {
+    "npm_test": "passed",
+    "test_files": 8,
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "catalog_and_evidence_match_byte_for_byte": true,
+    "closed_queue_records": 5,
+    "new_unique_weekly_assignments": 4
+  }
+}
