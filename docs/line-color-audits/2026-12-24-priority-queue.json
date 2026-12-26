@@ -1490,7 +1490,7 @@
       ],
       "rank": 33,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-rhb-christmas-shuttle-official-operations-and-archive-review.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1498,9 +1498,17 @@
         "previous": {
           "reason": "need_passenger_symbol_or_untested_course_and_variant",
           "not_before": "2026-12-25"
+        },
+        "holiday_observation": {
+          "date": "2026-12-26",
+          "courses": [
+            "2141",
+            "2150"
+          ],
+          "check": "Vergleiche die öffentliche Darstellung und mögliche aktuelle Meldungen zur Linie 613 anhand der konkreten Festtagsabfahrten."
         }
       },
-      "documented_obstacle": "Der Kurs ist als EXT 38 bestätigt. Das angeforderte spezifische Piktogramm ext-38 hat in der Auskunft 0 Pixel Breite. Die RhB-Aushänge zeigen die Nummer 38 auf der Strecke, doch der geprüfte Zusatzkurs ist dort nicht eindeutig zuordenbar. Die bisherige Schätzung bleibt bestehen."
+      "documented_obstacle": "Die RhB bestätigt EXT 38 als testweisen Festtags-Shuttle Samedan–St. Moritz. Der amtliche Fahrplan führt die zehn Festtage erstmals im Archiv vom 15. Dezember; der Eintrag enthält zusätzlich vier Marathon-Kurse. Der reguläre IR 38 im offiziellen RhB-Plan ist orange. Eine konkrete Plakette des Zusatzkurses und ein kursgenauer Nachweis der bedingt ausfallenden Busfahrten 613 bleiben offen."
     },
     {
       "operator": "72",

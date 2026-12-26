@@ -1,0 +1,453 @@
+{
+  "checked_at": "2026-12-26T06:41:37+01:00",
+  "review_baseline": "0ba89f4ca9c356f211392fff398a2f86af694e42",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-val-surses-planned-bus-alpin-and-holiday-service-review.json",
+  "scope": "Amtlicher Nachweis des Festtagspendels, archivierte Kalender, Abgrenzung von regulärer IR 38 und Skimarathon.",
+  "summary": {
+    "open_cases": 51,
+    "open_variants": 52,
+    "weekly_confirmed": 295,
+    "new_confirmed_color_cases": 0
+  },
+  "case_checks": {
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "offering": "EXT",
+      "routes_and_courses_from_archive": {
+        "20261219": {
+          "routes": [
+            {
+              "route_id": "91-38-C-j27-1",
+              "agency_id": "72",
+              "route_short_name": "38",
+              "route_long_name": "",
+              "route_desc": "EXT",
+              "route_type": "117"
+            }
+          ],
+          "courses_by_day": {
+            "2026-12-25": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-26": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-27": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-28": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-29": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-30": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-31": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-01-01": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-01-02": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-01-03": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-03-14": [
+              "2103",
+              "2150",
+              "2154",
+              "2156"
+            ]
+          },
+          "crc32": {
+            "routes.txt": "da830e14",
+            "trips.txt": "7549596e",
+            "calendar.txt": "a7280eed",
+            "calendar_dates.txt": "8243d777"
+          }
+        },
+        "20261215": {
+          "routes": [
+            {
+              "route_id": "91-38-C-j27-1",
+              "agency_id": "72",
+              "route_short_name": "38",
+              "route_long_name": "",
+              "route_desc": "EXT",
+              "route_type": "117"
+            }
+          ],
+          "courses_by_day": {
+            "2026-12-25": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-26": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-27": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-28": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-29": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-30": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2026-12-31": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-01-01": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-01-02": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-01-03": [
+              "2141",
+              "2145",
+              "2149",
+              "2150",
+              "2153",
+              "2154",
+              "2157",
+              "2158",
+              "2161",
+              "2162",
+              "2166"
+            ],
+            "2027-03-14": [
+              "2103",
+              "2150",
+              "2154",
+              "2156"
+            ]
+          },
+          "source_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+          "crc32": {
+            "routes.txt": "9eaf9b87",
+            "trips.txt": "100fecf0",
+            "calendar.txt": "6538699b",
+            "calendar_dates.txt": "a8b95da6"
+          }
+        },
+        "20261210": {
+          "routes": [
+            {
+              "route_id": "91-38-C-j27-1",
+              "agency_id": "72",
+              "route_short_name": "38",
+              "route_long_name": "",
+              "route_desc": "EXT",
+              "route_type": "117"
+            }
+          ],
+          "courses_by_day": {
+            "2026-12-25": [],
+            "2026-12-26": [],
+            "2026-12-27": [],
+            "2026-12-28": [],
+            "2026-12-29": [],
+            "2026-12-30": [],
+            "2026-12-31": [],
+            "2027-01-01": [],
+            "2027-01-02": [],
+            "2027-01-03": [],
+            "2027-03-14": [
+              "2103",
+              "2150",
+              "2154",
+              "2156"
+            ]
+          },
+          "source_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/5e9c3651-d3c5-47de-bdb9-541160b81f0c/download/gtfs_fp2027_20261210.zip",
+          "crc32": {
+            "routes.txt": "b286925f",
+            "trips.txt": "84dcce80",
+            "calendar.txt": "78bec1fa",
+            "calendar_dates.txt": "2b7c4b67"
+          }
+        }
+      },
+      "latest_archive_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "operator_notice": {
+        "source": {
+          "url": "https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/dokumente/pdf/news/20261221_MM_Berninalinie_Massnahmen_Kundenlenkung.pdf",
+          "sha256": "2940c62029a249bc247e75610968cc6c5f6b2c1cb95b2bbfc26ce3a84820b526",
+          "pages": 2
+        },
+        "issuer": "Rhätische Bahn, Unternehmenskommunikation",
+        "issue_date": "2026-12-21",
+        "source_page": 2,
+        "finding": "Die RhB nennt testweise zusätzliche Shuttlezüge zwischen Samedan und St. Moritz vom 25. Dezember 2026 bis 3. Januar 2027 täglich von 14 bis 19 Uhr. Bahnergänzungsbusse der Linie 613 wenden bei stark stockendem Strassenverkehr vorzeitig in Samedan. Das Shuttle ist ein planmässiges Angebot zur Entlastung. Die Meldung benennt abgesehen von diesem bedingten Ausfall weder einen generellen Ausfall der Busse noch einzelne betroffene Kurse. Das RhB-Zeichen im Briefkopf gehört zum Herausgeber.",
+        "chronology": {
+          "first_archive_seen": "2026-12-15",
+          "operator_announcement": "2026-12-21",
+          "municipal_publication": "2026-12-23",
+          "first_service": "2026-12-25",
+          "last_service": "2027-01-03"
+        }
+      },
+      "separate_source_checks": {
+        "source": "https://www.gemeinde-stmoritz.ch/aktuelles/news/detail/massnahmen-zur-entlastung-der-berninalinie-und-der-strassen",
+        "sha256": "a02d6ed1580b4628873ae68811b22f2a8ae36ae6528ffef9796de790ee30f200",
+        "winter_timetable_booklet": {
+          "url": "https://engadinbus.ch/wp-content/uploads/2026/11/neu-261027-low-winterfahrplan-2026-27.pdf",
+          "sha256": "7bbdd1b3c2b196e234d264b027f835e884163c1c89fa8f59106928637f594864",
+          "original_pages_in_excerpt": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        "regular_rhb_map": {
+          "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/5KPMxhHde0uzbKKefpS2kI/f8cbe4d776827079456e32d256e4dc4d/261013_neu_rhb_linienplan_2026-27_quer_A4.pdf",
+          "sha256": "8994dc3d100df79c2e714c495e192070a83f2ecc660b87766c4b804fedc5266c"
+        },
+        "fixed_timetable_fields": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/940.pdf",
+            "sha256": "28c9341a8c62476a7acf4a9c671f8c2e8efbd0323738fb1f4af51465ae05d14a",
+            "pages": 11,
+            "exact_matches": {}
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/960.pdf",
+            "sha256": "424e3890b0e0ba8bd0779e7948e8eaf5812292533af586f4dc39129b410c078e",
+            "pages": 16,
+            "exact_matches": {}
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/90.731.pdf",
+            "sha256": "8903026750afb6a7c6443b93d6a035a1f7519f693a219b14311dced55e99103c",
+            "pages": 2,
+            "exact_matches": {}
+          }
+        ],
+        "findings": [
+          "Gemeinde St. Moritz bestätigt den Versuchsbetrieb für die Festtage. Der RhB-Netzplan ab 13. Dezember 2026 zeigt die reguläre IR 38 Chur–St. Moritz in Orange mit Weiss und die entsprechende Strecke in derselben Farbe. Der Sonderzug EXT 38 fehlt in der Legende.",
+          "Die aktuellen Jahresfahrplanfelder 940, 960 und 90.731 enthalten keine identische Kursnummer aus dem Festtagsangebot oder dessen Marathon-Verwendung. Feld 90.731 bezeichnet den Bernina Express Tirano–Lugano.",
+          "Die Broschüre von Engadin Mobil zeigt reguläre IR38-Züge und die Bahnergänzungsbusse der Linie 613. In den physischen PDF-Seiten 55–65 ist keiner der gesuchten EXT-38-Kurse aufgeführt.",
+          "Die Anreiseseite des Engadin Skimarathons führt die Saison 2027. Die PDF des Spezialfahrplans ist noch nicht verlinkt."
+        ],
+        "march_event_source": "https://engadin-skimarathon.ch/service/anreise"
+      },
+      "current_palette": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "short_term_replacement_rule": "Eine bedingte Strassenunterbrechung und ein planmässiger Entlastungszug sind belegt. Ob und welche 613-Fahrten auf dem Teilstück tatsächlich ausfallen, ist je Verkehrstag separat zu prüfen. Keine pauschale Neutralsetzung über beide Kalender des kombinierten GTFS-Eintrags.",
+      "status": "estimated"
+    }
+  },
+  "route_changes": {}
+}
