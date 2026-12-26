@@ -1,0 +1,826 @@
+{
+  "checked_at": "2026-12-26T03:06:11+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 16393,
+  "active_review_time_seconds": null,
+  "review_baseline": "57dde44a3e528b6727bb05a6671cc0adcbec0cc6",
+  "previous_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 56,
+    "initial_variants": 57,
+    "variants_with_new_operator_evidence": 2,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 1,
+    "open_cases": 56,
+    "open_variants": 57,
+    "active_fallback_counts": {
+      "estimated": 44,
+      "default": 13
+    },
+    "weekly_confirmed": 291,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "before": {
+        "line": "599",
+        "status": "default"
+      },
+      "after": {
+        "line": "599",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_shared_operator_booking_offer_and_calendar",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "599",
+        "route_id": "92-599-A-j27-1",
+        "placement": {
+          "public_line": "599",
+          "operator_feed_agency": "637",
+          "target_circuit": "Bivio, posta – Bivio, La Foppa Septimer",
+          "shared_service_id_2027": "TA+35000",
+          "shared_operating_period_inclusive": [
+            "2027-05-22",
+            "2027-10-17"
+          ],
+          "scheduled_operating_days": 134,
+          "catalog_sibling": "92-586-A-j27-1",
+          "direct_target_turns": [
+            {
+              "route": "92-599-A-j27-1",
+              "service": "TA+35000",
+              "course": "1",
+              "headsign": "Bivio, La Foppa Septimer",
+              "block": "",
+              "departure": "08:05:00",
+              "stop_code": "ch:1:sloid:9755:0:734921",
+              "trip_hints": "PH SB"
+            },
+            {
+              "route": "92-599-A-j27-1",
+              "service": "TA+35000",
+              "course": "2",
+              "headsign": "Bivio, posta",
+              "block": "",
+              "departure": "08:20:00",
+              "stop_code": "ch:1:sloid:12692",
+              "trip_hints": "PH SB"
+            }
+          ],
+          "direct_sibling_turns": [
+            {
+              "route": "92-586-A-j27-1",
+              "service": "TA+35000",
+              "course": "1",
+              "headsign": "Mulegns, Tga Val Faller",
+              "block": "",
+              "departure": "09:00:00",
+              "stop_code": "ch:1:sloid:9797:0:883183",
+              "trip_hints": "PH SB"
+            },
+            {
+              "route": "92-586-A-j27-1",
+              "service": "TA+35000",
+              "course": "2",
+              "headsign": "Mulegns, vischnanca",
+              "block": "",
+              "departure": "09:15:00",
+              "stop_code": "ch:1:sloid:12691",
+              "trip_hints": "PH SB"
+            }
+          ],
+          "named_vehicle_photo_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "marker_role": "Gelber Streifen in der veröffentlichten Wanderbus-Ankündigung"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/bivio/sommer",
+            "sha256": "3d97b4469ccd7ec64258ef651f7150ec87a1aacc78be9396fc3e3f9ea2ec052e",
+            "role": "Das Sommerportal von Bivio verweist für Wanderbusangebote auf dieselbe Darstellung von Val Surses."
+          },
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/ausflugsziele/tga-val-faller-haltestelle-bike-wanderbus",
+            "sha256": "6a9a001bb6f407405963c915cf9a69b097059930023ee78c92706391420dd009"
+          }
+        ],
+        "method": "Bivio-La Foppa und Mulegns-Val Faller haben im amtlichen Fahrplan denselben Sommerfahrkalender, denselben Tourismusbetreiber und dieselben Fahrthinweise. Das Sommerportal in Bivio verweist auf das gemeinsame Wanderbusangebot. Die Gelb-Schwarz-Schätzung für 599 stützt sich auf dieses Angebot und die veröffentlichte Gestaltung des verbundenen Pendeldiensts. Die Unterlagen weisen keine eigene Plakette für 599 aus.",
+        "service_days": {
+          "first": "20270522",
+          "last": "20271017",
+          "active_days": 134
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-599-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2027-05-22T08:05:00+02:00",
+            "station": "Bivio, posta",
+            "destination": "Bivio, La Foppa Septimer",
+            "stops": [
+              "Bivio, posta",
+              "Bivio, La Foppa Septimer"
+            ]
+          },
+          {
+            "trip": ".ojp-92-599-A.1.TA.2.j27",
+            "course": "2",
+            "departure": "2027-05-22T08:20:00+02:00",
+            "station": "Bivio, La Foppa Septimer",
+            "destination": "Bivio, posta",
+            "stops": [
+              "Bivio, La Foppa Septimer",
+              "Bivio, posta"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Bivio-La Foppa und Mulegns-Val Faller haben im amtlichen Fahrplan denselben Sommerfahrkalender, denselben Tourismusbetreiber und dieselben Fahrthinweise. Das Sommerportal in Bivio verweist auf das gemeinsame Wanderbusangebot. Die Gelb-Schwarz-Schätzung für 599 stützt sich auf dieses Angebot und die veröffentlichte Gestaltung des verbundenen Pendeldiensts. Die Unterlagen weisen keine eigene Plakette für 599 aus."
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://da80abdd-ba8e-457a-a310-70345b05368f.filesusr.com/ugd/d70145_8125a288c2b34b71a3525571ac50a5cb.pdf",
+            "sha256": "36adcfc6da41adc830fb7cda10b2c607d3d3a262bfc3aa8518fca6d8c4967bc5"
+          },
+          "finding": "Die zweite Originaldatei des Betreibers gilt für dieselbe Saison, 19.12.2026 bis 14.03.2027. Sie zeigt unverändert einen dunkleren Kopf für Hochsaison und Wochenende sowie einen helleren für die Zwischen­saison. Die gedruckten Kürzel Bus 1 und Bus 2 unterscheiden Fahrten innerhalb derselben Verbindung. Die Liniennummer 43 trägt in dieser Ausgabe keine separate Farbangabe."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "hrdf": {
+      "official_index": "https://data.opentransportdata.swiss/en/dataset/timetable-54-2027-hrdf",
+      "newer_download": "https://data.opentransportdata.swiss/dataset/d99dab43-e094-458d-8480-d4f622139cf4/resource/9f33c0a7-b7ba-428c-8b74-492766583eaa/download/oev_sammlung_ch_hrdf_5_40_41_2027_20261222_204454.zip",
+      "line_member_crc32": "89869571",
+      "earlier_line_member_crc32": "ca26caf6",
+      "line_identifiers_with_metadata_count": 454,
+      "line_rows_with_colour_and_metadata_delta_count": 20,
+      "open_line_number_coincidences_count": 20,
+      "nonmatching_colour_row": [
+        {
+          "line_internal_id": "0000058",
+          "key": [
+            "ch:1:slnid:1025408"
+          ],
+          "label": [
+            "38"
+          ],
+          "short": [
+            "38"
+          ],
+          "branch": [
+            "r.10.038"
+          ],
+          "operator_metadata": [
+            "000956017"
+          ],
+          "background": [
+            "#B58021"
+          ],
+          "foreground": [],
+          "description": [
+            "Renens VD gare - Temple de Broye"
+          ]
+        }
+      ],
+      "finding": "Das einzige Farbfeld zu einer noch offenen Liniennummer gehört zur Lausanner Linie 38 zwischen Renens und Temple de Broye. Die gleichlautende Bündner Zusatzliniennummer bezeichnet eine andere Verbindung."
+    }
+  },
+  "coverage_scope": "Amtliche Fahrkalender derselben Tourismusorganisation abgeglichen und neueste offizielle HAFAS-Linienfarbfelder gegen das Fahrplanjahr geprüft.",
+  "verification": {
+    "catalog_and_evidence_mirrors_identical": true,
+    "catalog_policy_integrity_and_rollback": "passed",
+    "unit_tests_passed": 50,
+    "syntax_checks": "passed",
+    "route_lookups_per_app": 4734,
+    "lookup_mismatches": 0,
+    "whitespace_check": "passed"
+  }
+}

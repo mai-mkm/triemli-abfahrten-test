@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T02:58:21+01:00",
+  "generated_at": "2026-12-26T03:06:11+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "4f9e59ca61c8bff4ca3d41891970e7a4add0a6f7",
-  "basis": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+  "based_on_review_commit": "57dde44a3e528b6727bb05a6671cc0adcbec0cc6",
+  "basis": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 291,
   "required_new_confirmations_at_next_run": 0,
@@ -1132,7 +1132,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-599-A-j27-1": "default"
+        "92-599-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1150,11 +1150,12 @@
       "source_bundle": "Busse Val Surses",
       "rank": 24,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
+      },
+      "documented_obstacle": "Bivio-La Foppa und Mulegns-Val Faller haben im amtlichen Fahrplan denselben Sommerfahrkalender, denselben Tourismusbetreiber und dieselben Fahrthinweise. Das Sommerportal in Bivio verweist auf das gemeinsame Wanderbusangebot. Die Gelb-Schwarz-Schätzung für 599 stützt sich auf dieses Angebot und die veröffentlichte Gestaltung des verbundenen Pendeldiensts. Die Unterlagen weisen keine eigene Plakette für 599 aus."
     },
     {
       "operator": "7005",
@@ -1751,7 +1752,7 @@
       "priority_score": 0,
       "rank": 40,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
