@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:38:19+01:00",
+  "generated_at": "2026-12-26T18:42:35+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "d6a8c9016b651de89c274d0f27ea4cf585b5fd8c",
-  "basis": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+  "based_on_review_commit": "1d5991fc33606e7ecb5cfad5498a4e40fc2cbe65",
+  "basis": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -928,7 +928,9 @@
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-10"
       },
-      "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
+      "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt R T2 9 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
     },
     {
       "operator": "371",
@@ -967,7 +969,9 @@
         "not_before": "2027-05-09"
       },
       "documented_obstacle": "Feld 116 und GTFS bestätigen vier Kursnummern an sechs Verkehrstagen. Das Originalangebot zeigt die genaue 10.40-Uhr-Fahrt ab Vevey als schwarze Schrift auf dem weissen Seitenhintergrund. Die gleichen Farben erscheinen bei den Tarifen und im Kalender. Ein eigenes Linienzeichen T3 steht aus.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt R T3 1716 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
     },
     {
       "operator": "617",
@@ -1146,7 +1150,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-30"
       },
-      "documented_obstacle": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu."
+      "documented_obstacle": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt T 580 58001 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
     },
     {
       "operator": "7052",
@@ -1449,7 +1455,9 @@
           "not_before": "2027-02-21"
         }
       },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 19 2618 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
     },
     {
       "operator": "72",
@@ -1594,7 +1602,9 @@
           "not_before": "2027-02-21"
         }
       },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 4 2907 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
     },
     {
       "operator": "104",
@@ -1628,7 +1638,9 @@
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-17"
       },
-      "documented_obstacle": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
+      "documented_obstacle": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt CC T7 71 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
     },
     {
       "operator": "160",
@@ -1662,7 +1674,9 @@
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-27"
       },
-      "documented_obstacle": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
+      "documented_obstacle": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt CC T1 325 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
     },
     {
       "operator": "3042",
@@ -1809,7 +1823,9 @@
           "not_before": "2027-02-21"
         }
       },
-      "documented_obstacle": "Der amtlich bestätigte Zusatzkurs 2981 ist in der SBB-Auskunft als EXT 15 bezeichnet. Die Grafik ist auch in den Fahrtdetails 0 Pixel breit. Der originale Marathonfahrplan 2027 ist weiterhin die priorisierte Quelle für diese konkrete Plakette."
+      "documented_obstacle": "Der amtlich bestätigte Zusatzkurs 2981 ist in der SBB-Auskunft als EXT 15 bezeichnet. Die Grafik ist auch in den Fahrtdetails 0 Pixel breit. Der originale Marathonfahrplan 2027 ist weiterhin die priorisierte Quelle für diese konkrete Plakette.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 15 2981 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
     },
     {
       "operator": "72",
@@ -1852,7 +1868,9 @@
           "not_before": "2027-02-21"
         }
       },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 2 2101 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403."
     },
     {
       "operator": "72",
@@ -1895,7 +1913,9 @@
           "not_before": "2027-02-21"
         }
       },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die Seite wurde erreicht. Innerhalb des Prüfintervalls wurde kein auswertbarer Ergebnisdatensatz empfangen."
     },
     {
       "operator": "773",
