@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T17:43:25+01:00",
+  "generated_at": "2026-12-26T17:57:45+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "18a15e4e67fe11bf56e92f673bfa03858e36a8e3",
-  "basis": "docs/line-color-audits/2026-12-26-raebwier-and-honegg-public-stop-photographs.json",
+  "based_on_review_commit": "09124edc4f846c7caa2c91f055c74b41ee13e780",
+  "basis": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-exact-operator-timetable-style.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 297,
   "required_new_confirmations_at_next_run": 0,
@@ -948,12 +948,13 @@
       ],
       "rank": 18,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-exact-operator-timetable-style.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-09"
       },
-      "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol."
+      "documented_obstacle": "Feld 116 und GTFS bestätigen vier Kursnummern an sechs Verkehrstagen. Das Originalangebot zeigt die genaue 10.40-Uhr-Fahrt ab Vevey als schwarze Schrift auf dem weissen Seitenhintergrund. Die gleichen Farben erscheinen bei den Tarifen und im Kalender. Ein eigenes Linienzeichen T3 steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json"
     },
     {
       "operator": "617",
