@@ -200,7 +200,81 @@
         }
       ]
     },
-    "coverage_limits": "Geprüft wurden die gespeicherten Linien- und Haltestellendaten. Der geänderte Gesamtfahrplan FPLAN wurde in diesem Arbeitsschritt nicht ausgewertet."
+    "coverage_limits": "Geprüft wurden die gespeicherten Linien- und Haltestellendaten. Der geänderte Gesamtfahrplan FPLAN wurde in diesem Arbeitsschritt nicht ausgewertet.",
+    "substantive_existing_line_field_changes_excluding_I": 0,
+    "additional_hrdf_identities_already_present_in_gtfs_20261219": {
+      "ch:1:slnid:1025105": {
+        "hrdf_line_record": {
+          "K": [
+            "ch:1:slnid:1025105"
+          ],
+          "N": [
+            "T 2792"
+          ],
+          "L": [
+            "T 2792"
+          ],
+          "R": [
+            "T f.2792"
+          ],
+          "D": [
+            "T Flumserberg Tannenboden - Maschgenkamm"
+          ]
+        },
+        "existing_gtfs_route": {
+          "route_id": "93-279-2-j27-1",
+          "agency_id": "265",
+          "route_short_name": "2792",
+          "route_long_name": "",
+          "route_desc": "GB",
+          "route_type": "1300"
+        },
+        "catalogue_record_both_apps": {
+          "line": "2792",
+          "status": "cableway_standard",
+          "colors": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      "ch:1:slnid:1025111": {
+        "hrdf_line_record": {
+          "K": [
+            "ch:1:slnid:1025111"
+          ],
+          "N": [
+            "T 2793"
+          ],
+          "L": [
+            "T 2793"
+          ],
+          "R": [
+            "T f.2793"
+          ],
+          "D": [
+            "T Flumserberg Tannenboden - Chrüz"
+          ]
+        },
+        "existing_gtfs_route": {
+          "route_id": "93-279-3-j27-1",
+          "agency_id": "265",
+          "route_short_name": "2793",
+          "route_long_name": "",
+          "route_desc": "SL",
+          "route_type": "1300"
+        },
+        "catalogue_record_both_apps": {
+          "line": "2793",
+          "status": "cableway_standard",
+          "colors": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      }
+    },
+    "gtfs_routes_member_crc32": "da830e14"
   },
   "previously_colored_records_with_changed_I_field": [
     {
@@ -1363,7 +1437,8 @@
     "archive_change": "Das amtliche HRDF-Paket vom 25. Dezember ist neuer als das bereits geprüfte Paket vom 22. Dezember. Die ZIP-Verzeichnisse wurden paarweise verglichen, die Linien- und Haltestellendateien gezielt per Bytebereich gelesen und gegen ihre Prüfsummen geprüft.",
     "actual_color_change_count": "Bei den zwanzig farbtragenden Linienzeilen mit geändertem Datensatz unterscheiden sich die I-Felder. Ihre F- und B-Farbwerte sind byteinhaltlich identisch. In den verbliebenen Fällen passt nur eine farbtragende Liniennummer. Sie gehört zum Lausanner Bus 38.",
     "rhb_line_38": "Der Hintergrund #B58021 ist über SLNID ch:1:slnid:1025408 und den Zweig r.10.038 bei Renens–Temple de Broye gebunden. Die als EXT geführten RhB-Kurse 38 fahren im Engadin. Der Lausanner Nachweis gibt keinen Farbwert für die RhB-Fahrgastplakette.",
-    "vbg_e": "In beiden veröffentlichten HRDF-Ausgaben ist der Stationscode 8575918 für Effretikon vorhanden. Oberkempttal 8595082 fehlt in BAHNHOF und METABHF. Das bestätigt die beobachtete Informationslücke in ZVV und Search.ch gegenüber den SBB-Soll-Einträgen. Aktueller Betrieb und eigene Plakette bleiben offen."
+    "vbg_e": "In beiden veröffentlichten HRDF-Ausgaben ist der Stationscode 8575918 für Effretikon vorhanden. Oberkempttal 8595082 fehlt in BAHNHOF und METABHF. Das bestätigt die beobachtete Informationslücke in ZVV und Search.ch gegenüber den SBB-Soll-Einträgen. Aktueller Betrieb und eigene Plakette bleiben offen.",
+    "new_hrdf_line_records": "Neu im HRDF-Linienanhang sind die beiden Flumserberger Seilbahnangebote 2792 und 2793. Beide stehen bereits im geprüften nationalen GTFS und in beiden gleichlautenden Katalogkopien auf Weiss mit Schwarz als cableway_standard."
   },
   "new_confirmed_palettes": 0
 }
