@@ -308,7 +308,7 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
@@ -608,7 +608,7 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -716,7 +716,7 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 12,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -750,7 +750,7 @@
       "priority_score": 3,
       "rank": 13,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1369,7 +1369,7 @@
       "priority_score": 3,
       "rank": 30,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1662,7 +1662,7 @@
       "priority_score": 0,
       "rank": 36,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
