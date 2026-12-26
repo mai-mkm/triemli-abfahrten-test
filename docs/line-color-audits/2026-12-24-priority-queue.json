@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T04:04:58+01:00",
+  "generated_at": "2026-12-26T04:20:49+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "257c5a9565f4f4f4d6b919a35c2683efd928b7e3",
-  "basis": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+  "based_on_review_commit": "9cada8afbc38e74bf9f820347fbf9d5ad8736740",
+  "basis": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 294,
   "required_new_confirmations_at_next_run": 0,
@@ -645,7 +645,7 @@
       ],
       "rank": 10,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1046,12 +1046,12 @@
       ],
       "rank": 21,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
       },
-      "documented_obstacle": "Die offizielle Angebotsseite identifiziert den Express Parc Naziunel von Zuoz über S-chanf nach Varusch. Das Bild der bedienten Parkhütte zeigt den gelben Zug mit dunklem Namenszug. Der ältere Fahrplan verwendet verschiedene Tabellenfarben für die beiden Richtungen. Deshalb dient Gelb mit Schwarz als Schätzung für das Fahrzeugangebot der Linie 619."
+      "documented_obstacle": "Die rote Wortmarke bezeichnet im aktuellen Betreiberangebot genau den Express Parc Naziunel, getrennt von der gelben Wagenlackierung. Der Original-PNG enthält durchgehend #C4181F in den opaken Schriftpixeln. Der Betreiber legt das transparente Zeichen über ein Foto und unterscheidet die Richtungen mit Grün und Gelb in der Kursübersicht. Für den App-Hintergrund gilt daher Weiss als Rückfallwert. Das Farbpaar bleibt als Schätzung vermerkt, obwohl die Schriftfarbe belegt ist."
     },
     {
       "operator": "637",
@@ -1372,7 +1372,7 @@
       ],
       "rank": 30,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1476,7 +1476,7 @@
       "priority_score": 3,
       "rank": 33,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1683,7 +1683,7 @@
       "priority_score": 0,
       "rank": 38,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-27"
@@ -2060,7 +2060,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 48,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
@@ -2094,7 +2094,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 49,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
@@ -2129,7 +2129,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 50,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
@@ -2163,7 +2163,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 51,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
