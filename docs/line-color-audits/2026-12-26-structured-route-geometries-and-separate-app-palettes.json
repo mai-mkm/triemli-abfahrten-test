@@ -1,0 +1,208 @@
+{
+  "checked_at": "2026-12-26T19:30:20+01:00",
+  "review_baseline": "a59817466149d6b85519b25675f8765ef8e35062",
+  "scope": "Liniengeometrie separat von geschätzten Hintergrund- und Schriftfarben in beiden Evidenzkopien erfassen.",
+  "previously_documented_geometry_records": {
+    "92-188-A-j27-1": {
+      "documented_line_geometry": {
+        "status": "confirmed",
+        "scope": "operating_map_linked_for_2026_summer_service",
+        "color": "#1858A4",
+        "drawn_section": "Sur–Alp Flix",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+        "document_sha256": "f618f74edff4b4216a42ab2b0d7fd797077744ff47962bf346042b177ed5aebe",
+        "edition": "Sommersaison 2026",
+        "corridor_matches_current_timetable_year_2027": true,
+        "legend_sample": {
+          "page": 1,
+          "label": "Route Bus alpin",
+          "text_bbox_points": [
+            335.0408935546875,
+            526.7839965820312,
+            390.5027160644531,
+            536.1814575195312
+          ],
+          "vector_stroke": {
+            "stroke": "#1858A4",
+            "fill": null,
+            "rect": [
+              323.14959716796875,
+              531.5826416015625,
+              335.04058837890625,
+              531.5826416015625
+            ],
+            "stroke_width": 2.882999897003174
+          }
+        },
+        "first_documented_at": "2026-12-26T11:33:11+01:00",
+        "source_review_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+        "consolidated_prior_evidence": true
+      },
+      "displayed_catalogue_palette": {
+        "line": "188",
+        "status": "estimated",
+        "colors": [
+          "#CEE7F8",
+          "#000000"
+        ]
+      }
+    },
+    "92-593-A-j27-1": {
+      "documented_line_geometry": {
+        "status": "confirmed",
+        "scope": "operating_map_linked_for_2026_summer_service",
+        "color": "#0062AE",
+        "drawn_section": "La Punt Chamues-ch–Albulapass–Preda",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+        "document_sha256": "f618f74edff4b4216a42ab2b0d7fd797077744ff47962bf346042b177ed5aebe",
+        "edition": "Sommersaison 2026",
+        "corridor_matches_current_timetable_year_2027": true,
+        "legend_sample": {
+          "page": 1,
+          "label": "Route Bus alpin Albulapass",
+          "text_bbox_points": [
+            164.9622039794922,
+            1127.783935546875,
+            260.2054748535156,
+            1137.181396484375
+          ],
+          "vector_stroke": {
+            "stroke": "#0062AE",
+            "fill": null,
+            "rect": [
+              153.07080078125,
+              1133.291259765625,
+              164.96180725097656,
+              1133.291259765625
+            ],
+            "stroke_width": 2.882999897003174
+          }
+        },
+        "first_documented_at": "2026-12-26T11:33:11+01:00",
+        "source_review_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+        "consolidated_prior_evidence": true
+      },
+      "displayed_catalogue_palette": {
+        "line": "593",
+        "status": "estimated",
+        "colors": [
+          "#0062AD",
+          "#FFFFFF"
+        ]
+      }
+    },
+    "92-592-j27-1": {
+      "documented_line_geometry": {
+        "status": "confirmed",
+        "scope": "operating_map_linked_for_2026_summer_service",
+        "color": "#F79E00",
+        "drawn_section": "Bergün/Bravuogn–Val Tuors–Tuors Chants",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+        "document_sha256": "f618f74edff4b4216a42ab2b0d7fd797077744ff47962bf346042b177ed5aebe",
+        "edition": "Sommersaison 2026",
+        "corridor_matches_current_timetable_year_2027": true,
+        "legend_sample": {
+          "page": 1,
+          "label": "Route Bus alpin Val Tuors",
+          "text_bbox_points": [
+            164.9622039794922,
+            1143.783935546875,
+            254.0764923095703,
+            1153.181396484375
+          ],
+          "vector_stroke": {
+            "stroke": "#F79E00",
+            "fill": null,
+            "rect": [
+              153.07080078125,
+              1149.291259765625,
+              164.96180725097656,
+              1149.291259765625
+            ],
+            "stroke_width": 2.882999897003174
+          }
+        },
+        "first_documented_at": "2026-12-26T11:33:11+01:00",
+        "source_review_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+        "consolidated_prior_evidence": true
+      },
+      "displayed_catalogue_palette": {
+        "line": "592",
+        "status": "estimated",
+        "colors": [
+          "#F69E00",
+          "#000000"
+        ]
+      }
+    },
+    "92-256-j27-1": {
+      "documented_line_geometry": {
+        "status": "confirmed",
+        "scope": "archived_operating_map_for_the_brunet_route",
+        "color": "#E20612",
+        "drawn_section": "Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet",
+        "url": "https://www.bonatchiesse.ch/_files/ugd/bcceaa_a081cd04e2614b76a876f27a2a1c8d02.pdf?index=true",
+        "document_sha256": "898903b7cd5b69692fcb6b72ace563d239f49634e0637fa71ac0408821af3585",
+        "edition": "Sommersaison 2023",
+        "archived_source_validity": {
+          "archived_flyer_from": "2023-06-10",
+          "archived_flyer_to": "2023-09-17"
+        },
+        "corridor_matches_current_timetable_year_2027": true,
+        "raster_sample": {
+          "page": 2,
+          "bbox_points": [
+            195,
+            235,
+            295,
+            325
+          ],
+          "rendered_route_color_histogram": {
+            "#E20612": 190,
+            "#E20613": 144,
+            "#E30612": 117,
+            "#E20611": 109,
+            "#E30613": 103,
+            "#E10612": 99,
+            "#E30713": 96,
+            "#E10613": 77,
+            "#E10712": 71,
+            "#E20712": 68,
+            "#E30611": 61,
+            "#E10611": 60,
+            "#E30512": 58,
+            "#E10711": 55,
+            "#E20614": 47,
+            "#E20512": 46,
+            "#E10713": 46,
+            "#E20711": 44
+          }
+        },
+        "matched_stops": [
+          "Bonatchiesse",
+          "Fionnay",
+          "Lourtier, La Barmasse",
+          "Lourtier, parking Servay",
+          "Lourtier, Cabane Brunet"
+        ],
+        "first_documented_at": "2026-12-26T00:38:42+01:00",
+        "source_review_record": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+        "consolidated_prior_evidence": true
+      },
+      "displayed_catalogue_palette": {
+        "line": "256",
+        "status": "estimated",
+        "colors": [
+          "#E4333D",
+          "#FFFFFF"
+        ]
+      }
+    }
+  },
+  "source_date_rule": "Die ausgewiesenen Farbstichproben bezeichnen jeweils die gezeichnete Strecke in der angegebenen Kartenausgabe. Für das Fahrplanjahr 2027 ist die Übereinstimmung der Korridore belegt.",
+  "source_and_display_differences": "Beim Albulapass und Val Tuors unterscheiden sich PDF-Vektorwerte und gerenderte Pixel um einzelne RGB-Stufen. Beide Werte bleiben mit ihrer Messmethode nachvollziehbar. In der Brunet-Broschüre haben Streckenstrich und Tabellenüberschrift jeweils einen eigenen Rotton.",
+  "new_confirmed_geometry_cases": 0,
+  "new_confirmed_palette_cases": 0,
+  "open_cases": 45,
+  "open_route_variants": 46
+}
