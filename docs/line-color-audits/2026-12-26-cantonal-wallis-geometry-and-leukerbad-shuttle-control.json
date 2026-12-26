@@ -1,0 +1,985 @@
+{
+  "checked_at": "2026-12-26T19:16:59+01:00",
+  "review_baseline": "977a1863e7a3bcd65fceb80ad6e333f587d2f3ba",
+  "timetable_year": 2027,
+  "scope": "Originalpläne und historischer Fahrgastfahrplan. Geometriefarben, Linienplaketten und mitbenutzte Haltestellen einzeln abgleichen.",
+  "geometry_confirmations": {
+    "92-224-6-j27-1": {
+      "status": "confirmed",
+      "color": "#FCC212",
+      "scope": "cantonal_bus_map_style",
+      "drawn_section": "Oberems–Gruben",
+      "url": "https://www.vs.ch/documents/20440636/0/2027+Plan+TP+Valais+%281%29.pdf/717198ab-4cb0-2a32-ad8b-f039ccae342e?t=1792074600848&v=1.0",
+      "document_sha256": "c76c02bd9924e46b45fcba8f25d81922dc0610d19408bceb209e66c3b9ce70ce",
+      "plan_valid_from": "2026-12-13",
+      "samples": [
+        {
+          "page": 1,
+          "bbox_points": [
+            715.5,
+            531.25,
+            716.25,
+            540.75
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#FCC212": 114
+          }
+        },
+        {
+          "page": 1,
+          "bbox_points": [
+            715.5,
+            543.0,
+            716.25,
+            551.0
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#FCC212": 96
+          }
+        }
+      ],
+      "archived_equivalent": {
+        "url": "https://web.archive.org/web/20251219172757id_/https://www.vs.ch/documents/20440636/0/Plan+de+re%CC%81seau+du+canton+du+Valais.pdf/4fea8027-d9d3-f4dd-5537-fad4cdf06a0c",
+        "original_url": "https://www.vs.ch/documents/20440636/0/Plan+de+re%CC%81seau+du+canton+du+Valais.pdf/4fea8027-d9d3-f4dd-5537-fad4cdf06a0c",
+        "document_sha256": "eb647a80e8a95ca54686aac3651f2f27f17927ecc52c897e71e2c80fc1b5b43e",
+        "sample_date": "20251219172757",
+        "samples": [
+          {
+            "page": 1,
+            "bbox_points": [
+              715.5,
+              530.75,
+              716.25,
+              540.25
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#FCC212": 114
+            }
+          },
+          {
+            "page": 1,
+            "bbox_points": [
+              715.5,
+              543.25,
+              716.25,
+              551.5
+            ],
+            "pixels_per_point": 4,
+            "rendered_palette_pixels": {
+              "#FCC212": 99
+            }
+          }
+        ]
+      },
+      "review_record": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
+    }
+  },
+  "2246_current_app_palette": {
+    "line": "2246",
+    "status": "estimated",
+    "colors": [
+      "#FFFFFF",
+      "#000000"
+    ]
+  },
+  "2246_prior_source": {
+    "additional_route_sources": {
+      "type": "official_named_route_timetable_heading_color_estimate",
+      "url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+      "document_sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210",
+      "operator": "7067",
+      "current_timetable_operator": "ALPLIFT AG LTUO Oberems",
+      "mode": "700",
+      "line": "2246",
+      "route_id": "92-224-6-j27-1",
+      "placement": {
+        "page": 1,
+        "text": "BUS TURTMANNTAL Oberems-Gruben",
+        "bbox_points": [
+          148.1783,
+          40.1905,
+          447.0939,
+          56.3481
+        ],
+        "rendered_3x_exact_pixels": {
+          "#FFFFFF": 30147,
+          "#000000": 10260
+        }
+      },
+      "checked_trip_examples": [
+        {
+          "route": "92-224-6-j27-1",
+          "agency": "7067",
+          "label": "2246",
+          "mode": "700",
+          "station": "Oberems, Seilbahn",
+          "station_id": "Parentch:1:sloid:87454",
+          "departure": "2027-06-12T08:10:00+02:00",
+          "trip": ".ojp-92-224-6.1.TA.4.j27",
+          "course": "1001",
+          "direction": "0",
+          "destination": "Gruben VS",
+          "stops": [
+            "Oberems, Seilbahn",
+            "Gruben VS"
+          ],
+          "station_didok": "8587454",
+          "destination_didok": "8587456",
+          "sbb_url": "https://www.sbb.ch/de?stops=Oberems%2C+Seilbahn_I8587454~Gruben+VS_I8587456&day=2027-06-12&time=08_07&moment=dep"
+        },
+        {
+          "route": "92-224-6-j27-1",
+          "agency": "7067",
+          "label": "2246",
+          "mode": "700",
+          "station": "Gruben VS",
+          "station_id": "Parentch:1:sloid:87456",
+          "departure": "2027-06-12T08:35:00+02:00",
+          "trip": ".ojp-92-224-6.1.TA.6.j27",
+          "course": "1002",
+          "direction": "1",
+          "destination": "Oberems, Seilbahn",
+          "stops": [
+            "Gruben VS",
+            "Oberems, Seilbahn"
+          ],
+          "station_didok": "8587456",
+          "destination_didok": "8587454",
+          "sbb_url": "https://www.sbb.ch/de?stops=Gruben+VS_I8587456~Oberems%2C+Seilbahn_I8587454&day=2027-06-12&time=08_32&moment=dep"
+        }
+      ],
+      "controls": {
+        "oberems-2025": {
+          "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/2246.pdf",
+          "sha256": "6b19da635d9151758ca86cac137483e03c7c3ed6d21c667fdbec1046391539e3",
+          "first_page": [
+            {
+              "text": "FAHRPLANJAHR 2025",
+              "color": "#231F20",
+              "bounds": [
+                486.1,
+                13.08,
+                552.72,
+                22.18
+              ]
+            },
+            {
+              "text": "2246",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                41.06,
+                64.12,
+                54.06
+              ]
+            },
+            {
+              "text": " Oberems - Gruben VS (Busbetrieb Turtmanntal) ",
+              "color": "#231F20",
+              "bounds": [
+                64.12,
+                41.06,
+                275.14,
+                54.06
+              ]
+            },
+            {
+              "text": "Oberems, Seilbahn",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                95.57,
+                99.1,
+                104.67
+              ]
+            },
+            {
+              "text": "Gruben VS",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                105.8,
+                74.14,
+                114.9
+              ]
+            }
+          ]
+        },
+        "oberems-2027-field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/2246.pdf",
+          "sha256": "ec72254497c7e6eec42c648fe62a63f50bc07e5f0a50fdad3aa86c2750229af8",
+          "first_page": [
+            {
+              "text": "FAHRPLANJAHR 2027",
+              "color": "#231F20",
+              "bounds": [
+                486.1,
+                13.08,
+                552.72,
+                22.18
+              ]
+            },
+            {
+              "text": "2246",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                41.06,
+                64.12,
+                54.06
+              ]
+            },
+            {
+              "text": " Oberems - Gruben VS (Busbetrieb Turtmanntal) ",
+              "color": "#231F20",
+              "bounds": [
+                64.12,
+                41.06,
+                275.14,
+                54.06
+              ]
+            },
+            {
+              "text": "Oberems, Seilbahn",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                95.57,
+                99.1,
+                104.67
+              ]
+            },
+            {
+              "text": "Gruben VS",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                105.8,
+                74.14,
+                114.9
+              ]
+            }
+          ]
+        }
+      },
+      "historic_color_block": {
+        "url": "https://www.oberems.ch/images/pdf/Bahn_und_Busfahrplan_2026.pdf",
+        "sha256": "79844c10045827a9b65a64a816d384df499c4c37ab9c08fcc47fafecffe48b63",
+        "finding": "Das einzige grüne Feld des kombinierten Aushangs kennzeichnet die Gültigkeitsdaten des Sommerfahrplans 2026. Der eigentliche Bustitel ist auch dort schwarz auf Weiss."
+      },
+      "method": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung."
+    },
+    "color_estimates": {
+      "type": "official_named_route_timetable_heading_color_estimate",
+      "url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+      "document_sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210",
+      "operator": "7067",
+      "current_timetable_operator": "ALPLIFT AG LTUO Oberems",
+      "mode": "700",
+      "line": "2246",
+      "route_id": "92-224-6-j27-1",
+      "placement": {
+        "page": 1,
+        "text": "BUS TURTMANNTAL Oberems-Gruben",
+        "bbox_points": [
+          148.1783,
+          40.1905,
+          447.0939,
+          56.3481
+        ],
+        "rendered_3x_exact_pixels": {
+          "#FFFFFF": 30147,
+          "#000000": 10260
+        }
+      },
+      "checked_trip_examples": [
+        {
+          "route": "92-224-6-j27-1",
+          "agency": "7067",
+          "label": "2246",
+          "mode": "700",
+          "station": "Oberems, Seilbahn",
+          "station_id": "Parentch:1:sloid:87454",
+          "departure": "2027-06-12T08:10:00+02:00",
+          "trip": ".ojp-92-224-6.1.TA.4.j27",
+          "course": "1001",
+          "direction": "0",
+          "destination": "Gruben VS",
+          "stops": [
+            "Oberems, Seilbahn",
+            "Gruben VS"
+          ],
+          "station_didok": "8587454",
+          "destination_didok": "8587456",
+          "sbb_url": "https://www.sbb.ch/de?stops=Oberems%2C+Seilbahn_I8587454~Gruben+VS_I8587456&day=2027-06-12&time=08_07&moment=dep"
+        },
+        {
+          "route": "92-224-6-j27-1",
+          "agency": "7067",
+          "label": "2246",
+          "mode": "700",
+          "station": "Gruben VS",
+          "station_id": "Parentch:1:sloid:87456",
+          "departure": "2027-06-12T08:35:00+02:00",
+          "trip": ".ojp-92-224-6.1.TA.6.j27",
+          "course": "1002",
+          "direction": "1",
+          "destination": "Oberems, Seilbahn",
+          "stops": [
+            "Gruben VS",
+            "Oberems, Seilbahn"
+          ],
+          "station_didok": "8587456",
+          "destination_didok": "8587454",
+          "sbb_url": "https://www.sbb.ch/de?stops=Gruben+VS_I8587456~Oberems%2C+Seilbahn_I8587454&day=2027-06-12&time=08_32&moment=dep"
+        }
+      ],
+      "controls": {
+        "oberems-2025": {
+          "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/2246.pdf",
+          "sha256": "6b19da635d9151758ca86cac137483e03c7c3ed6d21c667fdbec1046391539e3",
+          "first_page": [
+            {
+              "text": "FAHRPLANJAHR 2025",
+              "color": "#231F20",
+              "bounds": [
+                486.1,
+                13.08,
+                552.72,
+                22.18
+              ]
+            },
+            {
+              "text": "2246",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                41.06,
+                64.12,
+                54.06
+              ]
+            },
+            {
+              "text": " Oberems - Gruben VS (Busbetrieb Turtmanntal) ",
+              "color": "#231F20",
+              "bounds": [
+                64.12,
+                41.06,
+                275.14,
+                54.06
+              ]
+            },
+            {
+              "text": "Oberems, Seilbahn",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                95.57,
+                99.1,
+                104.67
+              ]
+            },
+            {
+              "text": "Gruben VS",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                105.8,
+                74.14,
+                114.9
+              ]
+            }
+          ]
+        },
+        "oberems-2027-field": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/2246.pdf",
+          "sha256": "ec72254497c7e6eec42c648fe62a63f50bc07e5f0a50fdad3aa86c2750229af8",
+          "first_page": [
+            {
+              "text": "FAHRPLANJAHR 2027",
+              "color": "#231F20",
+              "bounds": [
+                486.1,
+                13.08,
+                552.72,
+                22.18
+              ]
+            },
+            {
+              "text": "2246",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                41.06,
+                64.12,
+                54.06
+              ]
+            },
+            {
+              "text": " Oberems - Gruben VS (Busbetrieb Turtmanntal) ",
+              "color": "#231F20",
+              "bounds": [
+                64.12,
+                41.06,
+                275.14,
+                54.06
+              ]
+            },
+            {
+              "text": "Oberems, Seilbahn",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                95.57,
+                99.1,
+                104.67
+              ]
+            },
+            {
+              "text": "Gruben VS",
+              "color": "#231F20",
+              "bounds": [
+                42.52,
+                105.8,
+                74.14,
+                114.9
+              ]
+            }
+          ]
+        }
+      },
+      "historic_color_block": {
+        "url": "https://www.oberems.ch/images/pdf/Bahn_und_Busfahrplan_2026.pdf",
+        "sha256": "79844c10045827a9b65a64a816d384df499c4c37ab9c08fcc47fafecffe48b63",
+        "finding": "Das einzige grüne Feld des kombinierten Aushangs kennzeichnet die Gültigkeitsdaten des Sommerfahrplans 2026. Der eigentliche Bustitel ist auch dort schwarz auf Weiss."
+      },
+      "method": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung."
+    }
+  },
+  "historical_canton_map": {
+    "source": "https://web.archive.org/web/20251219172757id_/https://www.vs.ch/documents/20440636/0/Plan+de+re%CC%81seau+du+canton+du+Valais.pdf/4fea8027-d9d3-f4dd-5537-fad4cdf06a0c",
+    "original": "https://www.vs.ch/documents/20440636/0/Plan+de+re%CC%81seau+du+canton+du+Valais.pdf/4fea8027-d9d3-f4dd-5537-fad4cdf06a0c",
+    "sha256": "eb647a80e8a95ca54686aac3651f2f27f17927ecc52c897e71e2c80fc1b5b43e",
+    "archive_index_digest": "SGVUQTAFIAP3B5EPZPMBE6STI4AH6S7M",
+    "verified_archive_digest": true
+  },
+  "older_map_review_regions": [
+    {
+      "target": "481",
+      "clip": [
+        609.2997436523438,
+        339.2489013671875,
+        724.0226440429688,
+        411.5788879394531
+      ],
+      "place_positions": {
+        "Leukerbad": [
+          [
+            651.2997436523438,
+            371.2489013671875,
+            682.0226440429688,
+            379.5788879394531
+          ]
+        ]
+      },
+      "nearby_labels": [
+        "Leukerbad",
+        "Aminona",
+        "Albine",
+        "ntana",
+        "Gare",
+        "coor",
+        "Gemmipass",
+        "Rinderhü",
+        "Albinenle",
+        "Plaine Morte ",
+        "Cry-d’Er",
+        "Daubensee",
+        "422",
+        "471",
+        "476",
+        "Daubensee"
+      ],
+      "preview": "valais-old-canton-481-frame.jpg"
+    },
+    {
+      "target": "517",
+      "clip": [
+        798.9786987304688,
+        556.9874267578125,
+        952.1798095703125,
+        634.6968994140625
+      ],
+      "place_positions": {
+        "Stalden-Saas": [
+          [
+            840.9786987304688,
+            594.3668823242188,
+            878.7086791992188,
+            602.6968994140625
+          ]
+        ],
+        "Gspon": [
+          [
+            898.5047607421875,
+            588.9874267578125,
+            910.1798095703125,
+            594.8024291992188
+          ]
+        ]
+      },
+      "nearby_labels": [
+        "Törbel",
+        "Eisten",
+        "Kalpetran",
+        "Stalden-Saas",
+        "Grächen",
+        "Staldenried",
+        "Gspon",
+        "518",
+        "552",
+        "6"
+      ],
+      "preview": "valais-old-canton-517-frame.jpg"
+    },
+    {
+      "target": "641",
+      "clip": [
+        921.0949096679688,
+        392.7273864746094,
+        1058.10986328125,
+        473.1773986816406
+      ],
+      "place_positions": {
+        "Riederalp": [
+          [
+            963.0949096679688,
+            435.3623962402344,
+            980.1349487304688,
+            441.1773986816406
+          ]
+        ],
+        "Bettmeralp": [
+          [
+            996.1948852539062,
+            424.7273864746094,
+            1016.1099243164062,
+            430.5423889160156
+          ]
+        ]
+      },
+      "nearby_labels": [
+        "Birgisch",
+        "Blatten",
+        "Mörel",
+        "Betten Talstat",
+        "Grengiols",
+        "Lax",
+        "Feri",
+        "Bit",
+        "h",
+        "Bettmerhorn",
+        "Bettmeralp",
+        "Moosﬂuh ",
+        "Riederalp",
+        "Belalp    ",
+        "hiematt",
+        "Kühboden",
+        "Betten",
+        "Ried",
+        "Hohﬂuh ",
+        "Bruchegg",
+        "Greich",
+        "Schönbiel",
+        "142",
+        "625",
+        "623"
+      ],
+      "preview": "valais-old-canton-641-frame.jpg"
+    },
+    {
+      "target": "2246",
+      "clip": [
+        678.98486328125,
+        489.47589111328125,
+        789.038818359375,
+        591.765869140625
+      ],
+      "place_positions": {
+        "Oberems": [
+          [
+            720.98486328125,
+            521.4758911132812,
+            747.038818359375,
+            529.805908203125
+          ]
+        ],
+        "Gruben": [
+          [
+            720.98486328125,
+            551.4358520507812,
+            742.5098266601562,
+            559.765869140625
+          ]
+        ]
+      },
+      "nearby_labels": [
+        "d",
+        "Unte",
+        "bäch",
+        "Eischoll",
+        "p",
+        "g",
+        "Gruben",
+        "Oberems",
+        "Agarn",
+        "Moos",
+        "Bür",
+        "Ergisch",
+        "Unterems",
+        "gnousa",
+        "Embd",
+        "Schalb",
+        "Brand",
+        "483",
+        "529",
+        "Schwartzhor"
+      ],
+      "preview": "valais-old-canton-2246-frame.jpg"
+    },
+    {
+      "target": "256",
+      "clip": [
+        288.979736328125,
+        654.5499267578125,
+        392.6847229003906,
+        726.69091796875
+      ],
+      "place_positions": {
+        "Fionnay": [
+          [
+            330.979736328125,
+            686.5499267578125,
+            350.6847229003906,
+            694.69091796875
+          ]
+        ]
+      },
+      "nearby_labels": [
+        "y",
+        "Fionnay",
+        "Lourtier",
+        "Mauvoisin"
+      ],
+      "preview": "valais-old-canton-256-frame.jpg"
+    },
+    {
+      "target": "EV3-EV4",
+      "clip": [
+        48.34910583496094,
+        391.4843444824219,
+        210.22412109375,
+        482.54315185546875
+      ],
+      "place_positions": {
+        "Finhaut": [
+          [
+            91.02941131591797,
+            423.4843444824219,
+            112.95341491699219,
+            431.8143310546875
+          ]
+        ],
+        "Le Trétien": [
+          [
+            90.34910583496094,
+            442.2131652832031,
+            119.52510070800781,
+            450.54315185546875
+          ]
+        ],
+        "Les Marécottes": [
+          [
+            123.7601089477539,
+            442.2131652832031,
+            168.22412109375,
+            450.54315185546875
+          ]
+        ]
+      },
+      "nearby_labels": [
+        "Lac d’Émosson",
+        "Lac de",
+        "Salanfe",
+        "La Creusaz",
+        "Mex",
+        "sson",
+        "Van d’En Haut ",
+        "d VS",
+        "Finhaut",
+        "Salvan",
+        "Ravoire",
+        "d-",
+        "e",
+        "Les Fumeaux",
+        "Vernayaz",
+        "e",
+        "Les Marécottes",
+        "Le Trétien",
+        "La",
+        "Médettaz",
+        "193",
+        "213",
+        "230",
+        "225",
+        "Col de la",
+        "Forclaz",
+        "Martigny"
+      ],
+      "preview": "valais-old-canton-EV3-EV4-frame.jpg"
+    }
+  ],
+  "current_map_review_regions": [
+    {
+      "title": "Oberems-Gruben",
+      "page": 1,
+      "clip": [
+        686.977294921875,
+        493.46893310546875,
+        781.03125,
+        588.7589111328125
+      ],
+      "coordinates": {
+        "Oberems": [
+          [
+            720.977294921875,
+            521.4689331054688,
+            747.03125,
+            529.7989501953125
+          ]
+        ],
+        "Gruben": [
+          [
+            720.977294921875,
+            551.4288940429688,
+            742.5022583007812,
+            559.7589111328125
+          ]
+        ]
+      },
+      "native_text": [
+        "U",
+        "b",
+        "Eischoll",
+        "Gruben",
+        "Oberems",
+        "Agarn",
+        "M",
+        "B",
+        "Ergisch",
+        "Unterems",
+        "ousa",
+        "Em",
+        "Schalb",
+        "Brand",
+        "483",
+        "529",
+        "Schwartz"
+      ],
+      "preview": "valais-2027-canton-Oberems-Gruben-verification.jpg"
+    },
+    {
+      "title": "Staldenried",
+      "page": 1,
+      "clip": [
+        806.9711303710938,
+        552.4515380859375,
+        944.179931640625,
+        631.68994140625
+      ],
+      "coordinates": {
+        "Stalden-Saas": [
+          [
+            840.9711303710938,
+            594.3599243164062,
+            878.7011108398438,
+            602.68994140625
+          ]
+        ],
+        "Staldenried": [
+          [
+            866.4085693359375,
+            580.4515380859375,
+            900.1275024414062,
+            588.7815551757812
+          ]
+        ],
+        "Gspon": [
+          [
+            898.5048828125,
+            588.9874267578125,
+            910.179931640625,
+            594.8024291992188
+          ]
+        ]
+      },
+      "native_text": [
+        "bel",
+        "Eisten",
+        "Kalpetran",
+        "Stalden-Saas",
+        "Grächen",
+        "Staldenried",
+        "Gspon",
+        "518",
+        "52"
+      ],
+      "preview": "valais-2027-canton-Staldenried-verification.jpg"
+    },
+    {
+      "title": "Leukerbad",
+      "page": 1,
+      "clip": [
+        617.2921142578125,
+        343.2419738769531,
+        716.0150146484375,
+        408.57196044921875
+      ],
+      "coordinates": {
+        "Leukerbad": [
+          [
+            651.2921142578125,
+            371.2419738769531,
+            682.0150146484375,
+            379.57196044921875
+          ]
+        ]
+      },
+      "native_text": [
+        "Leukerbad",
+        "Aminona",
+        "Alb",
+        "ns-",
+        "na",
+        "or",
+        "Gemmipass",
+        "Rind",
+        "Albin",
+        "Plaine Morte ",
+        "-d’Er",
+        "Daubensee",
+        "422",
+        "471",
+        "476"
+      ],
+      "preview": "valais-2027-canton-Leukerbad-verification.jpg"
+    },
+    {
+      "title": "Aletsch",
+      "page": 1,
+      "clip": [
+        929.0899658203125,
+        396.7273864746094,
+        1050.10498046875,
+        470.1773986816406
+      ],
+      "coordinates": {
+        "Riederalp": [
+          [
+            963.0899658203125,
+            435.3623962402344,
+            980.1300048828125,
+            441.1773986816406
+          ]
+        ],
+        "Bettmeralp": [
+          [
+            996.18994140625,
+            424.7273864746094,
+            1016.10498046875,
+            430.5423889160156
+          ]
+        ]
+      },
+      "native_text": [
+        "Birgisch",
+        "Blatten",
+        "Mörel",
+        "Betten Tals",
+        "Grengio",
+        "Lax",
+        "F",
+        "Bettmerhorn",
+        "Bettmeralp",
+        "Moosﬂuh ",
+        "Riederalp",
+        "Belalp    ",
+        "att",
+        "Kühboden",
+        "Betten",
+        "Ried",
+        "Hohﬂuh ",
+        "gg",
+        "Greich",
+        "Schönbiel",
+        "142",
+        "625"
+      ],
+      "preview": "valais-2027-canton-Aletsch-verification.jpg"
+    }
+  ],
+  "historical_winter_shuttle": {
+    "source": "https://web.archive.org/web/20251206185718id_/https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Fahrplan-Shuttle-Bus_Dez25-Feb26.pdf",
+    "original": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Fahrplan-Shuttle-Bus_Dez25-Feb26.pdf",
+    "capture_time": "20251206185718",
+    "archive_index_digest": "RCQKFSOBE3V7LUAVX2EE57EYL7RZU676",
+    "http_status": 200,
+    "sha256": "107c47fd0b8530c53549d5345ea1e005af63aecd3f49b78bbd09f7335c3fa7a2",
+    "verified_archive_digest": true,
+    "pages": 1,
+    "page_details": [
+      {
+        "page": 1,
+        "exact_route_numbers_in_native_text": {
+          "2246": 0,
+          "256": 0,
+          "481": 0,
+          "517": 0,
+          "641": 0,
+          "EV3": 0,
+          "EV4": 0
+        },
+        "nearby_places": [
+          "Leukerbad"
+        ],
+        "native_related_text": [
+          "SHUTTLE BUS",
+          "Leukerbad – Flaschen",
+          "Leukerbad*",
+          "Leukerbad",
+          "* Der Shuttelbus bedient alle Haltestellen des Ortsbus Ringjet.",
+          "Le bus navette dessert tous les arrêts du bus local Ringjet.",
+          "leukerbad.ch"
+        ],
+        "visual_checks": [],
+        "document_preview": "leukerbad-winter-2025-shuttle-original-preview.jpg"
+      }
+    ]
+  },
+  "current_winter_shuttle_comparison": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+  "findings": {
+    "92-224-6-j27-1": "Im gültigen und im archivierten Walliser Kantonsnetzplan hat die durchgehende Busverbindung Oberems–Gruben exakt die gelbe Strichfarbe #FCC212. Die amtlichen Fahrplanfelder und die beiden Startzeiten im Fahrgastblatt verbinden diese Strecke eindeutig mit 2246. Das Gelb steht für die kantonale Buskartendarstellung. Für die Nummernplakette bleibt die begründete Schätzung aus dem konkreten Betreiberfahrplan Weiss mit Schwarz.",
+    "92-481-j27-1": "Der offizielle Aushang 2025/26 zeigt den zusätzlichen Wintershuttle Leukerbad–Flaschen in Orange mit weisser Schrift. Der Hinweis nennt die gemeinsam bedienten Halte des regulären Ortsbusses. Die beiden gültigen 481-Fahrwege enden im Ortsgebiet und bedienen Flaschen nicht. Der Aushang bestätigt die schon für 2026/27 belegte Trennung beider Angebote.",
+    "92-517-A-j27-1": "Beide Kantonsnetzpläne zeigen Gelb auf der Verbindung Bahnhof Stalden-Saas–Staldenried sowie die schwarzen Seilbahnabschnitte. Die Haltefolge des Rufbusses 517 führt von Z’Furrersch Hüs innerhalb Staldenrieds nach Räbwier. Die gezeichnete regionale Verbindung liefert keinen Farbwert für eine Plakette dieses Ortsangebots.",
+    "92-641-j27-1": "Der archivierte Kantonsplan zeigt bei Riederalp und Bettmeralp die senkrechten schwarzen Seilbahnverbindungen und die gelben regionalen Buslinien im Tal. Das konkrete Aletsch-Express-Angebot zwischen Riederalp West und Bettmeralp besitzt dort keine eigene Nummernplakette.",
+    "92-256-j27-1": "Der ältere Kantonsplan zeichnet den saisonalen Busweg Lourtier–Fionnay–Mauvoisin gestrichelt in Gelb. Die aktuelle Navette 256 fährt als eigenes Angebot zur Cabane Brunet. Die gemeinsame Region reicht für eine Übertragung der Farbe nicht aus.",
+    "92-EV3-V-j27-1": "Der ältere Kantonsnetzplan zeigt zwischen Le Trétien und Les Marécottes das schwarze reguläre Bahntrassee. Die Plakette der erst für 2027 geplanten Ersatzbuslinie EV3 ist dort nicht ausgewiesen.",
+    "92-A0C-D-j27-1": "Der ältere Kantonsnetzplan zeigt zwischen Finhaut und Martigny das schwarze reguläre Bahntrassee. Ein konkretes Zeichen für den separat geplanten Ersatzbus EV4 bleibt offen."
+  },
+  "new_confirmed_palette_cases": 0,
+  "open_cases": 45,
+  "open_variants": 46
+}

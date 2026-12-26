@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T19:10:57+01:00",
+  "generated_at": "2026-12-26T19:16:59+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "cdade27458843225c8333db6f5888de324bf3d92",
-  "basis": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
+  "based_on_review_commit": "977a1863e7a3bcd65fceb80ad6e333f587d2f3ba",
+  "basis": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -315,7 +315,9 @@
       "documented_obstacle": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
-      ]
+      ],
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der offizielle Aushang 2025/26 zeigt den zusätzlichen Wintershuttle Leukerbad–Flaschen in Orange mit weisser Schrift. Der Hinweis nennt die gemeinsam bedienten Halte des regulären Ortsbusses. Die beiden gültigen 481-Fahrwege enden im Ortsgebiet und bedienen Flaschen nicht. Der Aushang bestätigt die schon für 2026/27 belegte Trennung beider Angebote."
     },
     {
       "operator": "636",
@@ -782,7 +784,9 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Zwei öffentliche Bilder zeigen gelbe Haltestellenschilder an der gemeinsam genutzten Haltestelle Räbwier. Die Stationsabfragen zeigen Linie 511 von PostAuto. Das amtliche Feld 12.517 weist den Rufbus Stalden-Gspon zu und nennt den Anschluss an PostAuto. Eine eigene Plakette für 517 ist weiterhin offen.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Beide Kantonsnetzpläne zeigen Gelb auf der Verbindung Bahnhof Stalden-Saas–Staldenried sowie die schwarzen Seilbahnabschnitte. Die Haltefolge des Rufbusses 517 führt von Z’Furrersch Hüs innerhalb Staldenrieds nach Räbwier. Die gezeichnete regionale Verbindung liefert keinen Farbwert für eine Plakette dieses Ortsangebots."
     },
     {
       "operator": "3002",
@@ -822,7 +826,9 @@
       "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
-      ]
+      ],
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der archivierte Kantonsplan zeigt bei Riederalp und Bettmeralp die senkrechten schwarzen Seilbahnverbindungen und die gelben regionalen Buslinien im Tal. Das konkrete Aletsch-Express-Angebot zwischen Riederalp West und Bettmeralp besitzt dort keine eigene Nummernplakette."
     },
     {
       "operator": "3205",
@@ -1243,7 +1249,10 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
       },
-      "documented_obstacle": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung."
+      "documented_obstacle": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Im gültigen und im archivierten Walliser Kantonsnetzplan hat die durchgehende Busverbindung Oberems–Gruben exakt die gelbe Strichfarbe #FCC212. Die amtlichen Fahrplanfelder und die beiden Startzeiten im Fahrgastblatt verbinden diese Strecke eindeutig mit 2246. Das Gelb steht für die kantonale Buskartendarstellung. Für die Nummernplakette bleibt die begründete Schätzung aus dem konkreten Betreiberfahrplan Weiss mit Schwarz.",
+      "route_geometry_status": "confirmed"
     },
     {
       "operator": "7078",
@@ -1395,7 +1404,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
       },
-      "documented_obstacle": "Der von Val de Bagnes und Verbier Tourisme herausgegebene Sommerplan zeigt auf Seite 2 den Korridor Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet sowohl auf der Karte als auch als konkrete Fahrplantabelle. Der Streckenstrich ist kräftig rot, die Richtungsüberschriften weiss auf einem etwas helleren Rot. Der 2027-Fahrplan belegt dieselbe Verbindung. Die Tabellendarstellung dient als Schätzung, bis der Betreiber die eigene Nummernplakette oder den Saisonplan 2027 zeigt."
+      "documented_obstacle": "Der von Val de Bagnes und Verbier Tourisme herausgegebene Sommerplan zeigt auf Seite 2 den Korridor Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet sowohl auf der Karte als auch als konkrete Fahrplantabelle. Der Streckenstrich ist kräftig rot, die Richtungsüberschriften weiss auf einem etwas helleren Rot. Der 2027-Fahrplan belegt dieselbe Verbindung. Die Tabellendarstellung dient als Schätzung, bis der Betreiber die eigene Nummernplakette oder den Saisonplan 2027 zeigt.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der ältere Kantonsplan zeichnet den saisonalen Busweg Lourtier–Fionnay–Mauvoisin gestrichelt in Gelb. Die aktuelle Navette 256 fährt als eigenes Angebot zur Cabane Brunet. Die gemeinsame Region reicht für eine Übertragung der Farbe nicht aus."
     },
     {
       "operator": "873",
@@ -2014,8 +2025,11 @@
       },
       "documented_obstacle": "Die orange EV-Plakette am Perron Martigny belegt die generische Kennzeichnung für Ersatzverkehr. Die konkrete EV3 bedient Le Trétien–Les Marécottes und hält gemäss 2027er Kursprofil nicht in Martigny. Ihre eigene Linienplakette bleibt offen.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-      "latest_supplemental_findings": "Die SBB-Auskunft führt Le Trétien–Les Marécottes am 4. Oktober 2027 in beiden Richtungen als B EV3 und zeigt das allgemeine Buspiktogramm. Der Farbwert der konkreten TMR-EV3-Plakette bleibt offen."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der ältere Kantonsnetzplan zeigt zwischen Le Trétien und Les Marécottes das schwarze reguläre Bahntrassee. Die Plakette der erst für 2027 geplanten Ersatzbuslinie EV3 ist dort nicht ausgewiesen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ]
     },
     {
       "operator": "7257",
@@ -2052,8 +2066,11 @@
       },
       "documented_obstacle": "Der offizielle Bahnhofsaushang Martigny zeigt am betreffenden Bahnhof ein generisches orangefarbenes EV-Zeichen neben den gesonderten Zeichen 311 und N. Das stützt das bisherige Orange mit schwarzer Schrift. Die Linie EV4 ist im Jahresfahrplan erst für Oktober 2027 erfasst. Der Aushang nennt diese Nummer und den Zeitraum nicht.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-      "latest_supplemental_findings": "Die SBB-Auskunft führt die Kurse 426200 und 426201 ab beziehungsweise bis Martigny am 4. Oktober 2027 als B EV4. Sie bestätigt die beiden Betriebsrichtungen. Für das Orange des generischen Ersatzverkehrszeichens aus dem Aushang bleibt der Bezug zum nummerierten EV4 im Betreiberplan offen."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der ältere Kantonsnetzplan zeigt zwischen Finhaut und Martigny das schwarze reguläre Bahntrassee. Ein konkretes Zeichen für den separat geplanten Ersatzbus EV4 bleibt offen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ]
     },
     {
       "operator": "841",
