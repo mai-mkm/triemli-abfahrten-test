@@ -1,0 +1,703 @@
+{
+  "checked_at": "2026-12-26T17:24:12+01:00",
+  "review_commit": "ba2a43f764345f89ecd0ee173d5b38d8ef0068a0",
+  "service_date": "2026-12-26",
+  "summary": {
+    "scheduled_public_courses": 13,
+    "attempted": 13,
+    "exact_trip_id_and_service_day": 13,
+    "both_app_colour_checks": 13,
+    "with_departure_forecast": 4,
+    "new_verified_colour_assignments": 0
+  },
+  "method": [
+    "Die nationale GTFS-Version 20261219 liefert die exakte Fahrtkennung, den Betriebstag und den Einstieg.",
+    "Die öffentliche Stationsabfrage wurde kurz vor der fahrplanmässigen Abfahrt geprüft.",
+    "Die Standard-App nutzt aufgezeichnete öffentliche Antwortdaten. Die OJP-Farbzuordnung wurde anhand nachgebildeter Antworten mit den gleichen amtlichen Kennungen geprüft.",
+    "Die Farbausgabe des Katalogs ist ein technischer Prüfschritt. Die Quelle einer Linienplakette wird separat dokumentiert."
+  ],
+  "attempted_courses": [
+    {
+      "route": "92-481-j27-1",
+      "course": "48136",
+      "trip": ".ojp-92-481.1.TA.336.j27",
+      "from": "Leukerbad, Obere Maressen",
+      "to": "Leukerbad, Busterminal",
+      "departure": "2026-12-26T16:30:00+01:00",
+      "checked_at": "2026-12-26T16:24:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8594506&datetime=2026-12-26+16%3A28&limit=28",
+      "response_sha256": "52bdf8bebf29a9f16bdcb7e17d0b6bdfb770c85311564186696f5fe18900a59a",
+      "source_error": null
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51468",
+      "trip": ".ojp-92-435-A.1.TA.203.j27",
+      "from": "Wangs, Talstation Pizolbahn",
+      "to": "Heiligkreuz (Mels), Untergasse",
+      "departure": "2026-12-26T16:32:00+01:00",
+      "checked_at": "2026-12-26T16:26:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8513064&datetime=2026-12-26+16%3A30&limit=28",
+      "response_sha256": "4dd765ec97fcf56cb77b54c9bf1f55ac85854c5a0de1f5196201728f98a4efec",
+      "source_error": null
+    },
+    {
+      "route": "91-38-C-j27-1",
+      "course": "2158",
+      "trip": ".ojp-91-38-C.1.TA.10.j27",
+      "from": "St. Moritz",
+      "to": "Samedan",
+      "departure": "2026-12-26T16:36:00+01:00",
+      "checked_at": "2026-12-26T16:30:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8509253&datetime=2026-12-26+16%3A34&limit=28",
+      "response_sha256": "fdec5ef025f4924c749b8918f1f43a2554f4b24f6a20d8d40e737090e24fe769",
+      "source_error": null
+    },
+    {
+      "route": "92-945-j27-1",
+      "course": "94528",
+      "trip": ".ojp-92-945.1.TA.4.j27",
+      "from": "Arbon, Bahnhof Ost",
+      "to": "Arbon, Bahnhof Ost",
+      "departure": "2026-12-26T16:36:00+01:00",
+      "checked_at": "2026-12-26T16:30:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8507329&datetime=2026-12-26+16%3A34&limit=28",
+      "response_sha256": "961579dd3e9de45084ff71381e45f2c68f51760cc4fe86a52b78123bbbf5263f",
+      "source_error": null
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51471",
+      "trip": ".ojp-92-435-A.1.TA.126.j27",
+      "from": "Heiligkreuz (Mels), Untergasse",
+      "to": "Wangs, Talstation Pizolbahn",
+      "departure": "2026-12-26T16:44:00+01:00",
+      "checked_at": "2026-12-26T16:38:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8579880&datetime=2026-12-26+16%3A42&limit=28",
+      "response_sha256": "c14c9a5dda8eeb47b1bcdd3fb79ec2645af110eb5269f3944ad1499194df2af7",
+      "source_error": null
+    },
+    {
+      "route": "92-43-j27-1",
+      "course": "4354",
+      "trip": ".ojp-92-43.1.TA.112.j27",
+      "from": "St. Peter Fatschel, Hochwang",
+      "to": "Molinis, Dorf",
+      "departure": "2026-12-26T16:45:00+01:00",
+      "checked_at": "2026-12-26T16:39:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8509565&datetime=2026-12-26+16%3A43&limit=28",
+      "response_sha256": "d92d2bd6e754556dd00311995f53eb1367c3d858662daa9a9150f5ba6574092c",
+      "source_error": null
+    },
+    {
+      "route": "92-481-j27-1",
+      "course": "48137",
+      "trip": ".ojp-92-481.1.TA.261.j27",
+      "from": "Leukerbad, Busterminal",
+      "to": "Leukerbad, Obere Maressen",
+      "departure": "2026-12-26T16:50:00+01:00",
+      "checked_at": "2026-12-26T16:44:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8501656&datetime=2026-12-26+16%3A48&limit=28",
+      "response_sha256": "79f32df0dfd9beb0b60c87152e3337fa1876fe0aca75243d170d26cae6d22e77",
+      "source_error": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19719",
+      "trip": ".ojp-92-619.1.TA.79.j27",
+      "from": "Unterägeri, Chlösterli",
+      "to": "Unterägeri, Zentrum",
+      "departure": "2026-12-26T17:05:00+01:00",
+      "checked_at": "2026-12-26T16:59:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8595727&datetime=2026-12-26+17%3A03&limit=28",
+      "response_sha256": "864bb139893c04374bbb91b9938e0d47c15f3a62e2b13fd6595720893641e93e",
+      "source_error": null
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51473",
+      "trip": ".ojp-92-435-A.1.TA.7.j27",
+      "from": "Heiligkreuz (Mels), Untergasse",
+      "to": "Plons (Mels), Kaserne",
+      "departure": "2026-12-26T17:14:00+01:00",
+      "checked_at": "2026-12-26T17:08:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8579880&datetime=2026-12-26+17%3A12&limit=28",
+      "response_sha256": "8322c3a209465c683d4f22d32a1c65ff0d564e1cb52bebaa85b9bffb37d8bea3",
+      "source_error": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19720",
+      "trip": ".ojp-92-619.1.TA.7.j27",
+      "from": "Unterägeri, Zentrum",
+      "to": "Unterägeri, Chlösterli",
+      "departure": "2026-12-26T17:15:00+01:00",
+      "checked_at": "2026-12-26T17:09:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-26+17%3A13&limit=28",
+      "response_sha256": "c2996683f662bcde850fff8395683d5877ffaaab627a47cfa22b3ac26f460c80",
+      "source_error": null
+    },
+    {
+      "route": "91-38-C-j27-1",
+      "course": "2153",
+      "trip": ".ojp-91-38-C.1.TA.4.j27",
+      "from": "Samedan",
+      "to": "St. Moritz",
+      "departure": "2026-12-26T17:17:00+01:00",
+      "checked_at": "2026-12-26T17:11:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8509251&datetime=2026-12-26+17%3A15&limit=28",
+      "response_sha256": "08f3120a191e86f7dbbb701c13d5a5f069974a58a0e2fa4bb94d9484a5dc80c6",
+      "source_error": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19722",
+      "trip": ".ojp-92-619.1.TA.18.j27",
+      "from": "Unterägeri, Klinik Adelheid",
+      "to": "Unterägeri, Zentrum",
+      "departure": "2026-12-26T17:17:00+01:00",
+      "checked_at": "2026-12-26T17:11:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8595726&datetime=2026-12-26+17%3A15&limit=28",
+      "response_sha256": "7e9e5a6e05090cc956791003ca024ab464625250fb8ce2344dfdf017e9cb1771",
+      "source_error": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19721",
+      "trip": ".ojp-92-619.1.TA.50.j27",
+      "from": "Unterägeri, Zentrum",
+      "to": "Unterägeri, Klinik Adelheid",
+      "departure": "2026-12-26T17:30:00+01:00",
+      "checked_at": "2026-12-26T17:24:00+01:00",
+      "service_date": "2026-12-26",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-26+17%3A28&limit=28",
+      "response_sha256": "26b448144296cfa037fb418b78792f694e425140c7e2b6cef0734e392375601e",
+      "source_error": null
+    }
+  ],
+  "validated_palette_lookups": [
+    {
+      "route": "92-481-j27-1",
+      "course": "48136",
+      "departure": "2026-12-26T16:30:00+01:00",
+      "from": "Leukerbad, Obere Maressen",
+      "to": "Leukerbad, Busterminal",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8594506&datetime=2026-12-26+16%3A28&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#161A1B",
+        "#79954E"
+      ],
+      "ojp": [
+        "#161A1B",
+        "#79954E"
+      ],
+      "realTimeDeparture": "2026-12-26T16:30:00+0100"
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51468",
+      "departure": "2026-12-26T16:32:00+01:00",
+      "from": "Wangs, Talstation Pizolbahn",
+      "to": "Heiligkreuz (Mels), Untergasse",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8513064&datetime=2026-12-26+16%3A30&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "ojp": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "91-38-C-j27-1",
+      "course": "2158",
+      "departure": "2026-12-26T16:36:00+01:00",
+      "from": "St. Moritz",
+      "to": "Samedan",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8509253&datetime=2026-12-26+16%3A34&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "realTimeDeparture": "2026-12-26T16:36:00+0100"
+    },
+    {
+      "route": "92-945-j27-1",
+      "course": "94528",
+      "departure": "2026-12-26T16:36:00+01:00",
+      "from": "Arbon, Bahnhof Ost",
+      "to": "Arbon, Bahnhof Ost",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8507329&datetime=2026-12-26+16%3A34&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#2A2170",
+        "#FFFFFF"
+      ],
+      "ojp": [
+        "#2A2170",
+        "#FFFFFF"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51471",
+      "departure": "2026-12-26T16:44:00+01:00",
+      "from": "Heiligkreuz (Mels), Untergasse",
+      "to": "Wangs, Talstation Pizolbahn",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8579880&datetime=2026-12-26+16%3A42&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "ojp": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "92-43-j27-1",
+      "course": "4354",
+      "departure": "2026-12-26T16:45:00+01:00",
+      "from": "St. Peter Fatschel, Hochwang",
+      "to": "Molinis, Dorf",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8509565&datetime=2026-12-26+16%3A43&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "92-481-j27-1",
+      "course": "48137",
+      "departure": "2026-12-26T16:50:00+01:00",
+      "from": "Leukerbad, Busterminal",
+      "to": "Leukerbad, Obere Maressen",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8501656&datetime=2026-12-26+16%3A48&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#161A1B",
+        "#79954E"
+      ],
+      "ojp": [
+        "#161A1B",
+        "#79954E"
+      ],
+      "realTimeDeparture": "2026-12-26T16:50:00+0100"
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19719",
+      "departure": "2026-12-26T17:05:00+01:00",
+      "from": "Unterägeri, Chlösterli",
+      "to": "Unterägeri, Zentrum",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8595727&datetime=2026-12-26+17%3A03&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#006600"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#006600"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51473",
+      "departure": "2026-12-26T17:14:00+01:00",
+      "from": "Heiligkreuz (Mels), Untergasse",
+      "to": "Plons (Mels), Kaserne",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8579880&datetime=2026-12-26+17%3A12&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "ojp": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19720",
+      "departure": "2026-12-26T17:15:00+01:00",
+      "from": "Unterägeri, Zentrum",
+      "to": "Unterägeri, Chlösterli",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-26+17%3A13&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#006600"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#006600"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "91-38-C-j27-1",
+      "course": "2153",
+      "departure": "2026-12-26T17:17:00+01:00",
+      "from": "Samedan",
+      "to": "St. Moritz",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8509251&datetime=2026-12-26+17%3A15&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "realTimeDeparture": "2026-12-26T17:17:00+0100"
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19722",
+      "departure": "2026-12-26T17:17:00+01:00",
+      "from": "Unterägeri, Klinik Adelheid",
+      "to": "Unterägeri, Zentrum",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8595726&datetime=2026-12-26+17%3A15&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "realTimeDeparture": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19721",
+      "departure": "2026-12-26T17:30:00+01:00",
+      "from": "Unterägeri, Zentrum",
+      "to": "Unterägeri, Klinik Adelheid",
+      "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-26+17%3A28&limit=28",
+      "status": "estimated",
+      "standard": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "ojp": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "realTimeDeparture": null
+    }
+  ],
+  "separate_transn_new_year_runtime_check": {
+    "checked_at": "2026-12-26T16:00:12.093Z",
+    "departure_samples": [
+      {
+        "expected": ".ojp-92-16-H.1.TA.1.j27",
+        "local_departure": "2027-01-01T01:38:00+01:00",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8504261&datetime=2027-01-01+01%3A36&limit=24",
+        "response_sha256": "937b76ae397866de2092eae3f201fd427934043ed0e90192e0bc48ac1a91ed70",
+        "matching_rows": [
+          {
+            "number": "16",
+            "operator": "TRN/tc",
+            "category": "B",
+            "trip": {
+              "id": ".ojp-92-16-H.1.TA.1.j27",
+              "date": "2026-12-31"
+            },
+            "stop": {
+              "departure": "2027-01-01T01:38:00+0100",
+              "station": {
+                "id": "8504261",
+                "name": "Neuchâtel, Place Pury",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.990209,
+                  "y": 6.92902
+                },
+                "distance": null
+              }
+            },
+            "to": "Le Locle, gare/centre ville"
+          }
+        ],
+        "standardColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ],
+        "simulatedOjpColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ]
+      },
+      {
+        "expected": ".ojp-92-16-H.1.TA.2.j27",
+        "local_departure": "2027-01-01T03:38:00+01:00",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8504261&datetime=2027-01-01+03%3A36&limit=24",
+        "response_sha256": "0bec5541c8ef08c56b1fab21581dc7ce49a48e1af194267ec863dde3b47f836c",
+        "matching_rows": [
+          {
+            "number": "16",
+            "operator": "TRN/tc",
+            "category": "B",
+            "trip": {
+              "id": ".ojp-92-16-H.1.TA.2.j27",
+              "date": "2026-12-31"
+            },
+            "stop": {
+              "departure": "2027-01-01T03:38:00+0100",
+              "station": {
+                "id": "8504261",
+                "name": "Neuchâtel, Place Pury",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.990209,
+                  "y": 6.92902
+                },
+                "distance": null
+              }
+            },
+            "to": "Le Locle, gare/centre ville"
+          }
+        ],
+        "standardColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ],
+        "simulatedOjpColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ]
+      },
+      {
+        "expected": ".ojp-92-16-H.1.TA.3.j27",
+        "local_departure": "2027-01-01T01:00:00+01:00",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8579720&datetime=2027-01-01+00%3A58&limit=24",
+        "response_sha256": "f6e1a19ad329bab27872f5ecf86824ffa56b58b851b799519b7c23849bc3c944",
+        "matching_rows": [
+          {
+            "number": "16",
+            "operator": "TRN/tc",
+            "category": "B",
+            "trip": {
+              "id": ".ojp-92-16-H.1.TA.3.j27",
+              "date": "2026-12-31"
+            },
+            "stop": {
+              "departure": "2027-01-01T01:00:00+0100",
+              "station": {
+                "id": "8579720",
+                "name": "La Chaux-de-Fonds, Morgarten",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.092368,
+                  "y": 6.812401
+                },
+                "distance": null
+              }
+            },
+            "to": "Neuchâtel, Place Pury"
+          }
+        ],
+        "standardColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ],
+        "simulatedOjpColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ]
+      },
+      {
+        "expected": ".ojp-92-16-H.1.TA.4.j27",
+        "local_departure": "2027-01-01T03:00:00+01:00",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8579720&datetime=2027-01-01+02%3A58&limit=24",
+        "response_sha256": "a2d4f4ec5f92fd38799104adedc93547ee6d3dedbafc0854ac3de200cb6764eb",
+        "matching_rows": [
+          {
+            "number": "16",
+            "operator": "TRN/tc",
+            "category": "B",
+            "trip": {
+              "id": ".ojp-92-16-H.1.TA.4.j27",
+              "date": "2026-12-31"
+            },
+            "stop": {
+              "departure": "2027-01-01T03:00:00+0100",
+              "station": {
+                "id": "8579720",
+                "name": "La Chaux-de-Fonds, Morgarten",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.092368,
+                  "y": 6.812401
+                },
+                "distance": null
+              }
+            },
+            "to": "Neuchâtel, Place Pury"
+          }
+        ],
+        "standardColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ],
+        "simulatedOjpColors": [
+          "#7BB600",
+          "#FFFFFF"
+        ]
+      }
+    ],
+    "transport_source": "Öffentliche Fahrplandaten für exakt zugeordnete zukünftige Kurse. OJP anhand lokaler Testantworten mit denselben Fahrtkennungen geprüft."
+  },
+  "original_timetable_pdf_binary_checks": [
+    {
+      "checked_at": "2026-12-26T17:14:34+01:00",
+      "checks": [
+        {
+          "url": "https://kallnach.ch/assets/uploads/Dokumente/Fyler_Buergerbus_nach-Beschluss-Gemeindeversammlung.pdf",
+          "route": "92-540-A-j27-1",
+          "previous_sha256": "08b752e65480c0a33c6169d21f619f400d6e3977e64512926a2dc204ce03bf3c",
+          "status": 200,
+          "final_url": "https://kallnach.ch/assets/uploads/Dokumente/Fyler_Buergerbus_nach-Beschluss-Gemeindeversammlung.pdf",
+          "last_modified": "Fri, 11 Dec 2026 07:58:19 GMT",
+          "etag": "\"365e1-6b1bad1b-af8ccaedcb38af52;;;\"",
+          "current_sha256": "08b752e65480c0a33c6169d21f619f400d6e3977e64512926a2dc204ce03bf3c",
+          "bytes": 222689,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://www.chloesterli.ch/wp-content/uploads/2025/12/Busfahrplan-ab-15.12.2025.pdf",
+          "route": "92-619-j27-1",
+          "previous_sha256": "780ff1777b8201b0b2c1f3345aecef35c40c59749d0f3442803831ebfb3ab347",
+          "status": 200,
+          "final_url": "https://www.chloesterli.ch/wp-content/uploads/2025/12/Busfahrplan-ab-15.12.2025.pdf",
+          "last_modified": "Fri, 05 Dec 2025 07:05:21 GMT",
+          "etag": "\"241d8-69328431-5ad6557749616e35;;;\"",
+          "current_sha256": "780ff1777b8201b0b2c1f3345aecef35c40c59749d0f3442803831ebfb3ab347",
+          "bytes": 147928,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/Bus_Alpin_210x148mm_web.pdf",
+          "route": "92-391-A-j27-1",
+          "previous_sha256": "c08437152ca90117a3d907bca15e9a13e82f4c5d33e194364bf77dfa97c0682a",
+          "status": 200,
+          "final_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/Bus_Alpin_210x148mm_web.pdf",
+          "last_modified": "Thu, 22 May 2025 11:05:15 GMT",
+          "etag": null,
+          "current_sha256": "c08437152ca90117a3d907bca15e9a13e82f4c5d33e194364bf77dfa97c0682a",
+          "bytes": 203392,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+          "route": "92-224-6-j27-1",
+          "previous_sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210",
+          "status": 200,
+          "final_url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+          "last_modified": "Mon, 14 Dec 2026 15:06:21 GMT",
+          "etag": "\"551c1-662996273ddbb\"",
+          "current_sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210",
+          "bytes": 348609,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+          "route": "92-EV3-V-j27-1",
+          "previous_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+          "status": 200,
+          "final_url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+          "last_modified": "Tue, 17 Nov 2026 20:26:44 GMT",
+          "etag": "\"61088-6607eb67f9084\"",
+          "current_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+          "bytes": 397448,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://www.sarganserland-werdenberg.ch/application/files/4217/9631/1296/Neuer_Skibus_Mels_Pizolbahn.pdf",
+          "route": "92-435-A-j27-1",
+          "previous_sha256": "1645cd24d72c7b4962585eab086c1a93851cdb01dbeb307427afb162757bad56",
+          "status": 200,
+          "final_url": "https://www.sarganserland-werdenberg.ch/application/files/4217/9631/1296/Neuer_Skibus_Mels_Pizolbahn.pdf",
+          "last_modified": "Thu, 03 Dec 2026 15:21:36 GMT",
+          "etag": "\"42a59-661bc50ba1c95\"",
+          "current_sha256": "1645cd24d72c7b4962585eab086c1a93851cdb01dbeb307427afb162757bad56",
+          "bytes": 272985,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://www.klinik-adelheid.ch/media/busfahrplan.pdf",
+          "route": "92-619-j27-1",
+          "previous_sha256": "996851425ffb26651950d7e9da00010a361bfbfc66bfa75565c7c89effba1210",
+          "status": 200,
+          "final_url": "https://www.klinik-adelheid.ch/media/busfahrplan.pdf",
+          "last_modified": "Sat, 26 Dec 2026 16:14:34 GMT",
+          "etag": null,
+          "current_sha256": "996851425ffb26651950d7e9da00010a361bfbfc66bfa75565c7c89effba1210",
+          "bytes": 99578,
+          "is_pdf": true,
+          "identical_bytes": true
+        },
+        {
+          "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+          "route": "92-624-j27-1",
+          "previous_sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1",
+          "status": 200,
+          "final_url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+          "last_modified": null,
+          "etag": "31092763ad3a66f8c25902fa45b20c68a7058642",
+          "current_sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1",
+          "bytes": 145115,
+          "is_pdf": true,
+          "identical_bytes": true
+        }
+      ]
+    }
+  ]
+}
