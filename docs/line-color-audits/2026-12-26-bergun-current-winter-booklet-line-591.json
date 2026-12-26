@@ -1,0 +1,1432 @@
+{
+  "checked_at": "2026-12-26T05:54:40+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 26502,
+  "active_review_time_seconds": null,
+  "review_baseline": "474c12c9a7a67f72ffafc6aa6c6ab1aee20cb338",
+  "previous_review": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Die offizielle Bergüner Winter-Informationsmappe für Fahrplanjahr 2027 mit dem früheren Angebotstitel und mit vier amtlichen Kursen verglichen.",
+    "Den Kallnacher Gemeindebeschluss, die rote Bürgerbus-Netzlinie und den aktuellen amtlichen Streckenfahrplan für Unterägeri überprüft."
+  ],
+  "summary": {
+    "initial_cases": 53,
+    "initial_variants": 54,
+    "variants_with_new_operator_evidence": 4,
+    "new_confirmed_color_cases": 1,
+    "closed_queue_records": 2,
+    "new_estimates": 0,
+    "open_cases": 51,
+    "open_variants": 52,
+    "active_fallback_counts": {
+      "estimated": 39,
+      "default": 13
+    },
+    "weekly_confirmed": 295,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "routes": [
+        "92-591-A-j27-1"
+      ],
+      "same_counted_case_as": "2027:7078:Bus:591"
+    },
+    {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "routes": [
+        "92-591-B-j27-1"
+      ],
+      "same_counted_case_as": "2027:7078:Bus:591"
+    }
+  ],
+  "route_changes": {
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "before": {
+        "line": "591",
+        "status": "estimated",
+        "colors": [
+          "#F2A900",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "591",
+        "status": "official_badge",
+        "colors": [
+          "#4E769C",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#F2A900",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "older_official_numbered_line_design_continuity_estimate",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+        "document_sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+        "operator": "7078",
+        "mode": "700",
+        "line": "591",
+        "route_id": "92-591-A-j27-1",
+        "placement": {
+          "previous_document_field": "90.591",
+          "previous_timetable_validity": [
+            "2025-12-14",
+            "2026-12-12"
+          ],
+          "route_label": "Bus Latsch - Stuls",
+          "cover_background_vector": "#F2A900",
+          "cover_figure": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "canvas": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              841.9200439453125
+            ],
+            "title_panel_bbox": [
+              32.279998779296875,
+              79.55999755859375,
+              417.0,
+              195.0
+            ],
+            "rendered_colors": {
+              "#F2A800": 351912,
+              "#FFFFFF": 38556,
+              "#FAE2AA": 1189,
+              "#FCEFD2": 607,
+              "#F4B72C": 430,
+              "#F9DC99": 266
+            }
+          },
+          "identical_course_number": "59103",
+          "identical_departure_time": "07:12",
+          "separate_public_offering": "Die blauen Winter-Skibus-Unterlagen betreffen Reka Feriendorf–Darlux."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Berg%C3%BCn%2FBravuogn%2C+posta_I8574651~Stugl%2FStuls%2C+Dorf_I8581154&day=2026-12-28&time=07_09&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-A.1.TA.5.j27",
+            "course": "59103",
+            "departure": "2026-12-28T07:12:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-A.1.TA.20.j27",
+            "course": "59104",
+            "departure": "2026-12-28T07:32:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "older_official_numbered_line_design_continuity_estimate",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+        "document_sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+        "operator": "7078",
+        "mode": "700",
+        "line": "591",
+        "route_id": "92-591-A-j27-1",
+        "placement": {
+          "previous_document_field": "90.591",
+          "previous_timetable_validity": [
+            "2025-12-14",
+            "2026-12-12"
+          ],
+          "route_label": "Bus Latsch - Stuls",
+          "cover_background_vector": "#F2A900",
+          "cover_figure": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "canvas": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              841.9200439453125
+            ],
+            "title_panel_bbox": [
+              32.279998779296875,
+              79.55999755859375,
+              417.0,
+              195.0
+            ],
+            "rendered_colors": {
+              "#F2A800": 351912,
+              "#FFFFFF": 38556,
+              "#FAE2AA": 1189,
+              "#FCEFD2": 607,
+              "#F4B72C": 430,
+              "#F9DC99": 266
+            }
+          },
+          "identical_course_number": "59103",
+          "identical_departure_time": "07:12",
+          "separate_public_offering": "Die blauen Winter-Skibus-Unterlagen betreffen Reka Feriendorf–Darlux."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Berg%C3%BCn%2FBravuogn%2C+posta_I8574651~Stugl%2FStuls%2C+Dorf_I8581154&day=2026-12-28&time=07_09&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-A.1.TA.5.j27",
+            "course": "59103",
+            "departure": "2026-12-28T07:12:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-A.1.TA.20.j27",
+            "course": "59104",
+            "departure": "2026-12-28T07:32:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_exact_numbered_timetable_title",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-12/Wintermappe%2026_27_klein.pdf",
+        "document_sha256": "a6bc636011226d6a3b842ac858dfa5de8c175d52c8c45de24af51a7827e358db",
+        "operator": "7078",
+        "mode": "700",
+        "line": "591",
+        "route_id": "92-591-A-j27-1",
+        "placement": {
+          "page": 70,
+          "quoted_title": "Fahrplan Bus 90.591, Fahrplanjahr 2027",
+          "public_name": "Bus Latsch – Stuls",
+          "coloured_region": "Eigenes Titelpanel des Fahrplanblatts der publizierten Linie 90.591",
+          "prepared_timetable_date": "2026-12-03",
+          "profile": "Kurse mit GTFS-Verkehrstyp 700 auf dem gemeinsamen Blatt der Linie 90.591.",
+          "rendered_sender_palette": {
+            "bbox_pdf_points": [
+              51.0,
+              104.0,
+              210.0,
+              120.0
+            ],
+            "pixels": 40704,
+            "solid_rgb_counts": [
+              [
+                "#4E769C",
+                31999
+              ],
+              [
+                "#FFFFFF",
+                5475
+              ],
+              [
+                "#ACBFD0",
+                150
+              ],
+              [
+                "#D5DEE7",
+                135
+              ],
+              [
+                "#CBD6E1",
+                132
+              ],
+              [
+                "#B6C6D6",
+                89
+              ],
+              [
+                "#587EA1",
+                85
+              ],
+              [
+                "#819EB9",
+                75
+              ],
+              [
+                "#6D8EAD",
+                68
+              ],
+              [
+                "#ACBED0",
+                64
+              ],
+              [
+                "#7796B3",
+                60
+              ],
+              [
+                "#6286A7",
+                57
+              ]
+            ]
+          },
+          "blank_background_control": {
+            "bbox_pdf_points": [
+              42.0,
+              86.0,
+              415.0,
+              102.0
+            ],
+            "pixels": 95488,
+            "solid_rgb_counts": [
+              [
+                "#4E769C",
+                95488
+              ]
+            ]
+          },
+          "confirmed_course_examples_in_own_rows": [
+            {
+              "course": "59103",
+              "departure": "07:12",
+              "start": "Bergün/Bravuogn, posta",
+              "destination": "Stugl/Stuls, Dorf"
+            },
+            {
+              "course": "59104",
+              "departure": "07:32",
+              "start": "Stugl/Stuls, Dorf",
+              "destination": "Bergün/Bravuogn, posta"
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/inhalt/service",
+            "sha256": "2942a22ff95dbbaa433da7585b7f09dea3cf5d391d08ac276ccd534e2161e35b",
+            "role": "Die offizielle Angebotsseite stellt die Informationsmappe Winter 2026/27 öffentlich bereit."
+          },
+          {
+            "url": "https://mountain-tours.ch/",
+            "sha256": "68dfd2c351516e7f4509508f5b25802f95f32bb7886c3c174f59992eacb3b92d",
+            "role": "Der ausführende Betrieb benennt Bergün, Latsch und Stuls als eine Verbindung."
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "role": "Das orange Vorgängerblatt zur gleichen Linie war bis 12. Dezember 2026 gültig."
+          }
+        ],
+        "method": "Der Herausgeber zeigt die ausdrücklich bezeichnete Linie 90.591 im offiziellen Fahrplanblatt 2027 mit weisser Linienbezeichnung auf blauem Titelpanel. Halte und Minuten der konkret zugeordneten Kurse stimmen in beiden Richtungen überein. Die gelben und blauen Markierungen der einzelnen Kurse verweisen gemäss Legende auf unterschiedliche Voranmeldefristen. Die geprüfte Darstellung bezieht sich auf das nummerierte Fahrplanblatt der öffentlichen Linie.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-A.1.TA.5.j27",
+            "course": "59103",
+            "departure": "2026-12-28T07:12:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-A.1.TA.20.j27",
+            "course": "59104",
+            "departure": "2026-12-28T07:32:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "edition": "Fahrplanjahr 2027",
+          "timetable_prepared_on": "2026-12-03"
+        }
+      }
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "before": {
+        "line": "591",
+        "status": "estimated",
+        "colors": [
+          "#F2A900",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "591",
+        "status": "official_badge",
+        "colors": [
+          "#4E769C",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#F2A900",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "older_official_numbered_line_design_continuity_estimate",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+        "document_sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+        "operator": "7078",
+        "mode": "715",
+        "line": "591",
+        "route_id": "92-591-B-j27-1",
+        "placement": {
+          "previous_document_field": "90.591",
+          "previous_timetable_validity": [
+            "2025-12-14",
+            "2026-12-12"
+          ],
+          "route_label": "Bus Latsch - Stuls",
+          "cover_background_vector": "#F2A900",
+          "cover_figure": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "canvas": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              841.9200439453125
+            ],
+            "title_panel_bbox": [
+              32.279998779296875,
+              79.55999755859375,
+              417.0,
+              195.0
+            ],
+            "rendered_colors": {
+              "#F2A800": 351912,
+              "#FFFFFF": 38556,
+              "#FAE2AA": 1189,
+              "#FCEFD2": 607,
+              "#F4B72C": 430,
+              "#F9DC99": 266
+            }
+          },
+          "identical_course_number": "59101",
+          "identical_departure_time": "06:31",
+          "separate_public_offering": "Die blauen Winter-Skibus-Unterlagen betreffen Reka Feriendorf–Darlux."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Berg%C3%BCn%2FBravuogn%2C+posta_I8574651~Stugl%2FStuls%2C+Dorf_I8581154&day=2026-12-28&time=06_28&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-B.1.TA.9.j27",
+            "course": "59101",
+            "departure": "2026-12-28T06:31:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-B.1.TA.26.j27",
+            "course": "59102",
+            "departure": "2026-12-28T06:52:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "older_official_numbered_line_design_continuity_estimate",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+        "document_sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+        "operator": "7078",
+        "mode": "715",
+        "line": "591",
+        "route_id": "92-591-B-j27-1",
+        "placement": {
+          "previous_document_field": "90.591",
+          "previous_timetable_validity": [
+            "2025-12-14",
+            "2026-12-12"
+          ],
+          "route_label": "Bus Latsch - Stuls",
+          "cover_background_vector": "#F2A900",
+          "cover_figure": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "canvas": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              841.9200439453125
+            ],
+            "title_panel_bbox": [
+              32.279998779296875,
+              79.55999755859375,
+              417.0,
+              195.0
+            ],
+            "rendered_colors": {
+              "#F2A800": 351912,
+              "#FFFFFF": 38556,
+              "#FAE2AA": 1189,
+              "#FCEFD2": 607,
+              "#F4B72C": 430,
+              "#F9DC99": 266
+            }
+          },
+          "identical_course_number": "59101",
+          "identical_departure_time": "06:31",
+          "separate_public_offering": "Die blauen Winter-Skibus-Unterlagen betreffen Reka Feriendorf–Darlux."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Berg%C3%BCn%2FBravuogn%2C+posta_I8574651~Stugl%2FStuls%2C+Dorf_I8581154&day=2026-12-28&time=06_28&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-B.1.TA.9.j27",
+            "course": "59101",
+            "departure": "2026-12-28T06:31:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-B.1.TA.26.j27",
+            "course": "59102",
+            "departure": "2026-12-28T06:52:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_exact_numbered_timetable_title",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-12/Wintermappe%2026_27_klein.pdf",
+        "document_sha256": "a6bc636011226d6a3b842ac858dfa5de8c175d52c8c45de24af51a7827e358db",
+        "operator": "7078",
+        "mode": "715",
+        "line": "591",
+        "route_id": "92-591-B-j27-1",
+        "placement": {
+          "page": 70,
+          "quoted_title": "Fahrplan Bus 90.591, Fahrplanjahr 2027",
+          "public_name": "Bus Latsch – Stuls",
+          "coloured_region": "Eigenes Titelpanel des Fahrplanblatts der publizierten Linie 90.591",
+          "prepared_timetable_date": "2026-12-03",
+          "profile": "Rufbuskurse mit GTFS-Verkehrstyp 715 auf dem gemeinsamen Blatt derselben Linie.",
+          "rendered_sender_palette": {
+            "bbox_pdf_points": [
+              51.0,
+              104.0,
+              210.0,
+              120.0
+            ],
+            "pixels": 40704,
+            "solid_rgb_counts": [
+              [
+                "#4E769C",
+                31999
+              ],
+              [
+                "#FFFFFF",
+                5475
+              ],
+              [
+                "#ACBFD0",
+                150
+              ],
+              [
+                "#D5DEE7",
+                135
+              ],
+              [
+                "#CBD6E1",
+                132
+              ],
+              [
+                "#B6C6D6",
+                89
+              ],
+              [
+                "#587EA1",
+                85
+              ],
+              [
+                "#819EB9",
+                75
+              ],
+              [
+                "#6D8EAD",
+                68
+              ],
+              [
+                "#ACBED0",
+                64
+              ],
+              [
+                "#7796B3",
+                60
+              ],
+              [
+                "#6286A7",
+                57
+              ]
+            ]
+          },
+          "blank_background_control": {
+            "bbox_pdf_points": [
+              42.0,
+              86.0,
+              415.0,
+              102.0
+            ],
+            "pixels": 95488,
+            "solid_rgb_counts": [
+              [
+                "#4E769C",
+                95488
+              ]
+            ]
+          },
+          "confirmed_course_examples_in_own_rows": [
+            {
+              "course": "59101",
+              "departure": "06:31",
+              "start": "Bergün/Bravuogn, posta",
+              "destination": "Stugl/Stuls, Dorf"
+            },
+            {
+              "course": "59102",
+              "departure": "06:52",
+              "start": "Stugl/Stuls, Dorf",
+              "destination": "Bergün/Bravuogn, posta"
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/inhalt/service",
+            "sha256": "2942a22ff95dbbaa433da7585b7f09dea3cf5d391d08ac276ccd534e2161e35b",
+            "role": "Die offizielle Angebotsseite stellt die Informationsmappe Winter 2026/27 öffentlich bereit."
+          },
+          {
+            "url": "https://mountain-tours.ch/",
+            "sha256": "68dfd2c351516e7f4509508f5b25802f95f32bb7886c3c174f59992eacb3b92d",
+            "role": "Der ausführende Betrieb benennt Bergün, Latsch und Stuls als eine Verbindung."
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "role": "Das orange Vorgängerblatt zur gleichen Linie war bis 12. Dezember 2026 gültig."
+          }
+        ],
+        "method": "Der Herausgeber zeigt die ausdrücklich bezeichnete Linie 90.591 im offiziellen Fahrplanblatt 2027 mit weisser Linienbezeichnung auf blauem Titelpanel. Halte und Minuten der konkret zugeordneten Kurse stimmen in beiden Richtungen überein. Die gelben und blauen Markierungen der einzelnen Kurse verweisen gemäss Legende auf unterschiedliche Voranmeldefristen. Die geprüfte Darstellung bezieht sich auf das nummerierte Fahrplanblatt der öffentlichen Linie.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-B.1.TA.9.j27",
+            "course": "59101",
+            "departure": "2026-12-28T06:31:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-B.1.TA.26.j27",
+            "course": "59102",
+            "departure": "2026-12-28T06:52:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "edition": "Fahrplanjahr 2027",
+          "timetable_prepared_on": "2026-12-03"
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://kallnach.ch/assets/uploads/Dokumente/Protokoll-vom-28.11.2026.pdf",
+            "sha256": "2ae603d91d67a1674c8155f921a425f24677f7920dffab13ff8f9e9091a8ab0e"
+          },
+          "assembly_date": "2026-11-28",
+          "approved_trial_years": 3,
+          "timetable_from_kallnach_kurs_52301": "06:20",
+          "timetable_from_kerzers_kurs_52300": "06:45",
+          "illustrated_station_path": [
+            "Kallnach",
+            "Niederried",
+            "Golaten",
+            "Kerzers"
+          ],
+          "geometry_overlay": {
+            "url": "https://kallnach.ch/assets/uploads/Dokumente/Botschaft-GV-28.11.2026.pdf",
+            "sha256": "d6bdb04b33cd13b23eaccb807c3276cd48ec28fbab5c274f3fa566c66b41bcdf",
+            "page": 11,
+            "label": "Netzgraphik Seeland",
+            "line_stroke_visual": "Rot",
+            "publication_role": "Technische Darstellung der örtlichen Verbindung und der Umstiege zu den Bahnlinien."
+          },
+          "operator_roles": [
+            "Gemeinde Kallnach als Projektträgerin",
+            "Ernst Marti AG als mitwirkender und im gültigen Fahrplan genannter Busbetrieb",
+            "PostAuto AG als Planungspartnerin und frühere Bedienung von Golaten"
+          ],
+          "finding": "Die Gemeindeversammlung genehmigte den Bürgerbus als dreijährigen Versuch. Die aufgenommenen Kurse und Halte stimmen mit 30.540 überein. Die Netzgrafik der Botschaft markiert die Busverbindung rot, während der später für Fahrgäste veröffentlichte Angebotstitel hellblau und dunkelblau gestaltet ist.",
+          "conclusion": "Farben der technischen Netzgrafik und des Fahrgasttitels bleiben getrennt. Für die Schätzung wird weiterhin der konkrete Fahrgasttitel herangezogen. Eine eigene nummerierte Plakette ist in der Netzgrafik und der protokollierten Fahrplantabelle nicht enthalten."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der Herausgeber zeigt die ausdrücklich bezeichnete Linie 90.591 im offiziellen Fahrplanblatt 2027 mit weisser Linienbezeichnung auf blauem Titelpanel. Halte und Minuten der konkret zugeordneten Kurse stimmen in beiden Richtungen überein. Die gelben und blauen Markierungen der einzelnen Kurse verweisen gemäss Legende auf unterschiedliche Voranmeldefristen. Die geprüfte Darstellung bezieht sich auf das nummerierte Fahrplanblatt der öffentlichen Linie."
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der Herausgeber zeigt die ausdrücklich bezeichnete Linie 90.591 im offiziellen Fahrplanblatt 2027 mit weisser Linienbezeichnung auf blauem Titelpanel. Halte und Minuten der konkret zugeordneten Kurse stimmen in beiden Richtungen überein. Die gelben und blauen Markierungen der einzelnen Kurse verweisen gemäss Legende auf unterschiedliche Voranmeldefristen. Die geprüfte Darstellung bezieht sich auf das nummerierte Fahrplanblatt der öffentlichen Linie."
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate?tab=tab-2",
+            "publisher": "Systemaufgaben Kundeninformation (SKI)"
+          },
+          "input": {
+            "from": "Unterägeri, Klinik Adelheid",
+            "to": "Unterägeri, Zentrum",
+            "module": "Streckenfahrplan",
+            "service_year": 2027
+          },
+          "displayed_validity": [
+            "2026-12-13",
+            "2027-12-11"
+          ],
+          "displayed_as_of": "2026-12-26",
+          "examples": [
+            {
+              "departure": "04:19",
+              "arrival": "04:26",
+              "label": "B 619"
+            },
+            {
+              "departure": "05:04",
+              "arrival": "05:11",
+              "label": "B 619"
+            },
+            {
+              "departure": "05:18",
+              "arrival": "05:25",
+              "label": "B 619"
+            },
+            {
+              "departure": "05:19",
+              "arrival": "05:26",
+              "label": "B 619"
+            }
+          ],
+          "element_style": {
+            "background": "#1A1A1A",
+            "foreground": "#FFFFFF",
+            "parent_class": "trainType-lineNumber"
+          },
+          "finding": "Das aktuelle interaktive Streckenmodul liefert den Fahrplan für das ganze Fahrplanjahr trotz fehlender Datei am früheren statischen PDF-Pfad. Die 619 erscheint dort im standardisierten dunklen Bus- und Nummernelement. Der verlinkte öV-Plus-Monitor zeigt dieselben ZVB-Fahrgastlinien in seiner hellen Standarddarstellung.",
+          "conclusion": "Beide Auskünfte ergeben einen belastbaren Vergleich der Fahrgastdarstellungen. Eine linieneigene Darstellung des ZVB-Angebots 619 ist daraus nicht abzuleiten. Für die App bleibt der vereinbarte Rückfallwert bestehen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "In mehrseitigen Tourismus- und Wintermappen auch eingebettete Fahrplanbilder prüfen. Die für Fahrgäste publizierte Nummer und Betriebszeit müssen zu den geprüften Fahrten passen.",
+      "Bei der Suche nach aktuellen Farben Fahrgasttitel, geometrischen Linienstrich und bedingte Kursmarkierungen getrennt belegen."
+    ]
+  }
+}
