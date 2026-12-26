@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T02:45:37+01:00",
+  "generated_at": "2026-12-26T02:58:21+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "2976e4d3bb1802abb8b5803a107b82d9ad081b3e",
-  "basis": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+  "based_on_review_commit": "4f9e59ca61c8bff4ca3d41891970e7a4add0a6f7",
+  "basis": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 291,
   "required_new_confirmations_at_next_run": 0,
@@ -897,7 +897,7 @@
       ],
       "rank": 17,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -934,7 +934,7 @@
       ],
       "rank": 18,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1260,7 +1260,7 @@
       ],
       "rank": 27,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
@@ -1333,7 +1333,7 @@
       ],
       "rank": 29,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1442,7 +1442,7 @@
       "documented_obstacle": "Die offiziellen SBB-Ausgaben 2026 und 2027 verwenden das weisse S42-Zeichen mit schwarzer Nummer. Die beiden SOB-Sonderkurse besitzen dieselbe öffentliche Kennung und enthalten neun Halte des zusammenhängenden SBB-Laufs. Der direkte Nachweis im Fahrgastzeichen dieser beiden Sonderkurse ist noch offen. Weiss und Schwarz sind deshalb als wahrscheinlichste Darstellung vermerkt.",
       "rank": 32,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-03-04"
@@ -1551,7 +1551,7 @@
       ],
       "rank": 35,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1644,7 +1644,7 @@
       ],
       "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1857,7 +1857,7 @@
       ],
       "rank": 43,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1900,7 +1900,7 @@
       ],
       "rank": 44,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1943,7 +1943,7 @@
       ],
       "rank": 45,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
