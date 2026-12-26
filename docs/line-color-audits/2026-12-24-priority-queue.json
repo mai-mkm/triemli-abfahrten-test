@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T01:47:54+01:00",
+  "generated_at": "2026-12-26T01:56:37+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "1788e76f7d3365643cda13e56798cb3950f2c65b",
-  "basis": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+  "based_on_review_commit": "ff8e49214b15af54c6e3e87faaf57d35e6157086",
+  "basis": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 280,
   "required_new_confirmations_at_next_run": 0,
@@ -473,7 +473,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-586-A-j27-1": "default"
+        "92-586-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -494,11 +494,12 @@
       ],
       "rank": 6,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
+      },
+      "documented_obstacle": "Tourismus Val Surses führt Tga im Val Faller ausdrücklich als Haltestelle des Bike- und Wanderbusses. Das regionale Veranstaltungsangebot bestätigt den benannten Dienst. Der neue amtliche Fahrplan führt dieselbe Endhaltestelle mit einem verkürzten Lauf ab Mulegns. Das gelbe Band der Angebotsgrafik liefert ein Farbindiz. Eine eigene Nummernplakette 586 bleibt zu prüfen."
     },
     {
       "operator": "637",
@@ -938,7 +939,7 @@
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
       "rank": 18,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
@@ -1516,7 +1517,7 @@
       ],
       "rank": 34,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
@@ -1841,7 +1842,7 @@
       "documented_obstacle": "Die offiziellen SBB-Ausgaben 2026 und 2027 verwenden das weisse S42-Zeichen mit schwarzer Nummer. Die beiden SOB-Sonderkurse besitzen dieselbe öffentliche Kennung und enthalten neun Halte des zusammenhängenden SBB-Laufs. Der direkte Nachweis im Fahrgastzeichen dieser beiden Sonderkurse ist noch offen. Weiss und Schwarz sind deshalb als wahrscheinlichste Darstellung vermerkt.",
       "rank": 43,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-03-04"
@@ -2526,7 +2527,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 61,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
@@ -2560,7 +2561,7 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 62,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-12"
@@ -2696,7 +2697,7 @@
       "priority_score": -7,
       "rank": 66,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "prove_actual_operator_and_country_for_interim_route",
         "not_before": "2027-02-07"
@@ -2771,7 +2772,7 @@
       "priority_score": -7,
       "rank": 68,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-01-14"

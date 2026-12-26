@@ -1,0 +1,1009 @@
+{
+  "checked_at": "2026-12-26T01:56:37+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 12219,
+  "active_review_time_seconds": null,
+  "review_baseline": "ff8e49214b15af54c6e3e87faaf57d35e6157086",
+  "previous_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Amtlich erfasste Sonderfahrten und den Vermerk zum tatsächlichen Betreiber abgeglichen.",
+    "Den belegten Halt Tga dem namentlich ausgewiesenen Wanderbusangebot zugeordnet."
+  ],
+  "summary": {
+    "initial_cases": 68,
+    "initial_variants": 69,
+    "variants_with_new_operator_evidence": 8,
+    "new_confirmed_color_cases": 0,
+    "new_estimates": 1,
+    "open_cases": 68,
+    "open_variants": 69,
+    "active_fallback_counts": {
+      "estimated": 46,
+      "default": 23
+    },
+    "weekly_confirmed": 280,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "before": {
+        "line": "586",
+        "status": "default"
+      },
+      "after": {
+        "line": "586",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "586",
+        "route_id": "92-586-A-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "ski_network_geometry_excluded": true,
+          "operator_branding": "Bike- & Wanderbus",
+          "verified_destination": "Mulegns, Tga Val Faller",
+          "public_operator_timetable_edition": 2026,
+          "matched_gtfs_timetable_year": 2027,
+          "exact_2027_endpoints": [
+            "Mulegns, vischnanca",
+            "Mulegns, Tga Val Faller"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/ausflugsziele/tga-val-faller-haltestelle-bike-wanderbus",
+            "sha256": "6a9a001bb6f407405963c915cf9a69b097059930023ee78c92706391420dd009"
+          },
+          {
+            "url": "https://www.localcities.ch/de/veranstaltungen/surses/4581/4794717",
+            "sha256": "344cfc39fe4c90242498b40d454a22dcb8e24b6fbf77142cb9efa191d294d48c"
+          }
+        ],
+        "method": "Tourismus Val Surses führt Tga im Val Faller ausdrücklich als Haltestelle des Bike- und Wanderbusses. Das regionale Veranstaltungsangebot bestätigt den benannten Dienst. Der neue amtliche Fahrplan führt dieselbe Endhaltestelle mit einem verkürzten Lauf ab Mulegns. Das gelbe Band der Angebotsgrafik liefert ein Farbindiz. Eine eigene Nummernplakette 586 bleibt zu prüfen.",
+        "service_days": {
+          "first": "20270522",
+          "last": "20271017",
+          "active_days": 134
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-586-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2027-05-22T09:00:00+02:00",
+            "station": "Mulegns, vischnanca",
+            "destination": "Mulegns, Tga Val Faller",
+            "stops": [
+              "Mulegns, vischnanca",
+              "Mulegns, Tga Val Faller"
+            ]
+          },
+          {
+            "trip": ".ojp-92-586-A.1.TA.2.j27",
+            "course": "2",
+            "departure": "2027-05-22T09:15:00+02:00",
+            "station": "Mulegns, Tga Val Faller",
+            "destination": "Mulegns, vischnanca",
+            "stops": [
+              "Mulegns, Tga Val Faller",
+              "Mulegns, vischnanca"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Tourismus Val Surses führt Tga im Val Faller ausdrücklich als Haltestelle des Bike- und Wanderbusses. Das regionale Veranstaltungsangebot bestätigt den benannten Dienst. Der neue amtliche Fahrplan führt dieselbe Endhaltestelle mit einem verkürzten Lauf ab Mulegns. Das gelbe Band der Angebotsgrafik liefert ein Farbindiz. Eine eigene Nummernplakette 586 bleibt zu prüfen."
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "finding": "Die erneute öffentliche Abfrage bestätigt am 3. Januar den gesuchten Kurs 30459 der SBB mit Nummer 3 nach Basel. Ein anders nummerierter EC fährt gleichzeitig nach Singen. Die Kurskennung verhindert eine Verwechslung.",
+          "dated_check": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-01-03+19%3A56&limit=40",
+            "course": "30459",
+            "matches": [
+              {
+                "course_matches": true,
+                "time": "19:59",
+                "name": "030459",
+                "number": "3",
+                "category": "EC",
+                "operator": "SBB",
+                "to": "Basel SBB",
+                "trip": {
+                  "id": ".ojp-91-3-S.1.TA.1.j27",
+                  "date": "2027-01-03"
+                }
+              },
+              {
+                "course_matches": false,
+                "time": "19:59",
+                "name": "000459",
+                "number": "000459",
+                "category": "EC",
+                "operator": "SBB",
+                "to": "Singen (Hohentwiel)",
+                "trip": {
+                  "id": ".ojp-91-2A-Y.1.TA.214.j27",
+                  "date": "2027-01-03"
+                }
+              },
+              {
+                "course_matches": false,
+                "time": "19:59",
+                "name": "019176",
+                "number": "11",
+                "category": "S",
+                "operator": "SBB",
+                "to": "Aarau",
+                "trip": {
+                  "id": ".ojp-91-11-A.1.TA.873.j27",
+                  "date": "2027-01-03"
+                }
+              }
+            ],
+            "response_sha256": "637324e76e6fd0b4de9420dc9fb60b1c8715bdfaee421bf3cad29dfa6124a092",
+            "total_returned_rows": 40
+          }
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.gantrisch.ch/naturpark-blog/naturpark-poschi/",
+          "sha256": "6472595bd31c3b09bdb22ce3578170b91b202bb2d95d49d6ab6e58905f21139c",
+          "historic": {
+            "url": "https://www.gantrisch.ch/naturpark-blog/naturparkposchi2023/",
+            "sha256": "caa141f4007985845a0d3002c7b5ead757f23faa2db7e5400a0c0934b377a9f3"
+          },
+          "finding": "Die Originalmeldung bestätigt den gelben Naturpark-Poschi als einzelnes Postauto mit einer gesonderten Sponsorenbeklebung. Sie bindet dieses Fahrzeug an keine Fahrt der Linie 616. Die Rolle des Fördervereins im amtlichen Fahrplan bleibt massgebend, bis der tatsächliche Auftragnehmer belegt ist."
+        }
+      ],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "finding": "Die öffentliche Abfahrtsliste lieferte für den vorgesehenen 25. März 2027 weder Kurs 30050 noch Kurs 30054. Auch die weitere Vergleichsabfrage am selben Datum war leer. Damit ist die Stichprobe kein Beleg für das Fehlen der Fahrt oder ihrer Linienfarbe.",
+          "dated_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-03-25+15%3A37&limit=40",
+              "course": "30050",
+              "matches": [],
+              "response_sha256": "9247c55bb74aa03d2cd8f4c4f59de828dedaa910a524ab83e0b5a656c8b144fb",
+              "total_returned_rows": 0
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-03-25+17%3A37&limit=40",
+              "course": "30054",
+              "matches": [],
+              "response_sha256": "9247c55bb74aa03d2cd8f4c4f59de828dedaa910a524ab83e0b5a656c8b144fb",
+              "total_returned_rows": 0
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-03-25+14%3A10&limit=40",
+              "course": "",
+              "matches": [],
+              "response_sha256": "9247c55bb74aa03d2cd8f4c4f59de828dedaa910a524ab83e0b5a656c8b144fb",
+              "total_returned_rows": 0
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.mont-blanc-express.ch/fr/seance-d-information-travaux-sur-la-ligne-du-mont-blanc-express-fp128428",
+          "sha256": "8a8d9e7acc26bd71a9fed42c9b1370a8136c37cedd34f0aab17d8166cae0412f",
+          "finding": "Die ältere Meldung des Mont-Blanc Express nennt die betroffenen Streckenabschnitte zwischen Martigny, Vernayaz und Les Marécottes. Sie gehört zur früheren Bauphase, sodass sie keine Zuordnung für die geplante Ersatzfahrt im Jahr 2027 liefert."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.verticalp-lesmarecottes.ch/fr/perturbations-de-la-ligne-ferroviaire-fp48280",
+          "sha256": "1d7fead66096fc226cff68191ccfa784e1e17a8068bf21270a014d9afa7cd227",
+          "finding": "Der offizielle Regionalpartner verweist auf Streckenstörungen, mit keiner belastbaren Zuordnung einer gefärbten Plakette zum GTFS-Ersatzkurs im Mai 2027."
+        }
+      ],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "finding": "Beide Fahrten durch Höchst erscheinen in der öffentlichen Abfahrtsliste mit genau der amtlichen Kennung und Fahrtzeit. Die Auskunft nennt bei beiden nur den Platzhalter Extrabus, sodass der Betriebssitz offen bleibt.",
+          "dated_checks": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Lustenau%2C+Bahnhof&datetime=2027-02-28+23%3A57&limit=40",
+              "course": "4022",
+              "matches": [
+                {
+                  "course_matches": true,
+                  "time": "00:01",
+                  "name": "004022",
+                  "number": "004022",
+                  "category": "EV",
+                  "operator": "Extrabus",
+                  "to": "St. Margrethen SG, Bahnhof",
+                  "trip": {
+                    "id": ".ojp-92-EV-N.1.TA.1.j27",
+                    "date": "2027-02-28"
+                  }
+                }
+              ],
+              "response_sha256": "7d3c76277d692c72f17aa8f97e96cd4017d0cf63b8ee6e77f8a8d07c4189ac81",
+              "total_returned_rows": 40
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Margrethen+SG%2C+Bahnhof&datetime=2027-03-01+00%3A22&limit=40",
+              "course": "4023",
+              "matches": [
+                {
+                  "course_matches": true,
+                  "time": "00:25",
+                  "name": "004023",
+                  "number": "004023",
+                  "category": "EV",
+                  "operator": "Extrabus",
+                  "to": "Lustenau, Bahnhof",
+                  "trip": {
+                    "id": ".ojp-92-EV-N.1.TA.2.j27",
+                    "date": "2027-02-28"
+                  }
+                }
+              ],
+              "response_sha256": "dcbfec60a0d0f74c066600957c535f6e6cda586d936a4c4bc57d3401ff284ee0",
+              "total_returned_rows": 40
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.vfgb.ch/",
+          "sha256": "73ea4e202e71400f2d5ea4ac28d7ff9aefb952f45b3ceccb6eb67f8df2c39506",
+          "finding": "Die Vereinigung veröffentlicht das Fasnachtsmotto 2027. Der geprüfte öffentliche Aushang konnte die Fahrt Brunnen–Steinen mit Kursnummer 90001 keiner Plakette zuordnen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": "Öffentliche Fahrtidentitäten für entfernte Fahrplantage, ältere Störungsmeldungen und Haltestellen des Val-Surses-Wanderangebots geprüft.",
+  "following_pass": [
+    "Gültige Betreiberoriginale für die drei AAGS-Sonderfahrten und Fahrplandaten zu konkreten Ersatzabschnitten suchen.",
+    "Sitz des tatsächlich beauftragten Busbetriebs für den grenzüberschreitenden Interimsbus anhand öffentlicher Meldungen belegen."
+  ],
+  "validation": {
+    "npm_test": "50/50",
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "catalog_and_evidence_match_byte_for_byte": true
+  }
+}
