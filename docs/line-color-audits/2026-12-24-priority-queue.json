@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:11:05+01:00",
+  "generated_at": "2026-12-26T18:28:36+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "7c0a6846c06c220b9af8361c66c1a4dad84ec9cd",
-  "basis": "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+  "based_on_review_commit": "e94eb4e8c05405f974cd743eb1a5de3259843540",
+  "basis": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 297,
+  "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 46,
-  "open_route_count": 47,
-  "first_wave_cases": 46,
+  "open_case_count": 45,
+  "open_route_count": 46,
+  "first_wave_cases": 45,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 25,
   "gtfs_classification": {
-    "übriger Linienbestand": 40,
+    "übriger Linienbestand": 39,
     "GTFS-Extraverkehr": 6
   },
   "source_bundles": [
@@ -1761,7 +1761,8 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-11"
       },
-      "documented_obstacle": "Das amtliche Feld 70.877 und das aktuelle Angebot des DVZO belegen den Oldtimerbus Bauma–Hulftegg. Auf der älteren Fahrgastbroschüre findet sich für den Oldtimerbus ein eigener roter Hinweis mit weisser Schrift. Er ist von der gelben Fahrzeuglackierung und vom blauen Titel für das Gesamtangebot getrennt. Für die Saison 2027 bleibt das historische Farbpaar eine Schätzung."
+      "documented_obstacle": "Das amtliche Feld 70.877 und das aktuelle Angebot des DVZO belegen den Oldtimerbus Bauma–Hulftegg. Auf der älteren Fahrgastbroschüre findet sich für den Oldtimerbus ein eigener roter Hinweis mit weisser Schrift. Er ist von der gelben Fahrzeuglackierung und vom blauen Titel für das Gesamtangebot getrennt. Für die Saison 2027 bleibt das historische Farbpaar eine Schätzung. Im ZVV sind die beiden genauen Kurse als B 1 und B 2 dargestellt. Diese Nummern wechseln mit dem Kurs.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
     },
     {
       "operator": "72",
@@ -1918,14 +1919,15 @@
       },
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
-      "documented_obstacle": "Der archivierte VBG-Fahrgastfahrplan zeigt die eingerahmte «Ruftaxi»-Plakette mit weisser Füllung und schwarzgrauer Schrift. Alle 30 Haltestellen- und Zeitenpaare stimmen für beide Richtungen mit der im Fahrplanjahr 2027 als E geführten Verbindung überein. Die Reservierungsangabe nennt Effi-Taxi. Der städtische Einstellungsbeschluss bleibt ohne datierten Nachweis der effektiven Wiederaufnahme bestehen. Der gleiche Gegenwartswortlaut auf der Seite des Grundeigentümers ist schon 2019 und 2025 archiviert. Weiss mit #231F20 bleibt deshalb eine aus der Originalplakette abgeleitete Schätzung.",
+      "documented_obstacle": "Der archivierte VBG-Fahrgastfahrplan zeigt die eingerahmte «Ruftaxi»-Plakette mit weisser Füllung und schwarzgrauer Schrift. Alle 30 Haltestellen- und Zeitenpaare stimmen für beide Richtungen mit der im Fahrplanjahr 2027 als E geführten Verbindung überein. Die Reservierungsangabe nennt Effi-Taxi. Der städtische Einstellungsbeschluss bleibt ohne datierten Nachweis der effektiven Wiederaufnahme bestehen. Der gleiche Gegenwartswortlaut auf der Seite des Grundeigentümers ist schon 2019 und 2025 archiviert. Weiss mit #231F20 bleibt deshalb eine aus der Originalplakette abgeleitete Schätzung. Die ZVV-Websuche bot Oberkempttal nicht als exakten Haltestellentreffer an.",
       "rank": 42,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-effretikon-vbg-archived-badge-and-scheduled-continuity.json",
       "next_review": {
         "reason": "resolve_scheduled_renewal_after_confirmed_interruption",
         "not_before": "2026-12-28"
-      }
+      },
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
     },
     {
       "operator": "7257",
@@ -2000,41 +2002,6 @@
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json"
     },
     {
-      "operator": "807",
-      "mode": "700",
-      "line": "E",
-      "open_routes": [
-        "92-E-K-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Automobildienst SZU",
-      "status_by_route": {
-        "92-E-K-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-E-K-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 192
-        }
-      },
-      "priority_score": -4,
-      "rank": 45,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Die öffentlich abrufbaren Fahrplandaten weisen vier Kursnummern als E aus. 38001 fährt um 06.57 Uhr von Hirzel, Spitzen nach Horgen, Bahnhof. 38002 fährt dort um 07.19 Uhr nach Wädenswil, Hintere Rüti Ost. Die Kurse 1 und 2 bedienen an unterschiedlichen Betriebstagen um 13.15 Uhr auch Horgen, Heubach. Alle vier erscheinen unter derselben Routenkennung. Weiss mit Schwarz bleibt die Schätzung aus den ZVV-Vergleichslinien. Eine eigene E-Plakette für die drei Fahrwege steht aus.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json"
-    },
-    {
       "operator": "841",
       "mode": "700",
       "line": "E",
@@ -2066,7 +2033,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 46,
+      "rank": 45,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {

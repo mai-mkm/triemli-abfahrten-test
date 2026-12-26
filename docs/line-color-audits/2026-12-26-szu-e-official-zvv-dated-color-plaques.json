@@ -1,0 +1,1974 @@
+{
+  "checked_at": "2026-12-26T18:28:36+01:00",
+  "review_baseline": "e94eb4e8c05405f974cd743eb1a5de3259843540",
+  "timetable_year": 2027,
+  "previous_schedule_review": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
+  "route_change": {
+    "route_id": "92-E-K-j27-1",
+    "gtfs_agency": "807",
+    "vehicle_type": "700",
+    "before": {
+      "line": "E",
+      "status": "estimated",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    },
+    "after": {
+      "line": "E",
+      "status": "official_badge",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    },
+    "previous_source": {
+      "type": "estimated_from_same_operator_matching_corridor",
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "document_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+      "operator": "807",
+      "mode": "700",
+      "line": "E",
+      "route_id": "92-E-K-j27-1",
+      "placement": {
+        "top_matching_run": {
+          "year": "2027",
+          "historical_or_parallel_route": "92-155-B-j27-1",
+          "published_label": "155",
+          "color_pair": [
+            "#FFFFFF",
+            "#000000"
+          ],
+          "status": "zvv_gtfs",
+          "score": 1,
+          "kind": "identical",
+          "open_stops": [
+            "Hirzel, Spitzen",
+            "Hirzel, Wässeri",
+            "Hirzel, Kirche",
+            "Hirzel, Wolfisbühl",
+            "Hirzel, Strickler",
+            "Hirzel, Neuhaus",
+            "Horgenberg, Widenbach",
+            "Horgenberg, Vorderklausen",
+            "Horgenberg, Hinterklausen",
+            "Horgenberg, Wührenbach",
+            "Horgenberg, Moorschwand",
+            "Horgen, Fischenrüti",
+            "Horgen, Ebnetstrasse",
+            "Horgen, Bergli",
+            "Horgen, Stocker",
+            "Horgen, Altes Gemeindehaus",
+            "Horgen, Bahnhof"
+          ],
+          "known_stops": [
+            "Hirzel, Spitzen",
+            "Hirzel, Wässeri",
+            "Hirzel, Kirche",
+            "Hirzel, Wolfisbühl",
+            "Hirzel, Strickler",
+            "Hirzel, Neuhaus",
+            "Horgenberg, Widenbach",
+            "Horgenberg, Vorderklausen",
+            "Horgenberg, Hinterklausen",
+            "Horgenberg, Wührenbach",
+            "Horgenberg, Moorschwand",
+            "Horgen, Fischenrüti",
+            "Horgen, Ebnetstrasse",
+            "Horgen, Bergli",
+            "Horgen, Stocker",
+            "Horgen, Altes Gemeindehaus",
+            "Horgen, Bahnhof"
+          ],
+          "open_examples": [
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            },
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            },
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            },
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            }
+          ],
+          "known_examples": [
+            {
+              "course": "55049",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "24:03:00"
+            },
+            {
+              "course": "55045",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "22:33:00"
+            },
+            {
+              "course": "55015",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "10:28:00"
+            },
+            {
+              "course": "55021",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "13:28:00"
+            }
+          ]
+        },
+        "remaining_matches": [
+          {
+            "year": "2027",
+            "historical_or_parallel_route": "92-155-B-j27-1",
+            "published_label": "155",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 1,
+            "kind": "identical",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "55049",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "24:03:00"
+              },
+              {
+                "course": "55045",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "22:33:00"
+              },
+              {
+                "course": "55015",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "10:28:00"
+              },
+              {
+                "course": "55021",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "13:28:00"
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "historical_or_parallel_route": "92-150-j26-1",
+            "published_label": "150",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 1,
+            "kind": "identical",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "50041",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "24:03:00"
+              },
+              {
+                "course": "50043",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "22:03:00"
+              },
+              {
+                "course": "50039",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "20:03:00"
+              },
+              {
+                "course": "50045",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "23:03:00"
+              }
+            ]
+          },
+          {
+            "year": "2027",
+            "historical_or_parallel_route": "92-155-B-j27-1",
+            "published_label": "155",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.889,
+            "kind": "partial",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, Gumelenstrasse",
+              "Horgen, Stocker",
+              "Horgen, Bergli",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Fischenrüti",
+              "Horgenberg, Moorschwand",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Widenbach",
+              "Hirzel, Neuhaus",
+              "Hirzel, Strickler",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Kirche",
+              "Hirzel, Wässeri",
+              "Hirzel, Spitzen"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "55038",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:09:00"
+              },
+              {
+                "course": "55050",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "55048",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:09:00"
+              },
+              {
+                "course": "55048",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:09:00"
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "historical_or_parallel_route": "92-150-j26-1",
+            "published_label": "150",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.889,
+            "kind": "partial",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, Gumelenstrasse",
+              "Horgen, Stocker",
+              "Horgen, Bergli",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Fischenrüti",
+              "Horgenberg, Moorschwand",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Widenbach",
+              "Hirzel, Neuhaus",
+              "Hirzel, Strickler",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Kirche",
+              "Hirzel, Wässeri",
+              "Hirzel, Spitzen"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "50050",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "50042",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "50042",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "50050",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              }
+            ]
+          },
+          {
+            "year": "2027",
+            "historical_or_parallel_route": "92-134-A-j27-1",
+            "published_label": "134",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.778,
+            "kind": "contained",
+            "open_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow",
+              "Wädenswil, Neubühl",
+              "Wädenswil, Hintere Rüti Ost"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow"
+            ],
+            "open_examples": [
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "34021",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "12:04:00"
+              },
+              {
+                "course": "34039",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "15:34:00"
+              },
+              {
+                "course": "34013",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "08:34:00"
+              },
+              {
+                "course": "34011",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "08:34:00"
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "historical_or_parallel_route": "92-134-A-j26-1",
+            "published_label": "134",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.778,
+            "kind": "contained",
+            "open_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow",
+              "Wädenswil, Neubühl",
+              "Wädenswil, Hintere Rüti Ost"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow"
+            ],
+            "open_examples": [
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "34077",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "34077",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "34069",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "23:04:00"
+              },
+              {
+                "course": "34033",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "15:04:00"
+              }
+            ]
+          }
+        ],
+        "national_gtfs_feed_date": "20261219",
+        "hashed_source_member": "routes.txt",
+        "verified_routes_crc32": "da830e14",
+        "reference_year": 2027
+      },
+      "confirming_sources": [
+        {
+          "url": "https://www.szu.ch/de/unterwegs/fahrplanwechsel/",
+          "role": "Öffentliche Betreiberfahrplanübersicht"
+        },
+        {
+          "repo_path": "data/national-line-colors.json",
+          "app_catalog_reference": "92-155-B-j27-1",
+          "public_number": "155"
+        }
+      ],
+      "method": "Die vollständige Haltefolge eines aktuellen E-Kurses stimmt mit einem regulären Kurs der Linie 155 überein und im Vorjahr mit der Linie 150. Amtliche Zürcher GTFS-Farbspalten der E-Routen sind leer. Weiss mit Schwarz ist auf dieser zusätzlichen Grundlage die wahrscheinlichste Darstellung.",
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 192
+      },
+      "checked_trip_examples": [
+        {
+          "trip": ".ojp-92-E-K.1.TA.6.j27",
+          "course": "38001",
+          "departure": "2027-01-04T06:57:00+01:00",
+          "station": "Hirzel, Spitzen",
+          "destination": "Horgen, Bahnhof",
+          "stops": [
+            "Hirzel, Spitzen",
+            "Hirzel, Wässeri",
+            "Hirzel, Kirche",
+            "Hirzel, Wolfisbühl",
+            "Hirzel, Strickler",
+            "Hirzel, Neuhaus",
+            "Horgenberg, Widenbach",
+            "Horgenberg, Vorderklausen"
+          ]
+        },
+        {
+          "trip": ".ojp-92-E-K.1.TA.8.j27",
+          "course": "38002",
+          "departure": "2027-01-04T07:19:00+01:00",
+          "station": "Horgen, Bahnhof",
+          "destination": "Wädenswil, Hintere Rüti Ost",
+          "stops": [
+            "Horgen, Bahnhof",
+            "Horgen, untere Mühle",
+            "Horgen, Wannenthal",
+            "Horgen, Teufenbach",
+            "Horgen, Glärnischhof",
+            "Horgen, Käpfnach",
+            "Horgen, Risi/Dow",
+            "Wädenswil, Hintere Rüti Ost"
+          ]
+        }
+      ]
+    },
+    "previous_estimate": {
+      "type": "estimated_from_same_operator_matching_corridor",
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "document_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+      "operator": "807",
+      "mode": "700",
+      "line": "E",
+      "route_id": "92-E-K-j27-1",
+      "placement": {
+        "top_matching_run": {
+          "year": "2027",
+          "historical_or_parallel_route": "92-155-B-j27-1",
+          "published_label": "155",
+          "color_pair": [
+            "#FFFFFF",
+            "#000000"
+          ],
+          "status": "zvv_gtfs",
+          "score": 1,
+          "kind": "identical",
+          "open_stops": [
+            "Hirzel, Spitzen",
+            "Hirzel, Wässeri",
+            "Hirzel, Kirche",
+            "Hirzel, Wolfisbühl",
+            "Hirzel, Strickler",
+            "Hirzel, Neuhaus",
+            "Horgenberg, Widenbach",
+            "Horgenberg, Vorderklausen",
+            "Horgenberg, Hinterklausen",
+            "Horgenberg, Wührenbach",
+            "Horgenberg, Moorschwand",
+            "Horgen, Fischenrüti",
+            "Horgen, Ebnetstrasse",
+            "Horgen, Bergli",
+            "Horgen, Stocker",
+            "Horgen, Altes Gemeindehaus",
+            "Horgen, Bahnhof"
+          ],
+          "known_stops": [
+            "Hirzel, Spitzen",
+            "Hirzel, Wässeri",
+            "Hirzel, Kirche",
+            "Hirzel, Wolfisbühl",
+            "Hirzel, Strickler",
+            "Hirzel, Neuhaus",
+            "Horgenberg, Widenbach",
+            "Horgenberg, Vorderklausen",
+            "Horgenberg, Hinterklausen",
+            "Horgenberg, Wührenbach",
+            "Horgenberg, Moorschwand",
+            "Horgen, Fischenrüti",
+            "Horgen, Ebnetstrasse",
+            "Horgen, Bergli",
+            "Horgen, Stocker",
+            "Horgen, Altes Gemeindehaus",
+            "Horgen, Bahnhof"
+          ],
+          "open_examples": [
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            },
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            },
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            },
+            {
+              "course": "38001",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "06:57:00"
+            }
+          ],
+          "known_examples": [
+            {
+              "course": "55049",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "24:03:00"
+            },
+            {
+              "course": "55045",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "22:33:00"
+            },
+            {
+              "course": "55015",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "10:28:00"
+            },
+            {
+              "course": "55021",
+              "headsign": "Horgen, Bahnhof",
+              "departure": "13:28:00"
+            }
+          ]
+        },
+        "remaining_matches": [
+          {
+            "year": "2027",
+            "historical_or_parallel_route": "92-155-B-j27-1",
+            "published_label": "155",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 1,
+            "kind": "identical",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "55049",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "24:03:00"
+              },
+              {
+                "course": "55045",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "22:33:00"
+              },
+              {
+                "course": "55015",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "10:28:00"
+              },
+              {
+                "course": "55021",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "13:28:00"
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "historical_or_parallel_route": "92-150-j26-1",
+            "published_label": "150",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 1,
+            "kind": "identical",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "50041",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "24:03:00"
+              },
+              {
+                "course": "50043",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "22:03:00"
+              },
+              {
+                "course": "50039",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "20:03:00"
+              },
+              {
+                "course": "50045",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "23:03:00"
+              }
+            ]
+          },
+          {
+            "year": "2027",
+            "historical_or_parallel_route": "92-155-B-j27-1",
+            "published_label": "155",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.889,
+            "kind": "partial",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, Gumelenstrasse",
+              "Horgen, Stocker",
+              "Horgen, Bergli",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Fischenrüti",
+              "Horgenberg, Moorschwand",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Widenbach",
+              "Hirzel, Neuhaus",
+              "Hirzel, Strickler",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Kirche",
+              "Hirzel, Wässeri",
+              "Hirzel, Spitzen"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "55038",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:09:00"
+              },
+              {
+                "course": "55050",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "55048",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:09:00"
+              },
+              {
+                "course": "55048",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:09:00"
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "historical_or_parallel_route": "92-150-j26-1",
+            "published_label": "150",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.889,
+            "kind": "partial",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, Gumelenstrasse",
+              "Horgen, Stocker",
+              "Horgen, Bergli",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Fischenrüti",
+              "Horgenberg, Moorschwand",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Widenbach",
+              "Hirzel, Neuhaus",
+              "Hirzel, Strickler",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Kirche",
+              "Hirzel, Wässeri",
+              "Hirzel, Spitzen"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "50050",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "50042",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "50042",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "50050",
+                "headsign": "Hirzel, Spitzen",
+                "departure": "24:42:00"
+              }
+            ]
+          },
+          {
+            "year": "2027",
+            "historical_or_parallel_route": "92-134-A-j27-1",
+            "published_label": "134",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.778,
+            "kind": "contained",
+            "open_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow",
+              "Wädenswil, Neubühl",
+              "Wädenswil, Hintere Rüti Ost"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow"
+            ],
+            "open_examples": [
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "34021",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "12:04:00"
+              },
+              {
+                "course": "34039",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "15:34:00"
+              },
+              {
+                "course": "34013",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "08:34:00"
+              },
+              {
+                "course": "34011",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "08:34:00"
+              }
+            ]
+          },
+          {
+            "year": "2026",
+            "historical_or_parallel_route": "92-134-A-j26-1",
+            "published_label": "134",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 0.778,
+            "kind": "contained",
+            "open_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow",
+              "Wädenswil, Neubühl",
+              "Wädenswil, Hintere Rüti Ost"
+            ],
+            "known_stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow"
+            ],
+            "open_examples": [
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              },
+              {
+                "course": "38002",
+                "headsign": "Wädenswil, Hintere Rüti Ost",
+                "departure": "07:19:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "34077",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "34077",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "24:42:00"
+              },
+              {
+                "course": "34069",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "23:04:00"
+              },
+              {
+                "course": "34033",
+                "headsign": "Horgen, Risi/Dow",
+                "departure": "15:04:00"
+              }
+            ]
+          }
+        ],
+        "national_gtfs_feed_date": "20261219",
+        "hashed_source_member": "routes.txt",
+        "verified_routes_crc32": "da830e14",
+        "reference_year": 2027
+      },
+      "confirming_sources": [
+        {
+          "url": "https://www.szu.ch/de/unterwegs/fahrplanwechsel/",
+          "role": "Öffentliche Betreiberfahrplanübersicht"
+        },
+        {
+          "repo_path": "data/national-line-colors.json",
+          "app_catalog_reference": "92-155-B-j27-1",
+          "public_number": "155"
+        }
+      ],
+      "method": "Die vollständige Haltefolge eines aktuellen E-Kurses stimmt mit einem regulären Kurs der Linie 155 überein und im Vorjahr mit der Linie 150. Amtliche Zürcher GTFS-Farbspalten der E-Routen sind leer. Weiss mit Schwarz ist auf dieser zusätzlichen Grundlage die wahrscheinlichste Darstellung.",
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 192
+      },
+      "checked_trip_examples": [
+        {
+          "trip": ".ojp-92-E-K.1.TA.6.j27",
+          "course": "38001",
+          "departure": "2027-01-04T06:57:00+01:00",
+          "station": "Hirzel, Spitzen",
+          "destination": "Horgen, Bahnhof",
+          "stops": [
+            "Hirzel, Spitzen",
+            "Hirzel, Wässeri",
+            "Hirzel, Kirche",
+            "Hirzel, Wolfisbühl",
+            "Hirzel, Strickler",
+            "Hirzel, Neuhaus",
+            "Horgenberg, Widenbach",
+            "Horgenberg, Vorderklausen"
+          ]
+        },
+        {
+          "trip": ".ojp-92-E-K.1.TA.8.j27",
+          "course": "38002",
+          "departure": "2027-01-04T07:19:00+01:00",
+          "station": "Horgen, Bahnhof",
+          "destination": "Wädenswil, Hintere Rüti Ost",
+          "stops": [
+            "Horgen, Bahnhof",
+            "Horgen, untere Mühle",
+            "Horgen, Wannenthal",
+            "Horgen, Teufenbach",
+            "Horgen, Glärnischhof",
+            "Horgen, Käpfnach",
+            "Horgen, Risi/Dow",
+            "Wädenswil, Hintere Rüti Ost"
+          ]
+        }
+      ]
+    },
+    "new_source": {
+      "type": "official_dated_journey_planner_number_badge",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+      "operator": "807",
+      "operator_name": "Automobildienst SZU",
+      "mode": "700",
+      "line": "E",
+      "route_id": "92-E-K-j27-1",
+      "service_days": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 192
+      },
+      "color_pair": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "checked_at": "2026-12-26T17:23:28.778Z",
+      "sample_dates": [
+        "2027-01-04",
+        "2027-01-18"
+      ],
+      "checked_courses": [
+        "1",
+        "2",
+        "38001",
+        "38002"
+      ],
+      "distinct_patterns": 3,
+      "review_record": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json",
+      "confirming_sources": [
+        {
+          "repo_path": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
+          "role": "Amtliche Kurszuordnung zum gültigen Fahrplan"
+        }
+      ],
+      "method": "Die öffentliche ZVV-Fahrtauskunft zeigt alle vier amtlich geführten Kurse und damit alle drei Fahrwege mit einer E-Plakette auf weissem Grund und in schwarzer Schrift. Die expliziten CSS-Werte der jeweiligen Plakette stimmen mit der gerenderten Darstellung überein. Kursnummern, Betreiber, Datum, Start, Ziel und Zeiten wurden mit den amtlichen GTFS-Fahrten und den öffentlichen Stationsabfragen verbunden. Die Einstufung belegt die aktuelle digitale Fahrgastdarstellung im ZVV."
+    },
+    "previous_queue_record": {
+      "operator": "807",
+      "mode": "700",
+      "line": "E",
+      "open_routes": [
+        "92-E-K-j27-1"
+      ],
+      "new_this_run": false,
+      "operator_name": "Automobildienst SZU",
+      "status_by_route": {
+        "92-E-K-j27-1": "estimated"
+      },
+      "gtfs_offering_types": [
+        "B"
+      ],
+      "classification": "übriger Linienbestand",
+      "separate_special_review": true,
+      "service_days": {
+        "92-E-K-j27-1": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 192
+        }
+      },
+      "priority_score": -4,
+      "rank": 45,
+      "wave": "first",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
+      "next_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "documented_obstacle": "Die öffentlich abrufbaren Fahrplandaten weisen vier Kursnummern als E aus. 38001 fährt um 06.57 Uhr von Hirzel, Spitzen nach Horgen, Bahnhof. 38002 fährt dort um 07.19 Uhr nach Wädenswil, Hintere Rüti Ost. Die Kurse 1 und 2 bedienen an unterschiedlichen Betriebstagen um 13.15 Uhr auch Horgen, Heubach. Alle vier erscheinen unter derselben Routenkennung. Weiss mit Schwarz bleibt die Schätzung aus den ZVV-Vergleichslinien. Eine eigene E-Plakette für die drei Fahrwege steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json"
+    }
+  },
+  "public_journey_planner": {
+    "checked_at": "2026-12-26T17:23:28.778Z",
+    "official_timetable": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+    "samples": [
+      {
+        "course": "1",
+        "from": "Hirzel, Spitzen",
+        "to": "Horgen, Heubach",
+        "date": "2027-01-04",
+        "departure": "13:15",
+        "arrival": "13:32",
+        "requestedTime": "13:12",
+        "tripId": ".ojp-92-E-K.1.TA.1.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "result_text": "13:15\n17 min\n13:32\nE\nHorgen, Heubach",
+        "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-01-04&fromid=A%3D1%40O%3DHirzel%2C%20Spitzen%40X%3D8619109%40Y%3D47210888%40U%3D91%40L%3D8573565%40p%3D1797864306%40&fromlat=47.210888&fromlon=8.619109&fromname=Hirzel%2C%20Spitzen&time=13%3A12&toid=A%3D1%40O%3DHorgen%2C%20Heubach%40X%3D8598047%40Y%3D47254692%40U%3D91%40L%3D8588985%40p%3D1797864306%40&tolat=47.254692&tolon=8.598047&toname=Horgen%2C%20Heubach",
+        "line_badges": [
+          {
+            "label": "E",
+            "style": "--badge-radius: 0.25rem 0 0 0.25rem; --badge-bg: #FFFFFF; --badge-fg: #000000; --badge-border: #000000;",
+            "background": "rgb(255, 255, 255)",
+            "foreground": "rgb(0, 0, 0)"
+          }
+        ],
+        "controls": {
+          "date": "04.01.2027",
+          "time": "13:12"
+        },
+        "public_response_sha256": "577d6ce8971724d65563462a701815bc0ebe2c0dc65ae3acb650ef2f96066d6b",
+        "public_response_status": 200,
+        "matched_public_connections": [
+          {
+            "origin": {
+              "name": "Hirzel, Spitzen",
+              "date": "2027-01-04",
+              "time": "13:15:00"
+            },
+            "destination": {
+              "name": "Horgen, Heubach",
+              "date": "2027-01-04",
+              "time": "13:32:00"
+            },
+            "products": []
+          },
+          {
+            "origin": {
+              "name": "Hirzel, Spitzen",
+              "date": "2027-01-04",
+              "time": "13:15:00"
+            },
+            "destination": {
+              "name": "Horgen, Heubach",
+              "date": "2027-01-04",
+              "time": "13:32:00"
+            },
+            "products": [
+              {
+                "name": "B E",
+                "displayNumber": "1",
+                "num": "1",
+                "line": "E",
+                "lineId": "85:807:420",
+                "catOut": "B",
+                "catIn": "B",
+                "catCode": "6",
+                "catOutS": "B",
+                "catOutL": "Bus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "course": "2",
+        "from": "Hirzel, Spitzen",
+        "to": "Horgen, Heubach",
+        "date": "2027-01-18",
+        "departure": "13:15",
+        "arrival": "13:32",
+        "requestedTime": "13:12",
+        "tripId": ".ojp-92-E-K.1.TA.2.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "result_text": "13:15\n17 min\n13:32\nE\nHorgen, Heubach",
+        "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-01-18&fromid=A%3D1%40O%3DHirzel%2C%20Spitzen%40X%3D8619109%40Y%3D47210888%40U%3D91%40L%3D8573565%40p%3D1797864306%40&fromlat=47.210888&fromlon=8.619109&fromname=Hirzel%2C%20Spitzen&time=13%3A12&toid=A%3D1%40O%3DHorgen%2C%20Heubach%40X%3D8598047%40Y%3D47254692%40U%3D91%40L%3D8588985%40p%3D1797864306%40&tolat=47.254692&tolon=8.598047&toname=Horgen%2C%20Heubach",
+        "line_badges": [
+          {
+            "label": "E",
+            "style": "--badge-radius: 0.25rem 0 0 0.25rem; --badge-bg: #FFFFFF; --badge-fg: #000000; --badge-border: #000000;",
+            "background": "rgb(255, 255, 255)",
+            "foreground": "rgb(0, 0, 0)"
+          }
+        ],
+        "controls": {
+          "date": "18.01.2027",
+          "time": "13:12"
+        },
+        "public_response_sha256": "caceb15e045b438650cce4fc7c706a2aa75892d06ea38399ae1320863ea9e4cb",
+        "public_response_status": 200,
+        "matched_public_connections": [
+          {
+            "origin": {
+              "name": "Hirzel, Spitzen",
+              "date": "2027-01-18",
+              "time": "13:15:00"
+            },
+            "destination": {
+              "name": "Horgen, Heubach",
+              "date": "2027-01-18",
+              "time": "13:32:00"
+            },
+            "products": []
+          },
+          {
+            "origin": {
+              "name": "Hirzel, Spitzen",
+              "date": "2027-01-18",
+              "time": "13:15:00"
+            },
+            "destination": {
+              "name": "Horgen, Heubach",
+              "date": "2027-01-18",
+              "time": "13:32:00"
+            },
+            "products": [
+              {
+                "name": "B E",
+                "displayNumber": "2",
+                "num": "2",
+                "line": "E",
+                "lineId": "85:807:420",
+                "catOut": "B",
+                "catIn": "B",
+                "catCode": "6",
+                "catOutS": "B",
+                "catOutL": "Bus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "course": "38001",
+        "from": "Hirzel, Spitzen",
+        "to": "Horgen, Bahnhof",
+        "date": "2027-01-04",
+        "departure": "06:57",
+        "arrival": "07:19",
+        "requestedTime": "06:54",
+        "tripId": ".ojp-92-E-K.1.TA.6.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "result_text": "06:57\n22 min\n07:19\nE\nHorgen, Bahnhof",
+        "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-01-04&fromid=A%3D1%40O%3DHirzel%2C%20Spitzen%40X%3D8619109%40Y%3D47210888%40U%3D91%40L%3D8573565%40p%3D1797864306%40&fromlat=47.210888&fromlon=8.619109&fromname=Hirzel%2C%20Spitzen&time=06%3A54&toid=A%3D1%40O%3DHorgen%2C%20Bahnhof%40X%3D8595665%40Y%3D47261614%40U%3D91%40L%3D8503855%40p%3D1797864306%40&tolat=47.261614&tolon=8.595665&toname=Horgen%2C%20Bahnhof",
+        "line_badges": [
+          {
+            "label": "E",
+            "style": "--badge-radius: 0.25rem 0 0 0.25rem; --badge-bg: #FFFFFF; --badge-fg: #000000; --badge-border: #000000;",
+            "background": "rgb(255, 255, 255)",
+            "foreground": "rgb(0, 0, 0)"
+          }
+        ],
+        "controls": {
+          "date": "04.01.2027",
+          "time": "06:54"
+        },
+        "public_response_sha256": "a1a4ac35d61ff3f365c5f887808a714f627bd29f940802fda0986896dcc19ff3",
+        "public_response_status": 200,
+        "matched_public_connections": [
+          {
+            "origin": {
+              "name": "Hirzel, Spitzen",
+              "date": "2027-01-04",
+              "time": "06:57:00"
+            },
+            "destination": {
+              "name": "Horgen, Bahnhof",
+              "date": "2027-01-04",
+              "time": "07:19:00"
+            },
+            "products": []
+          },
+          {
+            "origin": {
+              "name": "Hirzel, Spitzen",
+              "date": "2027-01-04",
+              "time": "06:57:00"
+            },
+            "destination": {
+              "name": "Horgen, Bahnhof",
+              "date": "2027-01-04",
+              "time": "07:19:00"
+            },
+            "products": [
+              {
+                "name": "B E",
+                "displayNumber": "38001",
+                "num": "38001",
+                "line": "E",
+                "lineId": "85:807:138",
+                "catOut": "B",
+                "catIn": "B",
+                "catCode": "6",
+                "catOutS": "B",
+                "catOutL": "Bus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "course": "38002",
+        "from": "Horgen, Bahnhof",
+        "to": "Wädenswil, Hintere Rüti Ost",
+        "date": "2027-01-04",
+        "departure": "07:19",
+        "arrival": "07:36",
+        "requestedTime": "07:16",
+        "tripId": ".ojp-92-E-K.1.TA.8.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "result_text": "07:19\n17 min\n07:36\nE\nWädenswil, Hintere Rüti Ost\nKa. F",
+        "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-01-04&fromid=A%3D1%40O%3DHorgen%2C%20Bahnhof%40X%3D8595665%40Y%3D47261614%40U%3D91%40L%3D8503855%40p%3D1797864306%40&fromlat=47.261614&fromlon=8.595665&fromname=Horgen%2C%20Bahnhof&time=07%3A16&toid=A%3D1%40O%3DW%C3%A4denswil%2C%20Hintere%20R%C3%BCti%20Ost%40X%3D8636063%40Y%3D47235240%40U%3D91%40L%3D8595520%40p%3D1797864306%40&tolat=47.23524&tolon=8.636063&toname=W%C3%A4denswil%2C%20Hintere%20R%C3%BCti%20Ost",
+        "line_badges": [
+          {
+            "label": "E",
+            "style": "--badge-radius: 0.25rem 0 0 0.25rem; --badge-bg: #FFFFFF; --badge-fg: #000000; --badge-border: #000000;",
+            "background": "rgb(255, 255, 255)",
+            "foreground": "rgb(0, 0, 0)"
+          }
+        ],
+        "controls": {
+          "date": "04.01.2027",
+          "time": "07:16"
+        },
+        "public_response_sha256": "54484a9ed2e63d16f6c5b6252c949e089b98cb5dce1f7b0d89d8cbc2613383e6",
+        "public_response_status": 200,
+        "matched_public_connections": []
+      }
+    ]
+  },
+  "course_38002_repeat_and_identity_join": {
+    "official_zvv_detail": {
+      "course": "38002",
+      "from": "Horgen, Bahnhof",
+      "to": "Wädenswil, Hintere Rüti Ost",
+      "date": "2027-01-04",
+      "departure": "07:19",
+      "arrival": "07:36",
+      "requestedTime": "07:16",
+      "tripId": ".ojp-92-E-K.1.TA.8.j27",
+      "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+      "status": 200,
+      "result_text": "07:19\n17 min\n07:36\nE\nWädenswil, Hintere Rüti Ost\nKa. F",
+      "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-01-04&fromid=A%3D1%40O%3DHorgen%2C%20Bahnhof%40X%3D8595665%40Y%3D47261614%40U%3D91%40L%3D8503855%40p%3D1797864306%40&fromlat=47.261614&fromlon=8.595665&fromname=Horgen%2C%20Bahnhof&time=07%3A16&toid=A%3D1%40O%3DW%C3%A4denswil%2C%20Hintere%20R%C3%BCti%20Ost%40X%3D8636063%40Y%3D47235240%40U%3D91%40L%3D8595520%40p%3D1797864306%40&tolat=47.23524&tolon=8.636063&toname=W%C3%A4denswil%2C%20Hintere%20R%C3%BCti%20Ost",
+      "line_badges": [
+        {
+          "label": "E",
+          "style": "--badge-radius: 0.25rem 0 0 0.25rem; --badge-bg: #FFFFFF; --badge-fg: #000000; --badge-border: #000000;",
+          "background": "rgb(255, 255, 255)",
+          "foreground": "rgb(0, 0, 0)"
+        }
+      ],
+      "controls": {
+        "date": "04.01.2027",
+        "time": "07:16"
+      },
+      "public_response_sha256": "1c205bacc391f0e3440ab97b1577d1a3f972f727f0da2c1b79c687619261e216",
+      "public_response_status": 200,
+      "matched_public_connections": [],
+      "exact_course_products": [],
+      "visible_stop_mentions": [
+        "07:19",
+        "07:36",
+        "Wädenswil, Hintere Rüti Ost",
+        "07:19",
+        "Horgen, Bahnhof",
+        "Wädenswil, Hintere Rüti Ost",
+        "07:36",
+        "Wädenswil, Hintere Rüti Ost"
+      ]
+    },
+    "finding": "Die ZVV-Fahrtdetails zeigen die exakte Fahrt Horgen, Bahnhof 07.19 Uhr bis Wädenswil, Hintere Rüti Ost 07.36 Uhr mit der E-Plakette. Die ausgewertete Antwort lieferte dafür keinen separat extrahierbaren Produkteintrag. Die öffentliche Stationsauskunft bestätigt für dieselbe Abfahrt und dasselbe Ziel die Kursnummer 38002, den Betreiber SZU Auto und die genaue GTFS-Fahrtkennung."
+  },
+  "official_gtfs_and_standard_trip_join": {
+    "1": {
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8573565&datetime=2027-01-04+13%3A12&limit=36",
+      "matches": [
+        {
+          "name": "000001",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Horgen, Heubach",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.1.j27",
+            "date": "2027-01-04"
+          },
+          "stop": {
+            "departure": "2027-01-04T13:15:00+0100",
+            "station": {
+              "id": "8573565"
+            }
+          }
+        }
+      ]
+    },
+    "2": {
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8573565&datetime=2027-01-18+13%3A12&limit=36",
+      "matches": [
+        {
+          "name": "000002",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Horgen, Heubach",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.2.j27",
+            "date": "2027-01-18"
+          },
+          "stop": {
+            "departure": "2027-01-18T13:15:00+0100",
+            "station": {
+              "id": "8573565"
+            }
+          }
+        }
+      ]
+    },
+    "38001": {
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8573565&datetime=2027-01-04+06%3A54&limit=36",
+      "matches": [
+        {
+          "name": "038001",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Horgen, Bahnhof",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.6.j27",
+            "date": "2027-01-04"
+          },
+          "stop": {
+            "departure": "2027-01-04T06:57:00+0100",
+            "station": {
+              "id": "8573565"
+            }
+          }
+        }
+      ]
+    },
+    "38002": {
+      "source": "https://transport.opendata.ch/v1/stationboard?station=8503855&datetime=2027-01-04+07%3A16&limit=36",
+      "matches": [
+        {
+          "name": "038002",
+          "number": "E",
+          "category": "B",
+          "operator": "SZU Auto",
+          "to": "Wädenswil, Hintere Rüti Ost",
+          "trip": {
+            "id": ".ojp-92-E-K.1.TA.8.j27",
+            "date": "2027-01-04"
+          },
+          "stop": {
+            "departure": "2027-01-04T07:19:00+0100",
+            "station": {
+              "id": "8503855"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "scope_separation": "Die weisse ZVV-Plakette ist für die vier SZU-Kurse des Fahrplanjahrs 2027 belegt. Für andere Betreiber und E-Linien gelten die jeweiligen Fahrgastangaben.",
+  "other_local_operator_controls": {
+    "native_results": [
+      {
+        "route": "92-93-Y-j27-1",
+        "label": "B",
+        "course": "1",
+        "from": "Bauma, Bahnhof",
+        "to": "Mühlrüti, Hulftegg",
+        "date": "2027-05-02",
+        "departure": "09:30",
+        "requestedTime": "09:27",
+        "tripId": ".ojp-92-93-Y.1.TA.9.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "result_text": "09:30\n20 min\n09:50\nB 1\nMühlrüti, Hulftegg",
+        "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-05-02&fromid=A%3D1%40O%3DBauma%2C%20Bahnhof%40X%3D8879221%40Y%3D47368343%40U%3D91%40L%3D8573278%40p%3D1797864306%40&fromlat=47.368343&fromlon=8.879221&fromname=Bauma%2C%20Bahnhof&time=09%3A27&toid=A%3D1%40O%3DM%C3%BChlr%C3%BCti%2C%20Hulftegg%40X%3D8966803%40Y%3D47362473%40U%3D91%40L%3D8580901%40p%3D1797864306%40&tolat=47.362473&tolon=8.966803&toname=M%C3%BChlr%C3%BCti%2C%20Hulftegg",
+        "line_badges": [],
+        "controls": {
+          "date": "02.05.2027",
+          "time": "09:27"
+        },
+        "public_response_sha256": "fe3515ce4553d5c12585ce7f165a7698f6d6e1c4c45a6a23f71198fd7530dbc1",
+        "public_response_status": 200,
+        "matched_public_connections": [],
+        "exact_course_products": [],
+        "visible_stop_mentions": [
+          "09:30",
+          "Mühlrüti, Hulftegg",
+          "09:30",
+          "Bauma, Bahnhof",
+          "Mühlrüti, Hulftegg",
+          "Mühlrüti, Hulftegg"
+        ]
+      },
+      {
+        "route": "92-93-Y-j27-1",
+        "label": "B",
+        "course": "2",
+        "from": "Mühlrüti, Hulftegg",
+        "to": "Bauma, Bahnhof",
+        "date": "2027-05-02",
+        "departure": "09:55",
+        "requestedTime": "09:52",
+        "tripId": ".ojp-92-93-Y.1.TA.6.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "result_text": "09:55\n20 min\n10:15\nB 2\nBauma, Bahnhof",
+        "share_page": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-05-02&fromid=A%3D1%40O%3DM%C3%BChlr%C3%BCti%2C%20Hulftegg%40X%3D8966803%40Y%3D47362473%40U%3D91%40L%3D8580901%40p%3D1797864306%40&fromlat=47.362473&fromlon=8.966803&fromname=M%C3%BChlr%C3%BCti%2C%20Hulftegg&time=09%3A52&toid=A%3D1%40O%3DBauma%2C%20Bahnhof%40X%3D8879221%40Y%3D47368343%40U%3D91%40L%3D8573278%40p%3D1797864306%40&tolat=47.368343&tolon=8.879221&toname=Bauma%2C%20Bahnhof",
+        "line_badges": [],
+        "controls": {
+          "date": "02.05.2027",
+          "time": "09:52"
+        },
+        "public_response_sha256": "fdfe0720923eac12062e42e26f6fab2904266e1d1867fa76b447cbf65b273a30",
+        "public_response_status": 200,
+        "matched_public_connections": [],
+        "exact_course_products": [],
+        "visible_stop_mentions": [
+          "09:55",
+          "Bauma, Bahnhof",
+          "09:55",
+          "Mühlrüti, Hulftegg",
+          "Bauma, Bahnhof",
+          "Bauma, Bahnhof"
+        ]
+      },
+      {
+        "route": "92-E-C-j27-1",
+        "label": "E",
+        "course": "616",
+        "from": "Effretikon, Bahnhof",
+        "to": "Effretikon, Oberkempttal",
+        "date": "2026-12-28",
+        "departure": "06:23",
+        "requestedTime": "06:20",
+        "tripId": ".ojp-92-E-C.1.TA.21.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Effretikon, Oberkempttal', { exact: true }).filter({ visible: true }).first()\u001b[22m\n"
+      },
+      {
+        "route": "92-E-C-j27-1",
+        "label": "E",
+        "course": "676",
+        "from": "Effretikon, Oberkempttal",
+        "to": "Effretikon, Bahnhof",
+        "date": "2026-12-28",
+        "departure": "06:29",
+        "requestedTime": "06:26",
+        "tripId": ".ojp-92-E-C.1.TA.9.j27",
+        "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+        "status": 200,
+        "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Effretikon, Oberkempttal', { exact: true }).filter({ visible: true }).first()\u001b[22m\n"
+      }
+    ],
+    "dvzo_finding": "Die ZVV-Auskunft zeigt B 1 und B 2 bei den beiden passenden Oldtimerbusfahrten. Die wechselnden Nummern entsprechen den Kursen. Die einheitliche öffentliche Linienfarbe B bleibt anhand dieser Darstellung offen.",
+    "vbg_finding": "Effretikon, Oberkempttal erschien nicht als auswählbarer exakter Treffer in der ZVV-Auskunft. Die frühere VBG-Fahrgastplakette und der Widerspruch zur städtischen Einstellung bleiben für diesen anderen E-Fall dokumentiert."
+  },
+  "new_weekly_confirmed_cases": 1,
+  "weekly_confirmed": 298,
+  "remaining_cases": 45,
+  "remaining_variants": 46,
+  "application_validation": {
+    "standard": "Vier öffentliche, über Fahrtnummer und Abfahrtsdatum verifizierte Standard-API-Datensätze",
+    "ojp": "Vier lokale Antwortobjekte mit denselben amtlichen Fahrtreferenzen",
+    "matched_samples_per_app": 4,
+    "expected_and_observed_palette": [
+      "#FFFFFF",
+      "#000000"
+    ],
+    "verified_exact_lookup_paths_per_app": 4734,
+    "catalogue_route_records_per_app": 4646,
+    "local_tests_passed": 52
+  }
+}
