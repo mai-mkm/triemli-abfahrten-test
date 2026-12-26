@@ -2017,11 +2017,14 @@
         "reason": "resolve_scheduled_renewal_after_confirmed_interruption",
         "not_before": "2026-12-28"
       },
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-vbg-e-zvv-registered-station-cross-check.json",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
       ],
-      "latest_supplemental_findings": "Die SBB-Auskunft bestätigt am 28. Dezember die Fahrplaneinträge 616 und 676 mit E und dem Halt Oberkempttal in beiden Richtungen. Diese Planangaben klären die tatsächliche Wiederaufnahme nach der dokumentierten Einstellung noch nicht. Die eigene Farbplakette bleibt offen."
+      "latest_supplemental_findings": "Die ZVV-Fahrplanauskunft beantwortet beide Anfragen mit SVC_LOC für den eingetragenen Fahrweg Oberkempttal. Für diese Fahrten bleibt die ZVV-Linienplakette derzeit unbelegt. Die SBB-Einträge sind Soll-Daten. Aus beiden Quellen zusammen lässt sich die effektive Durchführung weder bestätigen noch widerlegen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ]
     },
     {
       "operator": "7257",

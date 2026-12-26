@@ -1,0 +1,154 @@
+{
+  "checked_at": "2026-12-26T18:55:30.974Z",
+  "cases": [
+    {
+      "from": {
+        "name": "Effretikon, Bahnhof",
+        "didok": "8575918",
+        "lat": 47.42514035,
+        "lon": 8.68615184
+      },
+      "to": {
+        "name": "Effretikon, Oberkempttal",
+        "didok": "8595082",
+        "lat": 47.43130873,
+        "lon": 8.70543867
+      },
+      "date": "2026-12-28",
+      "time": "06:20",
+      "departure": "06:23",
+      "arrival": "06:28",
+      "course": "616",
+      "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2026-12-28&time=06%3A20&fromid=A%3D1%40O%3DEffretikon%2C+Bahnhof%40X%3D8686152%40Y%3D47425140%40U%3D91%40L%3D8575918%40&fromlat=47.42514035&fromlon=8.68615184&fromname=Effretikon%2C+Bahnhof&toid=A%3D1%40O%3DEffretikon%2C+Oberkempttal%40X%3D8705439%40Y%3D47431309%40U%3D91%40L%3D8595082%40&tolat=47.43130873&tolon=8.70543867&toname=Effretikon%2C+Oberkempttal",
+      "status": 200,
+      "public_responses": [
+        {
+          "status": 400,
+          "sha256": "12444c8cdae4501e66edddad893f3f2f1245f26969f2388815ffa31dd90a9f4c",
+          "error": "SVC_LOC",
+          "matched_products": []
+        }
+      ],
+      "sbb_matching_timetable_record": {
+        "route": "92-E-C-j27-1",
+        "course": "616",
+        "from": "Effretikon, Bahnhof",
+        "to": "Effretikon, Oberkempttal",
+        "departure": "2026-12-28T06:23:00+01:00",
+        "arrival": "2026-12-28T06:28:00+01:00",
+        "public_product": "B E 616",
+        "public_line": "E",
+        "source": "https://www.sbb.ch/de?stops=Effretikon%2C+Bahnhof_I8575918~Effretikon%2C+Oberkempttal_I8595082&day=2026-12-28&time=06_20&moment=dep",
+        "visual_public_mode_icons": [
+          "picto:bus-right"
+        ],
+        "line_symbol_assets_on_page": {}
+      }
+    },
+    {
+      "from": {
+        "name": "Effretikon, Oberkempttal",
+        "didok": "8595082",
+        "lat": 47.43130873,
+        "lon": 8.70543867
+      },
+      "to": {
+        "name": "Effretikon, Bahnhof",
+        "didok": "8575918",
+        "lat": 47.42514035,
+        "lon": 8.68615184
+      },
+      "date": "2026-12-28",
+      "time": "06:26",
+      "departure": "06:29",
+      "arrival": "06:35",
+      "course": "676",
+      "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2026-12-28&time=06%3A26&fromid=A%3D1%40O%3DEffretikon%2C+Oberkempttal%40X%3D8705439%40Y%3D47431309%40U%3D91%40L%3D8595082%40&fromlat=47.43130873&fromlon=8.70543867&fromname=Effretikon%2C+Oberkempttal&toid=A%3D1%40O%3DEffretikon%2C+Bahnhof%40X%3D8686152%40Y%3D47425140%40U%3D91%40L%3D8575918%40&tolat=47.42514035&tolon=8.68615184&toname=Effretikon%2C+Bahnhof",
+      "status": 200,
+      "public_responses": [
+        {
+          "status": 400,
+          "sha256": "12444c8cdae4501e66edddad893f3f2f1245f26969f2388815ffa31dd90a9f4c",
+          "error": "SVC_LOC",
+          "matched_products": []
+        }
+      ],
+      "sbb_matching_timetable_record": {
+        "route": "92-E-C-j27-1",
+        "course": "676",
+        "from": "Effretikon, Oberkempttal",
+        "to": "Effretikon, Bahnhof",
+        "departure": "2026-12-28T06:29:00+01:00",
+        "arrival": "2026-12-28T06:35:00+01:00",
+        "public_product": "B E 676",
+        "public_line": "E",
+        "source": "https://www.sbb.ch/de?stops=Effretikon%2C+Oberkempttal_I8595082~Effretikon%2C+Bahnhof_I8575918&day=2026-12-28&time=06_26&moment=dep",
+        "visual_public_mode_icons": [
+          "picto:bus-right"
+        ],
+        "line_symbol_assets_on_page": {}
+      }
+    },
+    {
+      "from": {
+        "name": "Hirzel, Spitzen",
+        "didok": "8573565",
+        "lat": 47.210888,
+        "lon": 8.619109
+      },
+      "to": {
+        "name": "Horgen, Bahnhof",
+        "didok": "8503855",
+        "lat": 47.261614,
+        "lon": 8.595665
+      },
+      "date": "2027-01-04",
+      "time": "06:54",
+      "departure": "06:57",
+      "arrival": "07:19",
+      "course": "38001",
+      "control": true,
+      "source": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html?tab=connections&date=2027-01-04&time=06%3A54&fromid=A%3D1%40O%3DHirzel%2C+Spitzen%40X%3D8619109%40Y%3D47210888%40U%3D91%40L%3D8573565%40&fromlat=47.210888&fromlon=8.619109&fromname=Hirzel%2C+Spitzen&toid=A%3D1%40O%3DHorgen%2C+Bahnhof%40X%3D8595665%40Y%3D47261614%40U%3D91%40L%3D8503855%40&tolat=47.261614&tolon=8.595665&toname=Horgen%2C+Bahnhof",
+      "status": 200,
+      "exact_result": "06:57\n22 min\n07:19\nE\nHorgen, Bahnhof",
+      "badges": [
+        {
+          "label": "E",
+          "style": "--badge-radius: 0.25rem 0 0 0.25rem; --badge-bg: #FFFFFF; --badge-fg: #000000; --badge-border: #000000;",
+          "background": "rgb(255, 255, 255)",
+          "foreground": "rgb(0, 0, 0)"
+        }
+      ],
+      "public_responses": [
+        {
+          "status": 200,
+          "sha256": "aa0bbbf778355979a252364e9f675a77d30f01959b859b2e4fbbe1edae5dcb8b",
+          "error": null,
+          "matched_products": [
+            {
+              "name": "B E",
+              "line": "E",
+              "lineId": "85:807:138",
+              "num": "38001",
+              "displayNumber": "38001"
+            }
+          ]
+        },
+        {
+          "status": 200,
+          "sha256": "bad0fd149cd3fa3ad88cb7dc0707818dd9ba1548a25bd80ac435612d362dec59",
+          "error": null,
+          "matched_products": []
+        }
+      ]
+    }
+  ],
+  "method": "Die öffentliche ZVV-Fahrplansuche wurde im normalen Freigabelink-Format mit den Haltestellenkennungen und Koordinaten aus dem amtlichen Bestand geöffnet. Der Prüflink für die SZU-Schulfahrt bestätigt, dass die verwendete Linkform das Kursresultat samt Nummernplakette zurückgibt. Der ohnehin separat geprüfte SBB-Fahrplan liefert für den 28. Dezember beide VBG-Kurse mit passender Haltestellenfolge und Zeit.",
+  "finding": "Die ZVV-Fahrplanauskunft beantwortet beide Anfragen mit SVC_LOC für den eingetragenen Fahrweg Oberkempttal. Für diese Fahrten bleibt die ZVV-Linienplakette derzeit unbelegt. Die SBB-Einträge sind Soll-Daten. Aus beiden Quellen zusammen lässt sich die effektive Durchführung weder bestätigen noch widerlegen.",
+  "catalogue_status": "estimated",
+  "catalogue_colors": [
+    "#FFFFFF",
+    "#231F20"
+  ],
+  "next_evidence": "Beim ersten vorgesehenen Betriebstag am 28. Dezember nach einer tatsächlich bereitgestellten Abfahrts- oder Betriebsmeldung suchen."
+}
