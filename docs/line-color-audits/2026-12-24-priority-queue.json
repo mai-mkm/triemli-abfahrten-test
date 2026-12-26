@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T08:37:52+01:00",
+  "generated_at": "2026-12-26T10:25:20+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "7ae39831aeae6e9a723af0f9574f48898d51626c",
-  "basis": "docs/line-color-audits/2026-12-26-sbb-ev1-and-ev2-verified-corridor-continuity.json",
+  "based_on_review_commit": "e1107c622508fa45156bc0bd9c6c196c10b95511",
+  "basis": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -682,12 +682,13 @@
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
       "rank": 11,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die öffentliche SBB-Web-Fahrplanauskunft zeigt EC 3 als Kurs 30459. Für das angeforderte Piktogramm blieb die sichtbare Fläche im geprüften Browser leer. Die bestehende rot-weisse Schätzung bleibt bestehen."
+      "documented_obstacle": "Die Online-Auskunft zeigt Kurs 30459 als EC 3 von Zürich HB nach Basel SBB (19.59–20.52, Gleis 13). Das angeforderte EC-3-Symbol hat weder Zeichenfläche noch SVG-Farbfüllungen. Die kontrollierten IR-37-, IR-36- sowie IC-3-Zeichen desselben Resultats werden dagegen mit 59 × 20 Pixeln in Rot und Weiss gerendert. Damit bleibt die CI-Farbe für den konkreten EC 3 eine Schätzung.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json"
     },
     {
       "operator": "138",
@@ -717,12 +718,13 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 12,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die Pizolbahnen veröffentlichen nach der Einführung der 435 eine Aufnahme ihres konkret benannten Skibusses mit bernsteinfarbener LED-Schrift auf dunklem Grund. Gelb auf Dunkel ist auch in der früheren kommunalen Illustration zu sehen. Die neuen Farbwerte ergeben sich aus der aktuellen Aufnahme und bleiben wegen Beleuchtung und Reflexionen eine Schätzung. Das Foto zeigt «Skibus». Eine eigene genormte Plakette mit der Nummer 435 ist weiterhin offen."
+      "documented_obstacle": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json"
     },
     {
       "operator": "280",
@@ -1301,12 +1303,13 @@
       ],
       "rank": 28,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der aktuelle Schweizer GTFS und die Haltestellentafel enthalten acht Sonderfahrten vom 18. Januar 2027. Die SBB-Auskunft bestätigt Kurs 53900 über Swiss Champion und zeigt B 820 in der Standardbusdarstellung. Die beiden Ausgaben rund um den entsprechenden Januartermin 2026 führen diese Nummer nicht."
+      "documented_obstacle": "Der Originalaushang Frauenfeld zeigt reguläre Stadtbusfarben zum Beispiel für 801 bis 805 und eine allgemeine orange EV-Plakette bei «Extrafahrten». In den dargestellten Buskanten findet sich keine Plakette 820. Die konkrete 820 vom 18. Januar wird im Fahrplan als B, unter anderem mit Halt Swiss Champion, geführt. Die allgemeine Markierung liefert keine eindeutige Zuordnung zur 820.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json"
     },
     {
       "operator": "835",
@@ -1930,12 +1933,13 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 43,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
       },
-      "documented_obstacle": "TMR verwendet für die jeweils hervorgehobenen Buslinien EV1 und EV2 Orange mit schwarznaher Schrift. Derselbe Betreiber führt diese Ersatzlinie im Bauprogramm 2027. Die Farben sind für diese Linie eine Schätzung. Eine eigene Plakette ist weiterhin offen."
+      "documented_obstacle": "Die orange EV-Plakette am Perron Martigny belegt die generische Kennzeichnung für Ersatzverkehr. Die konkrete EV3 bedient Le Trétien–Les Marécottes und hält gemäss 2027er Kursprofil nicht in Martigny. Ihre eigene Linienplakette bleibt offen.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json"
     },
     {
       "operator": "7257",
@@ -1965,12 +1969,13 @@
       "source_bundle": "Walliser Busse und RegionAlps",
       "rank": 44,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
       },
-      "documented_obstacle": "TMR verwendet für die jeweils hervorgehobenen Buslinien EV1 und EV2 Orange mit schwarznaher Schrift. Derselbe Betreiber führt diese Ersatzlinie im Bauprogramm 2027. Die Farben sind für diese Linie eine Schätzung. Eine eigene Plakette ist weiterhin offen."
+      "documented_obstacle": "Der offizielle Bahnhofsaushang Martigny zeigt am betreffenden Bahnhof ein generisches orangefarbenes EV-Zeichen neben den gesonderten Zeichen 311 und N. Das stützt das bisherige Orange mit schwarzer Schrift. Die Linie EV4 ist im Jahresfahrplan erst für Oktober 2027 erfasst. Der Aushang nennt diese Nummer und den Zeitraum nicht.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json"
     },
     {
       "operator": "807",
