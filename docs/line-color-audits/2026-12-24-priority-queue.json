@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T17:57:45+01:00",
+  "generated_at": "2026-12-26T18:02:49+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "09124edc4f846c7caa2c91f055c74b41ee13e780",
-  "basis": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-exact-operator-timetable-style.json",
+  "based_on_review_commit": "4bbfebfbe3b877a342eb287f5ccb317e86a11feb",
+  "basis": "docs/line-color-audits/2026-12-26-frauenfeld-official-bechtelisnacht-archive-and-route-style.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 297,
   "required_new_confirmations_at_next_run": 0,
@@ -1295,7 +1295,7 @@
       "new_this_run": false,
       "operator_name": "Stadtbus Frauenfeld",
       "status_by_route": {
-        "92-820-j27-1": "default"
+        "92-820-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1315,13 +1315,13 @@
       ],
       "rank": 28,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-frauenfeld-official-bechtelisnacht-archive-and-route-style.json",
       "next_review": {
-        "reason": "need_operator_specific_color_source",
+        "reason": "need_current_frauenfeld_numbered_special_service_plaque",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Bechtelisnacht 2027 als wahrscheinlicher Anlass. Der von der Stadt beschriebene und 2020 in Nau veröffentlichte Extrabus stimmt in neun Positionen der geordneten Haltefolge mit dem Rundkurs der heutigen Linie 820 überein. Ein ausführlicher Bericht von 2019 ordnet Fahrten am Swiss Champion und Bahnhof demselben Anlass zu. Das Original für den 18. Januar 2027 und dessen Linienzeichen sind offen. Der städtische Fahrplanabruf lieferte HTTP 503.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json"
+      "documented_obstacle": "Der archivierte Originalaushang der Stadt bestätigt den Bechtelisnacht-Rundkurs anhand aller 30 aufeinanderfolgenden Halte und acht Abfahrten ab Bahnhof. Weiss mit dunkelgrauer Schrift ist die aus dem Aushang abgeleitete Schätzung. Der aktuelle Sonderfahrplan oder eine nummerierte Plakette für den 18. Januar 2027 steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json"
     },
     {
       "operator": "835",
