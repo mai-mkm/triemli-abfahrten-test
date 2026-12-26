@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T12:36:00+01:00",
+  "generated_at": "2026-12-26T16:26:50+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "7fdbf1313a43b9b6e6798b1dab5e22bf11b25757",
-  "basis": "docs/line-color-audits/2026-12-26-weekly-color-count-ev9-duplicate-correction.json",
+  "based_on_review_commit": "2abe1838fbfaa38e336d36ff0e494ca0942e3987",
+  "basis": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 297,
   "required_new_confirmations_at_next_run": 0,
@@ -1310,13 +1310,13 @@
       ],
       "rank": 28,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der Originalaushang Frauenfeld zeigt reguläre Stadtbusfarben zum Beispiel für 801 bis 805 und eine allgemeine orange EV-Plakette bei «Extrafahrten». In den dargestellten Buskanten findet sich keine Plakette 820. Die konkrete 820 vom 18. Januar wird im Fahrplan als B, unter anderem mit Halt Swiss Champion, geführt. Die allgemeine Markierung liefert keine eindeutige Zuordnung zur 820.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json"
+      "documented_obstacle": "Bechtelisnacht 2027 als wahrscheinlicher Anlass. Der von der Stadt beschriebene und 2020 in Nau veröffentlichte Extrabus stimmt in neun Positionen der geordneten Haltefolge mit dem Rundkurs der heutigen Linie 820 überein. Ein ausführlicher Bericht von 2019 ordnet Fahrten am Swiss Champion und Bahnhof demselben Anlass zu. Das Original für den 18. Januar 2027 und dessen Linienzeichen sind offen. Der städtische Fahrplanabruf lieferte HTTP 503.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json"
     },
     {
       "operator": "835",
@@ -1707,13 +1707,13 @@
       "priority_score": 0,
       "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die ältere transN-Broschüre verwendet farbige Sterne für Linienangebote im regulären Nachtverkehr. Sie zeigt weder die jetzige zweigeteilte Strecke mit den Silvesterkursen 1 und 2 noch deren eigenes Zeichen. Die Originalausgaben 2026 und 2027 führen die ähnliche Verbindung als regulären NoctamRUN 450. Die aktuelle Sonderfahrt B 16 bleibt beim weissen Hintergrund mit schwarzer Schrift.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json"
+      "documented_obstacle": "Der öffentliche transN-Planer erkennt Morgarten, Place Pury und Le Locle gare/centre ville mit denselben DIDOK-Kennungen wie der amtliche GTFS. Die zwei Silvester-Abfragen und die reguläre Kontrollfahrt lieferten keinen darstellbaren Fahrteintrag. Der bestehende Schwarz-Weiss-Rückfall bleibt bis zu einem eigenen Originalbeleg für die veröffentlichte Linie 16 bestehen.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json"
     },
     {
       "operator": "908",

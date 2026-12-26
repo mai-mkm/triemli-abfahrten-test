@@ -1,0 +1,2554 @@
+{
+  "checked_at": "2026-12-26T16:26:50+01:00",
+  "base_review_commit": "2abe1838fbfaa38e336d36ff0e494ca0942e3987",
+  "run_status": "research_in_progress",
+  "source_cutoff_requested_for": "2026-12-27T08:00:00+01:00",
+  "summary": {
+    "open_cases": 46,
+    "open_route_variants": 47,
+    "weekly_confirmed": 297,
+    "new_confirmed_colors": 0,
+    "cases_with_new_identity_evidence": 2
+  },
+  "frauenfeld_820": {
+    "association": "Bechtelisnacht vom 18. Januar 2027, stark gestützt durch die Rundkursform, die Haltefolge und historische Fahrtdaten.",
+    "new_press_evidence_2020": {
+      "url": "https://www.nau.ch/ort/frauenfeld/frauenfeld-stadtbus-wahrend-der-bechtelisnacht-65642836",
+      "sha256": "d78720efea44c5f67fd87ebbebcea7aa32e8f0ea2aed8b70a127c651312fd4f8",
+      "first_departure": "22:29",
+      "interval_minutes": 30,
+      "historic_ordered_stop_labels": [
+        "Bahnhof",
+        "Swiss Champion",
+        "Talbach",
+        "Schaffhauserplatz",
+        "Zeughausstrasse",
+        "Wellhauserweg",
+        "Schulhaus Langdorf",
+        "Kantonsspital",
+        "Zeughausstrasse",
+        "Bahnhof"
+      ]
+    },
+    "additional_press_evidence_2019": {
+      "source": "https://www.thurgauerzeitung.ch/ostschweiz/frauenfeld/vorkehrungen-fur-nacht-der-nachte-ld.1083148",
+      "final_url": "https://www.thurgauerzeitung.ch/ostschweiz/frauenfeld/vorkehrungen-fur-nacht-der-nachte-ld.1083148",
+      "status": 200,
+      "sha256": "2cc193102ab682d4c5e46b96d26c37aa7ad931c348a033840fd046078dbd8e4a",
+      "title": "Hochrisiko-Feiertag in Frauenfeld: Sicherheitsvorkehrungen für die Bechtelisnacht",
+      "links": [
+        [
+          "https://www.thurgauerzeitung.ch/anmelden?redirect=/ostschweiz/frauenfeld/vorkehrungen-fur-nacht-der-nachte-ld.1083148",
+          "Anmelden"
+        ],
+        [
+          "https://www.thurgauerzeitung.ch/anmelden?redirect=/ostschweiz/frauenfeld/vorkehrungen-fur-nacht-der-nachte-ld.1083148",
+          "Jetzt anmelden"
+        ],
+        [
+          "https://www.thurgauerzeitung.ch/ostschweiz/frauenfeld/bechtelisnacht-wenn-in-frauenfeld-alle-spinnen--ld.907012",
+          "BECHTELISNACHT: Wenn in Frauenfeld alle spinnen ...... ist Bechtelisnacht. In der Nacht der Nächte waren in Frauenfeld alle unterwegs. Paare, Pärchen "
+        ]
+      ],
+      "passages": [
+        "(red) Vom Montag, 21. Januar auf Dienstag, 22. Januar, findet in Frauenfeld die traditionelle Bechtelisnacht statt. Die «Nacht der Nächte» wird auch dieses Jahr wieder viel Publikum nach Frauenfeld ziehen. Eine Kombination aus städtischen Leistungen, geschickter Verkehrsführung und flankierenden Sicherheitsmassnahmen soll dabei für einen reibungslosen Ablauf sorgen, wie das Amt für Sicherheit und die Stadtbusverwaltung mitteilen.",
+        "... ist Bechtelisnacht. In der Nacht der Nächte waren in Frauenfeld alle unterwegs. Paare, Pärchen und Noch-nicht-Verliebte. Ein Protokoll mit Neandertalern, Skifahrern und Olaf, dem Schneemann.",
+        "Bechtelisnacht 2018 in der Innenstadt von Frauenfeld.",
+        "Bechtelisnacht 2018 in der Innenstadt von Frauenfeld. (Bilder: Donato Caspari)",
+        "Die Umleitung der Stadtbus-Nachtkurse ist ebenfalls organisiert. Auch die Durchfahrt der Frauenfeld-Wil-Bahn am Dienstagmorgen, 22. Januar, um 4.56 Uhr ist gewährleistet. Den Besuchern steht ab 22.30 Uhr bis zirka 3 Uhr ein Busrundkurs mit Haltestellen Restaurant Swiss Champion (ehemals «Pöstli»), Kreuzplatz, Schaffhauserplatz, Bahnhof, Zeughausstrasse und Schulhaus Langdorf zur Verfügung. Der Bus verkehrt im fixen Halbstundentakt. Die Mitfahrt ist kostenlos.",
+        "Für einen reibungslosen Ablauf der Frauenfelder Bechtelisnacht von Montag, 21., auf Dienstag, 22. Januar, hat die Stadt diverse Sicherheitsmassnahmen aufgegleist.",
+        "Hochrisiko-Feiertag in Frauenfeld: Sicherheitsvorkehrungen für die Bechtelisnacht",
+        "Verkehrsumleitung und gratis Stadtbus-Nachtkurs"
+      ],
+      "frames": [],
+      "scripts": [
+        "https://static.cleverpush.com/channel/loader/oLFE4aAneKXLbaQsy.js",
+        "https://unpkg.com/@forward-distribution/bridget@1.8.3/dist/bridget.js",
+        "https://unpkg.com/@forward-distribution/bridget@1.8.3/dist/legacy/bridget.js"
+      ]
+    },
+    "confirmed_ordered_station_matches": [
+      {
+        "pos": 1,
+        "planned_arrival": "22:25:00",
+        "planned_departure": "22:25:00",
+        "DIDOK": "8573375",
+        "stop": "Frauenfeld, Bahnhof"
+      },
+      {
+        "pos": 2,
+        "planned_arrival": "22:26:00",
+        "planned_departure": "22:26:00",
+        "DIDOK": "8513101",
+        "stop": "Frauenfeld, Swiss Champion"
+      },
+      {
+        "pos": 6,
+        "planned_arrival": "22:28:00",
+        "planned_departure": "22:28:00",
+        "DIDOK": "8573305",
+        "stop": "Frauenfeld, Talbach"
+      },
+      {
+        "pos": 13,
+        "planned_arrival": "22:34:00",
+        "planned_departure": "22:34:00",
+        "DIDOK": "8506901",
+        "stop": "Frauenfeld, Schaffhauserplatz"
+      },
+      {
+        "pos": 17,
+        "planned_arrival": "22:38:00",
+        "planned_departure": "22:38:00",
+        "DIDOK": "8513060",
+        "stop": "Frauenfeld, Zeughausstrasse"
+      },
+      {
+        "pos": 20,
+        "planned_arrival": "22:41:00",
+        "planned_departure": "22:41:00",
+        "DIDOK": "8594766",
+        "stop": "Frauenfeld, Wellhauserweg"
+      },
+      {
+        "pos": 28,
+        "planned_arrival": "22:48:00",
+        "planned_departure": "22:48:00",
+        "DIDOK": "8506870",
+        "stop": "Frauenfeld, Kantonsspital"
+      },
+      {
+        "pos": 29,
+        "planned_arrival": "22:51:00",
+        "planned_departure": "22:51:00",
+        "DIDOK": "8513060",
+        "stop": "Frauenfeld, Zeughausstrasse"
+      },
+      {
+        "pos": 30,
+        "planned_arrival": "22:53:00",
+        "planned_departure": "22:53:00",
+        "DIDOK": "8573375",
+        "stop": "Frauenfeld, Bahnhof"
+      }
+    ],
+    "historic_label_without_2027_match": [
+      "Schulhaus Langdorf"
+    ],
+    "public_2027_course_profiles": [
+      {
+        "course": "53900",
+        "trip_id": ".ojp-92-820.1.TA.2.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "22:25:00",
+            "planned_departure": "22:25:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "22:26:00",
+            "planned_departure": "22:26:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "22:27:00",
+            "planned_departure": "22:27:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "22:27:00",
+            "planned_departure": "22:27:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "22:28:00",
+            "planned_departure": "22:28:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "22:28:00",
+            "planned_departure": "22:28:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "22:30:00",
+            "planned_departure": "22:30:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "22:30:00",
+            "planned_departure": "22:30:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "22:31:00",
+            "planned_departure": "22:31:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "22:32:00",
+            "planned_departure": "22:32:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "22:32:00",
+            "planned_departure": "22:32:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "22:33:00",
+            "planned_departure": "22:33:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "22:34:00",
+            "planned_departure": "22:34:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "22:35:00",
+            "planned_departure": "22:35:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "22:36:00",
+            "planned_departure": "22:36:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "22:36:00",
+            "planned_departure": "22:36:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "22:38:00",
+            "planned_departure": "22:38:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "22:39:00",
+            "planned_departure": "22:39:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "22:40:00",
+            "planned_departure": "22:40:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "22:41:00",
+            "planned_departure": "22:41:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "22:41:00",
+            "planned_departure": "22:41:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "22:42:00",
+            "planned_departure": "22:42:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "22:43:00",
+            "planned_departure": "22:43:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "22:43:00",
+            "planned_departure": "22:43:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "22:45:00",
+            "planned_departure": "22:45:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "22:46:00",
+            "planned_departure": "22:46:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "22:46:00",
+            "planned_departure": "22:46:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "22:48:00",
+            "planned_departure": "22:48:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "22:51:00",
+            "planned_departure": "22:51:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "22:53:00",
+            "planned_departure": "22:53:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53902",
+        "trip_id": ".ojp-92-820.1.TA.1.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "22:55:00",
+            "planned_departure": "22:55:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "22:56:00",
+            "planned_departure": "22:56:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "22:57:00",
+            "planned_departure": "22:57:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "22:57:00",
+            "planned_departure": "22:57:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "22:58:00",
+            "planned_departure": "22:58:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "22:58:00",
+            "planned_departure": "22:58:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "23:00:00",
+            "planned_departure": "23:00:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "23:00:00",
+            "planned_departure": "23:00:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "23:01:00",
+            "planned_departure": "23:01:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "23:02:00",
+            "planned_departure": "23:02:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "23:02:00",
+            "planned_departure": "23:02:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "23:03:00",
+            "planned_departure": "23:03:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "23:04:00",
+            "planned_departure": "23:04:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "23:05:00",
+            "planned_departure": "23:05:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "23:06:00",
+            "planned_departure": "23:06:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "23:06:00",
+            "planned_departure": "23:06:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "23:08:00",
+            "planned_departure": "23:08:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "23:09:00",
+            "planned_departure": "23:09:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "23:10:00",
+            "planned_departure": "23:10:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "23:11:00",
+            "planned_departure": "23:11:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "23:11:00",
+            "planned_departure": "23:11:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "23:12:00",
+            "planned_departure": "23:12:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "23:13:00",
+            "planned_departure": "23:13:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "23:13:00",
+            "planned_departure": "23:13:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "23:15:00",
+            "planned_departure": "23:15:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "23:16:00",
+            "planned_departure": "23:16:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "23:16:00",
+            "planned_departure": "23:16:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "23:18:00",
+            "planned_departure": "23:18:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "23:21:00",
+            "planned_departure": "23:21:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "23:23:00",
+            "planned_departure": "23:23:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53904",
+        "trip_id": ".ojp-92-820.1.TA.3.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "23:30:00",
+            "planned_departure": "23:30:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "23:31:00",
+            "planned_departure": "23:31:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "23:32:00",
+            "planned_departure": "23:32:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "23:32:00",
+            "planned_departure": "23:32:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "23:33:00",
+            "planned_departure": "23:33:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "23:33:00",
+            "planned_departure": "23:33:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "23:35:00",
+            "planned_departure": "23:35:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "23:35:00",
+            "planned_departure": "23:35:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "23:36:00",
+            "planned_departure": "23:36:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "23:37:00",
+            "planned_departure": "23:37:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "23:37:00",
+            "planned_departure": "23:37:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "23:38:00",
+            "planned_departure": "23:38:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "23:39:00",
+            "planned_departure": "23:39:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "23:40:00",
+            "planned_departure": "23:40:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "23:41:00",
+            "planned_departure": "23:41:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "23:41:00",
+            "planned_departure": "23:41:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "23:43:00",
+            "planned_departure": "23:43:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "23:44:00",
+            "planned_departure": "23:44:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "23:45:00",
+            "planned_departure": "23:45:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "23:46:00",
+            "planned_departure": "23:46:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "23:46:00",
+            "planned_departure": "23:46:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "23:47:00",
+            "planned_departure": "23:47:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "23:48:00",
+            "planned_departure": "23:48:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "23:48:00",
+            "planned_departure": "23:48:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "23:50:00",
+            "planned_departure": "23:50:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "23:51:00",
+            "planned_departure": "23:51:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "23:51:00",
+            "planned_departure": "23:51:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "23:53:00",
+            "planned_departure": "23:53:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "23:56:00",
+            "planned_departure": "23:56:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "23:58:00",
+            "planned_departure": "23:58:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53906",
+        "trip_id": ".ojp-92-820.1.TA.4.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "24:00:00",
+            "planned_departure": "24:00:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "24:01:00",
+            "planned_departure": "24:01:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "24:02:00",
+            "planned_departure": "24:02:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "24:02:00",
+            "planned_departure": "24:02:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "24:03:00",
+            "planned_departure": "24:03:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "24:03:00",
+            "planned_departure": "24:03:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "24:05:00",
+            "planned_departure": "24:05:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "24:05:00",
+            "planned_departure": "24:05:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "24:06:00",
+            "planned_departure": "24:06:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "24:07:00",
+            "planned_departure": "24:07:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "24:07:00",
+            "planned_departure": "24:07:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "24:08:00",
+            "planned_departure": "24:08:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "24:09:00",
+            "planned_departure": "24:09:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "24:10:00",
+            "planned_departure": "24:10:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "24:11:00",
+            "planned_departure": "24:11:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "24:11:00",
+            "planned_departure": "24:11:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "24:13:00",
+            "planned_departure": "24:13:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "24:14:00",
+            "planned_departure": "24:14:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "24:15:00",
+            "planned_departure": "24:15:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "24:16:00",
+            "planned_departure": "24:16:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "24:16:00",
+            "planned_departure": "24:16:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "24:17:00",
+            "planned_departure": "24:17:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "24:18:00",
+            "planned_departure": "24:18:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "24:18:00",
+            "planned_departure": "24:18:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "24:20:00",
+            "planned_departure": "24:20:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "24:21:00",
+            "planned_departure": "24:21:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "24:21:00",
+            "planned_departure": "24:21:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "24:23:00",
+            "planned_departure": "24:23:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "24:26:00",
+            "planned_departure": "24:26:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "24:28:00",
+            "planned_departure": "24:28:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53908",
+        "trip_id": ".ojp-92-820.1.TA.5.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "24:30:00",
+            "planned_departure": "24:30:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "24:31:00",
+            "planned_departure": "24:31:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "24:32:00",
+            "planned_departure": "24:32:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "24:32:00",
+            "planned_departure": "24:32:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "24:33:00",
+            "planned_departure": "24:33:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "24:33:00",
+            "planned_departure": "24:33:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "24:35:00",
+            "planned_departure": "24:35:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "24:35:00",
+            "planned_departure": "24:35:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "24:36:00",
+            "planned_departure": "24:36:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "24:37:00",
+            "planned_departure": "24:37:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "24:37:00",
+            "planned_departure": "24:37:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "24:38:00",
+            "planned_departure": "24:38:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "24:39:00",
+            "planned_departure": "24:39:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "24:40:00",
+            "planned_departure": "24:40:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "24:41:00",
+            "planned_departure": "24:41:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "24:41:00",
+            "planned_departure": "24:41:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "24:43:00",
+            "planned_departure": "24:43:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "24:44:00",
+            "planned_departure": "24:44:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "24:45:00",
+            "planned_departure": "24:45:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "24:46:00",
+            "planned_departure": "24:46:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "24:46:00",
+            "planned_departure": "24:46:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "24:47:00",
+            "planned_departure": "24:47:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "24:48:00",
+            "planned_departure": "24:48:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "24:48:00",
+            "planned_departure": "24:48:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "24:50:00",
+            "planned_departure": "24:50:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "24:51:00",
+            "planned_departure": "24:51:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "24:51:00",
+            "planned_departure": "24:51:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "24:53:00",
+            "planned_departure": "24:53:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "24:56:00",
+            "planned_departure": "24:56:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "24:58:00",
+            "planned_departure": "24:58:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53910",
+        "trip_id": ".ojp-92-820.1.TA.7.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "25:00:00",
+            "planned_departure": "25:00:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "25:01:00",
+            "planned_departure": "25:01:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "25:02:00",
+            "planned_departure": "25:02:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "25:02:00",
+            "planned_departure": "25:02:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "25:03:00",
+            "planned_departure": "25:03:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "25:03:00",
+            "planned_departure": "25:03:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "25:05:00",
+            "planned_departure": "25:05:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "25:05:00",
+            "planned_departure": "25:05:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "25:06:00",
+            "planned_departure": "25:06:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "25:07:00",
+            "planned_departure": "25:07:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "25:07:00",
+            "planned_departure": "25:07:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "25:08:00",
+            "planned_departure": "25:08:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "25:09:00",
+            "planned_departure": "25:09:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "25:10:00",
+            "planned_departure": "25:10:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "25:11:00",
+            "planned_departure": "25:11:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "25:11:00",
+            "planned_departure": "25:11:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "25:13:00",
+            "planned_departure": "25:13:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "25:14:00",
+            "planned_departure": "25:14:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "25:15:00",
+            "planned_departure": "25:15:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "25:16:00",
+            "planned_departure": "25:16:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "25:16:00",
+            "planned_departure": "25:16:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "25:17:00",
+            "planned_departure": "25:17:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "25:18:00",
+            "planned_departure": "25:18:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "25:18:00",
+            "planned_departure": "25:18:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "25:20:00",
+            "planned_departure": "25:20:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "25:21:00",
+            "planned_departure": "25:21:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "25:21:00",
+            "planned_departure": "25:21:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "25:23:00",
+            "planned_departure": "25:23:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "25:26:00",
+            "planned_departure": "25:26:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "25:28:00",
+            "planned_departure": "25:28:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53912",
+        "trip_id": ".ojp-92-820.1.TA.6.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "25:30:00",
+            "planned_departure": "25:30:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "25:31:00",
+            "planned_departure": "25:31:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "25:32:00",
+            "planned_departure": "25:32:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "25:32:00",
+            "planned_departure": "25:32:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "25:33:00",
+            "planned_departure": "25:33:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "25:33:00",
+            "planned_departure": "25:33:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "25:35:00",
+            "planned_departure": "25:35:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "25:35:00",
+            "planned_departure": "25:35:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "25:36:00",
+            "planned_departure": "25:36:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "25:37:00",
+            "planned_departure": "25:37:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "25:37:00",
+            "planned_departure": "25:37:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "25:38:00",
+            "planned_departure": "25:38:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "25:39:00",
+            "planned_departure": "25:39:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "25:40:00",
+            "planned_departure": "25:40:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "25:41:00",
+            "planned_departure": "25:41:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "25:41:00",
+            "planned_departure": "25:41:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "25:43:00",
+            "planned_departure": "25:43:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "25:44:00",
+            "planned_departure": "25:44:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "25:45:00",
+            "planned_departure": "25:45:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "25:46:00",
+            "planned_departure": "25:46:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "25:46:00",
+            "planned_departure": "25:46:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "25:47:00",
+            "planned_departure": "25:47:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "25:48:00",
+            "planned_departure": "25:48:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "25:48:00",
+            "planned_departure": "25:48:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "25:50:00",
+            "planned_departure": "25:50:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "25:51:00",
+            "planned_departure": "25:51:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "25:51:00",
+            "planned_departure": "25:51:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "25:53:00",
+            "planned_departure": "25:53:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "25:56:00",
+            "planned_departure": "25:56:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "25:58:00",
+            "planned_departure": "25:58:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      },
+      {
+        "course": "53914",
+        "trip_id": ".ojp-92-820.1.TA.8.j27",
+        "service": "TA+fF",
+        "stops": [
+          {
+            "pos": 1,
+            "planned_arrival": "26:00:00",
+            "planned_departure": "26:00:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          },
+          {
+            "pos": 2,
+            "planned_arrival": "26:01:00",
+            "planned_departure": "26:01:00",
+            "DIDOK": "8513101",
+            "stop": "Frauenfeld, Swiss Champion"
+          },
+          {
+            "pos": 3,
+            "planned_arrival": "26:02:00",
+            "planned_departure": "26:02:00",
+            "DIDOK": "8573303",
+            "stop": "Frauenfeld, Schlosspark"
+          },
+          {
+            "pos": 4,
+            "planned_arrival": "26:02:00",
+            "planned_departure": "26:02:00",
+            "DIDOK": "8578813",
+            "stop": "Frauenfeld, Ochsen"
+          },
+          {
+            "pos": 5,
+            "planned_arrival": "26:03:00",
+            "planned_departure": "26:03:00",
+            "DIDOK": "8582494",
+            "stop": "Frauenfeld, Alterszentrum Park"
+          },
+          {
+            "pos": 6,
+            "planned_arrival": "26:03:00",
+            "planned_departure": "26:03:00",
+            "DIDOK": "8573305",
+            "stop": "Frauenfeld, Talbach"
+          },
+          {
+            "pos": 7,
+            "planned_arrival": "26:05:00",
+            "planned_departure": "26:05:00",
+            "DIDOK": "8594767",
+            "stop": "Frauenfeld, Westfeld"
+          },
+          {
+            "pos": 8,
+            "planned_arrival": "26:05:00",
+            "planned_departure": "26:05:00",
+            "DIDOK": "8594747",
+            "stop": "Frauenfeld, Oberwiesen"
+          },
+          {
+            "pos": 9,
+            "planned_arrival": "26:06:00",
+            "planned_departure": "26:06:00",
+            "DIDOK": "8583325",
+            "stop": "Frauenfeld, Burgerholz"
+          },
+          {
+            "pos": 10,
+            "planned_arrival": "26:07:00",
+            "planned_departure": "26:07:00",
+            "DIDOK": "8594757",
+            "stop": "Frauenfeld, Sonnenhofstrasse"
+          },
+          {
+            "pos": 11,
+            "planned_arrival": "26:07:00",
+            "planned_departure": "26:07:00",
+            "DIDOK": "8573314",
+            "stop": "Frauenfeld, Sonnmatt"
+          },
+          {
+            "pos": 12,
+            "planned_arrival": "26:08:00",
+            "planned_departure": "26:08:00",
+            "DIDOK": "8573313",
+            "stop": "Frauenfeld, Neuhofstrasse"
+          },
+          {
+            "pos": 13,
+            "planned_arrival": "26:09:00",
+            "planned_departure": "26:09:00",
+            "DIDOK": "8506901",
+            "stop": "Frauenfeld, Schaffhauserplatz"
+          },
+          {
+            "pos": 14,
+            "planned_arrival": "26:10:00",
+            "planned_departure": "26:10:00",
+            "DIDOK": "8583328",
+            "stop": "Frauenfeld, Eisenwerk"
+          },
+          {
+            "pos": 15,
+            "planned_arrival": "26:11:00",
+            "planned_departure": "26:11:00",
+            "DIDOK": "8594742",
+            "stop": "Frauenfeld, Neue Schule"
+          },
+          {
+            "pos": 16,
+            "planned_arrival": "26:11:00",
+            "planned_departure": "26:11:00",
+            "DIDOK": "8573312",
+            "stop": "Frauenfeld, Jugendmusikschule"
+          },
+          {
+            "pos": 17,
+            "planned_arrival": "26:13:00",
+            "planned_departure": "26:13:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 18,
+            "planned_arrival": "26:14:00",
+            "planned_departure": "26:14:00",
+            "DIDOK": "8594734",
+            "stop": "Frauenfeld, Kehlhof"
+          },
+          {
+            "pos": 19,
+            "planned_arrival": "26:15:00",
+            "planned_departure": "26:15:00",
+            "DIDOK": "8594770",
+            "stop": "Frauenfeld, Zielweg"
+          },
+          {
+            "pos": 20,
+            "planned_arrival": "26:16:00",
+            "planned_departure": "26:16:00",
+            "DIDOK": "8594766",
+            "stop": "Frauenfeld, Wellhauserweg"
+          },
+          {
+            "pos": 21,
+            "planned_arrival": "26:16:00",
+            "planned_departure": "26:16:00",
+            "DIDOK": "8594749",
+            "stop": "Frauenfeld, Oststrasse"
+          },
+          {
+            "pos": 22,
+            "planned_arrival": "26:17:00",
+            "planned_departure": "26:17:00",
+            "DIDOK": "8583338",
+            "stop": "Frauenfeld, Im Moos"
+          },
+          {
+            "pos": 23,
+            "planned_arrival": "26:18:00",
+            "planned_departure": "26:18:00",
+            "DIDOK": "8595451",
+            "stop": "Frauenfeld, Speerstrasse"
+          },
+          {
+            "pos": 24,
+            "planned_arrival": "26:18:00",
+            "planned_departure": "26:18:00",
+            "DIDOK": "8594746",
+            "stop": "Frauenfeld, Oberkirchstrasse"
+          },
+          {
+            "pos": 25,
+            "planned_arrival": "26:20:00",
+            "planned_departure": "26:20:00",
+            "DIDOK": "8573359",
+            "stop": "Frauenfeld, Thundorferstrasse"
+          },
+          {
+            "pos": 26,
+            "planned_arrival": "26:21:00",
+            "planned_departure": "26:21:00",
+            "DIDOK": "8573364",
+            "stop": "Frauenfeld, Rosenbergstrasse"
+          },
+          {
+            "pos": 27,
+            "planned_arrival": "26:21:00",
+            "planned_departure": "26:21:00",
+            "DIDOK": "8583333",
+            "stop": "Frauenfeld, General-Weber-Str."
+          },
+          {
+            "pos": 28,
+            "planned_arrival": "26:23:00",
+            "planned_departure": "26:23:00",
+            "DIDOK": "8506870",
+            "stop": "Frauenfeld, Kantonsspital"
+          },
+          {
+            "pos": 29,
+            "planned_arrival": "26:26:00",
+            "planned_departure": "26:26:00",
+            "DIDOK": "8513060",
+            "stop": "Frauenfeld, Zeughausstrasse"
+          },
+          {
+            "pos": 30,
+            "planned_arrival": "26:28:00",
+            "planned_departure": "26:28:00",
+            "DIDOK": "8573375",
+            "stop": "Frauenfeld, Bahnhof"
+          }
+        ]
+      }
+    ],
+    "city_source_reachability": {
+      "source": "https://www.facebook.com/stadtfrauenfeld/posts/2024789590889767/",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    "regular_numbered_line_badges_control": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
+    "app_status": "default",
+    "effective_background_and_text": [
+      "#FFFFFF",
+      "#000000"
+    ],
+    "remaining_evidence": "Offizieller Sonderfahrplan 2027 oder entsprechende Fahrgastanzeige für 820."
+  },
+  "transn_16": {
+    "planner_form": {
+      "transn_form": {
+        "source": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+        "sha256": "9a45ff65c72776ca1f2a090bbeac227d4040e7dc3cfe6449591d8e541c0df3af",
+        "forms": [
+          {
+            "id": "itiform",
+            "method": "POST",
+            "action": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+            "target": null,
+            "fields": [
+              [
+                "rkfrid",
+                "hidden",
+                ""
+              ],
+              [
+                "rktoid",
+                "hidden",
+                ""
+              ],
+              [
+                "date",
+                "hidden",
+                ""
+              ],
+              [
+                "dirflg",
+                "hidden",
+                "r"
+              ],
+              [
+                "ttype",
+                "hidden",
+                "d"
+              ],
+              [
+                "ver",
+                "hidden",
+                "3.6.1"
+              ],
+              [
+                "rkfr",
+                "text",
+                ""
+              ],
+              [
+                "rkto",
+                "text",
+                ""
+              ],
+              [
+                "ffdate",
+                "text",
+                "26.12.26"
+              ],
+              [
+                "time",
+                "text",
+                "16:20"
+              ]
+            ]
+          }
+        ],
+        "inline": [
+          {
+            "mentions": "rkfr",
+            "public_url_hostnames": []
+          }
+        ]
+      },
+      "routerank_widget": {
+        "source": "https://transn.routerank.com/fr/widget?&from=pe--Quai+Philippe-Godet+20++Neuch%C3%A2tel--openaddresses:address:ch+countrywide:f6210d1f9fe66610&target=_blank",
+        "sha256": "fa0adf76969ddf16ad2fd208a9cb36f1ae601fbde44743701a8c4e70a9dae37e",
+        "base": "https://transn.routerank.com/",
+        "public_script": "https://transn.routerank.com/app-c2d103a7ea.js",
+        "public_styles": [
+          "https://fonts.googleapis.com/css?family=Roboto:100,200,300,400,500,700,900,100italic,200italic,300italic,400italic,500italic,700italic,900italic",
+          "https://transn.routerank.com/vendor/vendor-71b31bf16b.css",
+          "https://transn.routerank.com/vendor/vendor-dfe5cfedf1.css",
+          "https://transn.routerank.com/vendor/vendor-49974c7b30.css",
+          "https://transn.routerank.com/styles/app-75343d1cd8.css"
+        ],
+        "bundle_sha256": "dcc3def6a713f2a4927c7c85e4c5063096ec3f5be3bf118d3fc2d7c23167698c",
+        "public_path_types": [
+          "/routes/"
+        ]
+      }
+    },
+    "dated_requests": {
+      "checked_at": "2026-12-26T16:24:41+01:00",
+      "entry_url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+      "entry_sha256": "fd02176fbe9c57d61bd1ed91c028f9b63d2fa787cd8b7bcc419f9555cf1c4593",
+      "public_place_request_method": "GET",
+      "place_results": {
+        "morgarten": {
+          "source": "https://www.transn.ch/fileadmin/rK/getplace.php?place=Morgarten",
+          "sha256": "9b97c0f2e4008885e18038a3fc636a3d4e47704a44d56fe18929fdc9668fef57",
+          "place_query": "Morgarten",
+          "DIDOK": "8579720",
+          "candidates": [
+            {
+              "name": "La Chaux-de-Fonds, Morgarten",
+              "type": 10,
+              "id": "didok--La Chaux-de-Fonds, Morgarten--8579720"
+            },
+            {
+              "name": "Morgarten",
+              "type": 4,
+              "id": "pe--Morgarten--whosonfirst:locality:1125771099"
+            },
+            {
+              "name": "Morgarten, Sydefade",
+              "type": 10,
+              "id": "didok--Morgarten, Sydefade--8577601"
+            },
+            {
+              "name": "Morgarten, Oberbüel",
+              "type": 10,
+              "id": "didok--Morgarten, Oberbüel--8577597"
+            },
+            {
+              "name": "Bern, Morgartenstrasse",
+              "type": 10,
+              "id": "didok--Bern, Morgartenstrasse--8588999"
+            },
+            {
+              "name": "Morgarten, Hotel",
+              "type": 10,
+              "id": "didok--Morgarten, Hotel--8502692"
+            },
+            {
+              "name": "Basel, Morgartenring",
+              "type": 10,
+              "id": "didok--Basel, Morgartenring--8592442"
+            },
+            {
+              "name": "Morgarten, Denkmal",
+              "type": 10,
+              "id": "didok--Morgarten, Denkmal--8577600"
+            },
+            {
+              "name": "Morgarten, Eierhals",
+              "type": 10,
+              "id": "didok--Morgarten, Eierhals--8577598"
+            },
+            {
+              "name": "Morgarten, Haselmatt",
+              "type": 10,
+              "id": "didok--Morgarten, Haselmatt--8577599"
+            }
+          ],
+          "selected": {
+            "name": "La Chaux-de-Fonds, Morgarten",
+            "type": 10,
+            "id": "didok--La Chaux-de-Fonds, Morgarten--8579720"
+          }
+        },
+        "pury": {
+          "source": "https://www.transn.ch/fileadmin/rK/getplace.php?place=Place+Pury",
+          "sha256": "01d7ef84935cdc87b20ce3b509a5185c5707cd402df5a30fbb2447bff86176b2",
+          "place_query": "Place Pury",
+          "DIDOK": "8504261",
+          "candidates": [
+            {
+              "name": "Neuchâtel Place Pury Littorail",
+              "type": 3,
+              "id": "didok--Neuchâtel Place Pury Littorail--8504398"
+            },
+            {
+              "name": "Neuchâtel, Place Pury",
+              "type": 10,
+              "id": "didok--Neuchâtel, Place Pury--8504261"
+            },
+            {
+              "name": "Les Ponts-de-Martel, rue Pury",
+              "type": 10,
+              "id": "didok--Les Ponts-de-Martel, rue Pury--8571837"
+            },
+            {
+              "name": "Corcelles NE, Place de la Gare",
+              "type": 10,
+              "id": "didok--Corcelles NE, Place de la Gare--8594874"
+            },
+            {
+              "name": "Givisiez, Place d'Affry",
+              "type": 10,
+              "id": "didok--Givisiez, Place d'Affry--8577804"
+            },
+            {
+              "name": "Lugnorre, place du Pommeré",
+              "type": 10,
+              "id": "didok--Lugnorre, place du Pommeré--8504984"
+            },
+            {
+              "name": "Corgémont, Place Stauffer",
+              "type": 10,
+              "id": "didok--Corgémont, Place Stauffer--8506545"
+            },
+            {
+              "name": "Cudrefin, place de la Tour",
+              "type": 10,
+              "id": "didok--Cudrefin, place de la Tour--8570530"
+            },
+            {
+              "name": "Planchamp",
+              "type": 3,
+              "id": "didok--Planchamp--8501383"
+            },
+            {
+              "name": "Vallamand-Dessus, pl. village",
+              "type": 10,
+              "id": "didok--Vallamand-Dessus, pl. village--8570523"
+            }
+          ],
+          "selected": {
+            "name": "Neuchâtel, Place Pury",
+            "type": 10,
+            "id": "didok--Neuchâtel, Place Pury--8504261"
+          }
+        },
+        "le_locle": {
+          "source": "https://www.transn.ch/fileadmin/rK/getplace.php?place=Le+Locle%2C+gare",
+          "sha256": "e443cfc898a4a74ee9ef99ae8ae4e1e71c80541c166b3a43ddc1bdb7e4045352",
+          "place_query": "Le Locle, gare",
+          "DIDOK": "8596101",
+          "candidates": [
+            {
+              "name": "Le Locle, gare",
+              "type": 10,
+              "id": "didok--Le Locle, gare--8571800"
+            },
+            {
+              "name": "Le Locle, gare/centre ville",
+              "type": 10,
+              "id": "didok--Le Locle, gare/centre ville--8596101"
+            },
+            {
+              "name": "Le Locle-Col-des-Roches, gare",
+              "type": 10,
+              "id": "didok--Le Locle-Col-des-Roches, gare--8571802"
+            },
+            {
+              "name": "Le Locle",
+              "type": 4,
+              "id": "pe--Le Locle--geonames:locality:7286309"
+            },
+            {
+              "name": "Le Locle",
+              "type": 3,
+              "id": "didok--Le Locle--8504316"
+            },
+            {
+              "name": "Le Locle, Le Chalet",
+              "type": 10,
+              "id": "didok--Le Locle, Le Chalet--8593721"
+            },
+            {
+              "name": "Le Locle, Communal",
+              "type": 10,
+              "id": "didok--Le Locle, Communal--8593748"
+            },
+            {
+              "name": "Le Locle, Gérardmer",
+              "type": 10,
+              "id": "didok--Le Locle, Gérardmer--8587368"
+            },
+            {
+              "name": "Le Locle, Fiottets",
+              "type": 10,
+              "id": "didok--Le Locle, Fiottets--8593742"
+            },
+            {
+              "name": "Le Locle, Croisette",
+              "type": 10,
+              "id": "didok--Le Locle, Croisette--8587366"
+            }
+          ],
+          "selected": {
+            "name": "Le Locle, gare/centre ville",
+            "type": 10,
+            "id": "didok--Le Locle, gare/centre ville--8596101"
+          }
+        },
+        "neuchatel_gare": {
+          "source": "https://www.transn.ch/fileadmin/rK/getplace.php?place=Neuch%C3%A2tel%2C+gare+sud",
+          "sha256": "5e333b2c84069933a6a02480183b81022de7fcf100cf615c7f2c6093f4765b11",
+          "place_query": "Neuchâtel, gare sud",
+          "DIDOK": "8571849",
+          "candidates": [
+            {
+              "name": "Neuchâtel, gare sud",
+              "type": 10,
+              "id": "didok--Neuchâtel, gare sud--8571849"
+            },
+            {
+              "name": "Neuchâtel",
+              "type": 4,
+              "id": "pe--Neuchâtel--whosonfirst:locality:101853995"
+            },
+            {
+              "name": "Neuchâtel, Poste",
+              "type": 10,
+              "id": "didok--Neuchâtel, Poste--8593592"
+            },
+            {
+              "name": "Neuchâtel, écluse",
+              "type": 10,
+              "id": "didok--Neuchâtel, écluse--8571848"
+            },
+            {
+              "name": "Neuchâtel, Rochettes",
+              "type": 10,
+              "id": "didok--Neuchâtel, Rochettes--8593591"
+            },
+            {
+              "name": "Neuchâtel, Oriette",
+              "type": 10,
+              "id": "didok--Neuchâtel, Oriette--8593585"
+            },
+            {
+              "name": "Neuchâtel, Boine",
+              "type": 10,
+              "id": "didok--Neuchâtel, Boine--8593584"
+            },
+            {
+              "name": "Neuchâtel, Prébarreau",
+              "type": 10,
+              "id": "didok--Neuchâtel, Prébarreau--8593583"
+            },
+            {
+              "name": "Neuchâtel, Université",
+              "type": 10,
+              "id": "didok--Neuchâtel, Université--8593596"
+            },
+            {
+              "name": "Neuchâtel, Plan",
+              "type": 10,
+              "id": "didok--Neuchâtel, Plan--8579628"
+            }
+          ],
+          "selected": {
+            "name": "Neuchâtel, gare sud",
+            "type": 10,
+            "id": "didok--Neuchâtel, gare sud--8571849"
+          }
+        }
+      },
+      "journey_results": {
+        "silvester_ab_morgarten": {
+          "source": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+          "expected_stations": [
+            "morgarten",
+            "pury"
+          ],
+          "date": "01.01.27",
+          "time": "00:57",
+          "error": "The read operation timed out"
+        },
+        "silvester_ab_place_pury": {
+          "source": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+          "expected_stations": [
+            "pury",
+            "le_locle"
+          ],
+          "date": "01.01.27",
+          "time": "01:35",
+          "final_url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+          "sha256": "0716265f5cf24a833cf2b3ec74c63628938233f8d90eb6593d6d3f414c97322f",
+          "timetable_rows": [],
+          "frames": []
+        },
+        "kontrolle_tageslinie": {
+          "source": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+          "expected_stations": [
+            "pury",
+            "neuchatel_gare"
+          ],
+          "date": "26.12.26",
+          "time": "16:30",
+          "error": "The read operation timed out"
+        }
+      }
+    },
+    "previous_timetable_reference": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+    "app_status": "default",
+    "effective_background_and_text": [
+      "#FFFFFF",
+      "#000000"
+    ],
+    "remaining_evidence": "Separates öffentliches Linienzeichen für die Silvesterfahrt B 16."
+  },
+  "night_course_preflight": {
+    "prepared_at": "2026-12-26T16:16:53+01:00",
+    "latest_departure": "2026-12-27T08:00:00+01:00",
+    "prepared_from_gtfs": "20261219",
+    "target_routes": [
+      "91-15-F-j27-1",
+      "91-19-j27-1",
+      "91-2-D-j27-1",
+      "91-3-S-j27-1",
+      "91-3-V-j27-1",
+      "91-38-C-j27-1",
+      "91-4-B-j27-1",
+      "91-580-j27-1",
+      "91-619-j27-1",
+      "91-T2-j27-1",
+      "91-T3-A-j27-1",
+      "92-16-H-j27-1",
+      "92-188-A-j27-1",
+      "92-224-6-j27-1",
+      "92-256-j27-1",
+      "92-272-B-j27-1",
+      "92-318-j27-1",
+      "92-391-A-j27-1",
+      "92-41-E-j27-1",
+      "92-43-j27-1",
+      "92-435-A-j27-1",
+      "92-481-j27-1",
+      "92-517-A-j27-1",
+      "92-540-A-j27-1",
+      "92-584-A-j27-1",
+      "92-585-A-j27-1",
+      "92-586-A-j27-1",
+      "92-587-A-j27-1",
+      "92-588-A-j27-1",
+      "92-589-A-j27-1",
+      "92-592-j27-1",
+      "92-593-A-j27-1",
+      "92-599-A-j27-1",
+      "92-619-j27-1",
+      "92-624-j27-1",
+      "92-641-j27-1",
+      "92-820-j27-1",
+      "92-93-Y-j27-1",
+      "92-945-j27-1",
+      "92-A0C-D-j27-1",
+      "92-E-C-j27-1",
+      "92-E-G-j27-1",
+      "92-E-H-j27-1",
+      "92-E-K-j27-1",
+      "92-EV3-V-j27-1",
+      "93-T1-j27-1",
+      "93-T7-j27-1"
+    ],
+    "selected_courses": [
+      {
+        "route": "92-481-j27-1",
+        "number": "481",
+        "gtfs_agency": "855",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:30:00+01:00",
+        "gtfs_trip": ".ojp-92-481.1.TA.336.j27",
+        "course": "48136",
+        "public_destination": "Leukerbad, Busterminal",
+        "boarding_didok": "8594506",
+        "boarding_name": "Leukerbad, Obere Maressen"
+      },
+      {
+        "route": "92-435-A-j27-1",
+        "number": "435",
+        "gtfs_agency": "138",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:32:00+01:00",
+        "gtfs_trip": ".ojp-92-435-A.1.TA.203.j27",
+        "course": "51468",
+        "public_destination": "Heiligkreuz (Mels), Untergasse",
+        "boarding_didok": "8513064",
+        "boarding_name": "Wangs, Talstation Pizolbahn"
+      },
+      {
+        "route": "91-38-C-j27-1",
+        "number": "38",
+        "gtfs_agency": "72",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:36:00+01:00",
+        "gtfs_trip": ".ojp-91-38-C.1.TA.10.j27",
+        "course": "2158",
+        "public_destination": "Samedan",
+        "boarding_didok": "8509253",
+        "boarding_name": "St. Moritz"
+      },
+      {
+        "route": "92-945-j27-1",
+        "number": "945",
+        "gtfs_agency": "873",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:36:00+01:00",
+        "gtfs_trip": ".ojp-92-945.1.TA.4.j27",
+        "course": "94528",
+        "public_destination": "Arbon, Bahnhof Ost",
+        "boarding_didok": "8507329",
+        "boarding_name": "Arbon, Bahnhof Ost"
+      },
+      {
+        "route": "92-435-A-j27-1",
+        "number": "435",
+        "gtfs_agency": "138",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:44:00+01:00",
+        "gtfs_trip": ".ojp-92-435-A.1.TA.126.j27",
+        "course": "51471",
+        "public_destination": "Wangs, Talstation Pizolbahn",
+        "boarding_didok": "8579880",
+        "boarding_name": "Heiligkreuz (Mels), Untergasse"
+      },
+      {
+        "route": "92-43-j27-1",
+        "number": "43",
+        "gtfs_agency": "3042",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:45:00+01:00",
+        "gtfs_trip": ".ojp-92-43.1.TA.112.j27",
+        "course": "4354",
+        "public_destination": "Molinis, Dorf",
+        "boarding_didok": "8509565",
+        "boarding_name": "St. Peter Fatschel, Hochwang"
+      },
+      {
+        "route": "92-481-j27-1",
+        "number": "481",
+        "gtfs_agency": "855",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T16:50:00+01:00",
+        "gtfs_trip": ".ojp-92-481.1.TA.261.j27",
+        "course": "48137",
+        "public_destination": "Leukerbad, Obere Maressen",
+        "boarding_didok": "8501656",
+        "boarding_name": "Leukerbad, Busterminal"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T17:05:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.79.j27",
+        "course": "19719",
+        "public_destination": "Unterägeri, Zentrum",
+        "boarding_didok": "8595727",
+        "boarding_name": "Unterägeri, Chlösterli"
+      },
+      {
+        "route": "92-435-A-j27-1",
+        "number": "435",
+        "gtfs_agency": "138",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T17:14:00+01:00",
+        "gtfs_trip": ".ojp-92-435-A.1.TA.7.j27",
+        "course": "51473",
+        "public_destination": "Plons (Mels), Kaserne",
+        "boarding_didok": "8579880",
+        "boarding_name": "Heiligkreuz (Mels), Untergasse"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T17:15:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.7.j27",
+        "course": "19720",
+        "public_destination": "Unterägeri, Chlösterli",
+        "boarding_didok": "8502286",
+        "boarding_name": "Unterägeri, Zentrum"
+      },
+      {
+        "route": "91-38-C-j27-1",
+        "number": "38",
+        "gtfs_agency": "72",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T17:17:00+01:00",
+        "gtfs_trip": ".ojp-91-38-C.1.TA.4.j27",
+        "course": "2153",
+        "public_destination": "St. Moritz",
+        "boarding_didok": "8509251",
+        "boarding_name": "Samedan"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T17:17:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.18.j27",
+        "course": "19722",
+        "public_destination": "Unterägeri, Zentrum",
+        "boarding_didok": "8595726",
+        "boarding_name": "Unterägeri, Klinik Adelheid"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-26",
+        "departure": "2026-12-26T17:30:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.50.j27",
+        "course": "19721",
+        "public_destination": "Unterägeri, Klinik Adelheid",
+        "boarding_didok": "8502286",
+        "boarding_name": "Unterägeri, Zentrum"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-27",
+        "departure": "2026-12-27T06:18:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.25.j27",
+        "course": "19700",
+        "public_destination": "Unterägeri, Zentrum",
+        "boarding_didok": "8595726",
+        "boarding_name": "Unterägeri, Klinik Adelheid"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-27",
+        "departure": "2026-12-27T06:33:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.14.j27",
+        "course": "19702",
+        "public_destination": "Unterägeri, Chlösterli",
+        "boarding_didok": "8502286",
+        "boarding_name": "Unterägeri, Zentrum"
+      },
+      {
+        "route": "92-619-j27-1",
+        "number": "619",
+        "gtfs_agency": "839",
+        "service_date": "2026-12-27",
+        "departure": "2026-12-27T06:33:00+01:00",
+        "gtfs_trip": ".ojp-92-619.1.TA.62.j27",
+        "course": "19701",
+        "public_destination": "Unterägeri, Klinik Adelheid",
+        "boarding_didok": "8502286",
+        "boarding_name": "Unterägeri, Zentrum"
+      },
+      {
+        "route": "92-517-A-j27-1",
+        "number": "517",
+        "gtfs_agency": "280",
+        "service_date": "2026-12-27",
+        "departure": "2026-12-27T06:52:00+01:00",
+        "gtfs_trip": ".ojp-92-517-A.1.TA.1.j27",
+        "course": "101",
+        "public_destination": "Staldenried, Räbwier",
+        "boarding_didok": "8571035",
+        "boarding_name": "Staldenried, Z'Furrersch Hüs"
+      },
+      {
+        "route": "92-435-A-j27-1",
+        "number": "435",
+        "gtfs_agency": "138",
+        "service_date": "2026-12-27",
+        "departure": "2026-12-27T07:44:00+01:00",
+        "gtfs_trip": ".ojp-92-435-A.1.TA.11.j27",
+        "course": "51435",
+        "public_destination": "Wangs, Talstation Pizolbahn",
+        "boarding_didok": "8579880",
+        "boarding_name": "Heiligkreuz (Mels), Untergasse"
+      }
+    ]
+  },
+  "route_changes": {}
+}
