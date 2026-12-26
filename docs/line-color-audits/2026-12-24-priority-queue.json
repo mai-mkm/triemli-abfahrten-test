@@ -534,12 +534,12 @@
       ],
       "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der vom Schul- und Gemeindeverzeichnis verlinkte Originalaushang 2026/27 bestätigt Waespi, Halte und zeitrichtige Kurse in beiden Richtungen. Der Titel Ortsbus St. Gallenkappel steht schwarz auf weissem Blatt. Die SBB zeigt die gewöhnliche Busnummer B 624. Eine separate Plakette ist in den geprüften Quellen nicht vorhanden."
+      "documented_obstacle": "Das Feld 80.624 nennt in den Originalen 2024 und 2027 die Gemeinde St. Gallenkappel mit dem Kürzel BBO und Waespi-Reisen als Betrieb. Beide Aushänge führen 624 schwarz auf Weiss im Standard-Jahresfahrplan. Die OpenStreetMap-Relationen mit BBO und älterer GTFS-Referenz bestätigen die Haltefolge und enthalten keine Linienfarbe."
     },
     {
       "operator": "812",
@@ -571,12 +571,12 @@
       ],
       "rank": 8,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die Schule verlinkt den lokalen Aushang für den offenen Schul- und Ortsbus über dieselben fünf Halte bis Honegg. Der blaue Kurskopf und die weissen Kursnummern gelten in beiden Richtungen. Der aktuelle GTFS-Kurs 3181 stimmt mit dem lokalen Kurs K1 um 07.15 Uhr überein. Blau mit Weiss bleibt für die öffentliche Liniennummer 318 eine Schätzung."
+      "documented_obstacle": "Das amtliche Blatt 2026 und die offenen Kartenrelationen stützen beide Richtungen der Verbindung von der Schule Ennetbürgen bis Parkplatz Honegg. Ein Linienfarbwert fehlt in beiden Quellen. Blau mit Weiss ist weiterhin aus dem eigenständig gestalteten Schulaushang abgeleitet."
     },
     {
       "operator": "839",
@@ -750,12 +750,12 @@
       "priority_score": 3,
       "rank": 13,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der SBB-Fahrtdetailtext bestätigt 517 als reservierungspflichtigen Rufbus mit Anschluss an PostAuto. Das allgemeine blaue Buspiktogramm ist getrennt von der ungestalteten Nummer B 517. Das Betreiberfahrplanfeld der Luftseilbahn enthält keine Plakette für diesen Ortsbus."
+      "documented_obstacle": "Das amtliche Feld 12.517 nennt die vier Halte der heutigen Fahrt um 06.52–07.00 Uhr, Stalden-Gspon als Transportunternehmen und die Reservierung 24 Stunden im Voraus. In der zeitnahen öffentlichen Auskunft erscheint Kurs 101 als B 517 von LSG, ohne Echtzeitprognose. Der separate Gemeindeaushang zeigt die Luftseilbahn. Eine eigene Farbe für den Rufbus ist auf keinem der beiden Aushänge ausgewiesen."
     },
     {
       "operator": "3002",
@@ -787,12 +787,12 @@
       ],
       "rank": 14,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-15"
       },
-      "documented_obstacle": "Auf dem offiziell eingebundenen Fahrzeugfoto trägt der Bus der Strecke Riederalp–Bettmeralp eine separate Pflaumenfarbe mit weisser Schrift am Frontschild ALETSCH EXPRESS. Dieser Fahrgasthinweis ist spezifischer als die graue Beschriftung im Sommerfahrplan. Hintergrundton und Weiss sind aus der Aufnahme mit Spiegelungen geschätzt. Eine farbverbindliche Originalvorlage sowie die nummerierte Darstellung der Saison 2027 fehlen weiterhin."
+      "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt."
     },
     {
       "operator": "3205",
@@ -1402,12 +1402,12 @@
       "priority_score": 3,
       "rank": 31,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der gültige ARTOUR-Fahrplan zeigt dieselbe Haltereihenfolge und dieselben Abfahrten der Arboner Linie 945 wie der aktuelle nationale Fahrplan. Die öffentliche Auskunft bestätigt Kurs 94502 um 08:36 und den Betreiber RBL. Die Fahrplantabelle ist Indigo mit weisser Schrift. Auf der separaten Streckenkarte ist der Verlauf rot. Für die App dient das Indigo der konkreten Fahrgasttabelle als Schätzung. Eine nummerierte Originalplakette 945 fehlt weiterhin."
+      "documented_obstacle": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945."
     },
     {
       "operator": "72",
