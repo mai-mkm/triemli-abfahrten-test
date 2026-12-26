@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T05:54:40+01:00",
+  "generated_at": "2026-12-26T06:03:10+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "474c12c9a7a67f72ffafc6aa6c6ab1aee20cb338",
-  "basis": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+  "based_on_review_commit": "396aa38f82003c6f691b4c0db2b8a7f3e377e8fd",
+  "basis": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 295,
   "required_new_confirmations_at_next_run": 0,
@@ -308,7 +308,7 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
       "next_review": {
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
@@ -716,12 +716,12 @@
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
       "rank": 12,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die Melser Mitteilung benennt die neue Winterlinie 435 von Heiligkreuz nach Wangs, Talstation Pizolbahn. Die Illustration in der Originalmitteilung zeigt die Nummer 435 gelb auf dunklem Grund. Die RGB-Werte sind aus der Illustration geschätzt. Die blau-weisse Wagenlackierung ist getrennt."
+      "documented_obstacle": "Die Pizolbahnen veröffentlichen nach der Einführung der 435 eine Aufnahme ihres konkret benannten Skibusses mit bernsteinfarbener LED-Schrift auf dunklem Grund. Gelb auf Dunkel ist auch in der früheren kommunalen Illustration zu sehen. Die neuen Farbwerte ergeben sich aus der aktuellen Aufnahme und bleiben wegen Beleuchtung und Reflexionen eine Schätzung. Das Foto zeigt «Skibus». Eine eigene genormte Plakette mit der Nummer 435 ist weiterhin offen."
     },
     {
       "operator": "280",
@@ -1643,7 +1643,7 @@
       "priority_score": 0,
       "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
