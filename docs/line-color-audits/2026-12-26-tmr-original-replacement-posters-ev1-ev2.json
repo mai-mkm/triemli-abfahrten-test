@@ -1,0 +1,1309 @@
+{
+  "checked_at": "2026-12-26T07:24:12+01:00",
+  "review_baseline": "dd304670d642c33fae4f12b169f5401b859839d1",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-s42-osterzuege-beide-originalplaketten.json",
+  "scope": "Originale TMR-Bauplakate und Gültigkeit der Ersatzlinien EV1 bis EV4 im Fahrplanjahr 2027.",
+  "summary": {
+    "initial_cases": 50,
+    "initial_variants": 51,
+    "open_cases": 48,
+    "open_variants": 49,
+    "new_confirmed_color_cases": 2,
+    "new_estimates": 2,
+    "open_route_status_counts": {
+      "estimated": 40,
+      "default": 9
+    },
+    "weekly_confirmed": 298,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "operator": "7257",
+      "mode": "700",
+      "line": "EV1",
+      "routes": [
+        "92-A0C-B-j27-1"
+      ]
+    },
+    {
+      "operator": "7257",
+      "mode": "700",
+      "line": "EV2",
+      "routes": [
+        "92-A0C-C-j27-1"
+      ]
+    }
+  ],
+  "original_operator_poster": {
+    "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+    "sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+    "validity": {
+      "from": "2026-10-12",
+      "through": "2026-11-22"
+    },
+    "placement": "Auf jeder Seite ist die eigene Liniennummer orange hervorgehoben. Die andere Linie ist als Bezug grau dargestellt. Der rote gestrichelte Verlauf dient der räumlichen Orientierung.",
+    "outside_reference_graphics": {
+      "gray_reference_rendered": "#7E8283",
+      "highlighted_badge_rendered": [
+        "#F36E2B",
+        "#231F20"
+      ],
+      "vector_rgb_background": "#F36D2A"
+    },
+    "exact_measurements": {
+      "1": {
+        "width": 841.8900146484375,
+        "height": 1190.550048828125,
+        "regions": {
+          "ev2_main_label": {
+            "exact_source_rect": [
+              337.846,
+              424.417,
+              385.072,
+              448.047
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#F36E2B",
+                5060
+              ],
+              [
+                "#FFFFFF",
+                3060
+              ],
+              [
+                "#231F20",
+                1273
+              ],
+              [
+                "#FEF5F2",
+                132
+              ],
+              [
+                "#F37838",
+                132
+              ],
+              [
+                "#FEEEE6",
+                52
+              ],
+              [
+                "#F4874F",
+                52
+              ],
+              [
+                "#48413D",
+                39
+              ],
+              [
+                "#B97149",
+                34
+              ],
+              [
+                "#BF7247",
+                33
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#F36D2A",
+                "stroke": null,
+                "area": 783.06
+              },
+              {
+                "fill": "#231F20",
+                "stroke": null,
+                "area": 103.99
+              },
+              {
+                "fill": "#231F20",
+                "stroke": null,
+                "area": 127.3
+              }
+            ],
+            "intersecting_text": [
+              {
+                "text": "2",
+                "color": "#231F20"
+              }
+            ],
+            "rendered_crop": "tmr-archived-visible-ev2_main_label-page-1.jpg"
+          },
+          "ev1_context_label": {
+            "exact_source_rect": [
+              234.312,
+              301.727,
+              286.079,
+              323.539
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#7E8283",
+                5599
+              ],
+              [
+                "#FFFFFF",
+                2856
+              ],
+              [
+                "#E9EAE9",
+                1247
+              ],
+              [
+                "#E6E7E7",
+                138
+              ],
+              [
+                "#B3B5B6",
+                56
+              ],
+              [
+                "#B8BABA",
+                40
+              ],
+              [
+                "#858889",
+                36
+              ],
+              [
+                "#9FA1A2",
+                35
+              ],
+              [
+                "#E1E2E1",
+                35
+              ],
+              [
+                "#9A9B9C",
+                25
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#7E8182",
+                "stroke": null,
+                "area": 850.56
+              },
+              {
+                "fill": "#E9E9E8",
+                "stroke": null,
+                "area": 112.94
+              },
+              {
+                "fill": "#E9E9E8",
+                "stroke": null,
+                "area": 138.26
+              }
+            ],
+            "intersecting_text": [
+              {
+                "text": "1",
+                "color": "#E9E9E8"
+              }
+            ],
+            "rendered_crop": "tmr-archived-visible-ev1_context_label-page-1.jpg"
+          },
+          "qr_print": {
+            "exact_source_rect": [
+              628.466,
+              964.255,
+              713.836,
+              1042.413
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#FFFFFF",
+                37068
+              ],
+              [
+                "#000000",
+                16014
+              ],
+              [
+                "#A4A3A8",
+                480
+              ],
+              [
+                "#BAB9BD",
+                390
+              ],
+              [
+                "#000003",
+                388
+              ],
+              [
+                "#919196",
+                349
+              ],
+              [
+                "#F1F1F2",
+                328
+              ],
+              [
+                "#1C2028",
+                321
+              ],
+              [
+                "#6E6E74",
+                300
+              ],
+              [
+                "#CBCACD",
+                277
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#FFFFFF",
+                "stroke": "#EE3124",
+                "area": 18080.9
+              }
+            ],
+            "intersecting_text": [],
+            "rendered_crop": "tmr-replacement-official-poster-qr-1.png"
+          },
+          "main_numbered_title": {
+            "exact_source_rect": [
+              6.357,
+              205.393,
+              498.595,
+              249.016
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#F36E2B",
+                155156
+              ],
+              [
+                "#231F20",
+                28868
+              ],
+              [
+                "#00120E",
+                2954
+              ],
+              [
+                "#9F562F",
+                1477
+              ],
+              [
+                "#63534A",
+                672
+              ],
+              [
+                "#A46D4D",
+                557
+              ],
+              [
+                "#DA7139",
+                425
+              ],
+              [
+                "#E37033",
+                200
+              ],
+              [
+                "#F16F2C",
+                149
+              ],
+              [
+                "#6C594D",
+                149
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#EE2824",
+                "stroke": null,
+                "area": 212935.07
+              },
+              {
+                "fill": "#00110E",
+                "stroke": null,
+                "area": 42956.64
+              },
+              {
+                "fill": "#F36D2A",
+                "stroke": null,
+                "area": 39253.94
+              }
+            ],
+            "intersecting_text": [
+              {
+                "text": "EV2 MARTIGNY - LES MARÉCOTTES / LES MARÉCOTTES - MARTIGNY",
+                "color": "#231F20"
+              }
+            ],
+            "rendered_crop": "tmr-archived-visible-main_numbered_title-page-1.jpg"
+          }
+        }
+      },
+      "2": {
+        "width": 841.8900146484375,
+        "height": 1190.550048828125,
+        "regions": {
+          "ev1_main_label": {
+            "exact_source_rect": [
+              187.995,
+              301.727,
+              241.578,
+              323.539
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#F36E2B",
+                5719
+              ],
+              [
+                "#FFFFFF",
+                2852
+              ],
+              [
+                "#231F20",
+                1275
+              ],
+              [
+                "#F48A54",
+                138
+              ],
+              [
+                "#F9BB9D",
+                138
+              ],
+              [
+                "#F8B18E",
+                54
+              ],
+              [
+                "#FEF7F3",
+                54
+              ],
+              [
+                "#CB7341",
+                40
+              ],
+              [
+                "#C57245",
+                36
+              ],
+              [
+                "#A56E4D",
+                36
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#F36D2A",
+                "stroke": null,
+                "area": 850.56
+              },
+              {
+                "fill": "#231F20",
+                "stroke": null,
+                "area": 112.94
+              },
+              {
+                "fill": "#231F20",
+                "stroke": null,
+                "area": 138.26
+              }
+            ],
+            "intersecting_text": [
+              {
+                "text": "1",
+                "color": "#231F20"
+              }
+            ],
+            "rendered_crop": "tmr-archived-visible-ev1_main_label-page-2.jpg"
+          },
+          "ev2_context_label": {
+            "exact_source_rect": [
+              290.62,
+              422.6,
+              340.57,
+              445.32
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#7E8283",
+                5045
+              ],
+              [
+                "#FFFFFF",
+                4471
+              ],
+              [
+                "#A9ABAB",
+                132
+              ],
+              [
+                "#D5D6D7",
+                132
+              ],
+              [
+                "#8D9091",
+                53
+              ],
+              [
+                "#F8F8F8",
+                52
+              ],
+              [
+                "#CACACB",
+                50
+              ],
+              [
+                "#AAABAC",
+                42
+              ],
+              [
+                "#939596",
+                42
+              ],
+              [
+                "#97999A",
+                34
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#7E8182",
+                "stroke": null,
+                "area": 783.06
+              },
+              {
+                "fill": "#FFFFFF",
+                "stroke": null,
+                "area": 103.99
+              },
+              {
+                "fill": "#FFFFFF",
+                "stroke": null,
+                "area": 127.3
+              }
+            ],
+            "intersecting_text": [
+              {
+                "text": "2",
+                "color": "#FFFFFF"
+              }
+            ],
+            "rendered_crop": "tmr-archived-visible-ev2_context_label-page-2.jpg"
+          },
+          "qr_print": {
+            "exact_source_rect": [
+              650.262,
+              947.896,
+              731.999,
+              1021.51
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#FFFFFF",
+                35275
+              ],
+              [
+                "#000000",
+                11977
+              ],
+              [
+                "#D2D2D4",
+                425
+              ],
+              [
+                "#00020D",
+                413
+              ],
+              [
+                "#FDFDFD",
+                399
+              ],
+              [
+                "#000108",
+                338
+              ],
+              [
+                "#CDCCCF",
+                334
+              ],
+              [
+                "#F8F9F9",
+                322
+              ],
+              [
+                "#9A999E",
+                306
+              ],
+              [
+                "#31333B",
+                284
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#FFFFFF",
+                "stroke": "#EE3124",
+                "area": 14086.31
+              }
+            ],
+            "intersecting_text": [],
+            "rendered_crop": "tmr-replacement-official-poster-qr-2.png"
+          },
+          "main_numbered_title": {
+            "exact_source_rect": [
+              6.357,
+              205.393,
+              498.595,
+              249.016
+            ],
+            "main_raster_rgb_pixels": [
+              [
+                "#F36E2B",
+                155054
+              ],
+              [
+                "#231F20",
+                29013
+              ],
+              [
+                "#00120E",
+                2954
+              ],
+              [
+                "#9F562F",
+                1477
+              ],
+              [
+                "#A46D4D",
+                612
+              ],
+              [
+                "#63534A",
+                595
+              ],
+              [
+                "#DA7139",
+                338
+              ],
+              [
+                "#AA6F4C",
+                224
+              ],
+              [
+                "#6C594D",
+                153
+              ],
+              [
+                "#282425",
+                122
+              ]
+            ],
+            "intersecting_drawings": [
+              {
+                "fill": "#EE2824",
+                "stroke": null,
+                "area": 212935.07
+              },
+              {
+                "fill": "#00110E",
+                "stroke": null,
+                "area": 42956.64
+              },
+              {
+                "fill": "#F36D2A",
+                "stroke": null,
+                "area": 39253.94
+              }
+            ],
+            "intersecting_text": [
+              {
+                "text": "EV1 MARTIGNY - VERNAYAZ / VERNAYAZ - MARTIGNY",
+                "color": "#231F20"
+              }
+            ],
+            "rendered_crop": "tmr-archived-visible-main_numbered_title-page-2.jpg"
+          }
+        }
+      }
+    },
+    "printed_qr_destination": {
+      "printed_qr_url": "https://qrco.de/bgfTtP",
+      "landed_url": "https://www.tmrsa.ch/horaires/#info",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "3d961574804680d0c10ab537d521a43c8a637cf86a4eac8837f731cf4976024f",
+      "candidate_sources": [
+        [
+          "Télécharger les horaires",
+          "https://www.tmrsa.ch/wp-content/uploads/2026/12/R85-fiches-horaires-13.12.2026-02.05.2027.pdf"
+        ],
+        [
+          "Télécharger les horaires",
+          "https://www.tmrsa.ch/wp-content/uploads/2026/12/27_Martigny_Aoste_2027_A3.pdf"
+        ]
+      ],
+      "headlines": [
+        "Du 13/12/2026 au 11/12/2027",
+        "Martigny - Le Châtelard - Frontière - Vallorcine - Chamonix - St-Gervais",
+        "Salvan - Les Marécottes - Le Trétien - Télécabine"
+      ]
+    }
+  },
+  "validity_across_official_timetable_archives": {
+    "2026": {
+      "source": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/25095ccb-c2a5-4540-be04-e8fbec3deb66/download/gtfs_fp2026_20261017.zip",
+      "route_crc32": "c2fedda1",
+      "active_routes": {
+        "20261019": {
+          "92-A0C-B-j26-1": {
+            "line": "EV1",
+            "offer_type": "B",
+            "active_trips": 49,
+            "destination_names": [
+              "Martigny, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          "92-A0C-C-j26-1": {
+            "line": "EV2",
+            "offer_type": "B",
+            "active_trips": 43,
+            "destination_names": [
+              "Les Marécottes, gare",
+              "Martigny, gare"
+            ]
+          },
+          "92-A0C-D-j26-1": {
+            "line": "EV4",
+            "offer_type": "B",
+            "active_trips": 5,
+            "destination_names": [
+              "Finhaut, gare",
+              "Le Châtelard VS, Frontière"
+            ]
+          }
+        },
+        "20261026": {
+          "92-A0C-B-j26-1": {
+            "line": "EV1",
+            "offer_type": "B",
+            "active_trips": 49,
+            "destination_names": [
+              "Martigny, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          "92-A0C-C-j26-1": {
+            "line": "EV2",
+            "offer_type": "B",
+            "active_trips": 43,
+            "destination_names": [
+              "Les Marécottes, gare",
+              "Martigny, gare"
+            ]
+          },
+          "92-A0C-D-j26-1": {
+            "line": "EV4",
+            "offer_type": "B",
+            "active_trips": 5,
+            "destination_names": [
+              "Finhaut, gare",
+              "Le Châtelard VS, Frontière"
+            ]
+          }
+        },
+        "20261116": {
+          "92-A0C-B-j26-1": {
+            "line": "EV1",
+            "offer_type": "B",
+            "active_trips": 49,
+            "destination_names": [
+              "Martigny, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          "92-A0C-C-j26-1": {
+            "line": "EV2",
+            "offer_type": "B",
+            "active_trips": 43,
+            "destination_names": [
+              "Les Marécottes, gare",
+              "Martigny, gare"
+            ]
+          },
+          "92-A0C-D-j26-1": {
+            "line": "EV4",
+            "offer_type": "B",
+            "active_trips": 5,
+            "destination_names": [
+              "Finhaut, gare",
+              "Le Châtelard VS, Frontière"
+            ]
+          }
+        },
+        "20261123": {}
+      }
+    },
+    "2027": {
+      "source": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "route_crc32": "da830e14",
+      "active_routes": {
+        "20270503": {
+          "92-A0C-B-j27-1": {
+            "line": "EV1",
+            "offer_type": "B",
+            "active_trips": 48,
+            "destination_names": [
+              "Martigny, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          "92-A0C-C-j27-1": {
+            "line": "EV2",
+            "offer_type": "B",
+            "active_trips": 43,
+            "destination_names": [
+              "Les Marécottes, gare",
+              "Martigny, gare"
+            ]
+          }
+        },
+        "20270802": {},
+        "20271004": {
+          "92-A0C-B-j27-1": {
+            "line": "EV1",
+            "offer_type": "B",
+            "active_trips": 48,
+            "destination_names": [
+              "Martigny, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          "92-A0C-C-j27-1": {
+            "line": "EV2",
+            "offer_type": "B",
+            "active_trips": 43,
+            "destination_names": [
+              "Les Marécottes, gare",
+              "Martigny, gare"
+            ]
+          },
+          "92-A0C-D-j27-1": {
+            "line": "EV4",
+            "offer_type": "B",
+            "active_trips": 42,
+            "destination_names": [
+              "Finhaut, gare",
+              "Le Châtelard VS, Frontière",
+              "Martigny, gare"
+            ]
+          },
+          "92-EV3-V-j27-1": {
+            "line": "EV3",
+            "offer_type": "B",
+            "active_trips": 42,
+            "destination_names": [
+              "Le Trétien, entrée du village",
+              "Les Marécottes, gare"
+            ]
+          }
+        },
+        "20271122": {
+          "92-A0C-B-j27-1": {
+            "line": "EV1",
+            "offer_type": "B",
+            "active_trips": 48,
+            "destination_names": [
+              "Martigny, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          "92-A0C-C-j27-1": {
+            "line": "EV2",
+            "offer_type": "B",
+            "active_trips": 43,
+            "destination_names": [
+              "Les Marécottes, gare",
+              "Martigny, gare"
+            ]
+          },
+          "92-A0C-D-j27-1": {
+            "line": "EV4",
+            "offer_type": "B",
+            "active_trips": 42,
+            "destination_names": [
+              "Finhaut, gare",
+              "Le Châtelard VS, Frontière",
+              "Martigny, gare"
+            ]
+          },
+          "92-EV3-V-j27-1": {
+            "line": "EV3",
+            "offer_type": "B",
+            "active_trips": 42,
+            "destination_names": [
+              "Le Trétien, entrée du village",
+              "Les Marécottes, gare"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "finding": "Die amtlichen Fahrpläne führen EV1 Martigny–Vernayaz und EV2 Martigny–Les Marécottes in beiden Richtungen unter derselben Routenkennung bis auf das Jahreskürzel. Bei beiden Linien stimmt der frühe Kurs ab Martigny um 05.40 Uhr mit dem Originalplakat überein. Die 2026-Betriebsblätter liefern daher die wiederverwendbaren Originalfarben für diese beiden Linien. Für die verlängerte EV4 und die andere Strecke der EV3 wurde die ähnliche Gestaltung nur geschätzt.",
+  "route_changes": {
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "before": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+        "document_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+        "printed_validity": {
+          "from": "2026-10-12",
+          "through": "2026-11-22"
+        },
+        "operator": "7257",
+        "mode": "700",
+        "line": "EV1",
+        "route_id": "92-A0C-B-j27-1",
+        "current_validity": {
+          "first": "20270503",
+          "last": "20271128",
+          "active_days": 98
+        },
+        "audit": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+        "type": "transferred_official_numbered_operator_badge",
+        "exact_pdf_page": 2,
+        "original_2026_route": "92-A0C-B-j26-1",
+        "current_stops_and_trips": [
+          {
+            "course": "126200",
+            "trip": ".ojp-92-A0C-B.1.TA.208.j27",
+            "departure": "2027-05-03T05:40:00+02:00",
+            "station": "Martigny, gare",
+            "destination": "Vernayaz MC, gare",
+            "stops": [
+              "Martigny, gare",
+              "Les Fumeaux, gare",
+              "Vernayaz MC, gare"
+            ]
+          },
+          {
+            "course": "126201",
+            "trip": ".ojp-92-A0C-B.1.TA.350.j27",
+            "departure": "2027-05-03T05:45:00+02:00",
+            "station": "Vernayaz MC, gare",
+            "destination": "Martigny, gare",
+            "stops": [
+              "Vernayaz MC, gare",
+              "Les Fumeaux, gare",
+              "Martigny, gare"
+            ]
+          }
+        ],
+        "measured_visible_badge": {
+          "exact_source_rect": [
+            187.995,
+            301.727,
+            241.578,
+            323.539
+          ],
+          "main_raster_rgb_pixels": [
+            [
+              "#F36E2B",
+              5719
+            ],
+            [
+              "#FFFFFF",
+              2852
+            ],
+            [
+              "#231F20",
+              1275
+            ],
+            [
+              "#F48A54",
+              138
+            ],
+            [
+              "#F9BB9D",
+              138
+            ],
+            [
+              "#F8B18E",
+              54
+            ],
+            [
+              "#FEF7F3",
+              54
+            ],
+            [
+              "#CB7341",
+              40
+            ],
+            [
+              "#C57245",
+              36
+            ],
+            [
+              "#A56E4D",
+              36
+            ]
+          ],
+          "intersecting_drawings": [
+            {
+              "fill": "#F36D2A",
+              "stroke": null,
+              "area": 850.56
+            },
+            {
+              "fill": "#231F20",
+              "stroke": null,
+              "area": 112.94
+            },
+            {
+              "fill": "#231F20",
+              "stroke": null,
+              "area": 138.26
+            }
+          ],
+          "intersecting_text": [
+            {
+              "text": "1",
+              "color": "#231F20"
+            }
+          ],
+          "rendered_crop": "tmr-archived-visible-ev1_main_label-page-2.jpg"
+        },
+        "color_space": "rendered sRGB",
+        "evidence_scope": "Betreiberoriginal für beide Richtungen. Öffentliche Nummer, Fahrplankennung und Endpunkte stimmen im Jahresfahrplan 2027 überein.",
+        "symbol_colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "after_estimate": null
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "before": {
+        "line": "EV2",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+        "document_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+        "printed_validity": {
+          "from": "2026-10-12",
+          "through": "2026-11-22"
+        },
+        "operator": "7257",
+        "mode": "700",
+        "line": "EV2",
+        "route_id": "92-A0C-C-j27-1",
+        "current_validity": {
+          "first": "20270503",
+          "last": "20271128",
+          "active_days": 98
+        },
+        "audit": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+        "type": "transferred_official_numbered_operator_badge",
+        "exact_pdf_page": 1,
+        "original_2026_route": "92-A0C-C-j26-1",
+        "current_stops_and_trips": [
+          {
+            "course": "226201",
+            "trip": ".ojp-92-A0C-C.1.TA.230.j27",
+            "departure": "2027-05-03T05:26:00+02:00",
+            "station": "Les Marécottes, gare",
+            "destination": "Martigny, gare",
+            "stops": [
+              "Les Marécottes, gare",
+              "Salvan, Le Carre",
+              "Martigny, gare"
+            ]
+          },
+          {
+            "course": "226200",
+            "trip": ".ojp-92-A0C-C.1.TA.164.j27",
+            "departure": "2027-05-03T05:40:00+02:00",
+            "station": "Martigny, gare",
+            "destination": "Les Marécottes, gare",
+            "stops": [
+              "Martigny, gare",
+              "Salvan, Le Carre",
+              "Les Marécottes, gare"
+            ]
+          }
+        ],
+        "measured_visible_badge": {
+          "exact_source_rect": [
+            337.846,
+            424.417,
+            385.072,
+            448.047
+          ],
+          "main_raster_rgb_pixels": [
+            [
+              "#F36E2B",
+              5060
+            ],
+            [
+              "#FFFFFF",
+              3060
+            ],
+            [
+              "#231F20",
+              1273
+            ],
+            [
+              "#FEF5F2",
+              132
+            ],
+            [
+              "#F37838",
+              132
+            ],
+            [
+              "#FEEEE6",
+              52
+            ],
+            [
+              "#F4874F",
+              52
+            ],
+            [
+              "#48413D",
+              39
+            ],
+            [
+              "#B97149",
+              34
+            ],
+            [
+              "#BF7247",
+              33
+            ]
+          ],
+          "intersecting_drawings": [
+            {
+              "fill": "#F36D2A",
+              "stroke": null,
+              "area": 783.06
+            },
+            {
+              "fill": "#231F20",
+              "stroke": null,
+              "area": 103.99
+            },
+            {
+              "fill": "#231F20",
+              "stroke": null,
+              "area": 127.3
+            }
+          ],
+          "intersecting_text": [
+            {
+              "text": "2",
+              "color": "#231F20"
+            }
+          ],
+          "rendered_crop": "tmr-archived-visible-ev2_main_label-page-1.jpg"
+        },
+        "color_space": "rendered sRGB",
+        "evidence_scope": "Betreiberoriginal für beide Richtungen. Öffentliche Nummer, Fahrplankennung und Endpunkte stimmen im Jahresfahrplan 2027 überein.",
+        "symbol_colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "after_estimate": null
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "before": {
+        "line": "EV3",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV3",
+        "status": "estimated",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+        "document_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+        "printed_validity": {
+          "from": "2026-10-12",
+          "through": "2026-11-22"
+        },
+        "operator": "7257",
+        "mode": "700",
+        "line": "EV3",
+        "route_id": "92-EV3-V-j27-1",
+        "current_validity": {
+          "first": "20271004",
+          "last": "20271128",
+          "active_days": 56
+        },
+        "audit": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+        "type": "estimated_shared_operator_replacement_design",
+        "reference_routes": [
+          "92-A0C-B-j27-1",
+          "92-A0C-C-j27-1"
+        ],
+        "method": "Übertragbare Darstellungsmerkmale aus zwei nummerierten Originalplaketten. Die eigene Nummer und Strecke der 2027-Ersatzlinie fehlen auf dem alten Plakat.",
+        "estimated_colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "after_estimate": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+        "document_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+        "printed_validity": {
+          "from": "2026-10-12",
+          "through": "2026-11-22"
+        },
+        "operator": "7257",
+        "mode": "700",
+        "line": "EV3",
+        "route_id": "92-EV3-V-j27-1",
+        "current_validity": {
+          "first": "20271004",
+          "last": "20271128",
+          "active_days": 56
+        },
+        "audit": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+        "type": "estimated_shared_operator_replacement_design",
+        "reference_routes": [
+          "92-A0C-B-j27-1",
+          "92-A0C-C-j27-1"
+        ],
+        "method": "Übertragbare Darstellungsmerkmale aus zwei nummerierten Originalplaketten. Die eigene Nummer und Strecke der 2027-Ersatzlinie fehlen auf dem alten Plakat.",
+        "estimated_colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      }
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "before": {
+        "line": "EV4",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV4",
+        "status": "estimated",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+        "document_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+        "printed_validity": {
+          "from": "2026-10-12",
+          "through": "2026-11-22"
+        },
+        "operator": "7257",
+        "mode": "700",
+        "line": "EV4",
+        "route_id": "92-A0C-D-j27-1",
+        "current_validity": {
+          "first": "20271004",
+          "last": "20271128",
+          "active_days": 56
+        },
+        "audit": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+        "type": "estimated_shared_operator_replacement_design",
+        "reference_routes": [
+          "92-A0C-B-j27-1",
+          "92-A0C-C-j27-1"
+        ],
+        "method": "Übertragbare Darstellungsmerkmale aus zwei nummerierten Originalplaketten. Die eigene Nummer und Strecke der 2027-Ersatzlinie fehlen auf dem alten Plakat.",
+        "estimated_colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "after_estimate": {
+        "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+        "document_sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9",
+        "printed_validity": {
+          "from": "2026-10-12",
+          "through": "2026-11-22"
+        },
+        "operator": "7257",
+        "mode": "700",
+        "line": "EV4",
+        "route_id": "92-A0C-D-j27-1",
+        "current_validity": {
+          "first": "20271004",
+          "last": "20271128",
+          "active_days": 56
+        },
+        "audit": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+        "type": "estimated_shared_operator_replacement_design",
+        "reference_routes": [
+          "92-A0C-B-j27-1",
+          "92-A0C-C-j27-1"
+        ],
+        "method": "Übertragbare Darstellungsmerkmale aus zwei nummerierten Originalplaketten. Die eigene Nummer und Strecke der 2027-Ersatzlinie fehlen auf dem alten Plakat.",
+        "estimated_colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      }
+    }
+  }
+}

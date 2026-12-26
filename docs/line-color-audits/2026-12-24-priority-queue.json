@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T07:03:39+01:00",
+  "generated_at": "2026-12-26T07:24:12+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "3aa221b3aa454aca00584aae9a02d586a11d9d3c",
-  "basis": "docs/line-color-audits/2026-12-26-s42-osterzuege-beide-originalplaketten.json",
+  "based_on_review_commit": "dd304670d642c33fae4f12b169f5401b859839d1",
+  "basis": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 296,
+  "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 50,
-  "open_route_count": 51,
-  "first_wave_cases": 50,
+  "open_case_count": 48,
+  "open_route_count": 49,
+  "first_wave_cases": 48,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 25,
   "gtfs_classification": {
-    "übriger Linienbestand": 42,
+    "übriger Linienbestand": 40,
     "GTFS-Extraverkehr": 6,
     "GTFS-Ersatzverkehr": 2
   },
@@ -73,8 +73,8 @@
         "https://www.tmrsa.ch/info-live/",
         "https://www.regionalps.ch/"
       ],
-      "open_cases": 6,
-      "cases_without_gtfs_replacement_or_extra_marking": 6
+      "open_cases": 4,
+      "cases_without_gtfs_replacement_or_extra_marking": 4
     },
     {
       "title": "Busse Val Surses",
@@ -1978,75 +1978,6 @@
     {
       "operator": "7257",
       "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A0C-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
-      "status_by_route": {
-        "92-A0C-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A0C-B-j27-1": {
-          "first": "20270503",
-          "last": "20271128",
-          "active_days": 98
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 45,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-04-12"
-      }
-    },
-    {
-      "operator": "7257",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-A0C-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
-      "status_by_route": {
-        "92-A0C-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A0C-C-j27-1": {
-          "first": "20270503",
-          "last": "20271128",
-          "active_days": 98
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 46,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-04-12"
-      },
-      "documented_obstacle": "Die Web-Fahrplanauskunft zeigt die geplanten TMR-Kurse als B EV2 mit transparenter Standardnummer in Dunkelgrau. Für die eigene EV2-Plakette des Betreibers liegt weiterhin kein Farbbeleg vor."
-    },
-    {
-      "operator": "7257",
-      "mode": "700",
       "line": "EV3",
       "open_routes": [
         "92-EV3-V-j27-1"
@@ -2054,7 +1985,7 @@
       "new_this_run": false,
       "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
       "status_by_route": {
-        "92-EV3-V-j27-1": "default"
+        "92-EV3-V-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2070,13 +2001,14 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 47,
+      "rank": 45,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
-      }
+      },
+      "documented_obstacle": "TMR verwendet für die jeweils hervorgehobenen Buslinien EV1 und EV2 Orange mit schwarznaher Schrift. Derselbe Betreiber führt diese Ersatzlinie im Bauprogramm 2027. Die Farben sind für diese Linie eine Schätzung. Eine eigene Plakette ist weiterhin offen."
     },
     {
       "operator": "7257",
@@ -2088,7 +2020,7 @@
       "new_this_run": false,
       "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
       "status_by_route": {
-        "92-A0C-D-j27-1": "default"
+        "92-A0C-D-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2104,13 +2036,14 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 48,
+      "rank": 46,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
-      }
+      },
+      "documented_obstacle": "TMR verwendet für die jeweils hervorgehobenen Buslinien EV1 und EV2 Orange mit schwarznaher Schrift. Derselbe Betreiber führt diese Ersatzlinie im Bauprogramm 2027. Die Farben sind für diese Linie eine Schätzung. Eine eigene Plakette ist weiterhin offen."
     },
     {
       "operator": "807",
@@ -2137,7 +2070,7 @@
         }
       },
       "priority_score": -4,
-      "rank": 49,
+      "rank": 47,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
@@ -2178,7 +2111,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 50,
+      "rank": 48,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
