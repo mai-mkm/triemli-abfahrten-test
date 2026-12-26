@@ -1,24 +1,24 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T03:14:13+01:00",
+  "generated_at": "2026-12-26T03:17:35+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "0cd994154c304b3d9e33d22e6b0e20dc0f6c79fb",
-  "basis": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+  "based_on_review_commit": "0a2e91f02700f110bbd3fe1d7858d9bff31b07cd",
+  "basis": "docs/line-color-audits/2026-12-26-rhine-valley-ev-badge-in-both-directions.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 292,
+  "confirmed_before_next_run": 293,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 55,
-  "open_route_count": 56,
-  "first_wave_cases": 55,
+  "open_case_count": 54,
+  "open_route_count": 55,
+  "first_wave_cases": 54,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 28,
   "gtfs_classification": {
     "übriger Linienbestand": 46,
     "GTFS-Extraverkehr": 6,
-    "GTFS-Ersatzverkehr": 3
+    "GTFS-Ersatzverkehr": 2
   },
   "source_bundles": [
     {
@@ -2239,40 +2239,6 @@
       "documented_obstacle": "Die vollständige Haltefolge eines aktuellen E-Kurses stimmt mit einem regulären Kurs der Linie 155 überein und im Vorjahr mit der Linie 150. Amtliche Zürcher GTFS-Farbspalten der E-Routen sind leer. Weiss mit Schwarz ist auf dieser zusätzlichen Grundlage die wahrscheinlichste Darstellung."
     },
     {
-      "operator": "7000",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-N-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Interimsfahrplan / Horaire interimaire / Orario ad interim",
-      "status_by_route": {
-        "92-EV-N-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-N-j27-1": {
-          "first": "20270228",
-          "last": "20270302",
-          "active_days": 3
-        }
-      },
-      "priority_score": -7,
-      "rank": 54,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
-      "next_review": {
-        "reason": "prove_actual_operator_and_country_for_interim_route",
-        "not_before": "2027-02-07"
-      },
-      "documented_obstacle": "Die konkrete Linienplakette ist orange mit Schwarz belegt. Die Interimskennung wird in den öffentlichen Daten nur als Extrabus geführt. Der Unternehmenssitz und damit die vorrangige Auslandsregel bleiben zu prüfen."
-    },
-    {
       "operator": "841",
       "mode": "700",
       "line": "E",
@@ -2304,7 +2270,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 55,
+      "rank": 54,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
