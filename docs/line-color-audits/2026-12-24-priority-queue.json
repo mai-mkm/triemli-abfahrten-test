@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T19:30:20+01:00",
+  "generated_at": "2026-12-26T19:38:07+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "a59817466149d6b85519b25675f8765ef8e35062",
-  "basis": "docs/line-color-audits/2026-12-26-structured-route-geometries-and-separate-app-palettes.json",
+  "based_on_review_commit": "4c05d89c931c5e504f5ff26c0e2a036e7af53deb",
+  "basis": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -556,7 +556,9 @@
       "documented_obstacle": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json"
-      ]
+      ],
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB bestätigt den Schulbus 62401 am 28. Dezember 2026 bis Walde SG, Oberricken. Seine gezeigte Nummer ist 624. Die Buspiktogramme geben keinen zusätzlichen Farbwert für das nach Nummer und Fahrweg abgeglichene Angebot."
     },
     {
       "operator": "812",
@@ -596,7 +598,9 @@
       "documented_obstacle": "Das amtliche Blatt 2026 und die offenen Kartenrelationen stützen beide Richtungen der Verbindung von der Schule Ennetbürgen bis Parkplatz Honegg. Ein Linienfarbwert fehlt in beiden Quellen. Blau mit Weiss ist weiterhin aus dem eigenständig gestalteten Schulaushang abgeleitet.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-raebwier-and-honegg-public-stop-photographs.json"
-      ]
+      ],
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB zeigt die Linie 318 am 4. Januar 2027 in beiden Richtungen zwischen Schule/MZA und Parkplatz Honegg an den amtlich zugeordneten Abfahrtszeiten. Eine separate Farbplakette zur Nummer erscheint in den geprüften Fahrtdaten nicht."
     },
     {
       "operator": "839",
@@ -675,7 +679,9 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert. Das aktuelle Eltern-ABC und die kommunalen Richtlinien bestätigen verschiedene Formen des Schülertransports und nennen das Auto-AG-Abonnement. Sie führen weder die Linie 41 noch ein eigenes Zeichen dafür auf."
+      "documented_obstacle": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert. Das aktuelle Eltern-ABC und die kommunalen Richtlinien bestätigen verschiedene Formen des Schülertransports und nennen das Auto-AG-Abonnement. Sie führen weder die Linie 41 noch ein eigenes Zeichen dafür auf.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB bestätigt die öffentliche 41 für die Kurse 41001 und 41002 zwischen Lauerz und Steinen. Die zusätzlich sichtbare 501 ist ein anderes Angebot. Die in 2027 gültigen Unterlagen führen weiterhin keine eigenständige 41-Plakette."
     },
     {
       "operator": "11",
@@ -1258,9 +1264,12 @@
         "not_before": "2027-05-22"
       },
       "documented_obstacle": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
-      "latest_supplemental_findings": "Im gültigen und im archivierten Walliser Kantonsnetzplan hat die durchgehende Busverbindung Oberems–Gruben exakt die gelbe Strichfarbe #FCC212. Die amtlichen Fahrplanfelder und die beiden Startzeiten im Fahrgastblatt verbinden diese Strecke eindeutig mit 2246. Das Gelb steht für die kantonale Buskartendarstellung. Für die Nummernplakette bleibt die begründete Schätzung aus dem konkreten Betreiberfahrplan Weiss mit Schwarz.",
-      "route_geometry_status": "confirmed"
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB zeigt Oberems–Gruben und die Rückfahrt am ersten Verkehrstag 12. Juni 2027 als B 2246. Das bestätigt die Nummer im Fahrgastangebot zusätzlich zum Fahrplanfeld. Die gelbe Geometrie aus den Kantonsnetzplänen ist separat belegt.",
+      "route_geometry_status": "confirmed",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
+      ]
     },
     {
       "operator": "7078",
@@ -1339,8 +1348,11 @@
         "not_before": "2027-05-16"
       },
       "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
-      "latest_supplemental_findings": "Der Libero-Gesamtplan zeigt im Emmental mehrere schwarze Netzabschnitte und die Halte Biglen, Arnisäge, Landiswil, Moosegg, Emmenmatt und Langnau. Der gerenderte Bereich enthält keine eigene Nummer oder durchgehende Farbdarstellung für die historische Verbindung 272. Die Dokumentation des Trägervereins bleibt die Grundlage für die bisherige Schätzung aus der tatsächlichen Fahrzeugdarstellung."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB bestätigt am 6. Juni 2027 die beiden Kurse 27212 und 27213 des historischen Busangebots zwischen Langnau und Biglen. Die Erstauskunft vom öffentlichen Stationsdienst lieferte im Sommerfenster keine passende Zeile. Die SBB-Auskunft bestätigt die öffentliche Liniennummer 272 in beiden Richtungen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json"
+      ]
     },
     {
       "operator": "797",

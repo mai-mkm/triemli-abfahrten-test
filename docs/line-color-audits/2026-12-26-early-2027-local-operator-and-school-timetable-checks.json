@@ -1,0 +1,176 @@
+{
+  "checked_at": "2026-12-26T18:37:19.130Z",
+  "baseline_review_commit": "4c05d89c931c5e504f5ff26c0e2a036e7af53deb",
+  "scope": "Schul- und Sommerbusse in einer zweiten öffentlichen Fahrplanauskunft anhand von Halten, Fahrtzeit und öffentlich dargestellter Nummer bestätigen.",
+  "official_source": "https://www.sbb.ch/de",
+  "official_local_school_timetable_source": "https://www.aags.ch/fahrplan-3",
+  "samples_with_exact_endpoints_departure_and_line": 9,
+  "samples_including_exact_course_number": 9,
+  "samples": [
+    {
+      "route_id": "92-624-j27-1",
+      "requested_service_course": "62401",
+      "published_number": "624",
+      "public_service_product": "B 624 62401",
+      "reported_course_number": "62401",
+      "exact_course_number_returned": true,
+      "origin": "St. Gallenkappel, Holz",
+      "destination": "Walde SG, Oberricken",
+      "departure": "2026-12-28T06:30:00+01:00",
+      "arrival": "2026-12-28T06:41:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=St.+Gallenkappel%2C+Holz_I8594375~Walde+SG%2C+Oberricken_I8594382&day=2026-12-28&time=06_27&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-318-j27-1",
+      "requested_service_course": "3181",
+      "published_number": "318",
+      "public_service_product": "B 318",
+      "reported_course_number": "3181",
+      "exact_course_number_returned": true,
+      "origin": "Ennetbürgen, Schule/MZA",
+      "destination": "Ennetbürgen, Parkplatz Honegg",
+      "departure": "2027-01-04T07:15:00+01:00",
+      "arrival": "2027-01-04T07:35:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Ennetb%C3%BCrgen%2C+Schule%2FMZA_I8509030~Ennetb%C3%BCrgen%2C+Parkplatz+Honegg_I8509033&day=2027-01-04&time=07_12&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-318-j27-1",
+      "requested_service_course": "3182",
+      "published_number": "318",
+      "public_service_product": "B 318",
+      "reported_course_number": "3182",
+      "exact_course_number_returned": true,
+      "origin": "Ennetbürgen, Parkplatz Honegg",
+      "destination": "Ennetbürgen, Schule/MZA",
+      "departure": "2027-01-04T07:35:00+01:00",
+      "arrival": "2027-01-04T07:55:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Ennetb%C3%BCrgen%2C+Parkplatz+Honegg_I8509033~Ennetb%C3%BCrgen%2C+Schule%2FMZA_I8509030&day=2027-01-04&time=07_32&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-41-E-j27-1",
+      "requested_service_course": "41001",
+      "published_number": "41",
+      "public_service_product": "B 41 41001",
+      "reported_course_number": "41001",
+      "exact_course_number_returned": true,
+      "origin": "Lauerz, Dorf",
+      "destination": "Steinen, Rest. Löwen",
+      "departure": "2027-01-11T07:13:00+01:00",
+      "arrival": "2027-01-11T07:25:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Lauerz%2C+Dorf_I8505087~Steinen%2C+Rest.+L%C3%B6wen_I8588115&day=2027-01-11&time=07_10&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-41-E-j27-1",
+      "requested_service_course": "41002",
+      "published_number": "41",
+      "public_service_product": "B 41 41002",
+      "reported_course_number": "41002",
+      "exact_course_number_returned": true,
+      "origin": "Steinen, Rest. Löwen",
+      "destination": "Lauerz, Dorf",
+      "departure": "2027-01-11T11:51:00+01:00",
+      "arrival": "2027-01-11T12:03:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Steinen%2C+Rest.+L%C3%B6wen_I8588115~Lauerz%2C+Dorf_I8505087&day=2027-01-11&time=11_48&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-224-6-j27-1",
+      "requested_service_course": "1001",
+      "published_number": "2246",
+      "public_service_product": "B 2246 1001",
+      "reported_course_number": "1001",
+      "exact_course_number_returned": true,
+      "origin": "Oberems, Seilbahn",
+      "destination": "Gruben VS",
+      "departure": "2027-06-12T08:10:00+02:00",
+      "arrival": "2027-06-12T08:25:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Oberems%2C+Seilbahn_I8587454~Gruben+VS_I8587456&day=2027-06-12&time=08_07&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-224-6-j27-1",
+      "requested_service_course": "1002",
+      "published_number": "2246",
+      "public_service_product": "B 2246 1002",
+      "reported_course_number": "1002",
+      "exact_course_number_returned": true,
+      "origin": "Gruben VS",
+      "destination": "Oberems, Seilbahn",
+      "departure": "2027-06-12T08:35:00+02:00",
+      "arrival": "2027-06-12T08:50:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Gruben+VS_I8587456~Oberems%2C+Seilbahn_I8587454&day=2027-06-12&time=08_32&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route_id": "92-272-B-j27-1",
+      "requested_service_course": "27212",
+      "published_number": "272",
+      "public_service_product": "B 272 27212",
+      "reported_course_number": "27212",
+      "exact_course_number_returned": true,
+      "origin": "Langnau i.E., Bahnhof",
+      "destination": "Biglen, Bahnhof",
+      "departure": "2027-06-06T10:15:00+02:00",
+      "arrival": "2027-06-06T11:05:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Langnau+i.E.%2C+Bahnhof_I8576664~Biglen%2C+Bahnhof_I8571748&day=2027-06-06&time=10_12&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right",
+        "picto:train-right"
+      ]
+    },
+    {
+      "route_id": "92-272-B-j27-1",
+      "requested_service_course": "27213",
+      "published_number": "272",
+      "public_service_product": "B 272 27213",
+      "reported_course_number": "27213",
+      "exact_course_number_returned": true,
+      "origin": "Biglen, Bahnhof",
+      "destination": "Langnau i.E., Bahnhof",
+      "departure": "2027-06-06T11:25:00+02:00",
+      "arrival": "2027-06-06T12:10:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Biglen%2C+Bahnhof_I8571748~Langnau+i.E.%2C+Bahnhof_I8576664&day=2027-06-06&time=11_22&moment=dep",
+      "page_status": 200,
+      "mode_icons": [
+        "picto:bus-right",
+        "picto:train-right"
+      ]
+    }
+  ],
+  "findings": {
+    "92-41-E-j27-1": "Die SBB bestätigt die öffentliche 41 für die Kurse 41001 und 41002 zwischen Lauerz und Steinen. Die zusätzlich sichtbare 501 ist ein anderes Angebot. Die in 2027 gültigen Unterlagen führen weiterhin keine eigenständige 41-Plakette.",
+    "92-624-j27-1": "Die SBB bestätigt den Schulbus 62401 am 28. Dezember 2026 bis Walde SG, Oberricken. Seine gezeigte Nummer ist 624. Die Buspiktogramme geben keinen zusätzlichen Farbwert für das nach Nummer und Fahrweg abgeglichene Angebot.",
+    "92-318-j27-1": "Die SBB zeigt die Linie 318 am 4. Januar 2027 in beiden Richtungen zwischen Schule/MZA und Parkplatz Honegg an den amtlich zugeordneten Abfahrtszeiten. Eine separate Farbplakette zur Nummer erscheint in den geprüften Fahrtdaten nicht.",
+    "92-224-6-j27-1": "Die SBB zeigt Oberems–Gruben und die Rückfahrt am ersten Verkehrstag 12. Juni 2027 als B 2246. Das bestätigt die Nummer im Fahrgastangebot zusätzlich zum Fahrplanfeld. Die gelbe Geometrie aus den Kantonsnetzplänen ist separat belegt.",
+    "92-272-B-j27-1": "Die SBB bestätigt am 6. Juni 2027 die beiden Kurse 27212 und 27213 des historischen Busangebots zwischen Langnau und Biglen. Die Erstauskunft vom öffentlichen Stationsdienst lieferte im Sommerfenster keine passende Zeile. Die SBB-Auskunft bestätigt die öffentliche Liniennummer 272 in beiden Richtungen."
+  },
+  "open_cases": 45,
+  "open_variants": 46,
+  "new_definitive_palette_cases": 0
+}
