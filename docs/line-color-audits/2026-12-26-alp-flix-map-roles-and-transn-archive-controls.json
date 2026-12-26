@@ -1,0 +1,143 @@
+{
+  "checked_at": "2026-12-26T11:33:11+01:00",
+  "baseline_commit": "e29da5c0961c6563cd377a24561f032e9ef2d50c",
+  "summary": {
+    "open_cases": 46,
+    "open_variants": 47,
+    "weekly_confirmed": 298,
+    "new_estimates": 0,
+    "new_confirmed_pairs": 0
+  },
+  "operator_current_alp_flix_listing": {
+    "url": "https://busalpin.ch/regionen/alp-flix/sommer",
+    "sha256": "8b416ecdea0ac3377314295b0f806b03a5e5d744c8ce3f9a05f0156dbd416ea0",
+    "title": "Region Alp Flix - Sommer"
+  },
+  "opened_operating_map": {
+    "source": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+    "checked_sha256": "f618f74edff4b4216a42ab2b0d7fd797077744ff47962bf346042b177ed5aebe",
+    "bytes": 11447685,
+    "pdf_dates": {
+      "title": "",
+      "creationDate": "D:20260317131338+01'00'",
+      "modDate": "D:20260317153908+01'00'"
+    },
+    "page_count": 1
+  },
+  "comparison_with_original_transport_map_legend": {
+    "Route Bus alpin": {
+      "text_bbox_points": [
+        335.0408935546875,
+        526.7839965820312,
+        390.5027160644531,
+        536.1814575195312
+      ],
+      "geometric_stroke": {
+        "stroke": "#1858A4",
+        "fill": null,
+        "rect": [
+          323.14959716796875,
+          531.5826416015625,
+          335.04058837890625,
+          531.5826416015625
+        ],
+        "stroke_width": 2.882999897003174
+      }
+    },
+    "Route Bus alpin Albulapass": {
+      "text_bbox_points": [
+        164.9622039794922,
+        1127.783935546875,
+        260.2054748535156,
+        1137.181396484375
+      ],
+      "geometric_stroke": {
+        "stroke": "#0062AE",
+        "fill": null,
+        "rect": [
+          153.07080078125,
+          1133.291259765625,
+          164.96180725097656,
+          1133.291259765625
+        ],
+        "stroke_width": 2.882999897003174
+      }
+    },
+    "Route Bus alpin Val Tuors": {
+      "text_bbox_points": [
+        164.9622039794922,
+        1143.783935546875,
+        254.0764923095703,
+        1153.181396484375
+      ],
+      "geometric_stroke": {
+        "stroke": "#F79E00",
+        "fill": null,
+        "rect": [
+          153.07080078125,
+          1149.291259765625,
+          164.96180725097656,
+          1149.291259765625
+        ],
+        "stroke_width": 2.882999897003174
+      }
+    }
+  },
+  "transn_reference_publications": {
+    "legacy-night-print": {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/offre-nuit/transN-OffredeNuit-301115.pdf",
+      "final_url": "https://www.transn.ch/fileadmin/transn/pdf/offre-nuit/transN-OffredeNuit-301115.pdf",
+      "sha256": "043c9574ecdd091a7a140115bf4475c5aa95732c5ed384e4cde3c3cb075f9232"
+    },
+    "printed-2026-line-450": {
+      "url": "https://www.transn.ch/fileadmin/transn/horaire_2026/450/transN-VDR-La_Chaux-de-Fonds__Gr_Fontaine-450-4-2.pdf",
+      "final_url": "https://www.transn.ch/fileadmin/transn/horaire_2026/450/transN-VDR-La_Chaux-de-Fonds__Gr_Fontaine-450-4-2.pdf",
+      "sha256": "86e67ee6d9f08426df4a82baec2863100a9ae7eadc74a2f806a3f286a4bc727b"
+    },
+    "printed-2026-announcement": {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Communiques/2025/2025_11_13_communique_horaire_transN_2026.pdf",
+      "final_url": "https://www.transn.ch/fileadmin/transn/pdf/Communiques/2025/2025_11_13_communique_horaire_transN_2026.pdf",
+      "sha256": "ea6b693f9daa6cbd55cf7c6db159f53e17ed621d2fadcf9e9fde79ab821afeb1"
+    },
+    "official-current-number-450": {
+      "url": "https://www.transn.ch/450",
+      "final_url": "https://www.transn.ch/450",
+      "sha256": "cb8ea5c82584a4f1382f040343b7d39a36176ac3e59c4c93df445443040e78c8"
+    },
+    "municipal-public-night-servicing": {
+      "url": "https://www.neuchatelville.ch/sortir-et-decouvrir/transport-et-deplacement/noctambus/",
+      "final_url": "https://www.neuchatelville.ch/sortir-et-decouvrir/transport-et-deplacement/noctambus/",
+      "sha256": "3cf2285be7d76b8867d6944cf91130d41995749f2dfac2aeebc4d81c66f88906"
+    }
+  },
+  "case_checks": {
+    "92-188-A-j27-1": {
+      "line": "188",
+      "scope": "Sur – Alp Flix, Betreiber Gemeinde Surses, mit in der Broschüre genanntem Fahrbetrieb Taxi Jäger",
+      "status": "estimated",
+      "unchanged_colors": [
+        "#CEE7F8",
+        "#000000"
+      ],
+      "finding": "Der Betreiber führt Sur–Alp Flix auf seiner Angebotsseite ausdrücklich als Linie 90.188. In der weiter verlinkten Karte bezeichnet der dunkelblaue Strich #1858A4 den Streckenverlauf. Der separate Fahrplantabellenblock derselben Verbindung nutzt Hellblau mit schwarzer Schrift. Für die App bleibt dieses aus der Fahrgasttabelle abgeleitete Paar geschätzt. Eine eigene Nummernplakette steht aus."
+    },
+    "92-592-j27-1": {
+      "line": "592",
+      "scope": "Bergün – Val Tuors",
+      "status": "estimated",
+      "finding": "Der Vektorstrich #F79E00 ist in der aktuellen öffentlich verlinkten Karte ausdrücklich Val Tuors zugeordnet. Er bezeichnet den Fahrweg. Eine separate Nummernplakette, die diese Farbdarstellung bestätigt, steht weiterhin aus."
+    },
+    "92-593-A-j27-1": {
+      "line": "593",
+      "scope": "Albulapass",
+      "status": "estimated",
+      "finding": "Der Vektorstrich #0062AE ist in der aktuellen öffentlich verlinkten Karte ausdrücklich der Route Albulapass zugeordnet. Er bezeichnet den Fahrweg. Eine separate Nummernplakette, die diese Farbdarstellung bestätigt, steht weiterhin aus."
+    },
+    "92-16-H-j27-1": {
+      "line": "16",
+      "scope": "Silvesterfahrt La Chaux-de-Fonds – Neuchâtel – Le Locle",
+      "status": "default",
+      "finding": "Die ältere transN-Broschüre verwendet farbige Sterne für Linienangebote im regulären Nachtverkehr. Sie zeigt weder die jetzige zweigeteilte Strecke mit den Silvesterkursen 1 und 2 noch deren eigenes Zeichen. Die Originalausgaben 2026 und 2027 führen die ähnliche Verbindung als regulären NoctamRUN 450. Die aktuelle Sonderfahrt B 16 bleibt beim weissen Hintergrund mit schwarzer Schrift."
+    }
+  }
+}

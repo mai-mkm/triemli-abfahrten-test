@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T11:06:47+01:00",
+  "generated_at": "2026-12-26T11:33:11+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "33663ec632954a9d47493b1ad0663d324f8d0579",
-  "basis": "docs/line-color-audits/2026-12-26-effretikon-vbg-archived-badge-and-scheduled-continuity.json",
+  "based_on_review_commit": "e29da5c0961c6563cd377a24561f032e9ef2d50c",
+  "basis": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -866,12 +866,13 @@
       ],
       "rank": 16,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
       },
-      "documented_obstacle": "Die weiterhin verlinkte Karte weist in ihrer eigenen Legende der Strecke Albulapass ausdrücklich den gemessenen Strich zu. Die Halte sind im aktuellen Jahresfahrplan derselben Strecke zugeordnet. Die Farbe des Streckenstrichs und eine kontrastreiche App-Schrift bilden die Schätzung für das Liniensymbol. Ein Nachweis für die eigenständige Nummernplakette 2027 bleibt offen."
+      "documented_obstacle": "Der Vektorstrich #0062AE ist in der aktuellen öffentlich verlinkten Karte ausdrücklich der Route Albulapass zugeordnet. Er bezeichnet den Fahrweg. Eine separate Nummernplakette, die diese Farbdarstellung bestätigt, steht weiterhin aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json"
     },
     {
       "operator": "371",
@@ -1158,11 +1159,13 @@
       ],
       "rank": 24,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
+      },
+      "documented_obstacle": "Der Betreiber führt Sur–Alp Flix auf seiner Angebotsseite ausdrücklich als Linie 90.188. In der weiter verlinkten Karte bezeichnet der dunkelblaue Strich #1858A4 den Streckenverlauf. Der separate Fahrplantabellenblock derselben Verbindung nutzt Hellblau mit schwarzer Schrift. Für die App bleibt dieses aus der Fahrgasttabelle abgeleitete Paar geschätzt. Eine eigene Nummernplakette steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json"
     },
     {
       "operator": "7067",
@@ -1231,12 +1234,13 @@
       ],
       "rank": 26,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
       },
-      "documented_obstacle": "Die weiterhin verlinkte Karte weist in ihrer eigenen Legende der Strecke Val Tuors ausdrücklich den gemessenen Strich zu. Die Halte sind im aktuellen Jahresfahrplan derselben Strecke zugeordnet. Die Farbe des Streckenstrichs und eine kontrastreiche App-Schrift bilden die Schätzung für das Liniensymbol. Ein Nachweis für die eigenständige Nummernplakette 2027 bleibt offen."
+      "documented_obstacle": "Der Vektorstrich #F79E00 ist in der aktuellen öffentlich verlinkten Karte ausdrücklich Val Tuors zugeordnet. Er bezeichnet den Fahrweg. Eine separate Nummernplakette, die diese Farbdarstellung bestätigt, steht weiterhin aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json"
     },
     {
       "operator": "7088",
@@ -1702,12 +1706,13 @@
       "priority_score": 0,
       "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die SBB-Web-Fahrplanauskunft zeigt den Silvesterbus als B 16 mit der allgemeinen Busnummerndarstellung. Die transN-Linienübersicht für die regulären Nachtverbindungen führt diese Nummer nicht. Der ähnlich verlaufende NoctamRUN 450 hat andere Kursnummern und Fahrzeiten. Für die Linie 16 bleibt der neutrale Rückfallwert bestehen."
+      "documented_obstacle": "Die ältere transN-Broschüre verwendet farbige Sterne für Linienangebote im regulären Nachtverkehr. Sie zeigt weder die jetzige zweigeteilte Strecke mit den Silvesterkursen 1 und 2 noch deren eigenes Zeichen. Die Originalausgaben 2026 und 2027 führen die ähnliche Verbindung als regulären NoctamRUN 450. Die aktuelle Sonderfahrt B 16 bleibt beim weissen Hintergrund mit schwarzer Schrift.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json"
     },
     {
       "operator": "908",
