@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T11:56:21+01:00",
+  "generated_at": "2026-12-26T12:06:00+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "0f8e8078287555097e20dea7c2eb8286694aa684",
-  "basis": "docs/line-color-audits/2026-12-26-szu-e-hirzel-and-heubach-timetable-scope.json",
+  "based_on_review_commit": "f5b6bc92a03066539ee66f73eef03cb76fefb6a4",
+  "basis": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-both-directions-boarding-id.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -609,13 +609,14 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-passenger-timetable-colour.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-both-directions-boarding-id.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30",
         "follow_up": "Das eigene Linienzeichen für den Ortsverkehr prüfen. Bei einer eigenständigen Darstellung der Rückfahrt zuerst Chlösterli und Klinik über die tatsächliche Fahrtzuordnung unterscheiden."
       },
-      "documented_obstacle": "Das Chlösterli veröffentlicht die Zeiten dieses Angebots in dunkelgrüner Schrift. Der aktuelle Fahrplan bestätigt für dieselbe Linie und dasselbe Ziel unter anderem die Kurse 19002 und 19018 um 06.33 und 11.35 Uhr. Weiss mit dunkelgrüner Schrift ist für Fahrten mit Ziel Chlösterli damit eine begründete Schätzung. Ein eigenes Linienzeichen 619 bleibt offen. Der Rückfallwert gilt auch für gemeinsam verwendete Ziele wie Unterägeri Zentrum und für Fahrten zur Klinik Adelheid."
+      "documented_obstacle": "Der offizielle Chlösterli-Fahrplan zeigt beide Fahrtrichtungen in dunkelgrüner Schrift auf weissen Tabellenspalten. Die Rückfahrten 19709 um 13.20 Uhr und 19715 um 15.50 Uhr entsprechen dem aktuellen Feiertagsfahrplan am Abfahrtshalt Chlösterli (DIDOK 8595727). Der Gegenbeleg 19712 hat dasselbe Ziel Unterägeri Zentrum und beginnt an der Klinik Adelheid (DIDOK 8595726). Deshalb wird die Schätzung auf Fahrten mit Ziel Chlösterli oder mit dieser eindeutigen Abfahrtshaltestelle angewandt. Die App zeigt die übrigen ZVB-Kurse 619 auf Weiss mit schwarzer Schrift. Eine eigentliche nummerierte Linie-619-Plakette steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-passenger-timetable-colour.json"
     },
     {
       "operator": "841",

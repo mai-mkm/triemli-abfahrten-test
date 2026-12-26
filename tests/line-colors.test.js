@@ -173,6 +173,30 @@ test('uses the published Rougemont line 188 color for each destination', () => {
   }
 });
 
+test('distinguishes the Chlösterli and Klinik Adelheid trips that share a destination', () => {
+  const trip = { id: '.ojp-92-619.1.TA.81.j27', date: '2026-12-26' };
+  const chloesterli = '8595727';
+  const clinic = '8595726';
+  const center = '8502286';
+  const green = ['#FFFFFF', '#006600'];
+  const cases = [
+    [chloesterli, 'Unterägeri, Zentrum', green],
+    [clinic, 'Unterägeri, Zentrum', neutral],
+    [center, 'Unterägeri, Chlösterli', green],
+    [center, 'Unterägeri, Klinik Adelheid', neutral],
+    [undefined, 'Unterägeri, Zentrum', neutral],
+  ];
+
+  for (const createLookup of [createLineColorLookup, createOjpLineColorLookup]) {
+    const lookup = createLookup(catalog);
+    for (const [stationId, to, colors] of cases) {
+      assert.deepEqual(lookup({ trip, to, stop: { station: { id: stationId } } }, '619', 'Bus'), colors);
+    }
+    assert.deepEqual(lookup({ trip, route_id: 'missing-j27-1', stop: { station: { id: chloesterli } } }, '619', 'Bus'),
+      neutral);
+  }
+});
+
 test('uses neutral replacement colors only for confirmed RhB holiday trips', () => {
   const evidence = JSON.parse(readFileSync(new URL('../data/national-line-color-evidence.json', import.meta.url)));
   const estimated = ['#EB0000', '#FFFFFF'];

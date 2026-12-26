@@ -65,8 +65,13 @@ export function createLineColorLookup(catalog, evidence) {
             ? new Map(Object.entries(entry.colorsByDestination)
               .map(([destination, colors]) => [normalize(destination), colors]))
             : null;
-          const signature = byDestination ? JSON.stringify([colors, [...byDestination].sort()]) : colors.join();
-          const palette = { colors, byDestination, signature, replacementWindows: entry.replacementWindows };
+          const byBoardingStop = entry.colorsByBoardingStopId
+            ? new Map(Object.entries(entry.colorsByBoardingStopId))
+            : null;
+          const signature = byDestination || byBoardingStop
+            ? JSON.stringify([colors, [...(byDestination ?? [])].sort(), [...(byBoardingStop ?? [])].sort()])
+            : colors.join();
+          const palette = { colors, byDestination, byBoardingStop, signature, replacementWindows: entry.replacementWindows };
           routes.set(id, palette);
           indexPalette(labels, [agency, group, normalize(entry.line)].join('/'), palette);
         }
@@ -89,7 +94,9 @@ export function createLineColorLookup(catalog, evidence) {
     if (vehicle === 'Standseilbahn' && funicular?.colors) return funicular.colors;
     if (postAuto?.colors && postAutoAgencies.has(agency)) return postAuto.colors;
     if (!index) return defaults;
-    const resolve = (palette) => palette?.byDestination?.get(normalize(departure.to)) ?? palette?.colors ?? defaults;
+    const resolve = (palette) => palette?.byDestination?.get(normalize(departure.to))
+      ?? palette?.byBoardingStop?.get(String(departure.stop?.station?.id ?? ''))
+      ?? palette?.colors ?? defaults;
     if (routeId) {
       const palette = index.routes.get(routeId);
       if (palette?.replacementWindows?.length) {
