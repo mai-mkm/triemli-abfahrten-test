@@ -1520,5 +1520,64 @@
     ],
     "possible_v3_release_links": []
   },
-  "route_changes": {}
+  "route_changes": {},
+  "netex_mode_control": {
+    "matched_identity_count": 47,
+    "compared_gtfs_and_netex_types": [
+      {
+        "gtfs_route_type": "102",
+        "netex_transport_mode": "rail",
+        "variants": 1
+      },
+      {
+        "gtfs_route_type": "106",
+        "netex_transport_mode": "rail",
+        "variants": 2
+      },
+      {
+        "gtfs_route_type": "116",
+        "netex_transport_mode": "funicular",
+        "variants": 2
+      },
+      {
+        "gtfs_route_type": "117",
+        "netex_transport_mode": "rail",
+        "variants": 6
+      },
+      {
+        "gtfs_route_type": "700",
+        "netex_transport_mode": "bus",
+        "variants": 32
+      },
+      {
+        "gtfs_route_type": "715",
+        "netex_transport_mode": "bus",
+        "variants": 2
+      },
+      {
+        "gtfs_route_type": "900",
+        "netex_transport_mode": "tram",
+        "variants": 2
+      }
+    ],
+    "label_conflicts": {
+      "93-T1-j27-1": {
+        "official_operator_type": "Zahnradbahn",
+        "gtfs_route_type": "116",
+        "netex_transport_mode": "funicular",
+        "operator_source": "https://www.dfb.ch/de/stories/fahrplan",
+        "sbb_service_pictogram": "picto:cog-railway-right"
+      },
+      "93-T7-j27-1": {
+        "official_operator_type": "Zahnradbahn",
+        "gtfs_route_type": "116",
+        "netex_transport_mode": "funicular",
+        "operator_source": "https://brienz-rothorn-bahn.ch/fahrplan-preise/",
+        "sbb_service_pictogram": "picto:cog-railway-right"
+      }
+    },
+    "sbb_visual_control": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
+    "app_rule": "Die feste Standseilbahn-Regel gilt für die GTFS-Gruppe 1400. Die beiden Zahnradbahnen bleiben bei ihrer bisherigen Farbzuordnung im Katalog.",
+    "gtfs_extended_type_documentation": "https://developers.google.com/transit/gtfs/reference/extended-route-types"
+  }
 }
