@@ -763,5 +763,84 @@
       }
     },
     "note": "Öffentliche Aufnahmen und Standortdaten wurden anhand amtlicher Haltekoordinaten gesucht. Die geprüften KartaView-Dateien lieferten HTTP 503. Für diese Treffer konnte der Bildinhalt nicht bewertet werden."
+  },
+  "comparison_photographs_near_hirzel_and_unteraegeri": {
+    "method": "Öffentlich verlinkte Strassenaufnahmen im Umkreis der amtlichen DIDOK-Haltepunkte geprüft. Die Distanz bezieht sich auf das verlinkende Kartenobjekt.",
+    "photos": [
+      {
+        "node": 11410777470,
+        "mapillary": "184784446845388",
+        "nearest_didok": "8573565",
+        "name": "Hirzel, Spitzen",
+        "distance_m": 10.5,
+        "kind": "street_lamp",
+        "source_page": "https://www.mapillary.com/app/?pKey=184784446845388",
+        "page_sha256": "2f7158fa6eddc44fd7298ed4b1005378d2977a478d29675c4f5a739645f3b9c8",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          768
+        ],
+        "photo_sha256": "d363383cce21588a3f1b87ce8469f51ea359c210737a4a7e92e81ff11fb5f79a"
+      },
+      {
+        "node": 11384585669,
+        "mapillary": "752610725405127",
+        "nearest_didok": "8573565",
+        "name": "Hirzel, Spitzen",
+        "distance_m": 13.9,
+        "kind": "street_lamp",
+        "source_page": "https://www.mapillary.com/app/?pKey=752610725405127",
+        "page_sha256": "ca73ce0aea7fafcb9a83563ac1f482152be367c1ccf5141ac67146c785f99045",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          768
+        ],
+        "photo_sha256": "a50b0daf6576a7df75f4758cbabd07c1fbf01803d74e592eb89deb4b9bd860f4"
+      },
+      {
+        "node": 11410774777,
+        "mapillary": "499268691271138",
+        "nearest_didok": "8573565",
+        "name": "Hirzel, Spitzen",
+        "distance_m": 25.0,
+        "kind": "street_lamp",
+        "source_page": "https://www.mapillary.com/app/?pKey=499268691271138",
+        "page_sha256": "e85e0579d87867d084c29c790d2bf1d4913b8043bf970f8b886b7ee068a1d9bc",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          768
+        ],
+        "photo_sha256": "1f7e920cd3f9553158fc4045701444672a240d4920df4a35907aeafe184dad98"
+      },
+      {
+        "node": 2526366153,
+        "mapillary": "342787824063285",
+        "nearest_didok": "8502286",
+        "name": "Unterägeri, Zentrum",
+        "distance_m": 41.2,
+        "kind": "crossing",
+        "source_page": "https://www.mapillary.com/app/?pKey=342787824063285",
+        "page_sha256": "8189671893d3e4e269e441382652f16a559b32fe08d110ec6246495d7f44bcaf",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          512
+        ],
+        "photo_sha256": "9d131bd0275735bd78a0923ae446d91dfc58c4c03aed7abe1daa5127058af009"
+      }
+    ],
+    "hirzel_spitzen_E": {
+      "gtfs_route": "92-E-K-j27-1",
+      "view": "In einer Aufnahme ist ein gelbes Fahrzeug bei Hirzel, Spitzen sichtbar. Die Zielanzeige zeigt in der verfügbaren Auflösung keine sicher lesbare Linienbezeichnung.",
+      "conclusion": "Die Zuordnung zu den veröffentlichten SZU-Kursen mit Linienzeichen E bleibt offen."
+    },
+    "unteraegeri_zentrum_619": {
+      "gtfs_route": "92-619-j27-1",
+      "view": "Die Panoramaaufnahme zeigt das Strassenumfeld nahe dem Zentrum. Eine Nummernplakette für 619 ist nicht erkennbar.",
+      "conclusion": "Die gegebenen Fahrplanfarben der Varianten bleiben separat belegt."
+    }
   }
 }
