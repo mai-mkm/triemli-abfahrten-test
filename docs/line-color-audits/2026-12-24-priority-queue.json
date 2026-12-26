@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T05:24:06+01:00",
+  "generated_at": "2026-12-26T05:39:09+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "f8ca8a2150e60939090dd03ee6ccf0f0706d9911",
-  "basis": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+  "based_on_review_commit": "3ce865e89be01f2184149dab0712222f3ca559eb",
+  "basis": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 294,
   "required_new_confirmations_at_next_run": 0,
@@ -571,7 +571,7 @@
       ],
       "rank": 8,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -608,7 +608,7 @@
       ],
       "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -682,7 +682,7 @@
       ],
       "rank": 11,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
