@@ -1,0 +1,207 @@
+{
+  "checked_at": "2026-12-26T17:37:24.290Z",
+  "review_baseline": "d6a8c9016b651de89c274d0f27ea4cf585b5fd8c",
+  "official_source": "https://www.sbb.ch/de",
+  "method": "Die öffentliche SBB-Fahrtauskunft wurde je Kurs mit Start, Ziel, Reisedatum und Abfahrtszeit aufgerufen. Für die erste gefundene Verbindung wurden Fahrtnummer, veröffentlichte Produktbezeichnung, Endpunkt und beide Zeiten aus den öffentlich geladenen Fahrplandaten gelesen. Die gerenderten Verkehrsmittelsymbole sowie abgerufene Linienzeichen wurden separat festgehalten.",
+  "matched_timetable_samples": 12,
+  "routes_checked": 7,
+  "new_confirmed_palettes": 0,
+  "source_notes": {
+    "91-3-S-j27-1": "Die SBB liefert für Zürich HB–Basel SBB genau den EC 3 mit Kursnummer 30459. Das angeforderte EC-3-SVG hat weiterhin keinen verwertbaren Farbwert, wie der frühere Vektorvergleich zeigt.",
+    "92-435-A-j27-1": "Die SBB-Auskunft bestätigt am 27. Dezember die Linie 435 in beiden Richtungen mit den Kursen 51435 und 51436. In der Darstellung ist das allgemeine Buspiktogramm abrufbar. Die Quellen für weissen Hintergrund mit schwarzer Schrift bleiben die Vergleichsplaketten der benachbarten Linien.",
+    "92-E-C-j27-1": "Die SBB-Auskunft bestätigt am 28. Dezember die Fahrplaneinträge 616 und 676 mit E und dem Halt Oberkempttal in beiden Richtungen. Diese Planangaben klären die tatsächliche Wiederaufnahme nach der dokumentierten Einstellung noch nicht. Die eigene Farbplakette bleibt offen.",
+    "92-EV3-V-j27-1": "Die SBB-Auskunft führt Le Trétien–Les Marécottes am 4. Oktober 2027 in beiden Richtungen als B EV3 und zeigt das allgemeine Buspiktogramm. Der Farbwert der konkreten TMR-EV3-Plakette bleibt offen.",
+    "92-A0C-D-j27-1": "Die SBB-Auskunft führt die Kurse 426200 und 426201 ab beziehungsweise bis Martigny am 4. Oktober 2027 als B EV4. Sie bestätigt die beiden Betriebsrichtungen. Für das Orange des generischen Ersatzverkehrszeichens aus dem Aushang bleibt der Bezug zum nummerierten EV4 im Betreiberplan offen.",
+    "92-E-G-j27-1": "Die öffentliche SBB-Routenabfrage bestätigt die beiden Fasnachtsbuskurse 90001 und 90002 zwischen Brunnen und Steinen entsprechend dem amtlichen Fahrplan. Die SBB zeigt das allgemeine Buspiktogramm.",
+    "92-E-H-j27-1": "Der SBB-Routenplaner bestätigt den Fasnachtskurs 900 um 03.35 Uhr ab Greppen und dessen Ankunft um 04.00 Uhr in Weggis. Die SBB zeigt das allgemeine Buspiktogramm."
+  },
+  "samples": [
+    {
+      "route": "91-3-S-j27-1",
+      "course": "30459",
+      "from": "Zürich HB",
+      "to": "Basel SBB",
+      "departure": "2027-01-03T19:59:00+01:00",
+      "arrival": "2027-01-03T20:52:00+01:00",
+      "public_product": "EC 3 30459",
+      "public_line": "3",
+      "source": "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Basel+SBB_I8500010&day=2027-01-03&time=19_56&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:train-right"
+      ],
+      "line_symbol_assets_on_page": {
+        "https://icons.app.sbb.ch/icons/ir-37.svg": 200,
+        "https://icons.app.sbb.ch/icons/ec-3.svg": 403,
+        "https://icons.app.sbb.ch/icons/ic-3.svg": 200,
+        "https://icons.app.sbb.ch/icons/ir-36.svg": 200
+      }
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51435",
+      "from": "Heiligkreuz (Mels), Untergasse",
+      "to": "Wangs, Talstation Pizolbahn",
+      "departure": "2026-12-27T07:44:00+01:00",
+      "arrival": "2026-12-27T07:59:00+01:00",
+      "public_product": "B 435 51435",
+      "public_line": "435",
+      "source": "https://www.sbb.ch/de?stops=Heiligkreuz+%28Mels%29%2C+Untergasse_I8579880%7EWangs%2C+Talstation+Pizolbahn_I8513064&day=2026-12-27&time=07_41&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "course": "51436",
+      "from": "Wangs, Talstation Pizolbahn",
+      "to": "Heiligkreuz (Mels), Untergasse",
+      "departure": "2026-12-27T08:02:00+01:00",
+      "arrival": "2026-12-27T08:14:00+01:00",
+      "public_product": "B 435 51436",
+      "public_line": "435",
+      "source": "https://www.sbb.ch/de?stops=Wangs%2C+Talstation+Pizolbahn_I8513064%7EHeiligkreuz+%28Mels%29%2C+Untergasse_I8579880&day=2026-12-27&time=07_59&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-E-C-j27-1",
+      "course": "616",
+      "from": "Effretikon, Bahnhof",
+      "to": "Effretikon, Oberkempttal",
+      "departure": "2026-12-28T06:23:00+01:00",
+      "arrival": "2026-12-28T06:28:00+01:00",
+      "public_product": "B E 616",
+      "public_line": "E",
+      "source": "https://www.sbb.ch/de?stops=Effretikon%2C+Bahnhof_I8575918~Effretikon%2C+Oberkempttal_I8595082&day=2026-12-28&time=06_20&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-E-C-j27-1",
+      "course": "676",
+      "from": "Effretikon, Oberkempttal",
+      "to": "Effretikon, Bahnhof",
+      "departure": "2026-12-28T06:29:00+01:00",
+      "arrival": "2026-12-28T06:35:00+01:00",
+      "public_product": "B E 676",
+      "public_line": "E",
+      "source": "https://www.sbb.ch/de?stops=Effretikon%2C+Oberkempttal_I8595082~Effretikon%2C+Bahnhof_I8575918&day=2026-12-28&time=06_26&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-EV3-V-j27-1",
+      "course": "326201",
+      "from": "Le Trétien, entrée du village",
+      "to": "Les Marécottes, gare",
+      "departure": "2027-10-04T05:21:00+02:00",
+      "arrival": "2027-10-04T05:26:00+02:00",
+      "public_product": "B EV3 326201",
+      "public_line": "EV3",
+      "source": "https://www.sbb.ch/de?stops=Le+Tr%C3%A9tien%2C+entr%C3%A9e+du+village_I8595435~Les+Mar%C3%A9cottes%2C+gare_I8593488&day=2027-10-04&time=05_18&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-EV3-V-j27-1",
+      "course": "326200",
+      "from": "Les Marécottes, gare",
+      "to": "Le Trétien, entrée du village",
+      "departure": "2027-10-04T06:00:00+02:00",
+      "arrival": "2027-10-04T06:05:00+02:00",
+      "public_product": "B EV3 326200",
+      "public_line": "EV3",
+      "source": "https://www.sbb.ch/de?stops=Les+Mar%C3%A9cottes%2C+gare_I8593488~Le+Tr%C3%A9tien%2C+entr%C3%A9e+du+village_I8595435&day=2027-10-04&time=05_57&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-A0C-D-j27-1",
+      "course": "426201",
+      "from": "Finhaut, gare",
+      "to": "Martigny, gare",
+      "departure": "2027-10-04T05:12:00+02:00",
+      "arrival": "2027-10-04T05:51:00+02:00",
+      "public_product": "B EV4 426201",
+      "public_line": "EV4",
+      "source": "https://www.sbb.ch/de?stops=Finhaut%2C+gare_I8579568~Martigny%2C+gare_I8501292&day=2027-10-04&time=05_09&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-A0C-D-j27-1",
+      "course": "426200",
+      "from": "Martigny, gare",
+      "to": "Le Châtelard VS, Frontière",
+      "departure": "2027-10-04T05:40:00+02:00",
+      "arrival": "2027-10-04T06:24:00+02:00",
+      "public_product": "B EV4 426200",
+      "public_line": "EV4",
+      "source": "https://www.sbb.ch/de?stops=Martigny%2C+gare_I8501292~Le+Ch%C3%A2telard+VS%2C+Fronti%C3%A8re_I8570987&day=2027-10-04&time=05_37&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-E-G-j27-1",
+      "course": "90001",
+      "from": "Brunnen, See/Schiffstation",
+      "to": "Steinen, Bahnhof",
+      "departure": "2027-02-05T00:30:00+01:00",
+      "arrival": "2027-02-05T00:58:00+01:00",
+      "public_product": "B E 90001",
+      "public_line": "E",
+      "source": "https://www.sbb.ch/de?stops=Brunnen%2C+See%2FSchiffstation_I8505099~Steinen%2C+Bahnhof_I8587532&day=2027-02-05&time=00_27&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-E-G-j27-1",
+      "course": "90002",
+      "from": "Steinen, Bahnhof",
+      "to": "Brunnen, See/Schiffstation",
+      "departure": "2027-02-05T01:00:00+01:00",
+      "arrival": "2027-02-05T01:27:00+01:00",
+      "public_product": "B E 90002",
+      "public_line": "E",
+      "source": "https://www.sbb.ch/de?stops=Steinen%2C+Bahnhof_I8587532~Brunnen%2C+See%2FSchiffstation_I8505099&day=2027-02-05&time=00_57&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    },
+    {
+      "route": "92-E-H-j27-1",
+      "course": "900",
+      "from": "Greppen, Oberhaus",
+      "to": "Weggis, Schiffstation",
+      "departure": "2027-02-04T03:35:00+01:00",
+      "arrival": "2027-02-04T04:00:00+01:00",
+      "public_product": "B E 900",
+      "public_line": "E",
+      "source": "https://www.sbb.ch/de?stops=Greppen%2C+Oberhaus_I8505669~Weggis%2C+Schiffstation_I8505670&day=2027-02-04&time=03_32&moment=dep",
+      "visual_public_mode_icons": [
+        "picto:bus-right"
+      ],
+      "line_symbol_assets_on_page": {}
+    }
+  ],
+  "open_cases_after_check": 45,
+  "open_variants_after_check": 46
+}

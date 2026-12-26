@@ -1,12 +1,12 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T18:28:36+01:00",
+  "generated_at": "2026-12-26T18:38:19+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "e94eb4e8c05405f974cd743eb1a5de3259843540",
-  "basis": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json",
+  "based_on_review_commit": "d6a8c9016b651de89c274d0f27ea4cf585b5fd8c",
+  "basis": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
@@ -699,7 +699,9 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Die Online-Auskunft zeigt Kurs 30459 als EC 3 von Zürich HB nach Basel SBB (19.59–20.52, Gleis 13). Das angeforderte EC-3-Symbol hat weder Zeichenfläche noch SVG-Farbfüllungen. Die kontrollierten IR-37-, IR-36- sowie IC-3-Zeichen desselben Resultats werden dagegen mit 59 × 20 Pixeln in Rot und Weiss gerendert. Damit bleibt die CI-Farbe für den konkreten EC 3 eine Schätzung.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_findings": "Die SBB liefert für Zürich HB–Basel SBB genau den EC 3 mit Kursnummer 30459. Das angeforderte EC-3-SVG hat weiterhin keinen verwertbaren Farbwert, wie der frühere Vektorvergleich zeigt."
     },
     {
       "operator": "138",
@@ -735,7 +737,9 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_findings": "Die SBB-Auskunft bestätigt am 27. Dezember die Linie 435 in beiden Richtungen mit den Kursen 51435 und 51436. In der Darstellung ist das allgemeine Buspiktogramm abrufbar. Die Quellen für weissen Hintergrund mit schwarzer Schrift bleiben die Vergleichsplaketten der benachbarten Linien."
     },
     {
       "operator": "280",
@@ -1927,7 +1931,11 @@
         "reason": "resolve_scheduled_renewal_after_confirmed_interruption",
         "not_before": "2026-12-28"
       },
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
+      ],
+      "latest_supplemental_findings": "Die SBB-Auskunft bestätigt am 28. Dezember die Fahrplaneinträge 616 und 676 mit E und dem Halt Oberkempttal in beiden Richtungen. Diese Planangaben klären die tatsächliche Wiederaufnahme nach der dokumentierten Einstellung noch nicht. Die eigene Farbplakette bleibt offen."
     },
     {
       "operator": "7257",
@@ -1963,7 +1971,9 @@
         "not_before": "2027-09-13"
       },
       "documented_obstacle": "Die orange EV-Plakette am Perron Martigny belegt die generische Kennzeichnung für Ersatzverkehr. Die konkrete EV3 bedient Le Trétien–Les Marécottes und hält gemäss 2027er Kursprofil nicht in Martigny. Ihre eigene Linienplakette bleibt offen.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_findings": "Die SBB-Auskunft führt Le Trétien–Les Marécottes am 4. Oktober 2027 in beiden Richtungen als B EV3 und zeigt das allgemeine Buspiktogramm. Der Farbwert der konkreten TMR-EV3-Plakette bleibt offen."
     },
     {
       "operator": "7257",
@@ -1999,7 +2009,9 @@
         "not_before": "2027-09-13"
       },
       "documented_obstacle": "Der offizielle Bahnhofsaushang Martigny zeigt am betreffenden Bahnhof ein generisches orangefarbenes EV-Zeichen neben den gesonderten Zeichen 311 und N. Das stützt das bisherige Orange mit schwarzer Schrift. Die Linie EV4 ist im Jahresfahrplan erst für Oktober 2027 erfasst. Der Aushang nennt diese Nummer und den Zeitraum nicht.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_findings": "Die SBB-Auskunft führt die Kurse 426200 und 426201 ab beziehungsweise bis Martigny am 4. Oktober 2027 als B EV4. Sie bestätigt die beiden Betriebsrichtungen. Für das Orange des generischen Ersatzverkehrszeichens aus dem Aushang bleibt der Bezug zum nummerierten EV4 im Betreiberplan offen."
     },
     {
       "operator": "841",
@@ -2044,7 +2056,9 @@
       "documented_obstacles_by_route": {
         "92-E-G-j27-1": "Brunnen über Ibach und Schwyz nach Steinen. Teile der Strecke stimmen mit der blau-weissen Linie 508 überein.",
         "92-E-H-j27-1": "Greppen über Vitznau nach Weggis. Teile der Strecke stimmen mit der blau-weissen Linie 502 überein."
-      }
+      },
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_findings": "Die öffentliche SBB-Routenabfrage bestätigt die beiden Fasnachtsbuskurse 90001 und 90002 zwischen Brunnen und Steinen entsprechend dem amtlichen Fahrplan. Die SBB zeigt das allgemeine Buspiktogramm. Der SBB-Routenplaner bestätigt den Fasnachtskurs 900 um 03.35 Uhr ab Greppen und dessen Ankunft um 04.00 Uhr in Weggis. Die SBB zeigt das allgemeine Buspiktogramm."
     }
   ],
   "archived_variant_count": 4,
