@@ -1,24 +1,23 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T07:24:12+01:00",
+  "generated_at": "2026-12-26T08:37:52+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "dd304670d642c33fae4f12b169f5401b859839d1",
-  "basis": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+  "based_on_review_commit": "7ae39831aeae6e9a723af0f9574f48898d51626c",
+  "basis": "docs/line-color-audits/2026-12-26-sbb-ev1-and-ev2-verified-corridor-continuity.json",
   "weekly_goal_confirmed_cases": 200,
   "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 48,
-  "open_route_count": 49,
-  "first_wave_cases": 48,
+  "open_case_count": 46,
+  "open_route_count": 47,
+  "first_wave_cases": 46,
   "reserve_cases": 0,
   "existing_official_timetable_field_candidates": 25,
   "gtfs_classification": {
     "übriger Linienbestand": 40,
-    "GTFS-Extraverkehr": 6,
-    "GTFS-Ersatzverkehr": 2
+    "GTFS-Extraverkehr": 6
   },
   "source_bundles": [
     {
@@ -1902,82 +1901,6 @@
       }
     },
     {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A02-T-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-A02-T-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B",
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A02-T-j27-1": {
-          "first": "20270620",
-          "last": "20270620",
-          "active_days": 1
-        }
-      },
-      "priority_score": -3,
-      "earlier_color_sources": [
-        "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
-      ],
-      "rank": 43,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-01-02"
-      },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-EV2-W-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV2-W-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B",
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV2-W-j27-1": {
-          "first": "20270416",
-          "last": "20270416",
-          "active_days": 1
-        }
-      },
-      "priority_score": -3,
-      "earlier_color_sources": [
-        "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
-      ],
-      "rank": 44,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-01-30"
-      },
-      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse."
-    },
-    {
       "operator": "7257",
       "mode": "700",
       "line": "EV3",
@@ -2003,7 +1926,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 45,
+      "rank": 43,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
       "next_review": {
@@ -2038,7 +1961,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 46,
+      "rank": 44,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
       "next_review": {
@@ -2072,7 +1995,7 @@
         }
       },
       "priority_score": -4,
-      "rank": 47,
+      "rank": 45,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
@@ -2113,7 +2036,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 48,
+      "rank": 46,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {

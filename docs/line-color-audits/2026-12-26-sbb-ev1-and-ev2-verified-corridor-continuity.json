@@ -1,0 +1,750 @@
+{
+  "checked_at": "2026-12-26T08:37:52+01:00",
+  "review_baseline": "7ae39831aeae6e9a723af0f9574f48898d51626c",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+  "scope": "Die Übertragbarkeit der originalen SBB-Plaketten für zwei zusätzliche Routenkennungen anhand exakter Fahrten geprüft.",
+  "summary": {
+    "closed_queue_records": 2,
+    "new_confirmed_color_cases": 0,
+    "weekly_confirmed": 298,
+    "weekly_goal": 200,
+    "open_cases": 46,
+    "open_variants": 47,
+    "active_fallback_counts": {
+      "estimated": 38,
+      "default": 9
+    }
+  },
+  "references": {
+    "feed": {
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "routes_crc32": "da830e14",
+      "stop_times_crc32": "15437ab1"
+    },
+    "industry_style": {
+      "url": "https://www.oev-info.ch/sites/default/files/2025-06/Ersatzverkehr_Umsetzungshilfe_v2.0.pdf",
+      "document_page": 12,
+      "section": "3.1.3",
+      "sha256": "2468d72b4ef813d565163b4f75e2c8325f3a0fd9fb6352c41ead995b64bc068f",
+      "recommended_colors": [
+        "#FF6300",
+        "#000000"
+      ],
+      "finding": "Der Branchenleitfaden empfiehlt die farbige Darstellung der Ersatzverkehrsnummer in den Fahrgastinformationskanälen, sofern sie möglich ist. Die exakten digitalen SBB-Werte stammen aus dem beobachteten Original-SVG der jeweiligen Linie."
+    },
+    "industry_transport_categories": {
+      "url": "https://www.oev-info.ch/sites/default/files/2026-07/Realisierungskonzept_Ersatzverkehr_v2.2.pdf",
+      "sha256": "752e21f028a60e891ca0617c76abe21d2d6953a1f8ff66029f97df7346194da0",
+      "sections": [
+        "2.3.3",
+        "4.3.2"
+      ],
+      "finding": "Der technische Branchenstandard führt Bus als Verkehrsmittel und EV als Angebotskategorie. Der normale Buspiktogrammtyp in einem Ausgabekanal belegt für sich keine abweichende Linienfarbe."
+    }
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "routes": [
+        "92-A02-T-j27-1"
+      ],
+      "same_counted_case_as": "92-A03-1-j27-1",
+      "weekly_credit": 0
+    },
+    {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "routes": [
+        "92-EV2-W-j27-1"
+      ],
+      "same_counted_case_as": "92-EV2-J-j27-1",
+      "weekly_credit": 0
+    }
+  ],
+  "route_changes": {
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": {
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "rendered_palette_pixels": {
+          "#E84E10": 64782,
+          "#000000": 9285
+        },
+        "type": "estimated_same_course_with_different_gtfs_category",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_patterns": [
+          {
+            "stops": [
+              "74614",
+              "75114",
+              "74563",
+              "74569",
+              "72111"
+            ],
+            "trips": 1,
+            "destinations": [
+              "Chur, Gürtelstrasse/Bahnhof"
+            ],
+            "courses": [
+              "2395"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A03-1-j27-1",
+          "scope": "peers",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "2395"
+          ],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        },
+        "method": "Im selben Fahrplanjahr sind Betreiber, Haltefolge, Bezeichnung und Kurs 2395 identisch. Der bereits belegte Kurs ist als EV geführt, die weitere Variante als B. Die Verwendung der EV1-Plakette bleibt als Schätzung vermerkt.",
+        "first_service_date": "2027-06-20",
+        "last_service_date": "2027-06-20",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Chur, Gürtelstrasse/Bahnhof"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "before_estimate": {
+        "url": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "document_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "rendered_palette_pixels": {
+          "#E84E10": 64782,
+          "#000000": 9285
+        },
+        "type": "estimated_same_course_with_different_gtfs_category",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_patterns": [
+          {
+            "stops": [
+              "74614",
+              "75114",
+              "74563",
+              "74569",
+              "72111"
+            ],
+            "trips": 1,
+            "destinations": [
+              "Chur, Gürtelstrasse/Bahnhof"
+            ],
+            "courses": [
+              "2395"
+            ]
+          }
+        ],
+        "route_comparison": {
+          "ref": "92-A03-1-j27-1",
+          "scope": "peers",
+          "reference_palette": [
+            "#E84E10",
+            "#000000"
+          ],
+          "reference_status": "official_badge",
+          "patterns": 1,
+          "exact_patterns": 1,
+          "contained_patterns": 1,
+          "common_courses": [
+            "2395"
+          ],
+          "common_original_trip_ids": [],
+          "current_only_patterns": []
+        },
+        "method": "Im selben Fahrplanjahr sind Betreiber, Haltefolge, Bezeichnung und Kurs 2395 identisch. Der bereits belegte Kurs ist als EV geführt, die weitere Variante als B. Die Verwendung der EV1-Plakette bleibt als Schätzung vermerkt.",
+        "first_service_date": "2027-06-20",
+        "last_service_date": "2027-06-20",
+        "scheduled_service_days": 1,
+        "destinations": [
+          "Chur, Gürtelstrasse/Bahnhof"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "after_evidence": {
+        "url": "https://www.sbb.ch/de?stops=Sargans,+Bahnhof_I8574614~Chur,+G%C3%BCrtelstrasse/Bahnhof_I8572111&day=2027-06-22&time=01_25&moment=dep",
+        "requested_variant_url": "https://www.sbb.ch/de?stops=Sargans%2C+Bahnhof_I8574614~Chur%2C+G%C3%BCrtelstrasse%2FBahnhof_I8572111&day=2027-06-21&time=01_25&moment=dep",
+        "display_name": "EV EV1 2395",
+        "icon": "ev-1",
+        "rendered_width": 59,
+        "rendered_height": 20,
+        "svg": "https://icons.app.sbb.ch/icons/ev-1.svg",
+        "svg_sha256": "5665a8073a3f539d0f5857856b259e56f50ea910830cbf02193ebf5af364a3f4",
+        "method": "Der gleiche SBB-Busersatzkurs 2395 fährt in der Nacht vom 20. auf den 21. Juni und in der Folgenacht von Sargans nach Chur. Alle fünf Kantenkennungen sowie sämtliche Ankunfts- und Abfahrtszeiten sind identisch. Die farbige SBB-Plakette wurde für die Folgenacht direkt beobachtet. Der Eintrag des 21. Juni zeigt das allgemeine Bussymbol und dieselbe EV1-Bezeichnung. Der identische Fahrplan belegt die Zuordnung derselben offiziellen Linienfarbe zu dieser Fahrtvariante.",
+        "type": "official_badge_transfer_confirmed_same_scheduled_service",
+        "operator": "7231",
+        "mode": "700",
+        "line": "EV1",
+        "route_id": "92-A02-T-j27-1",
+        "source_route": "92-A03-1-j27-1",
+        "service_days": {
+          "first": "20270620",
+          "last": "20270620",
+          "active_days": 1
+        },
+        "official_original_colors": [
+          "#E84E10",
+          "#000000"
+        ],
+        "national_source": {
+          "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+          "routes_crc32": "da830e14",
+          "stop_times_crc32": "15437ab1"
+        },
+        "exact_match": {
+          "current": [
+            {
+              "id": ".ojp-92-A02-T.1.TA.1.j27",
+              "course": "2395",
+              "heading": "Chur, Gürtelstrasse/Bahnhof",
+              "days": [
+                "20270620"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:74614:0:522",
+                  "arrival": "25:28:00",
+                  "departure": "25:28:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:75114:0:112461",
+                  "arrival": "25:41:00",
+                  "departure": "25:41:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:74563:0:956238",
+                  "arrival": "25:46:00",
+                  "departure": "25:46:00",
+                  "stop_sequence": "3"
+                },
+                {
+                  "id": "ch:1:sloid:74569:0:932448",
+                  "arrival": "25:53:00",
+                  "departure": "25:53:00",
+                  "stop_sequence": "4"
+                },
+                {
+                  "id": "ch:1:sloid:72111::1",
+                  "arrival": "26:12:00",
+                  "departure": "26:12:00",
+                  "stop_sequence": "5"
+                }
+              ]
+            }
+          ],
+          "official_reference": [
+            {
+              "id": ".ojp-92-A03-1.1.TA.32.j27",
+              "course": "2395",
+              "heading": "Chur, Gürtelstrasse/Bahnhof",
+              "days": [
+                "20270607",
+                "20270614",
+                "20270621",
+                "20270628"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:74614:0:522",
+                  "arrival": "25:28:00",
+                  "departure": "25:28:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:75114:0:112461",
+                  "arrival": "25:41:00",
+                  "departure": "25:41:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:74563:0:956238",
+                  "arrival": "25:46:00",
+                  "departure": "25:46:00",
+                  "stop_sequence": "3"
+                },
+                {
+                  "id": "ch:1:sloid:74569:0:932448",
+                  "arrival": "25:53:00",
+                  "departure": "25:53:00",
+                  "stop_sequence": "4"
+                },
+                {
+                  "id": "ch:1:sloid:72111::1",
+                  "arrival": "26:12:00",
+                  "departure": "26:12:00",
+                  "stop_sequence": "5"
+                }
+              ]
+            }
+          ],
+          "route_metadata": {
+            "open": {
+              "route_id": "92-A02-T-j27-1",
+              "agency_id": "7231",
+              "route_short_name": "EV1",
+              "route_long_name": "",
+              "route_desc": "B",
+              "route_type": "700"
+            },
+            "existing": {
+              "route_id": "92-A03-1-j27-1",
+              "agency_id": "7231",
+              "route_short_name": "EV1",
+              "route_long_name": "",
+              "route_desc": "EV",
+              "route_type": "700"
+            }
+          }
+        },
+        "industry_style_reference": "https://www.oev-info.ch/sites/default/files/2025-06/Ersatzverkehr_Umsetzungshilfe_v2.0.pdf"
+      },
+      "previous_effective_colors": [
+        "#E84E10",
+        "#000000"
+      ]
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "before": {
+        "line": "EV2",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "before_evidence": {
+        "type": "same_operator_badge_estimate",
+        "method": "Die bestätigte Gegenrichtung desselben Betreibers zeigt orange mit schwarzer Schrift. Die abweichende Anzeige B EV2 für diese konkrete Richtung lässt eine Schätzung zu.",
+        "source_route": "92-EV2-J-j27-1",
+        "url": "https://www.sbb.ch/de?stops=Zwingen%2C+Bahnhof_I8572180~Del%C3%A9mont%2C+gare_I8571965&day=2027-04-16&time=21_33&moment=dep",
+        "corroborating_svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-2.svg",
+          "sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+          "fills": [
+            "#E84E10",
+            "#000000"
+          ]
+        },
+        "service_days": {
+          "first": "20270416",
+          "last": "20270416",
+          "active_days": 1
+        },
+        "scope": "in_annual_schedule",
+        "own_route_observation": {
+          "type": "official_digital_badge_observed_for_exact_service",
+          "operator": "7231",
+          "mode": "700",
+          "line": "EV2",
+          "origin": "Delémont, gare",
+          "destination": "Zwingen, Bahnhof",
+          "course": "60210",
+          "departure": "2027-04-16T21:51:00+02:00",
+          "url": "https://www.sbb.ch/de?stops=Del%C3%A9mont%2C+gare_I8571965~Zwingen%2C+Bahnhof_I8572180&day=2027-04-16&time=21_48&moment=dep",
+          "observed_text": "Bus B EV2 Richtung Zwingen, Bahnhof, Abfahrt 21:51, ohne öffentliche Kursnummer",
+          "gtfs_trip_id": ".ojp-92-EV2-W.1.TA.4.j27",
+          "gtfs_stop_names": [
+            "Delémont, gare",
+            "Laufen, Bahnhof",
+            "Zwingen, Bahnhof"
+          ],
+          "service_days": {
+            "first": "20270416",
+            "last": "20270416",
+            "active_days": 1
+          },
+          "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+          "national_routes_crc32": "da830e14",
+          "outcome": "unclear",
+          "reason": "Die passende Abfahrt erscheint als B EV2 ohne sichtbare Kursnummer oder eigene farbige Linienplakette. Die Gegenrichtung hat einen bestätigten EV2-Farbbeleg. Die Variante bleibt geschätzt."
+        }
+      },
+      "before_estimate": {
+        "type": "same_operator_badge_estimate",
+        "method": "Die bestätigte Gegenrichtung desselben Betreibers zeigt orange mit schwarzer Schrift. Die abweichende Anzeige B EV2 für diese konkrete Richtung lässt eine Schätzung zu.",
+        "source_route": "92-EV2-J-j27-1",
+        "url": "https://www.sbb.ch/de?stops=Zwingen%2C+Bahnhof_I8572180~Del%C3%A9mont%2C+gare_I8571965&day=2027-04-16&time=21_33&moment=dep",
+        "corroborating_svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev-2.svg",
+          "sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+          "fills": [
+            "#E84E10",
+            "#000000"
+          ]
+        },
+        "service_days": {
+          "first": "20270416",
+          "last": "20270416",
+          "active_days": 1
+        },
+        "scope": "in_annual_schedule",
+        "own_route_observation": {
+          "type": "official_digital_badge_observed_for_exact_service",
+          "operator": "7231",
+          "mode": "700",
+          "line": "EV2",
+          "origin": "Delémont, gare",
+          "destination": "Zwingen, Bahnhof",
+          "course": "60210",
+          "departure": "2027-04-16T21:51:00+02:00",
+          "url": "https://www.sbb.ch/de?stops=Del%C3%A9mont%2C+gare_I8571965~Zwingen%2C+Bahnhof_I8572180&day=2027-04-16&time=21_48&moment=dep",
+          "observed_text": "Bus B EV2 Richtung Zwingen, Bahnhof, Abfahrt 21:51, ohne öffentliche Kursnummer",
+          "gtfs_trip_id": ".ojp-92-EV2-W.1.TA.4.j27",
+          "gtfs_stop_names": [
+            "Delémont, gare",
+            "Laufen, Bahnhof",
+            "Zwingen, Bahnhof"
+          ],
+          "service_days": {
+            "first": "20270416",
+            "last": "20270416",
+            "active_days": 1
+          },
+          "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+          "national_routes_crc32": "da830e14",
+          "outcome": "unclear",
+          "reason": "Die passende Abfahrt erscheint als B EV2 ohne sichtbare Kursnummer oder eigene farbige Linienplakette. Die Gegenrichtung hat einen bestätigten EV2-Farbbeleg. Die Variante bleibt geschätzt."
+        }
+      },
+      "after_evidence": {
+        "url": "https://www.sbb.ch/de?stops=Zwingen%2C+Bahnhof_I8572180~Del%C3%A9mont%2C+gare_I8571965&day=2027-04-16&time=21_33&moment=dep",
+        "requested_variant_url": "https://www.sbb.ch/de?stops=Del%C3%A9mont%2C+gare_I8571965~Zwingen%2C+Bahnhof_I8572180&day=2027-04-16&time=21_48&moment=dep",
+        "display_name": "EV EV2 60209",
+        "icon": "ev-2",
+        "rendered_width": 59,
+        "rendered_height": 20,
+        "svg": "https://icons.app.sbb.ch/icons/ev-2.svg",
+        "svg_sha256": "52697479bbc9348a6fc09a1f39a2fe2c038cb1ccfbd6abb071c42e0147562284",
+        "method": "Alle vier Kurse von Delémont nach Zwingen sind die Gegenrichtung derselben EV2 am gleichen 16. April. Jeweils 15 Minuten nach den entsprechenden Rückkursen 60209, 60211, 60213 und 60215 starten die Kurse 60210, 60212, 60214 und 60216 mit der gleichen Haltefolge in umgekehrter Richtung. Eine getrennte Haltekante in Delémont und die allgemeine Busdarstellung der Hinkurse sind dokumentiert. Die offizielle EV2-Farbe der Gegenrichtung gilt für diese eindeutig zugeordnete Linienvariante.",
+        "type": "official_badge_transfer_confirmed_same_scheduled_service",
+        "operator": "7231",
+        "mode": "700",
+        "line": "EV2",
+        "route_id": "92-EV2-W-j27-1",
+        "source_route": "92-EV2-J-j27-1",
+        "service_days": {
+          "first": "20270416",
+          "last": "20270416",
+          "active_days": 1
+        },
+        "official_original_colors": [
+          "#E84E10",
+          "#000000"
+        ],
+        "national_source": {
+          "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+          "routes_crc32": "da830e14",
+          "stop_times_crc32": "15437ab1"
+        },
+        "exact_match": {
+          "current": [
+            {
+              "id": ".ojp-92-EV2-W.1.TA.4.j27",
+              "course": "60210",
+              "heading": "Zwingen, Bahnhof",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:71965:0:948328",
+                  "arrival": "21:51:00",
+                  "departure": "21:51:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "22:13:00",
+                  "departure": "22:13:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "22:22:00",
+                  "departure": "22:22:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            },
+            {
+              "id": ".ojp-92-EV2-W.1.TA.3.j27",
+              "course": "60212",
+              "heading": "Zwingen, Bahnhof",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:71965:0:948328",
+                  "arrival": "22:21:00",
+                  "departure": "22:21:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "22:43:00",
+                  "departure": "22:43:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "22:52:00",
+                  "departure": "22:52:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            },
+            {
+              "id": ".ojp-92-EV2-W.1.TA.2.j27",
+              "course": "60214",
+              "heading": "Zwingen, Bahnhof",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:71965:0:948328",
+                  "arrival": "22:51:00",
+                  "departure": "22:51:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "23:13:00",
+                  "departure": "23:13:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "23:22:00",
+                  "departure": "23:22:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            },
+            {
+              "id": ".ojp-92-EV2-W.1.TA.1.j27",
+              "course": "60216",
+              "heading": "Zwingen, Bahnhof",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:71965:0:948328",
+                  "arrival": "23:21:00",
+                  "departure": "23:21:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "23:43:00",
+                  "departure": "23:43:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "23:52:00",
+                  "departure": "23:52:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            }
+          ],
+          "official_reference": [
+            {
+              "id": ".ojp-92-EV2-J.1.TA.28.j27",
+              "course": "60209",
+              "heading": "Delémont, gare",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "21:36:00",
+                  "departure": "21:36:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "21:46:00",
+                  "departure": "21:46:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:71965:0:1139",
+                  "arrival": "22:08:00",
+                  "departure": "22:08:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            },
+            {
+              "id": ".ojp-92-EV2-J.1.TA.46.j27",
+              "course": "60211",
+              "heading": "Delémont, gare",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "22:06:00",
+                  "departure": "22:06:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "22:16:00",
+                  "departure": "22:16:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:71965:0:1139",
+                  "arrival": "22:38:00",
+                  "departure": "22:38:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            },
+            {
+              "id": ".ojp-92-EV2-J.1.TA.45.j27",
+              "course": "60213",
+              "heading": "Delémont, gare",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "22:36:00",
+                  "departure": "22:36:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "22:46:00",
+                  "departure": "22:46:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:71965:0:1139",
+                  "arrival": "23:08:00",
+                  "departure": "23:08:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            },
+            {
+              "id": ".ojp-92-EV2-J.1.TA.87.j27",
+              "course": "60215",
+              "heading": "Delémont, gare",
+              "days": [
+                "20270416"
+              ],
+              "stops": [
+                {
+                  "id": "ch:1:sloid:72180:0:336817",
+                  "arrival": "23:06:00",
+                  "departure": "23:06:00",
+                  "stop_sequence": "1"
+                },
+                {
+                  "id": "ch:1:sloid:72113:0:930926",
+                  "arrival": "23:16:00",
+                  "departure": "23:16:00",
+                  "stop_sequence": "2"
+                },
+                {
+                  "id": "ch:1:sloid:71965:0:1139",
+                  "arrival": "23:38:00",
+                  "departure": "23:38:00",
+                  "stop_sequence": "3"
+                }
+              ]
+            }
+          ],
+          "route_metadata": {
+            "open": {
+              "route_id": "92-EV2-W-j27-1",
+              "agency_id": "7231",
+              "route_short_name": "EV2",
+              "route_long_name": "",
+              "route_desc": "B",
+              "route_type": "700"
+            },
+            "existing": {
+              "route_id": "92-EV2-J-j27-1",
+              "agency_id": "7231",
+              "route_short_name": "EV2",
+              "route_long_name": "",
+              "route_desc": "EV",
+              "route_type": "700"
+            }
+          }
+        },
+        "industry_style_reference": "https://www.oev-info.ch/sites/default/files/2025-06/Ersatzverkehr_Umsetzungshilfe_v2.0.pdf"
+      },
+      "previous_effective_colors": [
+        "#E84E10",
+        "#000000"
+      ]
+    }
+  },
+  "counting_note": "Die beiden technischen Varianten tragen bereits belegte öffentliche Liniennummern desselben Betreibers im selben Fahrplanjahr. Die für die Woche bestätigte Zahl bleibt unverändert."
+}
