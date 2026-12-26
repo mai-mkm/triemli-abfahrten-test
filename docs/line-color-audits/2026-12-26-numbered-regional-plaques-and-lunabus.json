@@ -1,0 +1,1695 @@
+{
+  "checked_at": "2026-12-26T02:33:08+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 14410,
+  "active_review_time_seconds": null,
+  "review_baseline": "28b91e87d207901d3c4a0695b16305c6db9b55e6",
+  "previous_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 60,
+    "initial_variants": 61,
+    "variants_with_new_operator_evidence": 3,
+    "new_confirmed_color_cases": 3,
+    "closed_queue_records": 3,
+    "new_estimates": 0,
+    "open_cases": 57,
+    "open_variants": 58,
+    "active_fallback_counts": {
+      "estimated": 43,
+      "default": 15
+    },
+    "weekly_confirmed": 290,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "routes": [
+        "92-551-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "routes": [
+        "92-159-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "routes": [
+        "92-258-A-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "before": {
+        "line": "551",
+        "status": "estimated",
+        "colors": [
+          "#268364",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "551",
+        "status": "official_badge",
+        "colors": [
+          "#F7941D",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#268364",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.gasthaus-urnerboden.ch/userfiles/image/20201014_090212.jpg",
+        "document_sha256": "bccc502af24ad48c66618092b3113748dc45257411c1e8c03ba7aa73b01853ef",
+        "operator": "7027",
+        "mode": "700",
+        "line": "551",
+        "route_id": "92-551-A-j27-1",
+        "placement": {
+          "visible_lettering": "URNERBODEN SPRINTER",
+          "available_photo_panel": {
+            "photo": {
+              "url": "https://www.gasthaus-urnerboden.ch/userfiles/image/20201014_090212.jpg",
+              "http_status": 200,
+              "sha256": "bccc502af24ad48c66618092b3113748dc45257411c1e8c03ba7aa73b01853ef",
+              "bytes": 4577475,
+              "dimensions": [
+                4032,
+                3024
+              ]
+            },
+            "sample_resolution": [
+              833,
+              625
+            ],
+            "bbox": [
+              510,
+              334,
+              560,
+              446
+            ],
+            "green_pixel_count": 909,
+            "representative_green": "#339571",
+            "white_pixel_count": 2145
+          },
+          "measured_sample_with_readable_contrast": "#268364",
+          "contrast_ratio_with_white": 4.65
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "requested": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "status": 200,
+            "sha256": "f236a4c963c2230c8a830be5b4fec7217ad84c44440fa2fb325b0ec1d0420109"
+          },
+          {
+            "url": "https://urnerboden.ch/test/",
+            "requested": "https://urnerboden.ch/test/",
+            "status": 200,
+            "sha256": "088805e5d02b72a44a67315e1275c8a1131c725e02b173506d8d7d82831d10d1"
+          }
+        ],
+        "method": "Der Betreiber stellt den Urnerboden Sprinter mit eigenem grünen Schriftband und weissem Namen dar. Abfahrt Linthal 08.30 und Streckenname stimmen im Betreiberangebot und im gültigen Fahrplan überein. Das Foto zeigt ein seitlich am Fahrzeug angebrachtes Zeichen des Angebots. Das Paar bleibt bis zum Nachweis einer Nummernplakette als Schätzung geführt.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 271
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-551-A.1.TA.6.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Linthal, Bahnhof",
+            "destination": "Urnerboden, Dorf",
+            "stops": [
+              "Linthal, Bahnhof",
+              "Urnerboden, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-551-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T09:00:00+01:00",
+            "station": "Urnerboden, Dorf",
+            "destination": "Linthal, Bahnhof",
+            "stops": [
+              "Urnerboden, Dorf",
+              "Linthal, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.gasthaus-urnerboden.ch/userfiles/image/20201014_090212.jpg",
+        "document_sha256": "bccc502af24ad48c66618092b3113748dc45257411c1e8c03ba7aa73b01853ef",
+        "operator": "7027",
+        "mode": "700",
+        "line": "551",
+        "route_id": "92-551-A-j27-1",
+        "placement": {
+          "visible_lettering": "URNERBODEN SPRINTER",
+          "available_photo_panel": {
+            "photo": {
+              "url": "https://www.gasthaus-urnerboden.ch/userfiles/image/20201014_090212.jpg",
+              "http_status": 200,
+              "sha256": "bccc502af24ad48c66618092b3113748dc45257411c1e8c03ba7aa73b01853ef",
+              "bytes": 4577475,
+              "dimensions": [
+                4032,
+                3024
+              ]
+            },
+            "sample_resolution": [
+              833,
+              625
+            ],
+            "bbox": [
+              510,
+              334,
+              560,
+              446
+            ],
+            "green_pixel_count": 909,
+            "representative_green": "#339571",
+            "white_pixel_count": 2145
+          },
+          "measured_sample_with_readable_contrast": "#268364",
+          "contrast_ratio_with_white": 4.65
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "requested": "https://www.gasthaus-urnerboden.ch/sites/sprinter.php?pfad=sprinter",
+            "status": 200,
+            "sha256": "f236a4c963c2230c8a830be5b4fec7217ad84c44440fa2fb325b0ec1d0420109"
+          },
+          {
+            "url": "https://urnerboden.ch/test/",
+            "requested": "https://urnerboden.ch/test/",
+            "status": 200,
+            "sha256": "088805e5d02b72a44a67315e1275c8a1131c725e02b173506d8d7d82831d10d1"
+          }
+        ],
+        "method": "Der Betreiber stellt den Urnerboden Sprinter mit eigenem grünen Schriftband und weissem Namen dar. Abfahrt Linthal 08.30 und Streckenname stimmen im Betreiberangebot und im gültigen Fahrplan überein. Das Foto zeigt ein seitlich am Fahrzeug angebrachtes Zeichen des Angebots. Das Paar bleibt bis zum Nachweis einer Nummernplakette als Schätzung geführt.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 271
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-551-A.1.TA.6.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Linthal, Bahnhof",
+            "destination": "Urnerboden, Dorf",
+            "stops": [
+              "Linthal, Bahnhof",
+              "Urnerboden, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-551-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T09:00:00+01:00",
+            "station": "Urnerboden, Dorf",
+            "destination": "Linthal, Bahnhof",
+            "stops": [
+              "Urnerboden, Dorf",
+              "Linthal, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_numbered_network_and_legend_plaque",
+        "url": "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/sbb-glarnerland-2027.pdf",
+        "document_sha256": "3b59d58e056be70f54442ea7ca1fedb1b1b93395028a86fca1a1b91658560b7e",
+        "operator": "7027",
+        "mode": "700",
+        "line": "551",
+        "route_id": "92-551-A-j27-1",
+        "placement": {
+          "page": 1,
+          "public_label": "551 Linthal–Urnerboden",
+          "within_route_fill_points": [
+            473.83,
+            1409.0,
+            499.34,
+            1428.13
+          ],
+          "legend_fill_points": [
+            56.84,
+            1322.09,
+            81.11,
+            1340.29
+          ],
+          "vector_background": "#F7941D",
+          "vector_text": "#FFFFFF",
+          "rendered_dominant_background": "#F7931D",
+          "current_timetable_identity": "72.551 Urnerboden – Linthal (Urnerboden Sprinter)",
+          "independent_matching_endpoints": [
+            "Linthal, Bahnhof",
+            "Urnerboden, Dorf"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/72.551.pdf",
+            "sha256": "62b841f10ef6c3b131c740aad49c278e8825ed381733420a430bda19bc6322a8"
+          }
+        ],
+        "method": "Der offizielle OSTWIND-Netzplan Glarnerland 2027 verwendet für 551 Orange mit weisser Schrift, auf dem Streckenverlauf ebenso wie in der Linienliste. Das aktuelle Fahrplanfeld bestätigt den Urnerboden Sprinter zwischen Linthal und Urnerboden.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 271
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-551-A.1.TA.6.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Linthal, Bahnhof",
+            "destination": "Urnerboden, Dorf",
+            "stops": [
+              "Linthal, Bahnhof",
+              "Urnerboden, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-551-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T09:00:00+01:00",
+            "station": "Urnerboden, Dorf",
+            "destination": "Linthal, Bahnhof",
+            "stops": [
+              "Urnerboden, Dorf",
+              "Linthal, Bahnhof"
+            ]
+          }
+        ]
+      }
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "before": {
+        "line": "159",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#ED1C24"
+        ]
+      },
+      "after": {
+        "line": "159",
+        "status": "official_badge",
+        "colors": [
+          "#EFD100",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#ED1C24"
+      ],
+      "before_evidence": {
+        "type": "estimated_from_current_timetable_and_route_operator_mark",
+        "url": "https://meiringen-hasliberg.ch/cmsfiles/haesli-taxi_a5_bmh_print.pdf",
+        "document_sha256": "977e472e9181dd69f54e3d560c54de86c262427c48e70d92d3c74ac3531b4903",
+        "operator": "7070",
+        "mode": "700",
+        "line": "159",
+        "route_id": "92-159-A-j27-1",
+        "placement": {
+          "page": 1,
+          "title": "Fahrplan Häsli-Taxi",
+          "bbox_points": [
+            46.51,
+            37.23,
+            314.6,
+            78.47
+          ],
+          "title_color": "#ED1C24",
+          "title_background": "#FFFFFF",
+          "cartographic_color": "Rot bezeichnet den Twing–Bidmi-Pendelweg und seine Zwischenhalte.",
+          "unlisted_gtfs_departures": [
+            "05:40 ab Bidmi",
+            "06:12 ab Twing"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://haesli-taxi.ch/",
+            "sha256": "f6c21f6046868beefc02b4191644c99bc385cb0794a161e7d0071b20cf341f12"
+          },
+          {
+            "url": "https://haesli-taxi.ch/assets/images/hasliberg-karte-gross.jpg",
+            "sha256": "8770ac6fd489899d6faf65dd8eeaa4b4401d5c414c4f43caccdb05d38247edc7"
+          },
+          {
+            "url": "https://haesli-taxi.ch/assets/images/logo-rot-217x128.png",
+            "sha256": "4570d62aa055716533f4cfec79bdf5fe0df1c7c1253a4f52adde013d80f92c20"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.159.pdf",
+            "sha256": "aca028038b1c287aa8095d70c338a96c581fa6ac77188613cd3534efbf18a17f"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hasliberg+Wasserwendi%2C+Bidmi&datetime=2026-12-26+05%3A40&limit=16",
+            "sha256": "8c430860034240a98dcb1c0c20ecdceb8085088a41f6e8b7c0aee4dca74d9236",
+            "matches": [
+              {
+                "name": "000001",
+                "number": "159",
+                "category": "B",
+                "operator": "TWS",
+                "to": "Hasliberg Wasserwendi, Twing",
+                "departure": "2026-12-26T05:40:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hasliberg+Wasserwendi%2C+Twing&datetime=2026-12-26+06%3A12&limit=16",
+            "sha256": "43127f0bb996927c96e6c67e462dc340e6a71d7ba9ef3515a6bc976640630fd0",
+            "matches": [
+              {
+                "name": "000002",
+                "number": "159",
+                "category": "B",
+                "operator": "TWS",
+                "to": "Hasliberg Wasserwendi, Bidmi",
+                "departure": "2026-12-26T06:12:00+0100"
+              }
+            ]
+          }
+        ],
+        "method": "Häsli-Taxi und der Winterfahrplan der Bergbahnen zeigen den benannten Twing–Bidmi-Verkehr rot auf Weiss. Die Betreiberunterlagen und das amtliche Feld 31.159 führen dieselbe Rufnummer, und die öffentliche Fahrplanauskunft meldet 159 bei TWS in beiden Richtungen. Die beiden frühen GTFS-Fahrten stehen ausserhalb der im gestalteten Winterflyer ausgeschriebenen Publikumsfahrten. Die offizielle Darstellung des benannten Pendeldienstes ist deshalb eine Schätzung für die Katalogroute.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-159-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T05:40:00+01:00",
+            "station": "Hasliberg Wasserwendi, Bidmi",
+            "destination": "Hasliberg Wasserwendi, Twing",
+            "stops": [
+              "Hasliberg Wasserwendi, Bidmi",
+              "Hasliberg Wasserwendi, Twing"
+            ]
+          },
+          {
+            "trip": ".ojp-92-159-A.1.TA.2.j27",
+            "course": "2",
+            "departure": "2026-12-26T06:12:00+01:00",
+            "station": "Hasliberg Wasserwendi, Twing",
+            "destination": "Hasliberg Wasserwendi, Bidmi",
+            "stops": [
+              "Hasliberg Wasserwendi, Twing",
+              "Hasliberg Wasserwendi, Bidmi"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "start": "2026-12-19",
+          "end": "2027-03-29"
+        }
+      },
+      "before_estimate": {
+        "type": "estimated_from_current_timetable_and_route_operator_mark",
+        "url": "https://meiringen-hasliberg.ch/cmsfiles/haesli-taxi_a5_bmh_print.pdf",
+        "document_sha256": "977e472e9181dd69f54e3d560c54de86c262427c48e70d92d3c74ac3531b4903",
+        "operator": "7070",
+        "mode": "700",
+        "line": "159",
+        "route_id": "92-159-A-j27-1",
+        "placement": {
+          "page": 1,
+          "title": "Fahrplan Häsli-Taxi",
+          "bbox_points": [
+            46.51,
+            37.23,
+            314.6,
+            78.47
+          ],
+          "title_color": "#ED1C24",
+          "title_background": "#FFFFFF",
+          "cartographic_color": "Rot bezeichnet den Twing–Bidmi-Pendelweg und seine Zwischenhalte.",
+          "unlisted_gtfs_departures": [
+            "05:40 ab Bidmi",
+            "06:12 ab Twing"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://haesli-taxi.ch/",
+            "sha256": "f6c21f6046868beefc02b4191644c99bc385cb0794a161e7d0071b20cf341f12"
+          },
+          {
+            "url": "https://haesli-taxi.ch/assets/images/hasliberg-karte-gross.jpg",
+            "sha256": "8770ac6fd489899d6faf65dd8eeaa4b4401d5c414c4f43caccdb05d38247edc7"
+          },
+          {
+            "url": "https://haesli-taxi.ch/assets/images/logo-rot-217x128.png",
+            "sha256": "4570d62aa055716533f4cfec79bdf5fe0df1c7c1253a4f52adde013d80f92c20"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.159.pdf",
+            "sha256": "aca028038b1c287aa8095d70c338a96c581fa6ac77188613cd3534efbf18a17f"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hasliberg+Wasserwendi%2C+Bidmi&datetime=2026-12-26+05%3A40&limit=16",
+            "sha256": "8c430860034240a98dcb1c0c20ecdceb8085088a41f6e8b7c0aee4dca74d9236",
+            "matches": [
+              {
+                "name": "000001",
+                "number": "159",
+                "category": "B",
+                "operator": "TWS",
+                "to": "Hasliberg Wasserwendi, Twing",
+                "departure": "2026-12-26T05:40:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hasliberg+Wasserwendi%2C+Twing&datetime=2026-12-26+06%3A12&limit=16",
+            "sha256": "43127f0bb996927c96e6c67e462dc340e6a71d7ba9ef3515a6bc976640630fd0",
+            "matches": [
+              {
+                "name": "000002",
+                "number": "159",
+                "category": "B",
+                "operator": "TWS",
+                "to": "Hasliberg Wasserwendi, Bidmi",
+                "departure": "2026-12-26T06:12:00+0100"
+              }
+            ]
+          }
+        ],
+        "method": "Häsli-Taxi und der Winterfahrplan der Bergbahnen zeigen den benannten Twing–Bidmi-Verkehr rot auf Weiss. Die Betreiberunterlagen und das amtliche Feld 31.159 führen dieselbe Rufnummer, und die öffentliche Fahrplanauskunft meldet 159 bei TWS in beiden Richtungen. Die beiden frühen GTFS-Fahrten stehen ausserhalb der im gestalteten Winterflyer ausgeschriebenen Publikumsfahrten. Die offizielle Darstellung des benannten Pendeldienstes ist deshalb eine Schätzung für die Katalogroute.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-159-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T05:40:00+01:00",
+            "station": "Hasliberg Wasserwendi, Bidmi",
+            "destination": "Hasliberg Wasserwendi, Twing",
+            "stops": [
+              "Hasliberg Wasserwendi, Bidmi",
+              "Hasliberg Wasserwendi, Twing"
+            ]
+          },
+          {
+            "trip": ".ojp-92-159-A.1.TA.2.j27",
+            "course": "2",
+            "departure": "2026-12-26T06:12:00+01:00",
+            "station": "Hasliberg Wasserwendi, Twing",
+            "destination": "Hasliberg Wasserwendi, Bidmi",
+            "stops": [
+              "Hasliberg Wasserwendi, Twing",
+              "Hasliberg Wasserwendi, Bidmi"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "start": "2026-12-19",
+          "end": "2027-03-29"
+        }
+      },
+      "after_evidence": {
+        "type": "official_numbered_map_plaque_and_current_official_field",
+        "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-brienz-meiringen-hasliberg-27.pdf?vs=5",
+        "document_sha256": "8df5042170773f42848b03eb47c0b8ca9bef1f789b31b16e4aaaa3dfae3dfb52",
+        "operator": "7070",
+        "mode": "700",
+        "line": "159",
+        "route_id": "92-159-A-j27-1",
+        "placement": {
+          "page": 1,
+          "number": "159",
+          "stops": [
+            "Hasliberg Wasserwendi, Bidmi",
+            "Hasliberg Wasserwendi, Twing"
+          ],
+          "samples": [
+            {
+              "text_box": [
+                688.6221923828125,
+                182.70306396484375,
+                700.989501953125,
+                198.95486450195312
+              ],
+              "vector_fill": [
+                {
+                  "fill": "#EFD100",
+                  "rectangle": [
+                    688.3240356445312,
+                    184.46905517578125,
+                    701.0800170898438,
+                    192.404052734375
+                  ]
+                }
+              ],
+              "raster_samples": {
+                "#FFFFFF": 77784,
+                "#EFD100": 1571,
+                "#1A1918": 1325,
+                "#FAF3CD": 145,
+                "#FCF7DB": 106,
+                "#F3DE4E": 100,
+                "#848383": 74
+              }
+            },
+            {
+              "text_box": [
+                710.5777587890625,
+                346.71923828125,
+                730.8148193359375,
+                366.956298828125
+              ],
+              "vector_fill": [
+                {
+                  "fill": "#EFD100",
+                  "rectangle": [
+                    714.9989624023438,
+                    347.7522277832031,
+                    729.6300048828125,
+                    362.38323974609375
+                  ]
+                }
+              ],
+              "raster_samples": {
+                "#FFFFFF": 71524,
+                "#1A1918": 2404,
+                "#EFD100": 1415,
+                "#A9BDC8": 1085,
+                "#9C9C9C": 806,
+                "#BEBEBE": 248,
+                "#A7A7A7": 225
+              }
+            }
+          ],
+          "map_valid_from_as_printed": "2025-12-14",
+          "carrier_in_current_field": "Taxi, Bau- und Traxarbeiten Willi Schaad",
+          "background_role": "Gelbe, im Streckenverlauf eingezeichnete Zahlenplaketten mit weisser Nummer."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.159.pdf",
+            "sha256": "aca028038b1c287aa8095d70c338a96c581fa6ac77188613cd3534efbf18a17f"
+          },
+          {
+            "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+            "role": "Das aktuelle Netzplanverzeichnis verlinkt die Ausgabe mit -27.pdf."
+          },
+          {
+            "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-brienz-meiringen-hasliberg.pdf?vs=5",
+            "sha256": "4fd2f1589434b948a7980a93c1fcc5a3a3fecaebef0fbb265b41bcee8accce92",
+            "role": "Archivierter Netzplan mit derselben Linienplakette, am bisherigen Link inzwischen 404."
+          }
+        ],
+        "method": "Zwei weisse Nummern 159 stehen auf gelben Plaketten im aktuell über das Netzplanverzeichnis verlinkten regionalen Plan. Der Abschnitt bei Twing und Bidmi entspricht der amtlichen Strecke 31.159 für das Fahrplanjahr 2027. Der Kartendruck trägt unverändert den Gültigkeitsbeginn 14. Dezember 2025. Die rote Häsli-Taxi-Wortmarke hat eine andere Funktion; zuständiger Betreiber gemäss Fahrplan ist Willi Schaad.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-159-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T05:40:00+01:00",
+            "station": "Hasliberg Wasserwendi, Bidmi",
+            "destination": "Hasliberg Wasserwendi, Twing",
+            "stops": [
+              "Hasliberg Wasserwendi, Bidmi",
+              "Hasliberg Wasserwendi, Twing"
+            ]
+          },
+          {
+            "trip": ".ojp-92-159-A.1.TA.2.j27",
+            "course": "2",
+            "departure": "2026-12-26T06:12:00+01:00",
+            "station": "Hasliberg Wasserwendi, Twing",
+            "destination": "Hasliberg Wasserwendi, Bidmi",
+            "stops": [
+              "Hasliberg Wasserwendi, Twing",
+              "Hasliberg Wasserwendi, Bidmi"
+            ]
+          }
+        ]
+      }
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "before": {
+        "line": "258",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#1D1D1B"
+        ]
+      },
+      "after": {
+        "line": "258",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#1D1D1B"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#1D1D1B"
+      ],
+      "before_evidence": {
+        "type": "estimated_from_current_named_service_label",
+        "url": "https://www.verbier.ch/app/uploads/ot-verbier/2026/11/Mobility-2026-hiver-WEB.pdf",
+        "document_sha256": "65ead515b469cb07ce3752787498b4631a383dc752276a2799deaa7d0c916df1",
+        "operator": "835",
+        "mode": "700",
+        "line": "258",
+        "route_id": "92-258-A-j27-1",
+        "placement": {
+          "page": 2,
+          "named_service": "LUNABUS VAL DE BAGNES",
+          "bbox_points": [
+            841.89,
+            526.66,
+            1006.56,
+            544.57
+          ],
+          "text_color": "#1D1D1B",
+          "background_color": "#FFFFFF",
+          "current_forward_and_reverse": [
+            "00:45 ab Verbier, station poste",
+            "01:45 ab Le Châble VS, gare"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "route_id": "92-258-A-j27-1",
+            "trip_id": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "origin_stop": "Verbier, station poste",
+            "origin_didok": "8501788",
+            "scheduled_departure": "2026-12-26T00:45:00+01:00",
+            "direction": "0",
+            "destination": "Lourtier, village",
+            "checked_at": "2026-12-26T00:38:00+01:00",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-26+00%3A42&limit=32",
+            "http_status": 200,
+            "sha256": "140026f7db6c49249ae38dc5245c7cb613f1c3586899b8f529c910e0c23bf2b0",
+            "matching_course": [
+              {
+                "course_name": "025801",
+                "number": "258",
+                "category": "B",
+                "operator": "TMR Auto",
+                "destination": "Lourtier, village",
+                "departure": "2026-12-26T00:45:00+0100",
+                "real_time_departure": null
+              }
+            ],
+            "nearby": []
+          }
+        ],
+        "method": "Der aktuelle Verbier-Winterfahrplan bezeichnet den Lunabus Val de Bagnes in sehr dunkler Schrift auf weissem Grund. Abfahrten, Abschnitt und Namensdarstellung passen zu 258. Die farbigen Plaketten im benachbarten Abschnitt gehören zu einem anderen Ortsangebot. Die benannte Darstellung liefert eine Schätzung für 258, für die eigene Nummernpalette fehlt weiterhin ein Beleg.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 135
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "departure": "2026-12-26T00:45:00+01:00",
+            "station": "Verbier, station poste",
+            "destination": "Lourtier, village",
+            "stops": [
+              "Verbier, station poste",
+              "Verbier, Pra Michaud",
+              "Verbier, Crettaz Cô",
+              "Verbier, fromagerie",
+              "Verbier, Les Colonnes",
+              "Verbier, Médières",
+              "Le Châble VS, Le Tarpin",
+              "Fontenelle"
+            ]
+          },
+          {
+            "trip": ".ojp-92-258-A.1.TA.2.j27",
+            "course": "25802",
+            "departure": "2026-12-26T01:45:00+01:00",
+            "station": "Le Châble VS, gare",
+            "destination": "Verbier, station poste",
+            "stops": [
+              "Le Châble VS, gare",
+              "Cotterg, village",
+              "Cotterg-d'en-Haut",
+              "Le Châble VS,Fontenelle-Dessou",
+              "Fontenelle",
+              "Le Châble VS, Le Tarpin",
+              "Verbier, Médières",
+              "Verbier, Les Colonnes"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "start": "2026-12-12",
+          "end": "2027-04-25",
+          "excluded_dates": [
+            "2026-12-31"
+          ]
+        }
+      },
+      "before_estimate": {
+        "type": "estimated_from_current_named_service_label",
+        "url": "https://www.verbier.ch/app/uploads/ot-verbier/2026/11/Mobility-2026-hiver-WEB.pdf",
+        "document_sha256": "65ead515b469cb07ce3752787498b4631a383dc752276a2799deaa7d0c916df1",
+        "operator": "835",
+        "mode": "700",
+        "line": "258",
+        "route_id": "92-258-A-j27-1",
+        "placement": {
+          "page": 2,
+          "named_service": "LUNABUS VAL DE BAGNES",
+          "bbox_points": [
+            841.89,
+            526.66,
+            1006.56,
+            544.57
+          ],
+          "text_color": "#1D1D1B",
+          "background_color": "#FFFFFF",
+          "current_forward_and_reverse": [
+            "00:45 ab Verbier, station poste",
+            "01:45 ab Le Châble VS, gare"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "route_id": "92-258-A-j27-1",
+            "trip_id": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "origin_stop": "Verbier, station poste",
+            "origin_didok": "8501788",
+            "scheduled_departure": "2026-12-26T00:45:00+01:00",
+            "direction": "0",
+            "destination": "Lourtier, village",
+            "checked_at": "2026-12-26T00:38:00+01:00",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-26+00%3A42&limit=32",
+            "http_status": 200,
+            "sha256": "140026f7db6c49249ae38dc5245c7cb613f1c3586899b8f529c910e0c23bf2b0",
+            "matching_course": [
+              {
+                "course_name": "025801",
+                "number": "258",
+                "category": "B",
+                "operator": "TMR Auto",
+                "destination": "Lourtier, village",
+                "departure": "2026-12-26T00:45:00+0100",
+                "real_time_departure": null
+              }
+            ],
+            "nearby": []
+          }
+        ],
+        "method": "Der aktuelle Verbier-Winterfahrplan bezeichnet den Lunabus Val de Bagnes in sehr dunkler Schrift auf weissem Grund. Abfahrten, Abschnitt und Namensdarstellung passen zu 258. Die farbigen Plaketten im benachbarten Abschnitt gehören zu einem anderen Ortsangebot. Die benannte Darstellung liefert eine Schätzung für 258, für die eigene Nummernpalette fehlt weiterhin ein Beleg.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 135
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "departure": "2026-12-26T00:45:00+01:00",
+            "station": "Verbier, station poste",
+            "destination": "Lourtier, village",
+            "stops": [
+              "Verbier, station poste",
+              "Verbier, Pra Michaud",
+              "Verbier, Crettaz Cô",
+              "Verbier, fromagerie",
+              "Verbier, Les Colonnes",
+              "Verbier, Médières",
+              "Le Châble VS, Le Tarpin",
+              "Fontenelle"
+            ]
+          },
+          {
+            "trip": ".ojp-92-258-A.1.TA.2.j27",
+            "course": "25802",
+            "departure": "2026-12-26T01:45:00+01:00",
+            "station": "Le Châble VS, gare",
+            "destination": "Verbier, station poste",
+            "stops": [
+              "Le Châble VS, gare",
+              "Cotterg, village",
+              "Cotterg-d'en-Haut",
+              "Le Châble VS,Fontenelle-Dessou",
+              "Fontenelle",
+              "Le Châble VS, Le Tarpin",
+              "Verbier, Médières",
+              "Verbier, Les Colonnes"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "start": "2026-12-12",
+          "end": "2027-04-25",
+          "excluded_dates": [
+            "2026-12-31"
+          ]
+        }
+      },
+      "after_evidence": {
+        "type": "official_named_route_in_framed_timetable_panel",
+        "url": "https://www.valdebagnes.ch/_docn/7441006/Mobility_2026-hiver-WEB.pdf",
+        "document_sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326",
+        "operator": "835",
+        "mode": "700",
+        "line": "258",
+        "route_id": "92-258-A-j27-1",
+        "placement": {
+          "page": 2,
+          "public_service_label": "LUNABUS VAL DE BAGNES",
+          "named_panel_bounds_points": [
+            826,
+            517,
+            1125,
+            653
+          ],
+          "title_box_points": [
+            841.89,
+            526.66,
+            1006.56,
+            544.57
+          ],
+          "background": "#FFFFFF",
+          "text_pdf_srgb": "#1D1D1B",
+          "red_appearance_role": "Der rote Rahmen grenzt den Fahrplan ab.",
+          "matching_public_course_observations": [
+            {
+              "route_id": "92-258-A-j27-1",
+              "trip_id": ".ojp-92-258-A.1.TA.1.j27",
+              "course": "25801",
+              "origin_stop": "Verbier, station poste",
+              "origin_didok": "8501788",
+              "scheduled_departure": "2026-12-26T00:45:00+01:00",
+              "direction": "0",
+              "destination": "Lourtier, village",
+              "checked_at": "2026-12-26T00:38:00+01:00",
+              "source": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-26+00%3A42&limit=32",
+              "http_status": 200,
+              "sha256": "140026f7db6c49249ae38dc5245c7cb613f1c3586899b8f529c910e0c23bf2b0",
+              "matching_course": [
+                {
+                  "course_name": "025801",
+                  "number": "258",
+                  "category": "B",
+                  "operator": "TMR Auto",
+                  "destination": "Lourtier, village",
+                  "departure": "2026-12-26T00:45:00+0100",
+                  "real_time_departure": null
+                }
+              ],
+              "nearby": []
+            },
+            {
+              "route_id": "92-258-A-j27-1",
+              "trip_id": ".ojp-92-258-A.1.TA.2.j27",
+              "course": "25802",
+              "origin_stop": "Le Châble VS, gare",
+              "origin_didok": "8570678",
+              "scheduled_departure": "2026-12-26T01:45:00+01:00",
+              "direction": "1",
+              "destination": "Verbier, station poste",
+              "checked_at": "2026-12-26T01:38:00+01:00",
+              "source": "https://transport.opendata.ch/v1/stationboard?station=Le+Ch%C3%A2ble+VS%2C+gare&datetime=2026-12-26+01%3A42&limit=32",
+              "http_status": 200,
+              "sha256": "d2bc076c7a6a7e336b0ee24165ce0ab465f7618a31a298e07d10a26328494a35",
+              "matching_course": [
+                {
+                  "course_name": "025802",
+                  "number": "258",
+                  "category": "B",
+                  "operator": "TMR Auto",
+                  "destination": "Verbier, station poste",
+                  "departure": "2026-12-26T01:45:00+0100",
+                  "real_time_departure": null
+                }
+              ],
+              "nearby": []
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-26+00%3A42&limit=32",
+            "sha256": "140026f7db6c49249ae38dc5245c7cb613f1c3586899b8f529c910e0c23bf2b0",
+            "role": "Öffentliche Fahrplanantwort mit dem passenden Kurs dieser Linie."
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Le+Ch%C3%A2ble+VS%2C+gare&datetime=2026-12-26+01%3A42&limit=32",
+            "sha256": "d2bc076c7a6a7e336b0ee24165ce0ab465f7618a31a298e07d10a26328494a35",
+            "role": "Öffentliche Fahrplanantwort mit dem passenden Kurs dieser Linie."
+          }
+        ],
+        "method": "Die Gemeinde veröffentlicht die aktuelle Wintersaison mit einer eigenen, weiss hinterlegten und rot umrahmten Lunabus-Tafel für Val de Bagnes. Ihre dunkle Kopfzeile ist im Satz als #1D1D1B hinterlegt. Die beiden Fahrplanabfragen vom 26. Dezember zeigen die amtliche Liniennummer 258 für die dort benannten Fahrten über Verbier, Le Châble und Lourtier.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 135
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-258-A.1.TA.1.j27",
+            "course": "25801",
+            "departure": "2026-12-26T00:45:00+01:00",
+            "station": "Verbier, station poste",
+            "destination": "Lourtier, village",
+            "stops": [
+              "Verbier, station poste",
+              "Verbier, Pra Michaud",
+              "Verbier, Crettaz Cô",
+              "Verbier, fromagerie",
+              "Verbier, Les Colonnes",
+              "Verbier, Médières",
+              "Le Châble VS, Le Tarpin",
+              "Fontenelle"
+            ]
+          },
+          {
+            "trip": ".ojp-92-258-A.1.TA.2.j27",
+            "course": "25802",
+            "departure": "2026-12-26T01:45:00+01:00",
+            "station": "Le Châble VS, gare",
+            "destination": "Verbier, station poste",
+            "stops": [
+              "Le Châble VS, gare",
+              "Cotterg, village",
+              "Cotterg-d'en-Haut",
+              "Le Châble VS,Fontenelle-Dessou",
+              "Fontenelle",
+              "Le Châble VS, Le Tarpin",
+              "Verbier, Médières",
+              "Verbier, Les Colonnes"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          "2026-12-12",
+          "2027-04-25"
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle OSTWIND-Netzplan Glarnerland 2027 verwendet für 551 Orange mit weisser Schrift, auf dem Streckenverlauf ebenso wie in der Linienliste. Das aktuelle Fahrplanfeld bestätigt den Urnerboden Sprinter zwischen Linthal und Urnerboden."
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Zwei weisse Nummern 159 stehen auf gelben Plaketten im aktuell über das Netzplanverzeichnis verlinkten regionalen Plan. Der Abschnitt bei Twing und Bidmi entspricht der amtlichen Strecke 31.159 für das Fahrplanjahr 2027. Der Kartendruck trägt unverändert den Gültigkeitsbeginn 14. Dezember 2025. Die rote Häsli-Taxi-Wortmarke hat eine andere Funktion; zuständiger Betreiber gemäss Fahrplan ist Willi Schaad."
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die Gemeinde veröffentlicht die aktuelle Wintersaison mit einer eigenen, weiss hinterlegten und rot umrahmten Lunabus-Tafel für Val de Bagnes. Ihre dunkle Kopfzeile ist im Satz als #1D1D1B hinterlegt. Die beiden Fahrplanabfragen vom 26. Dezember zeigen die amtliche Liniennummer 258 für die dort benannten Fahrten über Verbier, Le Châble und Lourtier."
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": "Aktuelle nummerierte Verbundkarten und einen amtlichen Wintersaisonfahrplan getrennt von Fahrzeuglackierung und Logos ausgewertet.",
+  "following_pass": [
+    "Weitere aktuelle, landesweit publizierte PostAuto-Regionalpläne nach nummerierten Linienplaketten prüfen.",
+    "Das Angebot Aletsch-Express und die weiteren Saisonlinien gegen die offiziellen Buchungsoberflächen abgleichen."
+  ],
+  "verification": {
+    "catalog_and_evidence_mirrors_identical": true,
+    "catalog_policy_integrity_and_rollback": "passed",
+    "npm_test": "passed",
+    "syntax_checks": "passed",
+    "route_lookups_per_app": 4734,
+    "lookup_mismatches": 0,
+    "whitespace_check": "passed"
+  }
+}
