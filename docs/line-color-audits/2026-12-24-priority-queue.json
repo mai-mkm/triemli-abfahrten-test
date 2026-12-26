@@ -1490,7 +1490,7 @@
       ],
       "rank": 33,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-rhb-christmas-shuttle-official-operations-and-archive-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json",
       "next_review": {
         "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
         "not_before": "2027-01-04",
@@ -1505,10 +1505,54 @@
             "2141",
             "2150"
           ],
-          "check": "Vergleiche die öffentliche Darstellung und mögliche aktuelle Meldungen zur Linie 613 anhand der konkreten Festtagsabfahrten."
+          "check": "Die geplante Anschlusssituation und Fahrgastdarstellung bei den konkreten Festtagsabfahrten prüfen."
         }
       },
-      "documented_obstacle": "Die RhB bestätigt EXT 38 als testweisen Festtags-Shuttle Samedan–St. Moritz. Der amtliche Fahrplan führt die zehn Festtage erstmals im Archiv vom 15. Dezember; der Eintrag enthält zusätzlich vier Marathon-Kurse. Der reguläre IR 38 im offiziellen RhB-Plan ist orange. Eine konkrete Plakette des Zusatzkurses und ein kursgenauer Nachweis der bedingt ausfallenden Busfahrten 613 bleiben offen."
+      "documented_obstacle": "Die RhB und der amtliche Versionsvergleich belegen die kurzfristige Überbrückung gekürzter Kurse 613 zwischen Samedan und St. Moritz. Die Festtagsfahrten erhalten vom 25. Dezember bis einschliesslich 3. Januar die vereinbarte neutrale Darstellung. Für den Skimarathon am 14. März ist die eigene Farbenplakette weiterhin offen.",
+      "temporary_neutral_replacement": {
+        "type": "short_term_replacement",
+        "source": {
+          "url": "https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/dokumente/pdf/news/20261221_MM_Berninalinie_Massnahmen_Kundenlenkung.pdf",
+          "sha256": "2940c62029a249bc247e75610968cc6c5f6b2c1cb95b2bbfc26ce3a84820b526",
+          "pages": 2
+        },
+        "operator": "72",
+        "line": "38",
+        "route": "91-38-C-j27-1",
+        "mode": "117",
+        "from": "2026-12-25",
+        "through": "2027-01-03",
+        "affected_section": [
+          "Samedan",
+          "St. Moritz"
+        ],
+        "replaced_route": "92-613-A-j27-1",
+        "replaced_operator": "865",
+        "replaced_line": "613",
+        "train_course_numbers": [
+          "2141",
+          "2145",
+          "2149",
+          "2150",
+          "2153",
+          "2154",
+          "2157",
+          "2158",
+          "2161",
+          "2162",
+          "2166"
+        ],
+        "planned_train_runs": 110,
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "prior_display_colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "audit": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json"
+      }
     },
     {
       "operator": "72",

@@ -13,9 +13,13 @@ function normalize(value) {
     .toLowerCase().replace(/[^a-z0-9]+/g, '');
 }
 
-function timetableYear(departure) {
+function departureServiceDate(departure) {
   const scheduled = new Date(departure.stop?.departure ?? NaN);
-  const date = departure.trip?.date || (Number.isFinite(+scheduled) ? serviceDate.format(scheduled) : '');
+  return departure.trip?.date || (Number.isFinite(+scheduled) ? serviceDate.format(scheduled) : '');
+}
+
+function timetableYear(departure) {
+  const date = departureServiceDate(departure);
   if (date >= '2025-12-14' && date < '2026-12-13') return '2026';
   if (date >= '2026-12-13' && date < '2027-12-12') return '2027';
 }
@@ -62,7 +66,7 @@ export function createLineColorLookup(catalog, evidence) {
               .map(([destination, colors]) => [normalize(destination), colors]))
             : null;
           const signature = byDestination ? JSON.stringify([colors, [...byDestination].sort()]) : colors.join();
-          const palette = { colors, byDestination, signature };
+          const palette = { colors, byDestination, signature, replacementWindows: entry.replacementWindows };
           routes.set(id, palette);
           indexPalette(labels, [agency, group, normalize(entry.line)].join('/'), palette);
         }
@@ -86,7 +90,16 @@ export function createLineColorLookup(catalog, evidence) {
     if (postAuto?.colors && postAutoAgencies.has(agency)) return postAuto.colors;
     if (!index) return defaults;
     const resolve = (palette) => palette?.byDestination?.get(normalize(departure.to)) ?? palette?.colors ?? defaults;
-    if (routeId) return resolve(index.routes.get(routeId));
+    if (routeId) {
+      const palette = index.routes.get(routeId);
+      if (palette?.replacementWindows?.length) {
+        const date = departureServiceDate(departure);
+        if (date && palette.replacementWindows.some(({ from, through }) => from <= date && date <= through)) {
+          return neutral;
+        }
+      }
+      return resolve(palette);
+    }
 
     const mode = { Bus: '700', Tram: '900', Metro: '401', Zug: '100', 'S-Bahn': '100',
       Schiff: '1000', Fähre: '1000', Standseilbahn: '1400', Seilbahn: '1300' }[vehicle];

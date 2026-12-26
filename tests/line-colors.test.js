@@ -172,3 +172,32 @@ test('uses the published Rougemont line 188 color for each destination', () => {
       ['#FFFFFF', '#0F766E']);
   }
 });
+
+test('uses neutral replacement colors only for confirmed RhB holiday trips', () => {
+  const evidence = JSON.parse(readFileSync(new URL('../data/national-line-color-evidence.json', import.meta.url)));
+  const estimated = ['#EB0000', '#FFFFFF'];
+  const standard = createLineColorLookup(catalog, evidence);
+  const ojp = createOjpLineColorLookup(catalog, evidence);
+  const routeId = '91-38-C-j27-1';
+  const tripId = '.ojp-91-38-C.1.TA.1.j27';
+
+  for (const [date, colors] of [
+    ['2026-12-24', estimated],
+    ['2026-12-25', neutral],
+    ['2027-01-03', neutral],
+    ['2027-01-04', estimated],
+    ['2027-03-14', estimated],
+  ]) {
+    assert.deepEqual(standard({ route_id: routeId, trip: { date } }, '38', 'Zug'), colors);
+    assert.deepEqual(ojp({ trip: { id: tripId, date } }, '38', 'Zug'), colors);
+    assert.deepEqual(ojp({ lineRef: 'ojp:91038:C', trip: { date } }, '38', 'Zug'), colors);
+  }
+
+  for (const lookup of [standard, ojp]) {
+    const departure = { route_id: routeId, stop: { departure: '2026-12-24T23:17:00Z' } };
+    assert.deepEqual(lookup(departure, '38', 'Zug'), neutral);
+    assert.deepEqual(lookup({ route_id: routeId }, '38', 'Zug'), estimated);
+    assert.deepEqual(lookup({ agency_id: '72', trip: { date: '2026-12-26' } }, '38', 'Zug'), estimated);
+    assert.deepEqual(lookup({ ...departure, route_id: '91-38-j27-1' }, 'IR38', 'Zug'), ['#EA8F16', '#FFFFFF']);
+  }
+});
