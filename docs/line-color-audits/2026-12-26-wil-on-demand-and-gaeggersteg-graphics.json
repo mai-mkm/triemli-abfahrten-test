@@ -1,0 +1,1368 @@
+{
+  "checked_at": "2026-12-26T02:17:24+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 13466,
+  "active_review_time_seconds": null,
+  "review_baseline": "42c9d7ea20fb7b7e3268330a83bd6c67d77b34cd",
+  "previous_review": "docs/line-color-audits/2026-12-26-afa-kander-and-engstligental-numbered-plaques.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Die offizielle grafische Angebotsdarstellung von SALÜ im öffentlichen Buchungszugang der durch amtliche Kurse identifizierten Buslinie 700 zugeordnet.",
+    "Die ausdrückliche Farbangabe der Gantrischer Gäggersteg-Linie und die Darstellung auf der Anreisekarte geprüft."
+  ],
+  "summary": {
+    "initial_cases": 61,
+    "initial_variants": 62,
+    "variants_with_new_operator_evidence": 2,
+    "new_confirmed_color_cases": 1,
+    "closed_queue_records": 1,
+    "new_estimates": 1,
+    "open_cases": 60,
+    "open_variants": 61,
+    "active_fallback_counts": {
+      "estimated": 46,
+      "default": 15
+    },
+    "weekly_confirmed": 287,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "routes": [
+        "92-700-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "before": {
+        "line": "700",
+        "status": "estimated",
+        "colors": [
+          "#272A27",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "700",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#1F92D1"
+        ]
+      },
+      "previous_effective_colors": [
+        "#272A27",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "url": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+        "document_sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+        "type": "current_named_on_demand_service_palette_estimate",
+        "plan_valid_from": "2026-12-13",
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            287,
+            183,
+            536,
+            206
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#272A27": 76894,
+            "#FFFFFF": 8918
+          }
+        },
+        "method": "Im aktuellen Wilmobil-Nachtnetz steht das On-Demand-Angebot der Zone 916 weiss auf Anthrazit. Acht Abfragen an Halten des Gebiets führen den Rufbus 700 von Bus Ostschweiz. Das Angebotsfeld trägt keine Nummer. Deshalb bleibt die Zuordnung der Farben zur 700 eine Schätzung.",
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 312,
+        "matched_gtfs_stops": [
+          "Wil SG, Bahnhof",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Gruben",
+          "Rossrüti, Altersheim",
+          "Bronschhofen, Gemeindehaus"
+        ],
+        "gtfs_destinations": [
+          "Bronschhofen, Himmelrich",
+          "Rossrüti, Altersheim",
+          "Wil SG, Bahnhof",
+          "Wil SG, Gruben",
+          "Wil SG, Neulanden",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Wilerwald",
+          "Wilen bei Wil, Gemeindezentrum"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Wil SG, Neulanden",
+            "trip": ".ojp-92-700.1.TA.2079.j27",
+            "course": "71129",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Neulanden&datetime=2026-12-23+20%3A08&limit=28",
+            "response_sha256": "aee945e7c909b9a0cbe0ec8299fa77557cea7905ffe4089d5bda743d0b3c09b4",
+            "observation": {
+              "name": "071129",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Bahnhof",
+              "time": "2026-12-23T20:11:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.1036.j27",
+            "course": "771128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "771128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Gruben",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.17.j27",
+            "course": "772329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Reuttistrasse",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.283.j27",
+            "course": "772128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Wilerwald",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.319.j27",
+            "course": "773329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wilen bei Wil, Gemeindezentrum",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.517.j27",
+            "course": "773128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Neulanden",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.710.j27",
+            "course": "774128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "774128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Rossrüti, Altersheim",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.810.j27",
+            "course": "775128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "775128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Bronschhofen, Himmelrich",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          }
+        ]
+      },
+      "before_estimate": {
+        "url": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+        "document_sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+        "type": "current_named_on_demand_service_palette_estimate",
+        "plan_valid_from": "2026-12-13",
+        "sample": {
+          "page": 1,
+          "bbox_points": [
+            287,
+            183,
+            536,
+            206
+          ],
+          "pixels_per_point": 4,
+          "rendered_palette_pixels": {
+            "#272A27": 76894,
+            "#FFFFFF": 8918
+          }
+        },
+        "method": "Im aktuellen Wilmobil-Nachtnetz steht das On-Demand-Angebot der Zone 916 weiss auf Anthrazit. Acht Abfragen an Halten des Gebiets führen den Rufbus 700 von Bus Ostschweiz. Das Angebotsfeld trägt keine Nummer. Deshalb bleibt die Zuordnung der Farben zur 700 eine Schätzung.",
+        "first_service_date": "2026-12-14",
+        "last_service_date": "2027-12-11",
+        "scheduled_service_days": 312,
+        "matched_gtfs_stops": [
+          "Wil SG, Bahnhof",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Gruben",
+          "Rossrüti, Altersheim",
+          "Bronschhofen, Gemeindehaus"
+        ],
+        "gtfs_destinations": [
+          "Bronschhofen, Himmelrich",
+          "Rossrüti, Altersheim",
+          "Wil SG, Bahnhof",
+          "Wil SG, Gruben",
+          "Wil SG, Neulanden",
+          "Wil SG, Reuttistrasse",
+          "Wil SG, Wilerwald",
+          "Wilen bei Wil, Gemeindezentrum"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "Wil SG, Neulanden",
+            "trip": ".ojp-92-700.1.TA.2079.j27",
+            "course": "71129",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Neulanden&datetime=2026-12-23+20%3A08&limit=28",
+            "response_sha256": "aee945e7c909b9a0cbe0ec8299fa77557cea7905ffe4089d5bda743d0b3c09b4",
+            "observation": {
+              "name": "071129",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Bahnhof",
+              "time": "2026-12-23T20:11:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.1036.j27",
+            "course": "771128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "771128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Gruben",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.17.j27",
+            "course": "772329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Reuttistrasse",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.283.j27",
+            "course": "772128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "772128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Wilerwald",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.319.j27",
+            "course": "773329",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773329",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wilen bei Wil, Gemeindezentrum",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.517.j27",
+            "course": "773128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "773128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Wil SG, Neulanden",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.710.j27",
+            "course": "774128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "774128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Rossrüti, Altersheim",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          },
+          {
+            "station": "Wil SG, Bahnhof",
+            "trip": ".ojp-92-700.1.TA.810.j27",
+            "course": "775128",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+            "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+            "observation": {
+              "name": "775128",
+              "category": "RUB",
+              "number": "700",
+              "operator": "BOS",
+              "to": "Bronschhofen, Himmelrich",
+              "time": "2026-12-23T20:16:00+0100"
+            }
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_named_passenger_booking_service_plaque",
+        "url": "https://www.salue-mobile.ch/fileadmin/shared/logos/logo-salue.svg",
+        "document_sha256": "5d8532d61f89763da85dd68faa36c1285cb0f0355deb377be10a1a567909f415",
+        "operator": "138",
+        "mode": "715",
+        "line": "700",
+        "route_id": "92-700-j27-1",
+        "placement": {
+          "public_service_name": "SALÜ",
+          "carrier_on_booking_page": "BOS SALÜ GmbH, Altstätten",
+          "carrier_in_public_timetable": "BOS",
+          "visible_name_svg_fill": "#1F92D1",
+          "official_booking_page_background": "#FFFFFF",
+          "published_connection_area": "Wil SG, Zone 916",
+          "actual_matching_route": "92-700-j27-1",
+          "matching_public_board_examples": [
+            {
+              "station": "Wil SG, Neulanden",
+              "trip": ".ojp-92-700.1.TA.2079.j27",
+              "course": "71129",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Neulanden&datetime=2026-12-23+20%3A08&limit=28",
+              "response_sha256": "aee945e7c909b9a0cbe0ec8299fa77557cea7905ffe4089d5bda743d0b3c09b4",
+              "observation": {
+                "name": "071129",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Wil SG, Bahnhof",
+                "time": "2026-12-23T20:11:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.1036.j27",
+              "course": "771128",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "771128",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Wil SG, Gruben",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.17.j27",
+              "course": "772329",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "772329",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Wil SG, Reuttistrasse",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.283.j27",
+              "course": "772128",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "772128",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Wil SG, Wilerwald",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.319.j27",
+              "course": "773329",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "773329",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Wilen bei Wil, Gemeindezentrum",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.517.j27",
+              "course": "773128",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "773128",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Wil SG, Neulanden",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.710.j27",
+              "course": "774128",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "774128",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Rossrüti, Altersheim",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            },
+            {
+              "station": "Wil SG, Bahnhof",
+              "trip": ".ojp-92-700.1.TA.810.j27",
+              "course": "775128",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Wil+SG%2C+Bahnhof&datetime=2026-12-23+20%3A13&limit=28",
+              "response_sha256": "8dccb92964763b9d57200a0e5f9634b467b579c6c371f66b9136ad2de613fa91",
+              "observation": {
+                "name": "775128",
+                "category": "RUB",
+                "number": "700",
+                "operator": "BOS",
+                "to": "Bronschhofen, Himmelrich",
+                "time": "2026-12-23T20:16:00+0100"
+              }
+            }
+          ],
+          "shared_departure_windows": [
+            "Montag–Donnerstag 20:15–23:30",
+            "Freitag ab 20:15",
+            "Samstag ab 18:30"
+          ],
+          "night_map_dark_background_role": "Allgemeiner Kartenhintergrund"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.salue-mobile.ch/buchung",
+            "sha256": "b0ac2e29bd353045856db4990350f1ed146da7fb6aa1d7b1022bbe445767b686"
+          },
+          {
+            "url": "https://www.salue-mobile.ch/",
+            "sha256": "1d94ee73080fb75b539a7700facef897a0a7925b60b0a90911968d9d50246441"
+          },
+          {
+            "url": "https://buchungen.salue-mobile.ch/login",
+            "sha256": "d62007f63508334e94fb1a6a5fa18ca8f5e6b44f6c2374329d37b0683b618815"
+          },
+          {
+            "url": "https://www.salue-mobile.ch/ueber-uns/blog/was-ist-salue",
+            "sha256": "82eca4dc9d10f5f3c9b7e0089e99c4d59385b34737ba7c8c3895717700da4a0b"
+          },
+          {
+            "url": "https://www.salue-mobile.ch/fileadmin/_processed_/3/5/csm_Salue_Fahrzeug_in_der_Nacht_Altstatt_Querformat___2__e02e1a6dc1.jpg",
+            "sha256": "a4c60534dcdaa2e96863eebc7244783a5a3ff576798e0b2bf6eb8a5c3d0db026"
+          },
+          {
+            "url": "https://www.wilmobil.ch/fileadmin/wilmobil/reisen/Liniennetzplaene/Nachtnetz_Wil.pdf",
+            "sha256": "7451ec7204954556cdd4fb84078315849926e89b9e0d653e4b9b486584144294",
+            "role": "On-Demand-Anschlussangebot in Zone 916 auf dem aktuellen WilMobil-Netzplan."
+          }
+        ],
+        "method": "Die öffentliche SALÜ-Buchungsseite und der dazugehörige BOS-Auftritt verwenden den blauen Angebotsnamen auf Weiss. Der aktuelle WilMobil-Plan führt in der Zone 916 dieses On-Demand-Abendangebot. Acht zugehörige öffentliche Abfragen belegen die Bus-Ostschweiz-Kennung 700 an den benannten Halten. Der vorherige Anthrazitwert stammte vom flächigen Hintergrund des Nachtnetzplans.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 312
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-700.1.TA.2123.j27",
+            "course": "71151",
+            "departure": "2026-12-26T23:26:00+01:00",
+            "station": "Wil SG, Neulanden",
+            "destination": "Wil SG, Bahnhof",
+            "stops": [
+              "Wil SG, Neulanden",
+              "Wil SG, Sonnenberg",
+              "Wil SG, Spital",
+              "Wil SG, Sonnenberg",
+              "Wil SG, Bienenstrasse",
+              "Wil SG, Ulrich-Röschstrasse",
+              "Wil SG, Buebenloo",
+              "Wil SG, Rosenberg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-700.1.TA.1058.j27",
+            "course": "771128",
+            "departure": "2026-12-28T20:16:00+01:00",
+            "station": "Wil SG, Bahnhof",
+            "destination": "Wil SG, Gruben",
+            "stops": [
+              "Wil SG, Bahnhof",
+              "Wil SG, Gruben"
+            ]
+          }
+        ]
+      }
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "before": {
+        "line": "616",
+        "status": "default"
+      },
+      "after": {
+        "line": "616",
+        "status": "estimated",
+        "colors": [
+          "#B90404",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_explicit_official_named_route_geometry",
+        "url": "https://www.gantrisch.ch/wp-content/uploads/2023/04/Anreise_NaturparkGantrisch.png",
+        "document_sha256": "68391e7427862a16bf48b280ce703bd0e75e25d059cfc6d5d416f366be78e6ae",
+        "operator": "7049",
+        "mode": "700",
+        "line": "616",
+        "route_id": "92-616-j27-1",
+        "placement": {
+          "public_line_caption": "Gäggersteg-Linie (Natur- und Sportbus / Postauto-Linie 616, rot)",
+          "sample_box": [
+            470,
+            120,
+            675,
+            438
+          ],
+          "line_stroke_color": "#B90404",
+          "line_stroke_pixels": 1005,
+          "formal_gtfs_agency_name": "Förderverein Region Gantrisch",
+          "foreground_method": "Weiss als Kontrast zur dunkelroten Darstellung gewählt.",
+          "identified_route_geometry": [
+            "Schwarzenburg",
+            "Riffenmatt",
+            "Schwarzenbühl",
+            "Süfternen/Gäggersteg",
+            "Grön",
+            "Untere Gantrischhütte",
+            "Stierenhütte"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gantrisch.ch/anreise/",
+            "sha256": "133fb4172bca78a9a036c9d11c035d09d71588d55163f1f50eb71a58eb3ae69d"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.616.pdf",
+            "sha256": "c8717e0067d836822db700f2aca895ddf0931d7829a29c39d1e2d0851fd19166"
+          },
+          {
+            "url": "https://busalpin.ch/regionen/gantrisch/sommer/",
+            "sha256": "05c3012036876818fc6939e0044e19759472af13fc689f238f619c96333334a9"
+          }
+        ],
+        "method": "Der Naturpark bezeichnet die Gäggersteg-Linie 616 ausdrücklich als rot und zeichnet den mit dem amtlichen Fahrplan übereinstimmenden Verlauf bis Stierenhütte rot. Weisse Schrift bleibt eine Schätzung, da kein abgegrenztes Linienzeichen dargestellt ist. Im gültigen amtlichen Fahrplan steht der Förderverein Region Gantrisch als Transportunternehmen. Die Portalbezeichnung «Postauto-Linie» wird als weiteres Indiz zum ausführenden Betrieb festgehalten.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 36
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-616.1.TA.4.j27",
+            "course": "661551",
+            "departure": "2027-06-19T09:13:00+02:00",
+            "station": "Schwarzenburg, Bahnhof",
+            "destination": "Gurnigel, Stierenhütte",
+            "stops": [
+              "Schwarzenburg, Bahnhof",
+              "Riffenmatt, Kreuzung",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Süfternen, Grön",
+              "Gurnigel, Gantrischhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Stierenhütte"
+            ]
+          },
+          {
+            "trip": ".ojp-92-616.1.TA.12.j27",
+            "course": "661552",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Gurnigel, Stierenhütte",
+            "destination": "Schwarzenburg, Bahnhof",
+            "stops": [
+              "Gurnigel, Stierenhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Gantrischhütte",
+              "Rüschegg Süfternen, Grön",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Riffenmatt, Kreuzung",
+              "Schwarzenburg, Bahnhof"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die öffentliche SALÜ-Buchungsseite und der dazugehörige BOS-Auftritt verwenden den blauen Angebotsnamen auf Weiss. Der aktuelle WilMobil-Plan führt in der Zone 916 dieses On-Demand-Abendangebot. Acht zugehörige öffentliche Abfragen belegen die Bus-Ostschweiz-Kennung 700 an den benannten Halten. Der vorherige Anthrazitwert stammte vom flächigen Hintergrund des Nachtnetzplans."
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Naturpark bezeichnet die Gäggersteg-Linie 616 ausdrücklich als rot und zeichnet den mit dem amtlichen Fahrplan übereinstimmenden Verlauf bis Stierenhütte rot. Weisse Schrift bleibt eine Schätzung, da kein abgegrenztes Linienzeichen dargestellt ist. Im gültigen amtlichen Fahrplan steht der Förderverein Region Gantrisch als Transportunternehmen. Die Portalbezeichnung «Postauto-Linie» wird als weiteres Indiz zum ausführenden Betrieb festgehalten."
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": "Eigene Angebotsgrafik des öffentlichen On-Demand-Buchungsdienstes und ausdrückliche Farbbezeichnung eines Sommerbusses gegen Netz, Betrieb und Fahrplan geprüft.",
+  "following_pass": [
+    "Ausführenden Betrieb der Gäggersteg-Linie 616 anhand eines veröffentlichten Betreiberbelegs klären.",
+    "Aktuelle regionale Liniennetze im Wallis und Fahrgastapps planmässiger Ersatzverkehre weiter prüfen."
+  ],
+  "validation": {
+    "npm_test": "passed",
+    "test_files": 8,
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "catalog_and_evidence_match_byte_for_byte": true
+  }
+}
