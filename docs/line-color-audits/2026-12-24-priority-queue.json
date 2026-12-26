@@ -1,22 +1,22 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-26T03:41:29+01:00",
+  "generated_at": "2026-12-26T03:50:32+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "c9c7399276d5bc0b6b33c35846605cc75ffaf3ef",
-  "basis": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+  "based_on_review_commit": "fca36b8e61d97ad59c8d56b837d12a04c3eb6691",
+  "basis": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 293,
+  "confirmed_before_next_run": 294,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 54,
-  "open_route_count": 55,
-  "first_wave_cases": 54,
+  "open_case_count": 53,
+  "open_route_count": 54,
+  "first_wave_cases": 53,
   "reserve_cases": 0,
-  "existing_official_timetable_field_candidates": 28,
+  "existing_official_timetable_field_candidates": 27,
   "gtfs_classification": {
-    "übriger Linienbestand": 46,
+    "übriger Linienbestand": 45,
     "GTFS-Extraverkehr": 6,
     "GTFS-Ersatzverkehr": 2
   },
@@ -824,7 +824,7 @@
       "priority_score": 3,
       "rank": 15,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -1196,43 +1196,6 @@
       "documented_obstacle": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu."
     },
     {
-      "operator": "7049",
-      "mode": "700",
-      "line": "616",
-      "open_routes": [
-        "92-616-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Förderverein Region Gantrisch",
-      "status_by_route": {
-        "92-616-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-616-j27-1": {
-          "first": "20270619",
-          "last": "20271017",
-          "active_days": 36
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "30.616"
-      ],
-      "rank": 26,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-29"
-      },
-      "documented_obstacle": "Der Naturpark bezeichnet die Gäggersteg-Linie 616 ausdrücklich als rot und zeichnet den mit dem amtlichen Fahrplan übereinstimmenden Verlauf bis Stierenhütte rot. Weisse Schrift bleibt eine Schätzung, da kein abgegrenztes Linienzeichen dargestellt ist. Im gültigen amtlichen Fahrplan steht der Förderverein Region Gantrisch als Transportunternehmen. Die Portalbezeichnung «Postauto-Linie» wird als weiteres Indiz zum ausführenden Betrieb festgehalten."
-    },
-    {
       "operator": "7052",
       "mode": "700",
       "line": "188",
@@ -1260,7 +1223,7 @@
       "official_timetable_fields": [
         "90.188"
       ],
-      "rank": 27,
+      "rank": 26,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
@@ -1296,9 +1259,9 @@
       "official_timetable_fields": [
         "2246"
       ],
-      "rank": 28,
+      "rank": 27,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
@@ -1333,7 +1296,7 @@
       "official_timetable_fields": [
         "90.592"
       ],
-      "rank": 29,
+      "rank": 28,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
       "next_review": {
@@ -1370,9 +1333,9 @@
       "official_timetable_fields": [
         "30.272"
       ],
-      "rank": 30,
+      "rank": 29,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-16"
@@ -1407,7 +1370,7 @@
       "existing_map_candidates": [
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-vereinfacht.pdf"
       ],
-      "rank": 31,
+      "rank": 30,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1442,7 +1405,7 @@
       "priority_score": 3,
       "source_bundle": "Ostschweizer Bahnlinien",
       "documented_obstacle": "Die offiziellen SBB-Ausgaben 2026 und 2027 verwenden das weisse S42-Zeichen mit schwarzer Nummer. Die beiden SOB-Sonderkurse besitzen dieselbe öffentliche Kennung und enthalten neun Halte des zusammenhängenden SBB-Laufs. Der direkte Nachweis im Fahrgastzeichen dieser beiden Sonderkurse ist noch offen. Weiss und Schwarz sind deshalb als wahrscheinlichste Darstellung vermerkt.",
-      "rank": 32,
+      "rank": 31,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1476,7 +1439,7 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 33,
+      "rank": 32,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
       "next_review": {
@@ -1510,7 +1473,7 @@
         }
       },
       "priority_score": 3,
-      "rank": 34,
+      "rank": 33,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1551,7 +1514,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 35,
+      "rank": 34,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1598,7 +1561,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 36,
+      "rank": 35,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1644,7 +1607,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 37,
+      "rank": 36,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1683,7 +1646,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 38,
+      "rank": 37,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
       "next_review": {
@@ -1717,7 +1680,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 39,
+      "rank": 38,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
       "next_review": {
@@ -1751,7 +1714,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 40,
+      "rank": 39,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1785,7 +1748,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 41,
+      "rank": 40,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1819,7 +1782,7 @@
         }
       },
       "priority_score": 0,
-      "rank": 42,
+      "rank": 41,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
       "next_review": {
@@ -1857,7 +1820,7 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 43,
+      "rank": 42,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
@@ -1900,7 +1863,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 44,
+      "rank": 43,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1943,7 +1906,7 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 45,
+      "rank": 44,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -1984,9 +1947,9 @@
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
       "documented_obstacle": "Der Stadtratsbeschluss SRB 2025-254 nennt die Einstellung des Effi-Taxi-Ruftaxis per 30. Juni 2026 unter der früheren Kennung 654. SBB und der aktuelle amtliche Feed führen dieselbe Strecke unter E, inklusive Effi-Taxi und Bestellhinweis. Zu klären sind der tatsächliche Betrieb und eine allfällige neue Vereinbarung, bevor der Eintrag archiviert oder eine Farbe übernommen wird.",
-      "rank": 46,
+      "rank": 45,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
@@ -2021,7 +1984,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 47,
+      "rank": 46,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
       "next_review": {
@@ -2059,7 +2022,7 @@
       "earlier_color_sources": [
         "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
       ],
-      "rank": 48,
+      "rank": 47,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -2094,7 +2057,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 49,
+      "rank": 48,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -2128,7 +2091,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 50,
+      "rank": 49,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
       "next_review": {
@@ -2163,7 +2126,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 51,
+      "rank": 50,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2197,7 +2160,7 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 52,
+      "rank": 51,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
       "next_review": {
@@ -2230,7 +2193,7 @@
         }
       },
       "priority_score": -4,
-      "rank": 53,
+      "rank": 52,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
@@ -2271,7 +2234,7 @@
         }
       },
       "priority_score": -7,
-      "rank": 54,
+      "rank": 53,
       "wave": "first",
       "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {

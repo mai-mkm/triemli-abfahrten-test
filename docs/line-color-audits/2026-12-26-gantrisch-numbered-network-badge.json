@@ -1,0 +1,1039 @@
+{
+  "checked_at": "2026-12-26T03:50:32+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 19054,
+  "active_review_time_seconds": null,
+  "review_baseline": "fca36b8e61d97ad59c8d56b837d12a04c3eb6691",
+  "previous_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 54,
+    "initial_variants": 55,
+    "variants_with_new_operator_evidence": 5,
+    "new_confirmed_color_cases": 1,
+    "closed_queue_records": 1,
+    "new_estimates": 0,
+    "open_cases": 53,
+    "open_variants": 54,
+    "active_fallback_counts": {
+      "estimated": 41,
+      "default": 13
+    },
+    "weekly_confirmed": 294,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "routes": [
+        "92-616-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "before": {
+        "line": "616",
+        "status": "estimated",
+        "colors": [
+          "#B90404",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "616",
+        "status": "official_badge",
+        "colors": [
+          "#ACA700",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#B90404",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "estimated_from_explicit_official_named_route_geometry",
+        "url": "https://www.gantrisch.ch/wp-content/uploads/2023/04/Anreise_NaturparkGantrisch.png",
+        "document_sha256": "68391e7427862a16bf48b280ce703bd0e75e25d059cfc6d5d416f366be78e6ae",
+        "operator": "7049",
+        "mode": "700",
+        "line": "616",
+        "route_id": "92-616-j27-1",
+        "placement": {
+          "public_line_caption": "Gäggersteg-Linie (Natur- und Sportbus / Postauto-Linie 616, rot)",
+          "sample_box": [
+            470,
+            120,
+            675,
+            438
+          ],
+          "line_stroke_color": "#B90404",
+          "line_stroke_pixels": 1005,
+          "formal_gtfs_agency_name": "Förderverein Region Gantrisch",
+          "foreground_method": "Weiss als Kontrast zur dunkelroten Darstellung gewählt.",
+          "identified_route_geometry": [
+            "Schwarzenburg",
+            "Riffenmatt",
+            "Schwarzenbühl",
+            "Süfternen/Gäggersteg",
+            "Grön",
+            "Untere Gantrischhütte",
+            "Stierenhütte"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gantrisch.ch/anreise/",
+            "sha256": "133fb4172bca78a9a036c9d11c035d09d71588d55163f1f50eb71a58eb3ae69d"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.616.pdf",
+            "sha256": "c8717e0067d836822db700f2aca895ddf0931d7829a29c39d1e2d0851fd19166"
+          },
+          {
+            "url": "https://busalpin.ch/regionen/gantrisch/sommer/",
+            "sha256": "05c3012036876818fc6939e0044e19759472af13fc689f238f619c96333334a9"
+          }
+        ],
+        "method": "Der Naturpark bezeichnet die Gäggersteg-Linie 616 ausdrücklich als rot und zeichnet den mit dem amtlichen Fahrplan übereinstimmenden Verlauf bis Stierenhütte rot. Weisse Schrift bleibt eine Schätzung, da kein abgegrenztes Linienzeichen dargestellt ist. Im gültigen amtlichen Fahrplan steht der Förderverein Region Gantrisch als Transportunternehmen. Die Portalbezeichnung «Postauto-Linie» wird als weiteres Indiz zum ausführenden Betrieb festgehalten.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 36
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-616.1.TA.4.j27",
+            "course": "661551",
+            "departure": "2027-06-19T09:13:00+02:00",
+            "station": "Schwarzenburg, Bahnhof",
+            "destination": "Gurnigel, Stierenhütte",
+            "stops": [
+              "Schwarzenburg, Bahnhof",
+              "Riffenmatt, Kreuzung",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Süfternen, Grön",
+              "Gurnigel, Gantrischhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Stierenhütte"
+            ]
+          },
+          {
+            "trip": ".ojp-92-616.1.TA.12.j27",
+            "course": "661552",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Gurnigel, Stierenhütte",
+            "destination": "Schwarzenburg, Bahnhof",
+            "stops": [
+              "Gurnigel, Stierenhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Gantrischhütte",
+              "Rüschegg Süfternen, Grön",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Riffenmatt, Kreuzung",
+              "Schwarzenburg, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_from_explicit_official_named_route_geometry",
+        "url": "https://www.gantrisch.ch/wp-content/uploads/2023/04/Anreise_NaturparkGantrisch.png",
+        "document_sha256": "68391e7427862a16bf48b280ce703bd0e75e25d059cfc6d5d416f366be78e6ae",
+        "operator": "7049",
+        "mode": "700",
+        "line": "616",
+        "route_id": "92-616-j27-1",
+        "placement": {
+          "public_line_caption": "Gäggersteg-Linie (Natur- und Sportbus / Postauto-Linie 616, rot)",
+          "sample_box": [
+            470,
+            120,
+            675,
+            438
+          ],
+          "line_stroke_color": "#B90404",
+          "line_stroke_pixels": 1005,
+          "formal_gtfs_agency_name": "Förderverein Region Gantrisch",
+          "foreground_method": "Weiss als Kontrast zur dunkelroten Darstellung gewählt.",
+          "identified_route_geometry": [
+            "Schwarzenburg",
+            "Riffenmatt",
+            "Schwarzenbühl",
+            "Süfternen/Gäggersteg",
+            "Grön",
+            "Untere Gantrischhütte",
+            "Stierenhütte"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gantrisch.ch/anreise/",
+            "sha256": "133fb4172bca78a9a036c9d11c035d09d71588d55163f1f50eb71a58eb3ae69d"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.616.pdf",
+            "sha256": "c8717e0067d836822db700f2aca895ddf0931d7829a29c39d1e2d0851fd19166"
+          },
+          {
+            "url": "https://busalpin.ch/regionen/gantrisch/sommer/",
+            "sha256": "05c3012036876818fc6939e0044e19759472af13fc689f238f619c96333334a9"
+          }
+        ],
+        "method": "Der Naturpark bezeichnet die Gäggersteg-Linie 616 ausdrücklich als rot und zeichnet den mit dem amtlichen Fahrplan übereinstimmenden Verlauf bis Stierenhütte rot. Weisse Schrift bleibt eine Schätzung, da kein abgegrenztes Linienzeichen dargestellt ist. Im gültigen amtlichen Fahrplan steht der Förderverein Region Gantrisch als Transportunternehmen. Die Portalbezeichnung «Postauto-Linie» wird als weiteres Indiz zum ausführenden Betrieb festgehalten.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 36
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-616.1.TA.4.j27",
+            "course": "661551",
+            "departure": "2027-06-19T09:13:00+02:00",
+            "station": "Schwarzenburg, Bahnhof",
+            "destination": "Gurnigel, Stierenhütte",
+            "stops": [
+              "Schwarzenburg, Bahnhof",
+              "Riffenmatt, Kreuzung",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Süfternen, Grön",
+              "Gurnigel, Gantrischhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Stierenhütte"
+            ]
+          },
+          {
+            "trip": ".ojp-92-616.1.TA.12.j27",
+            "course": "661552",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Gurnigel, Stierenhütte",
+            "destination": "Schwarzenburg, Bahnhof",
+            "stops": [
+              "Gurnigel, Stierenhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Gantrischhütte",
+              "Rüschegg Süfternen, Grön",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Riffenmatt, Kreuzung",
+              "Schwarzenburg, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_numbered_transport_network_badge_verified_in_three_places",
+        "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-laengenberg-schwarzenburg-27.pdf?vs=7",
+        "document_sha256": "e0cb1100b8b12973a6fd1898bb933825f29f44a9b4f57bd434c9a205cfae7cea",
+        "operator": "7049",
+        "mode": "700",
+        "line": "616",
+        "route_id": "92-616-j27-1",
+        "placement": {
+          "exact_line": "616",
+          "publisher": "PostAuto AG, Liniennetz für Libero",
+          "official_timetable_operator_id": "7049",
+          "official_timetable_operator_name": "Förderverein Region Gantrisch",
+          "matched_stops_and_geometry": [
+            "Schwarzenburg Bahnhof",
+            "Rüschegg Schwarzenbühl Kurhaus",
+            "Rüschegg Süfternen Gäggersteg",
+            "Gurnigel Gantrischhütte",
+            "Gurnigel Wasserscheide",
+            "Gurnigel Stierenhütte"
+          ],
+          "official_specific_legend": "weitere Busangebote, LIBERO-Fahrausweise nicht gültig",
+          "numbered_plaques": [
+            {
+              "page": 1,
+              "pdf_text": "616",
+              "glyph_bbox": [
+                263.4479675292969,
+                581.4221801757812,
+                280.27490234375,
+                593.7775268554688
+              ],
+              "background_bbox": [
+                265.27392578125,
+                581.10986328125,
+                273.4919128417969,
+                594.31787109375
+              ],
+              "background_vector_srgb": "#A5A322",
+              "glyph_vector_srgb": "#FFFFFF",
+              "pixel_counts": {
+                "#ACA700": 4120,
+                "#FFFFFF": 2025,
+                "#BAAE0F": 105,
+                "#B5AB0A": 105,
+                "#EEEDCC": 53,
+                "#E1DFA4": 38
+              }
+            },
+            {
+              "page": 1,
+              "pdf_text": "616",
+              "glyph_bbox": [
+                502.1044921875,
+                906.7138061523438,
+                514.4598388671875,
+                923.540771484375
+              ],
+              "background_bbox": [
+                501.5667724609375,
+                908.5413208007812,
+                514.7747802734375,
+                916.7593383789062
+              ],
+              "background_vector_srgb": "#A5A322",
+              "glyph_vector_srgb": "#FFFFFF",
+              "pixel_counts": {
+                "#ACA700": 4194,
+                "#FFFFFF": 2023,
+                "#F9F9EE": 75,
+                "#C7C454": 72,
+                "#D8D587": 67,
+                "#F0EFD2": 65
+              }
+            },
+            {
+              "page": 1,
+              "pdf_text": "616",
+              "glyph_bbox": [
+                37.44340133666992,
+                1077.8115234375,
+                49.7987060546875,
+                1094.638427734375
+              ],
+              "background_bbox": [
+                36.902801513671875,
+                1079.63720703125,
+                50.110801696777344,
+                1087.855224609375
+              ],
+              "background_vector_srgb": "#A5A322",
+              "glyph_vector_srgb": "#FFFFFF",
+              "pixel_counts": {
+                "#ACA700": 4047,
+                "#FFFFFF": 2023,
+                "#B1AC10": 108,
+                "#BCB832": 106,
+                "#EEEDCC": 53,
+                "#E1DFA4": 38
+              }
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+            "role": "Der aktuelle Betreiberindex verlinkt exakt die geprüfte Ausgabe."
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.616.pdf",
+            "sha256": "c8717e0067d836822db700f2aca895ddf0931d7829a29c39d1e2d0851fd19166",
+            "role": "Gültiger Kursweg und Transportunternehmen des amtlichen Fahrplanfelds 30.616."
+          },
+          {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+            "route_id": "92-616-j27-1",
+            "agency_id": "7049",
+            "public_line": "616",
+            "role": "Gleicher Korridor und die Katalogkennung im gültigen nationalen GTFS."
+          },
+          {
+            "url": "https://www.gantrisch.ch/anreise/",
+            "role": "Der Naturpark bezeichnet die Gäggersteg-Linie im eigenen Übersichtsplan als rot. Der geprüfte Libero-Netzplan zeigt die Nummernplakette und denselben Verlauf in Olivgelb."
+          }
+        ],
+        "method": "Der gültige Libero-/PostAuto-Netzplan zeigt die nummerierte 616 ab Schwarzenburg, bei Gurnigel Stierenhütte und in der Legende. Alle drei Originalplaketten haben denselben olivgelben Grund und weisse Ziffern. Der sRGB-Farbwert des gerenderten Flächenkerns beträgt #ACA700; die alternative Rückgabe der PDF-Vektorfarbkonvertierung beträgt #A5A322. Die App verwendet den überprüften gerenderten Wert. Die nummerierte Plakette ist der genauere Beleg als der rote Streckenstrich im Naturpark-Übersichtsplan. Die 615 ist im Netzplan gesondert gezeichnet und besitzt bereits einen aktuellen winterlichen Betreiberbeleg.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 36
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-616.1.TA.4.j27",
+            "course": "661551",
+            "departure": "2027-06-19T09:13:00+02:00",
+            "station": "Schwarzenburg, Bahnhof",
+            "destination": "Gurnigel, Stierenhütte",
+            "stops": [
+              "Schwarzenburg, Bahnhof",
+              "Riffenmatt, Kreuzung",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Süfternen, Grön",
+              "Gurnigel, Gantrischhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Stierenhütte"
+            ]
+          },
+          {
+            "trip": ".ojp-92-616.1.TA.12.j27",
+            "course": "661552",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Gurnigel, Stierenhütte",
+            "destination": "Schwarzenburg, Bahnhof",
+            "stops": [
+              "Gurnigel, Stierenhütte",
+              "Gurnigel, Wasserscheide",
+              "Gurnigel, Gantrischhütte",
+              "Rüschegg Süfternen, Grön",
+              "Rüschegg Süfternen, Gäggersteg",
+              "Rüschegg Schwarzenbühl,Kurhaus",
+              "Riffenmatt, Kreuzung",
+              "Schwarzenburg, Bahnhof"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "printed_valid_from": "2026-12-13",
+          "covered_timetable_year": 2027
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2019/pdf/12.517.pdf",
+            "sha256": "ac74c974ff999ad6f89e3ab9e6451331bd73dfaa5f91204654bfd77aa6a0d760"
+          },
+          "finding": "Das Originalblatt 2019 nennt Stalden–Staldenried als eigenen Rufbus mit demselben Reservierungskontakt. Das frühere Blatt nennt einen anderen Zustieg und zeigt 12.517 als normale Fahrplanfeldnummer. Die Darstellung rechtfertigt keine Farbübertragung auf die aktuelle Kurzroute nach Räbwier."
+        }
+      ],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der gültige Libero-/PostAuto-Netzplan zeigt die nummerierte 616 ab Schwarzenburg, bei Gurnigel Stierenhütte und in der Legende. Alle drei Originalplaketten haben denselben olivgelben Grund und weisse Ziffern. Der sRGB-Farbwert des gerenderten Flächenkerns beträgt #ACA700; die alternative Rückgabe der PDF-Vektorfarbkonvertierung beträgt #A5A322. Die App verwendet den überprüften gerenderten Wert. Die nummerierte Plakette ist der genauere Beleg als der rote Streckenstrich im Naturpark-Übersichtsplan. Die 615 ist im Netzplan gesondert gezeichnet und besitzt bereits einen aktuellen winterlichen Betreiberbeleg."
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://region-oberwallis.ch/oev-bus-ins-turtmanntal/",
+            "sha256": "87a1fdf2eaa60c2a7e83741c441dca0180660925ed3e35a2f50cb573bb2ed94c"
+          },
+          "figure": {
+            "url": "https://region-oberwallis.ch/wp-content/uploads/2026/03/Bus-Turtmanntal.jpg",
+            "sha256": "5bb364a62f2a9d69ac5e3d0dfdbd96ad23a288ab2adb1b7603195ab8e919fcb2"
+          },
+          "finding": "Die regionale Übersichtsseite ordnet das ÖV-Angebot eindeutig Oberems–Gruben/Meiden zu. Das dazugehörige fotografische Original zeigt den Ort im Turtmanntal. Die Abbildung liefert keine Fahrgastplakette, keine Linienfarbe und kein identifizierbares Fahrzeug."
+        }
+      ],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.neo1.ch/artikel/historische-postautolinie-ueber-moosegg-bekommt-konzession-fuer-weitere-zehn-jahre",
+            "sha256": "6ee4efda0cac279bb6101e5023159be3d21c206aa3caf92553ea33e9c999388b"
+          },
+          "historical": {
+            "url": "https://www.tp-info.ch/sites/default/files/fap/2019/pdf/30.272.pdf",
+            "sha256": "6e8e5af5895ea74cb58d7ad9872d56b755ffac012e53b6a1f546cd699bd5cde5"
+          },
+          "finding": "Der zeitgenössische Regionalbeitrag belegt den zehnjährigen Konzessionsentscheid für den eigenständigen Trägerverein und den Korridor über die Moosegg. Der amtliche Fahrplan 2019 behandelt dieselbe Angebotsfamilie. Das Blatt verwendet schwarze Linienangaben auf weissem Papier und liefert kein neues nummeriertes Farbpaar."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "archived_comparison": {
+            "url": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/68e2c930-3d2f-44ae-b600-55b009588d52/download/gtfs_fp2026_20261210.zip",
+            "routes_crc32": "1348b96d",
+            "trips_crc32": "c2c6b4fc"
+          },
+          "legacy_municipal_reference": "654",
+          "current_line_654_reference": "92-654-j27-1, Effretikon Bahnhof–Vogelbuckstrasse",
+          "current_line_E_reference": "92-E-C-j27-1, Effretikon Bahnhof–Oberkempttal",
+          "seen_legacy_id_in_2026": "92-E-C-j26-1",
+          "recorded_2026_release_dates": [
+            "20260627",
+            "20260702",
+            "20260711",
+            "20261210"
+          ],
+          "finding": "Die 654 ist 2027 als eigene Linie zur Vogelbuckstrasse verzeichnet und teilt mit der E nur den Bahnhof. Das gleichlautende Aktenzeichen des früheren Ruftaxis begründet keine Farbübertragung von der regulären 654. Ein in einem nationalen Fahrplanarchiv weitergeführter Eintrag ist kein Nachweis für den tatsächlichen Betrieb nach dem Einstellungsentscheid."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "verification": {
+    "node_tests_passed": 50,
+    "npm_run_check": true,
+    "runtime_route_lookups_per_test_app": 4734,
+    "runtime_lookup_mismatches": 0,
+    "catalog_and_evidence_byte_identical": true,
+    "selective_route_rollback_verified": true
+  }
+}
