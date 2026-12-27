@@ -1,0 +1,718 @@
+{
+  "checked_at": "2026-12-27T08:17:54+01:00",
+  "review_baseline": "fc7977dce5fc4cc5b0705a792b8f05e8cfca9217",
+  "scope": "Zeitnahe Fahrplan- und Anzeigestichprobe, kein Fahrzeugtracking.",
+  "programme_source": "https://www.mels.ch/neuigkeiten/2477074",
+  "gtfs_source_vintage": "20261219",
+  "planned_course": {
+    "route": "92-435-A-j27-1",
+    "line": "435",
+    "agency": "138",
+    "course": "51437",
+    "gtfs_trip": ".ojp-92-435-A.1.TA.17.j27",
+    "day": "2026-12-27",
+    "headsign": "Wangs, Talstation Pizolbahn",
+    "stops": [
+      {
+        "id": "8579880",
+        "name": "Heiligkreuz (Mels), Untergasse",
+        "arrival": "2026-12-27T08:14:00+01:00",
+        "departure": "2026-12-27T08:14:00+01:00"
+      },
+      {
+        "id": "8580033",
+        "name": "Plons (Mels), Kaserne",
+        "arrival": "2026-12-27T08:15:00+01:00",
+        "departure": "2026-12-27T08:15:00+01:00"
+      },
+      {
+        "id": "8579885",
+        "name": "Mels, Bahnhof",
+        "arrival": "2026-12-27T08:17:00+01:00",
+        "departure": "2026-12-27T08:17:00+01:00"
+      },
+      {
+        "id": "8579883",
+        "name": "Mels, Bahnhofstrasse",
+        "arrival": "2026-12-27T08:18:00+01:00",
+        "departure": "2026-12-27T08:18:00+01:00"
+      },
+      {
+        "id": "8574822",
+        "name": "Mels, Verrucano",
+        "arrival": "2026-12-27T08:20:00+01:00",
+        "departure": "2026-12-27T08:20:00+01:00"
+      },
+      {
+        "id": "8574821",
+        "name": "Mels, Huob",
+        "arrival": "2026-12-27T08:21:00+01:00",
+        "departure": "2026-12-27T08:21:00+01:00"
+      },
+      {
+        "id": "8513064",
+        "name": "Wangs, Talstation Pizolbahn",
+        "arrival": "2026-12-27T08:29:00+01:00",
+        "departure": "2026-12-27T08:29:00+01:00"
+      }
+    ]
+  },
+  "dated_stationboard_samples": [
+    {
+      "boarding_didok": "8579880",
+      "phase": "before",
+      "source_name": "Standard",
+      "url": "https://transport.opendata.ch/v1/stationboard?id=8579880&datetime=2026-12-27+08%3A10&limit=20",
+      "started": "2026-12-27T08:12:30.003+01:00",
+      "completed": "2026-12-27T08:12:31.550+01:00",
+      "status": 200,
+      "body_sha256": "ff82ca8b5d0454d005142d3deb67d9b5c64a71569051df602265babc077dc97b",
+      "returned_station": {
+        "id": "8579880",
+        "name": "Heiligkreuz (Mels), Untergasse"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "line": "435",
+          "course": "051437",
+          "operator": "BOS",
+          "destination": "Wangs, Talstation Pizolbahn",
+          "trip": {
+            "id": ".ojp-92-435-A.1.TA.17.j27",
+            "date": "2026-12-27"
+          },
+          "observed_stop": {
+            "arrival": null,
+            "departure": "2026-12-27T08:14:00+0100",
+            "delay": null,
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            },
+            "platform": "A"
+          },
+          "reported_pass_list": [
+            {
+              "station": "Heiligkreuz (Mels), Untergasse",
+              "didok": "8579880",
+              "arrival": null,
+              "departure": "2026-12-27T08:14:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Plons (Mels), Kaserne",
+              "didok": "8580033",
+              "arrival": "2026-12-27T08:15:00+0100",
+              "departure": "2026-12-27T08:15:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Bahnhof",
+              "didok": "8579885",
+              "arrival": "2026-12-27T08:17:00+0100",
+              "departure": "2026-12-27T08:17:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Bahnhofstrasse",
+              "didok": "8579883",
+              "arrival": "2026-12-27T08:18:00+0100",
+              "departure": "2026-12-27T08:18:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Verrucano",
+              "didok": "8574822",
+              "arrival": "2026-12-27T08:20:00+0100",
+              "departure": "2026-12-27T08:20:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Huob",
+              "didok": "8574821",
+              "arrival": "2026-12-27T08:21:00+0100",
+              "departure": "2026-12-27T08:21:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Wangs, Talstation Pizolbahn",
+              "didok": "8513064",
+              "arrival": "2026-12-27T08:29:00+0100",
+              "departure": null,
+              "arrival_forecast": null,
+              "departure_forecast": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579880",
+      "phase": "before",
+      "source_name": "Search.ch",
+      "url": "https://search.ch/timetable/api/stationboard.json?stop=8579880&date=2026-12-27&time=08%3A10&limit=15&show_delays=1",
+      "started": "2026-12-27T08:12:30.025+01:00",
+      "completed": "2026-12-27T08:12:30.774+01:00",
+      "status": 200,
+      "body_sha256": "f1fff58b68870d4fa5b9d72a5f31b6ae39328c8f0b9a643b03d1f40670600b8d",
+      "returned_station": {
+        "id": "8579880",
+        "name": "Heiligkreuz (Mels), Untergasse"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "time": "2026-12-27 08:14:00",
+          "type": "bus",
+          "line": "435",
+          "operator": "BOS",
+          "color": "~~",
+          "*G": "B",
+          "*L": "435",
+          "*Z": "051437",
+          "terminal": {
+            "id": "8513064",
+            "name": "Wangs, Talstation Pizolbahn"
+          },
+          "delay": null,
+          "dep_delay": null,
+          "realtime": null,
+          "is_realtime": null,
+          "cancelled": null
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579880",
+      "phase": "after",
+      "source_name": "Standard",
+      "url": "https://transport.opendata.ch/v1/stationboard?id=8579880&datetime=2026-12-27+08%3A10&limit=20",
+      "started": "2026-12-27T08:14:35.007+01:00",
+      "completed": "2026-12-27T08:14:35.916+01:00",
+      "status": 200,
+      "body_sha256": "8ed96f84d5d44ef32808a631a1c7c8e4393da6be072551713d03e9809dc7e018",
+      "returned_station": {
+        "id": "8579880",
+        "name": "Heiligkreuz (Mels), Untergasse"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "line": "435",
+          "course": "051437",
+          "operator": "BOS",
+          "destination": "Wangs, Talstation Pizolbahn",
+          "trip": {
+            "id": ".ojp-92-435-A.1.TA.17.j27",
+            "date": "2026-12-27"
+          },
+          "observed_stop": {
+            "arrival": null,
+            "departure": "2026-12-27T08:14:00+0100",
+            "delay": null,
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            },
+            "platform": "A"
+          },
+          "reported_pass_list": [
+            {
+              "station": "Heiligkreuz (Mels), Untergasse",
+              "didok": "8579880",
+              "arrival": null,
+              "departure": "2026-12-27T08:14:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Plons (Mels), Kaserne",
+              "didok": "8580033",
+              "arrival": "2026-12-27T08:15:00+0100",
+              "departure": "2026-12-27T08:15:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Bahnhof",
+              "didok": "8579885",
+              "arrival": "2026-12-27T08:17:00+0100",
+              "departure": "2026-12-27T08:17:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Bahnhofstrasse",
+              "didok": "8579883",
+              "arrival": "2026-12-27T08:18:00+0100",
+              "departure": "2026-12-27T08:18:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Verrucano",
+              "didok": "8574822",
+              "arrival": "2026-12-27T08:20:00+0100",
+              "departure": "2026-12-27T08:20:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Huob",
+              "didok": "8574821",
+              "arrival": "2026-12-27T08:21:00+0100",
+              "departure": "2026-12-27T08:21:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Wangs, Talstation Pizolbahn",
+              "didok": "8513064",
+              "arrival": "2026-12-27T08:29:00+0100",
+              "departure": null,
+              "arrival_forecast": null,
+              "departure_forecast": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579880",
+      "phase": "after",
+      "source_name": "Search.ch",
+      "url": "https://search.ch/timetable/api/stationboard.json?stop=8579880&date=2026-12-27&time=08%3A10&limit=15&show_delays=1",
+      "started": "2026-12-27T08:14:35.011+01:00",
+      "completed": "2026-12-27T08:14:35.857+01:00",
+      "status": 200,
+      "body_sha256": "a780182b6973becde86ef17b3dd7351e1598ce3ab10d69e6f81aa0857ce25531",
+      "returned_station": {
+        "id": "8579880",
+        "name": "Heiligkreuz (Mels), Untergasse"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "time": "2026-12-27 08:14:00",
+          "type": "bus",
+          "line": "435",
+          "operator": "BOS",
+          "color": "~~",
+          "*G": "B",
+          "*L": "435",
+          "*Z": "051437",
+          "terminal": {
+            "id": "8513064",
+            "name": "Wangs, Talstation Pizolbahn"
+          },
+          "delay": null,
+          "dep_delay": null,
+          "realtime": null,
+          "is_realtime": null,
+          "cancelled": null
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579885",
+      "phase": "before",
+      "source_name": "Standard",
+      "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&datetime=2026-12-27+08%3A13&limit=20",
+      "started": "2026-12-27T08:15:30.002+01:00",
+      "completed": "2026-12-27T08:15:30.758+01:00",
+      "status": 200,
+      "body_sha256": "f86cbcf947cd856de8a8faf276852fda7a765bee757774c9f6ab6cb9d50cd88c",
+      "returned_station": {
+        "id": "8579885",
+        "name": "Mels, Bahnhof"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "line": "435",
+          "course": "051437",
+          "operator": "BOS",
+          "destination": "Wangs, Talstation Pizolbahn",
+          "trip": {
+            "id": ".ojp-92-435-A.1.TA.17.j27",
+            "date": "2026-12-27"
+          },
+          "observed_stop": {
+            "arrival": null,
+            "departure": "2026-12-27T08:17:00+0100",
+            "delay": null,
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            },
+            "platform": "B"
+          },
+          "reported_pass_list": [
+            {
+              "station": "Mels, Bahnhof",
+              "didok": "8579885",
+              "arrival": null,
+              "departure": "2026-12-27T08:17:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Bahnhofstrasse",
+              "didok": "8579883",
+              "arrival": "2026-12-27T08:18:00+0100",
+              "departure": "2026-12-27T08:18:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Verrucano",
+              "didok": "8574822",
+              "arrival": "2026-12-27T08:20:00+0100",
+              "departure": "2026-12-27T08:20:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Huob",
+              "didok": "8574821",
+              "arrival": "2026-12-27T08:21:00+0100",
+              "departure": "2026-12-27T08:21:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Wangs, Talstation Pizolbahn",
+              "didok": "8513064",
+              "arrival": "2026-12-27T08:29:00+0100",
+              "departure": null,
+              "arrival_forecast": null,
+              "departure_forecast": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579885",
+      "phase": "before",
+      "source_name": "Search.ch",
+      "url": "https://search.ch/timetable/api/stationboard.json?stop=8579885&date=2026-12-27&time=08%3A13&limit=15&show_delays=1",
+      "started": "2026-12-27T08:15:30.003+01:00",
+      "completed": "2026-12-27T08:15:30.354+01:00",
+      "status": 200,
+      "body_sha256": "9f159eb25e5d7fdbb904cf50cc572c2201439813cd90f8d24946dc7e4dfa93b7",
+      "returned_station": {
+        "id": "8579885",
+        "name": "Mels, Bahnhof"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "time": "2026-12-27 08:17:00",
+          "type": "bus",
+          "line": "435",
+          "operator": "BOS",
+          "color": "~~",
+          "*G": "B",
+          "*L": "435",
+          "*Z": "051437",
+          "terminal": {
+            "id": "8513064",
+            "name": "Wangs, Talstation Pizolbahn"
+          },
+          "delay": null,
+          "dep_delay": null,
+          "realtime": null,
+          "is_realtime": null,
+          "cancelled": null
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579885",
+      "phase": "after",
+      "source_name": "Standard",
+      "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&datetime=2026-12-27+08%3A13&limit=20",
+      "started": "2026-12-27T08:17:35.003+01:00",
+      "completed": "2026-12-27T08:17:36.594+01:00",
+      "status": 200,
+      "body_sha256": "b94b470695c7a71c11029cd5c87999d9c05e6863249f1ee55b41d838395834fa",
+      "returned_station": {
+        "id": "8579885",
+        "name": "Mels, Bahnhof"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "line": "435",
+          "course": "051437",
+          "operator": "BOS",
+          "destination": "Wangs, Talstation Pizolbahn",
+          "trip": {
+            "id": ".ojp-92-435-A.1.TA.17.j27",
+            "date": "2026-12-27"
+          },
+          "observed_stop": {
+            "arrival": null,
+            "departure": "2026-12-27T08:17:00+0100",
+            "delay": null,
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            },
+            "platform": "B"
+          },
+          "reported_pass_list": [
+            {
+              "station": "Mels, Bahnhof",
+              "didok": "8579885",
+              "arrival": null,
+              "departure": "2026-12-27T08:17:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Bahnhofstrasse",
+              "didok": "8579883",
+              "arrival": "2026-12-27T08:18:00+0100",
+              "departure": "2026-12-27T08:18:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Verrucano",
+              "didok": "8574822",
+              "arrival": "2026-12-27T08:20:00+0100",
+              "departure": "2026-12-27T08:20:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Mels, Huob",
+              "didok": "8574821",
+              "arrival": "2026-12-27T08:21:00+0100",
+              "departure": "2026-12-27T08:21:00+0100",
+              "arrival_forecast": null,
+              "departure_forecast": null
+            },
+            {
+              "station": "Wangs, Talstation Pizolbahn",
+              "didok": "8513064",
+              "arrival": "2026-12-27T08:29:00+0100",
+              "departure": null,
+              "arrival_forecast": null,
+              "departure_forecast": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "boarding_didok": "8579885",
+      "phase": "after",
+      "source_name": "Search.ch",
+      "url": "https://search.ch/timetable/api/stationboard.json?stop=8579885&date=2026-12-27&time=08%3A13&limit=15&show_delays=1",
+      "started": "2026-12-27T08:17:35.004+01:00",
+      "completed": "2026-12-27T08:17:36.025+01:00",
+      "status": 200,
+      "body_sha256": "9f159eb25e5d7fdbb904cf50cc572c2201439813cd90f8d24946dc7e4dfa93b7",
+      "returned_station": {
+        "id": "8579885",
+        "name": "Mels, Bahnhof"
+      },
+      "error": null,
+      "exact_matches": [
+        {
+          "time": "2026-12-27 08:17:00",
+          "type": "bus",
+          "line": "435",
+          "operator": "BOS",
+          "color": "~~",
+          "*G": "B",
+          "*L": "435",
+          "*Z": "051437",
+          "terminal": {
+            "id": "8513064",
+            "name": "Wangs, Talstation Pizolbahn"
+          },
+          "delay": null,
+          "dep_delay": null,
+          "realtime": null,
+          "is_realtime": null,
+          "cancelled": null
+        }
+      ]
+    }
+  ],
+  "public_sbb_journey": {
+    "source": "https://www.sbb.ch/de?stops=Heiligkreuz+%28Mels%29%2C+Untergasse_I8579880~Wangs%2C+Talstation+Pizolbahn_I8513064&day=2026-12-27&time=08_11&moment=dep",
+    "observed_at": "2026-12-27T07:11:50.833Z",
+    "http_status": 200,
+    "exact_public_departure": "2026-12-27T08:14:00+01:00",
+    "exact_public_arrival": "2026-12-27T08:29:00+01:00",
+    "product": "B 435 51437",
+    "cancellation_flag": false,
+    "expected_destination": "Wangs, Talstation Pizolbahn",
+    "own_numbered_icon_candidates": [],
+    "visible_mode_icons": [
+      "picto:bus-right"
+    ]
+  },
+  "published_standard_app_current_runtime": {
+    "app": "https://mai-mkm.github.io/triemli-abfahrten-test/",
+    "opened_at": "2026-12-27T07:14:40.550Z",
+    "network": [
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1",
+        "status": 200,
+        "received": "2026-12-27T07:14:44.455Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1&datetime=2026-12-27+07%3A44",
+        "status": 200,
+        "received": "2026-12-27T07:14:44.469Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1&type=arrival&datetime=2026-12-27+07%3A44",
+        "status": 200,
+        "received": "2026-12-27T07:14:44.594Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1",
+        "status": 200,
+        "received": "2026-12-27T07:14:54.363Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1",
+        "status": 200,
+        "received": "2026-12-27T07:15:04.354Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1",
+        "status": 200,
+        "received": "2026-12-27T07:15:14.457Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1&datetime=2026-12-27+07%3A45",
+        "status": 200,
+        "received": "2026-12-27T07:15:14.503Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1&type=arrival&datetime=2026-12-27+07%3A45",
+        "status": 200,
+        "received": "2026-12-27T07:15:14.613Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1",
+        "status": 200,
+        "received": "2026-12-27T07:15:24.357Z"
+      },
+      {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8579885&limit=100&showCancelled=1",
+        "status": 200,
+        "received": "2026-12-27T07:15:34.422Z"
+      }
+    ],
+    "http_status": 200,
+    "before": {
+      "checked_at": "2026-12-27T07:14:45.496Z",
+      "title": "Fahrplan",
+      "version": "Version 2026.12.14-F7.20-beta",
+      "status": "",
+      "matched_rows": [
+        {
+          "text": "435\nBus\nWangs\nTalstation Pizolbahn\nBOS\nGl. B\n08:17\n–\n3′",
+          "classes": "count",
+          "background": "rgb(255, 255, 255)",
+          "letter": "rgb(0, 0, 0)",
+          "timing": "08:17\n–",
+          "customBackground": "#FFFFFF",
+          "customLetter": "#000000"
+        }
+      ]
+    },
+    "timed": [
+      {
+        "planned_sample_at": "2026-12-27T08:15:55+01:00",
+        "checked_at": "2026-12-27T07:15:55.003Z",
+        "title": "Fahrplan",
+        "version": "Version 2026.12.14-F7.20-beta",
+        "status": "",
+        "matched_rows": [
+          {
+            "text": "435\nBus\nWangs\nTalstation Pizolbahn\nBOS\nGl. B\n08:17\n–\n2′",
+            "classes": "count",
+            "background": "rgb(255, 255, 255)",
+            "letter": "rgb(0, 0, 0)",
+            "timing": "08:17\n–",
+            "customBackground": "#FFFFFF",
+            "customLetter": "#000000"
+          }
+        ]
+      },
+      {
+        "planned_sample_at": "2026-12-27T08:16:40+01:00",
+        "checked_at": "2026-12-27T07:16:40.003Z",
+        "title": "Fahrplan",
+        "version": "Version 2026.12.14-F7.20-beta",
+        "status": "",
+        "matched_rows": [
+          {
+            "text": "435\nBus\nWangs\nTalstation Pizolbahn\nBOS\nGl. B\n08:17\n–\n1′",
+            "classes": "count green",
+            "background": "rgb(255, 255, 255)",
+            "letter": "rgb(0, 0, 0)",
+            "timing": "08:17\n–",
+            "customBackground": "#FFFFFF",
+            "customLetter": "#000000"
+          }
+        ]
+      },
+      {
+        "planned_sample_at": "2026-12-27T08:17:18+01:00",
+        "checked_at": "2026-12-27T07:17:18.006Z",
+        "title": "Fahrplan",
+        "version": "Version 2026.12.14-F7.20-beta",
+        "status": "",
+        "matched_rows": []
+      }
+    ],
+    "after": {
+      "checked_at": "2026-12-27T07:17:18.012Z",
+      "title": "Fahrplan",
+      "version": "Version 2026.12.14-F7.20-beta",
+      "status": "",
+      "matched_rows": []
+    }
+  },
+  "review_catalogue_entry": {
+    "line": "435",
+    "status": "estimated",
+    "colors": [
+      "#42404B",
+      "#E3B16A"
+    ]
+  },
+  "previous_official_vehicle_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+  "finding": "Die Stichproben um 08.12.30 und 08.14.35 Uhr an der Untergasse bestätigen Kurs 51437 (Bus Ostschweiz), Soll-Abfahrt 08.14 Uhr und Ziel Wangs, Talstation Pizolbahn. Die SBB nennt 08.29 Uhr als Soll-Ankunft. In der öffentlichen Datenquelle der Standard-App fehlten in den geprüften Fahrtabschnitten Ankunfts- und Abfahrtsprognosen. Die veröffentlichte Standard-App zeigte für dieselbe Fahrt in Mels mit Soll-Abfahrt 08.17 Uhr eine weisse Plakette mit schwarzer Schrift. Der Countdown zeigte um 08.15.55 Uhr regulär 2 Minuten und um 08.16.40 Uhr grün 1 Minute. Um 08.17.18 Uhr war die Fahrt aus der Liste entfernt. Ohne Ankunftsprognose setzt die veröffentlichte Countdown-Logik den Grünwechsel in die letzte Minute der Soll-Zeit. Das bleibt die veröffentlichte Standarddarstellung. Die Farbschätzung im Prüfbranch stützt sich auf die separat belegte Skibus-Frontanzeige. Search.ch liefert für 435 ein leeres Farbfeld. Die SBB-Darstellung lieferte in der Stichprobe ein allgemeines Buspiktogramm.",
+  "new_confirmed_palettes": 0
+}

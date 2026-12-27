@@ -782,10 +782,11 @@
       },
       "documented_obstacle": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-      "latest_supplemental_findings": "Die SBB-Auskunft bestätigt am 27. Dezember die Linie 435 in beiden Richtungen mit den Kursen 51435 und 51436. In der Darstellung ist das allgemeine Buspiktogramm abrufbar. Die Quellen für weissen Hintergrund mit schwarzer Schrift bleiben die Vergleichsplaketten der benachbarten Linien.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-line-435-timed-course-and-published-app.json",
+      "latest_supplemental_findings": "Die Stichproben um 08.12.30 und 08.14.35 Uhr an der Untergasse bestätigen Kurs 51437 (Bus Ostschweiz), Soll-Abfahrt 08.14 Uhr und Ziel Wangs, Talstation Pizolbahn. Die SBB nennt 08.29 Uhr als Soll-Ankunft. In der öffentlichen Datenquelle der Standard-App fehlten in den geprüften Fahrtabschnitten Ankunfts- und Abfahrtsprognosen. Die veröffentlichte Standard-App zeigte für dieselbe Fahrt in Mels mit Soll-Abfahrt 08.17 Uhr eine weisse Plakette mit schwarzer Schrift. Der Countdown zeigte um 08.15.55 Uhr regulär 2 Minuten und um 08.16.40 Uhr grün 1 Minute. Um 08.17.18 Uhr war die Fahrt aus der Liste entfernt. Ohne Ankunftsprognose setzt die veröffentlichte Countdown-Logik den Grünwechsel in die letzte Minute der Soll-Zeit. Das bleibt die veröffentlichte Standarddarstellung. Die Farbschätzung im Prüfbranch stützt sich auf die separat belegte Skibus-Frontanzeige. Search.ch liefert für 435 ein leeres Farbfeld. Die SBB-Darstellung lieferte in der Stichprobe ein allgemeines Buspiktogramm.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
       ]
     },
     {
