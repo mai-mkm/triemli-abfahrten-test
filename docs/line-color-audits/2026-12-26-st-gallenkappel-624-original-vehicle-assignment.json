@@ -1,0 +1,265 @@
+{
+  "checked_at": "2026-12-26T09:34:09+01:00",
+  "review_baseline": "0ff1e7285524b63e4c9a4ef295ff860489c3d6d6",
+  "manual_run_status": "in_progress",
+  "previous_case_review": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
+  "summary": {
+    "new_confirmed_color_cases": 0,
+    "new_documented_estimates": 1,
+    "open_cases": 46,
+    "open_variants": 47,
+    "weekly_confirmed": 298,
+    "open_variants_by_status": {
+      "estimated": 40,
+      "default": 7
+    }
+  },
+  "scope": "Das tatsächliche Linienfahrzeug anhand des öffentlichen Betreiberhinweises und des Gemeindefahrplans zugeordnet und seine Fahrgastanzeige im Originalbild gemessen.",
+  "route_changes": {
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "before": {
+        "line": "624",
+        "status": "default"
+      },
+      "after": {
+        "line": "624",
+        "status": "estimated",
+        "colors": [
+          "#202220",
+          "#98A24D"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_route_assigned_vehicle_destination_display_estimate",
+        "operator": "7017",
+        "mode": "700",
+        "line": "624",
+        "route_id": "92-624-j27-1",
+        "url": "https://waespi-reisen.ch/images/flotte/postauto.jpg",
+        "document_sha256": "41a59403633df991016ba1de47bfc5108f91422af42abc3d3dbf6915ee71c2f7",
+        "concession_holder_in_local_timetable": "Gemeinde Eschenbach",
+        "actual_carrier_in_local_timetable": "Firma Waespi, Betzikon",
+        "public_carrier_identity": {
+          "legal_page": "https://waespi-reisen.ch/index.php/impressum",
+          "document_sha256": "45f627d0bc73f16dcd97a823e164bc86423f58bb153a71e448b3d92a565efc4e",
+          "name_in_legal_notice": "WAESPI-REISEN Transporte GmbH",
+          "matching_location": "Betzikon, St. Gallenkappel",
+          "operator_phone_matches_local_timetable": true
+        },
+        "fleet": {
+          "source": "https://waespi-reisen.ch/index.php/carreisen/flotte",
+          "document_sha256": "1909f022d7166fc5665a73ef8f2681932a98073e9c9d08611f8e74699a48a0bd",
+          "vehicle_caption": "PostautoIm Einsatz für Linienbus St. Gallenkappel - Oberricken",
+          "explicit_own_route_assignment": true
+        },
+        "school_schedule": {
+          "source": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+          "document_sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1",
+          "scope": "Schuljahr 2026/27"
+        },
+        "current_national_schedule": "https://widgets.oev-info.ch/publikation/jahresfpl/80.624.pdf",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 254
+        },
+        "checked_trip_examples": [
+          {
+            "route": "92-624-j27-1",
+            "agency": "7017",
+            "label": "624",
+            "mode": "700",
+            "station": "St. Gallenkappel, Holz",
+            "station_id": "Parentch:1:sloid:94375",
+            "departure": "2026-12-28T06:30:00+01:00",
+            "trip": ".ojp-92-624.1.TA.2.j27",
+            "course": "62401",
+            "direction": "0",
+            "destination": "Walde SG, Oberricken",
+            "stops": [
+              "St. Gallenkappel, Holz",
+              "St. Gallenkappel, Lindenbächli",
+              "Rüeterswil, Käserei",
+              "Rüeterswil, Dorf",
+              "Walde SG, Widen",
+              "Walde SG, Dorf",
+              "Walde SG, Rütihalde",
+              "Walde SG, Oberricken"
+            ],
+            "station_didok": "8594375",
+            "destination_didok": "8594382",
+            "sbb_url": "https://www.sbb.ch/de?stops=St.+Gallenkappel%2C+Holz_I8594375~Walde+SG%2C+Oberricken_I8594382&day=2026-12-28&time=06_27&moment=dep"
+          },
+          {
+            "route": "92-624-j27-1",
+            "agency": "7017",
+            "label": "624",
+            "mode": "700",
+            "station": "Walde SG, Oberricken",
+            "station_id": "Parentch:1:sloid:94382",
+            "departure": "2026-12-28T06:42:00+01:00",
+            "trip": ".ojp-92-624.1.TA.13.j27",
+            "course": "62402",
+            "direction": "1",
+            "destination": "St. Gallenkappel, Schule",
+            "stops": [
+              "Walde SG, Oberricken",
+              "Walde SG, Rütihalde",
+              "Walde SG, Dorf",
+              "Walde SG, Widen",
+              "Rüeterswil, Dorf",
+              "Rüeterswil, Käserei",
+              "St. Gallenkappel, Lindenbächli",
+              "St. Gallenkappel, Holz"
+            ],
+            "station_didok": "8594382",
+            "destination_didok": "8594374",
+            "sbb_url": "https://www.sbb.ch/de?stops=Walde+SG%2C+Oberricken_I8594382~St.+Gallenkappel%2C+Schule_I8594374&day=2026-12-28&time=06_39&moment=dep"
+          }
+        ],
+        "placement": {
+          "displayed_text": "Ortsbus",
+          "original_dimensions": [
+            3161,
+            2371
+          ],
+          "photo_file_date_tag": "2016:05:01",
+          "original_color_sampling": {
+            "led_characters": {
+              "pixel_boundaries": [
+                560,
+                525,
+                1094,
+                660
+              ],
+              "qualified_pixels": 22924,
+              "median": "#98A24D",
+              "sample_top_values": [
+                [
+                  "#ABB650",
+                  23
+                ],
+                [
+                  "#9AA443",
+                  23
+                ],
+                [
+                  "#A8B34D",
+                  22
+                ],
+                [
+                  "#A9B44C",
+                  22
+                ],
+                [
+                  "#A4AF49",
+                  21
+                ],
+                [
+                  "#AAB54D",
+                  21
+                ],
+                [
+                  "#98A23F",
+                  21
+                ]
+              ]
+            },
+            "dark_display_above_characters": {
+              "pixel_boundaries": [
+                700,
+                455,
+                1030,
+                507
+              ],
+              "qualified_pixels": 204,
+              "median": "#3F4543",
+              "sample_top_values": [
+                [
+                  "#404646",
+                  13
+                ],
+                [
+                  "#414747",
+                  13
+                ],
+                [
+                  "#414743",
+                  10
+                ],
+                [
+                  "#3F4447",
+                  8
+                ],
+                [
+                  "#3E4444",
+                  7
+                ],
+                [
+                  "#3E4742",
+                  7
+                ],
+                [
+                  "#414544",
+                  7
+                ]
+              ]
+            },
+            "dark_immediately_below_characters": {
+              "pixel_boundaries": [
+                570,
+                670,
+                1045,
+                699
+              ],
+              "qualified_pixels": 11993,
+              "median": "#202220",
+              "sample_top_values": [
+                [
+                  "#191B18",
+                  298
+                ],
+                [
+                  "#1A1C19",
+                  274
+                ],
+                [
+                  "#181A17",
+                  272
+                ],
+                [
+                  "#1B1D1C",
+                  258
+                ],
+                [
+                  "#1C1E1B",
+                  248
+                ],
+                [
+                  "#1B1D1A",
+                  232
+                ],
+                [
+                  "#1A1C1B",
+                  223
+                ]
+              ]
+            }
+          }
+        },
+        "method": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen."
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1034 @@
+{
+  "checked_at": "2026-12-26T18:02:49+01:00",
+  "review_commit": "4bbfebfbe3b877a342eb287f5ccb317e86a11feb",
+  "report_scope": "Archivierter Originalaushang im Abgleich mit dem gültigen GTFS-Fahrplan 2027.",
+  "source_archive": {
+    "archive_capture": "20260118004055",
+    "archived_original": "https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+    "archive_replay_url": "https://web.archive.org/web/20260118004055id_/https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+    "index_content_digest": "AX65WZQHX7R6ZMTYXZQ52GZISIFQ7V7W",
+    "http_status": 200,
+    "final_url": "https://web.archive.org/web/20260118004055id_/https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+    "declared_type": "image/png",
+    "sha256": "eb25b1e8f9347ebee5639790ece22f53a5c8bdf924f3cf39bcac4ccfe9fc97cb",
+    "sha1_base32": "AX65WZQHX7R6ZMTYXZQ52GZISIFQ7V7W",
+    "byte_count": 143889,
+    "dimensions": [
+      740,
+      1060
+    ]
+  },
+  "archive_source_index": {
+    "checked_at": "2026-12-26T17:59:38+01:00",
+    "results": {
+      "internet_archive_city_announcement": {
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.frauenfeld.ch%2F%2A&from=2018&to=2026&filter=statuscode%3A200&filter=original%3A.%2A%5BBb%5Dechteli.%2A&output=json&collapse=urlkey&limit=30&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest",
+        "status": 200,
+        "index_sha256": "eb948ad90a807eeb6fc7efb136be31c9f7b00d47a768f0a01a931631340b53ae",
+        "matches": [
+          [
+            "20260118004055",
+            "https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+            "image/png",
+            "200",
+            "AX65WZQHX7R6ZMTYXZQ52GZISIFQ7V7W"
+          ]
+        ]
+      },
+      "common_crawl_city_2020": {
+        "url": "https://index.commoncrawl.org/CC-MAIN-2020-05-index?url=frauenfeld.ch&matchType=domain&filter=~url%3A.%2A%5BBb%5Dechteli.%2A&output=json&filter=status%3A200&pageSize=1",
+        "error": "HTTP Error 504: Gateway Timeout"
+      },
+      "common_crawl_city_2019": {
+        "url": "https://index.commoncrawl.org/CC-MAIN-2019-09-index?url=frauenfeld.ch&matchType=domain&filter=~url%3A.%2A%5BBb%5Dechteli.%2A&output=json&filter=status%3A200&pageSize=1",
+        "error": "HTTP Error 504: Gateway Timeout"
+      }
+    }
+  },
+  "prior_route_identification": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+  "historical_stop_occurrences_and_current_matches": [
+    {
+      "position": 1,
+      "archive_label": "Bahnhof",
+      "current_gtfs_label": "Bahnhof",
+      "DIDOK": "8573375",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 2,
+      "archive_label": "Postkreisel (Pöstli)",
+      "current_gtfs_label": "Swiss Champion",
+      "DIDOK": "8513101",
+      "name_role": "historical_station_name"
+    },
+    {
+      "position": 3,
+      "archive_label": "Schlosspark",
+      "current_gtfs_label": "Schlosspark",
+      "DIDOK": "8573303",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 4,
+      "archive_label": "Ochsen",
+      "current_gtfs_label": "Ochsen",
+      "DIDOK": "8578813",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 5,
+      "archive_label": "Alterszentrum Park",
+      "current_gtfs_label": "Alterszentrum Park",
+      "DIDOK": "8582494",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 6,
+      "archive_label": "Talbach",
+      "current_gtfs_label": "Talbach",
+      "DIDOK": "8573305",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 7,
+      "archive_label": "Westfeld",
+      "current_gtfs_label": "Westfeld",
+      "DIDOK": "8594767",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 8,
+      "archive_label": "Oberwiesen",
+      "current_gtfs_label": "Oberwiesen",
+      "DIDOK": "8594747",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 9,
+      "archive_label": "Burgerholz",
+      "current_gtfs_label": "Burgerholz",
+      "DIDOK": "8583325",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 10,
+      "archive_label": "Sonnenhofstrasse",
+      "current_gtfs_label": "Sonnenhofstrasse",
+      "DIDOK": "8594757",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 11,
+      "archive_label": "Sonnmatt",
+      "current_gtfs_label": "Sonnmatt",
+      "DIDOK": "8573314",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 12,
+      "archive_label": "Neuhofstrasse",
+      "current_gtfs_label": "Neuhofstrasse",
+      "DIDOK": "8573313",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 13,
+      "archive_label": "Schaffhauserplatz",
+      "current_gtfs_label": "Schaffhauserplatz",
+      "DIDOK": "8506901",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 14,
+      "archive_label": "Eisenwerk",
+      "current_gtfs_label": "Eisenwerk",
+      "DIDOK": "8583328",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 15,
+      "archive_label": "Neue Schule",
+      "current_gtfs_label": "Neue Schule",
+      "DIDOK": "8594742",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 16,
+      "archive_label": "Jugendmusikschule",
+      "current_gtfs_label": "Jugendmusikschule",
+      "DIDOK": "8573312",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 17,
+      "archive_label": "Zeughausstrasse",
+      "current_gtfs_label": "Zeughausstrasse",
+      "DIDOK": "8513060",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 18,
+      "archive_label": "Kehlhof",
+      "current_gtfs_label": "Kehlhof",
+      "DIDOK": "8594734",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 19,
+      "archive_label": "Zielweg",
+      "current_gtfs_label": "Zielweg",
+      "DIDOK": "8594770",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 20,
+      "archive_label": "Wellhauserweg",
+      "current_gtfs_label": "Wellhauserweg",
+      "DIDOK": "8594766",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 21,
+      "archive_label": "Oststrasse",
+      "current_gtfs_label": "Oststrasse",
+      "DIDOK": "8594749",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 22,
+      "archive_label": "Im Moos",
+      "current_gtfs_label": "Im Moos",
+      "DIDOK": "8583338",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 23,
+      "archive_label": "Speerstrasse",
+      "current_gtfs_label": "Speerstrasse",
+      "DIDOK": "8595451",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 24,
+      "archive_label": "Schulhaus Langdorf (Oberkirchstr.)",
+      "current_gtfs_label": "Oberkirchstrasse",
+      "DIDOK": "8594746",
+      "name_role": "historical_station_name"
+    },
+    {
+      "position": 25,
+      "archive_label": "Thundorferstrasse",
+      "current_gtfs_label": "Thundorferstrasse",
+      "DIDOK": "8573359",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 26,
+      "archive_label": "Rosenbergstrasse",
+      "current_gtfs_label": "Rosenbergstrasse",
+      "DIDOK": "8573364",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 27,
+      "archive_label": "General-Weber-Strasse",
+      "current_gtfs_label": "General-Weber-Str.",
+      "DIDOK": "8583333",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 28,
+      "archive_label": "Kantonsspital",
+      "current_gtfs_label": "Kantonsspital",
+      "DIDOK": "8506870",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 29,
+      "archive_label": "Zeughausstrasse",
+      "current_gtfs_label": "Zeughausstrasse",
+      "DIDOK": "8513060",
+      "name_role": "same_station_name"
+    },
+    {
+      "position": 30,
+      "archive_label": "Bahnhof",
+      "current_gtfs_label": "Bahnhof",
+      "DIDOK": "8573375",
+      "name_role": "same_station_name"
+    }
+  ],
+  "printed_stop_times_and_current_planned_times": [
+    {
+      "position": 1,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:25",
+      "current_gtfs_clock": "22:25:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "22:55",
+      "current_gtfs_clock": "22:55:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:30",
+      "current_gtfs_clock": "23:30:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:00",
+      "current_gtfs_clock": "24:00:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:30",
+      "current_gtfs_clock": "24:30:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:00",
+      "current_gtfs_clock": "25:00:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:30",
+      "current_gtfs_clock": "25:30:00",
+      "difference_min": 0
+    },
+    {
+      "position": 1,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:00",
+      "current_gtfs_clock": "26:00:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:26",
+      "current_gtfs_clock": "22:26:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "22:56",
+      "current_gtfs_clock": "22:56:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:31",
+      "current_gtfs_clock": "23:31:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:01",
+      "current_gtfs_clock": "24:01:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:31",
+      "current_gtfs_clock": "24:31:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:01",
+      "current_gtfs_clock": "25:01:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:31",
+      "current_gtfs_clock": "25:31:00",
+      "difference_min": 0
+    },
+    {
+      "position": 2,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:01",
+      "current_gtfs_clock": "26:01:00",
+      "difference_min": 0
+    },
+    {
+      "position": 13,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:33",
+      "current_gtfs_clock": "22:34:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "23:03",
+      "current_gtfs_clock": "23:04:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:38",
+      "current_gtfs_clock": "23:39:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:08",
+      "current_gtfs_clock": "24:09:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:38",
+      "current_gtfs_clock": "24:39:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:08",
+      "current_gtfs_clock": "25:09:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:38",
+      "current_gtfs_clock": "25:39:00",
+      "difference_min": 1
+    },
+    {
+      "position": 13,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:08",
+      "current_gtfs_clock": "26:09:00",
+      "difference_min": 1
+    },
+    {
+      "position": 17,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:39",
+      "current_gtfs_clock": "22:38:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "23:09",
+      "current_gtfs_clock": "23:08:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:44",
+      "current_gtfs_clock": "23:43:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:14",
+      "current_gtfs_clock": "24:13:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:44",
+      "current_gtfs_clock": "24:43:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:14",
+      "current_gtfs_clock": "25:13:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:44",
+      "current_gtfs_clock": "25:43:00",
+      "difference_min": -1
+    },
+    {
+      "position": 17,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:14",
+      "current_gtfs_clock": "26:13:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:44",
+      "current_gtfs_clock": "22:43:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "23:18",
+      "current_gtfs_clock": "23:13:00",
+      "difference_min": -5
+    },
+    {
+      "position": 24,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:49",
+      "current_gtfs_clock": "23:48:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:19",
+      "current_gtfs_clock": "24:18:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:49",
+      "current_gtfs_clock": "24:48:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:19",
+      "current_gtfs_clock": "25:18:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:49",
+      "current_gtfs_clock": "25:48:00",
+      "difference_min": -1
+    },
+    {
+      "position": 24,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:19",
+      "current_gtfs_clock": "26:18:00",
+      "difference_min": -1
+    },
+    {
+      "position": 29,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:50",
+      "current_gtfs_clock": "22:51:00",
+      "difference_min": 1
+    },
+    {
+      "position": 29,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "23:24",
+      "current_gtfs_clock": "23:21:00",
+      "difference_min": -3
+    },
+    {
+      "position": 29,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:55",
+      "current_gtfs_clock": "23:56:00",
+      "difference_min": 1
+    },
+    {
+      "position": 29,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:25",
+      "current_gtfs_clock": "24:26:00",
+      "difference_min": 1
+    },
+    {
+      "position": 29,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:55",
+      "current_gtfs_clock": "24:56:00",
+      "difference_min": 1
+    },
+    {
+      "position": 29,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:25",
+      "current_gtfs_clock": "25:26:00",
+      "difference_min": 1
+    },
+    {
+      "position": 29,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:55",
+      "current_gtfs_clock": "25:56:00",
+      "difference_min": 1
+    },
+    {
+      "position": 29,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:25",
+      "current_gtfs_clock": "26:26:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53900",
+      "gtfs_trip": ".ojp-92-820.1.TA.2.j27",
+      "archive_clock": "22:52",
+      "current_gtfs_clock": "22:53:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53902",
+      "gtfs_trip": ".ojp-92-820.1.TA.1.j27",
+      "archive_clock": "23:26",
+      "current_gtfs_clock": "23:23:00",
+      "difference_min": -3
+    },
+    {
+      "position": 30,
+      "course": "53904",
+      "gtfs_trip": ".ojp-92-820.1.TA.3.j27",
+      "archive_clock": "23:57",
+      "current_gtfs_clock": "23:58:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53906",
+      "gtfs_trip": ".ojp-92-820.1.TA.4.j27",
+      "archive_clock": "00:27",
+      "current_gtfs_clock": "24:28:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53908",
+      "gtfs_trip": ".ojp-92-820.1.TA.5.j27",
+      "archive_clock": "00:57",
+      "current_gtfs_clock": "24:58:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53910",
+      "gtfs_trip": ".ojp-92-820.1.TA.7.j27",
+      "archive_clock": "01:27",
+      "current_gtfs_clock": "25:28:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53912",
+      "gtfs_trip": ".ojp-92-820.1.TA.6.j27",
+      "archive_clock": "01:57",
+      "current_gtfs_clock": "25:58:00",
+      "difference_min": 1
+    },
+    {
+      "position": 30,
+      "course": "53914",
+      "gtfs_trip": ".ojp-92-820.1.TA.8.j27",
+      "archive_clock": "02:27",
+      "current_gtfs_clock": "26:28:00",
+      "difference_min": 1
+    }
+  ],
+  "same_origin_departures": 8,
+  "stop_times_matching_within_one_minute": 53,
+  "largest_stop_time_difference_minutes": 5,
+  "route_changes": {
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "before": {
+        "line": "820",
+        "status": "default"
+      },
+      "after": {
+        "line": "820",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20270118",
+          "last": "20270118",
+          "active_days": 1
+        },
+        "source_urls": []
+      },
+      "after_evidence": {
+        "type": "estimated_from_archived_official_special_service_timetable",
+        "url": "https://web.archive.org/web/20260118004055id_/https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+        "original_url": "https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+        "document_sha256": "eb25b1e8f9347ebee5639790ece22f53a5c8bdf924f3cf39bcac4ccfe9fc97cb",
+        "operator": "797",
+        "mode": "700",
+        "line": "820",
+        "route_id": "92-820-j27-1",
+        "placement": {
+          "printed_title": "Bushaltestelle Bechtelisnacht",
+          "printed_offer": "Sonderfahrplan",
+          "archived_at": "20260118004055",
+          "color_roles": {
+            "background": {
+              "rgb": "#FFFFFF",
+              "role": "Papier und Hintergrund des Sonderfahrplan-Titels"
+            },
+            "foreground": {
+              "rgb": "#231F20",
+              "role": "Schrift der Angebotsbezeichnung und der Halte im Sonderfahrplan"
+            },
+            "decoration": {
+              "rgb": "#EE1C25",
+              "role": "Unterstreichung, Gratis-Hinweis und Stadtbus-Wortmarke"
+            }
+          },
+          "image_color_regions": {
+            "service_title": {
+              "rectangle_pixels": [
+                45,
+                168,
+                570,
+                232
+              ],
+              "dominant_colors": [
+                [
+                  "#FFFFFF",
+                  16538
+                ],
+                [
+                  "#231F20",
+                  14680
+                ],
+                [
+                  "#DADADA",
+                  631
+                ],
+                [
+                  "#7B7A7A",
+                  479
+                ],
+                [
+                  "#B0AFAF",
+                  326
+                ],
+                [
+                  "#F6F6F6",
+                  110
+                ],
+                [
+                  "#413F3F",
+                  100
+                ],
+                [
+                  "#EDEDED",
+                  94
+                ]
+              ]
+            },
+            "clean_paper": {
+              "rectangle_pixels": [
+                53,
+                275,
+                470,
+                360
+              ],
+              "dominant_colors": [
+                [
+                  "#FFFFFF",
+                  35445
+                ]
+              ]
+            },
+            "dedicated_timetable_title": {
+              "rectangle_pixels": [
+                46,
+                371,
+                345,
+                407
+              ],
+              "dominant_colors": [
+                [
+                  "#FFFFFF",
+                  7441
+                ],
+                [
+                  "#231F20",
+                  2289
+                ],
+                [
+                  "#DADADA",
+                  200
+                ],
+                [
+                  "#B0AFAF",
+                  191
+                ],
+                [
+                  "#7B7A7A",
+                  181
+                ],
+                [
+                  "#F6F6F6",
+                  59
+                ],
+                [
+                  "#413F3F",
+                  50
+                ],
+                [
+                  "#C6C6C6",
+                  49
+                ]
+              ]
+            },
+            "first_stop_rows": {
+              "rectangle_pixels": [
+                48,
+                477,
+                317,
+                522
+              ],
+              "dominant_colors": [
+                [
+                  "#FFFFFF",
+                  10101
+                ],
+                [
+                  "#231F20",
+                  538
+                ],
+                [
+                  "#000000",
+                  133
+                ],
+                [
+                  "#AD5E23",
+                  46
+                ],
+                [
+                  "#000023",
+                  41
+                ],
+                [
+                  "#FFFFE2",
+                  35
+                ],
+                [
+                  "#5EADE2",
+                  34
+                ],
+                [
+                  "#CC8B40",
+                  33
+                ]
+              ]
+            },
+            "decorative_underline": {
+              "rectangle_pixels": [
+                47,
+                146,
+                594,
+                155
+              ],
+              "dominant_colors": [
+                [
+                  "#EE1C25",
+                  4923
+                ]
+              ]
+            },
+            "operator_logo": {
+              "rectangle_pixels": [
+                497,
+                951,
+                702,
+                987
+              ],
+              "dominant_colors": [
+                [
+                  "#FFFFFF",
+                  3837
+                ],
+                [
+                  "#EE1C25",
+                  2709
+                ],
+                [
+                  "#F7AFB0",
+                  153
+                ],
+                [
+                  "#F2797B",
+                  149
+                ],
+                [
+                  "#FBDADA",
+                  131
+                ],
+                [
+                  "#EF3D42",
+                  54
+                ],
+                [
+                  "#FEF6F6",
+                  43
+                ],
+                [
+                  "#F9C5C6",
+                  42
+                ]
+              ]
+            }
+          },
+          "matched_hold_occurrences": 30,
+          "matched_origin_departures": 8
+        },
+        "service_days": {
+          "first": "20270118",
+          "last": "20270118",
+          "active_days": 1
+        },
+        "method": "Der archivierte Originalaushang der Stadt Frauenfeld und der aktuelle GTFS-Rundkurs stimmen bei 30 geordneten Haltepositionen und acht Abfahrten ab Bahnhof überein. Zwei historische Haltebezeichnungen wurden auf die heutigen Bezeichnungen abgebildet. Weiss und Dunkelgrau entsprechen der Schriftfläche der offiziellen Angebotsdarstellung. Rote Linien und das Gratis-Feld sind eigenständige Layout-Elemente. Die Farben sind als Schätzung erfasst, bis ein aktuelles eigenes Zeichen für 820 vorliegt.",
+        "review_record": "docs/line-color-audits/2026-12-26-frauenfeld-official-bechtelisnacht-archive-and-route-style.json"
+      }
+    }
+  },
+  "weekly_confirmed": 297,
+  "new_confirmed_colours": 0,
+  "open_cases": 46,
+  "open_variants": 47,
+  "verification": {
+    "repository_tests_passed": 52,
+    "syntax_checks_passed": true,
+    "lookups_checked_per_app": 4734,
+    "catalogue_mismatches": 0,
+    "exact_scheduled_courses_per_app": 8,
+    "public_standard_future_samples": [
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8573375&datetime=2027-01-18+22%3A24&limit=12",
+        "query": "2027-01-18 22:24",
+        "response_sha256": "5b70864d5c0658fc428ae36a031cf68472529f8c26a73981a17f509f4091f567",
+        "service_date": "2027-01-18",
+        "trip": ".ojp-92-820.1.TA.2.j27",
+        "plan_departure": "2027-01-18T22:25:00+0100",
+        "operator": "SBF",
+        "standard": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "ojp_local_fixture": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      {
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8573375&datetime=2027-01-19+01%3A59&limit=12",
+        "query": "2027-01-19 01:59",
+        "response_sha256": "7988bd223050ead8848831c1269392fdecfe5668b7c7796f6d6e648bc9e15edc",
+        "service_date": "2027-01-18",
+        "trip": ".ojp-92-820.1.TA.8.j27",
+        "plan_departure": "2027-01-19T02:00:00+0100",
+        "operator": "SBF",
+        "standard": [
+          "#FFFFFF",
+          "#231F20"
+        ],
+        "ojp_local_fixture": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      }
+    ],
+    "ojp_method": "Lokale Testantworten mit den amtlichen Fahrtkennungen."
+  }
+}

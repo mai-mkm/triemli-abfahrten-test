@@ -1,0 +1,223 @@
+{
+  "checked_at": "2026-12-26T10:40:50+01:00",
+  "base_commit": "3bcc43837389d23ce6e51a145c769684c2857cdd",
+  "review": "Die tatsächliche Betriebszuordnung, veröffentlichte Fahrzeugbilder, Buchungsapp-Beispiele und die physisch installierten Haltestellenaushänge prüfen.",
+  "open_cases": 46,
+  "open_variants": 47,
+  "weekly_confirmed": 298,
+  "new_verified_line_palettes": 0,
+  "case_evidence": {
+    "92-391-A-j27-1": {
+      "route": "92-391-A-j27-1",
+      "scheduled_operator_id": "3205",
+      "scheduled_operator": "Verein Bus alpin",
+      "published_operating_contractor": "Risicar GmbH",
+      "mode": "700",
+      "public_service": "Bus alpin Lütholdsmatt",
+      "line": "391",
+      "status": "estimated",
+      "display_colors": [
+        "#FEE59D",
+        "#07929B"
+      ],
+      "original_operator_document": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/Bus_Alpin_210x148mm_web.pdf",
+        "sha256": "c08437152ca90117a3d907bca15e9a13e82f4c5d33e194364bf77dfa97c0682a",
+        "matches": [
+          {
+            "page": 1,
+            "text": "Der Rufbus mit App"
+          },
+          {
+            "page": 1,
+            "text": "Obwaldner Kantonalbank, Mobiliar Versicherung und der Betreiber Risicar GmbH"
+          },
+          {
+            "page": 1,
+            "text": "Infos & Fahrplan"
+          },
+          {
+            "page": 2,
+            "text": "Fahrplan Bus alpin"
+          },
+          {
+            "page": 2,
+            "text": "Fahrplan"
+          },
+          {
+            "page": 2,
+            "text": "Reservation"
+          },
+          {
+            "page": 2,
+            "text": "Bus alpin App"
+          },
+          {
+            "page": 2,
+            "text": "Telefonische Reservation"
+          },
+          {
+            "page": 2,
+            "text": "Ausser-Fahrplanmässige Fahrten auf"
+          }
+        ]
+      },
+      "annual_reference": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.391.pdf",
+        "sha256": "f838692c88a76b6601990603c9491950577994026e708b233c9952dbdb0ef117",
+        "matches": [
+          {
+            "page": 1,
+            "text": "FAHRPLANJAHR 2027"
+          },
+          {
+            "page": 1,
+            "text": "Reservation per Bus-alpin-App oder Bus-alpin-Website"
+          },
+          {
+            "page": 1,
+            "text": "Reservationspflicht für alle Kurse - Voranmeldung bis 1"
+          },
+          {
+            "page": 1,
+            "text": "AUSSER-FAHRPLANMÄSSIGE Fahrten: Bus für"
+          },
+          {
+            "page": 1,
+            "text": "Verein Bus alpin"
+          }
+        ]
+      },
+      "booking_welcome": {
+        "url": "https://buchen.busalpin.ch/welcome",
+        "description": [
+          "Erstellen Sie ein Benutzerkonto oder melden Sie sich an, um eine Fahrt zu buchen."
+        ],
+        "sha256": "a6d52f3c8bfa1f5e2f3dfe524fc82783bf61ac8175524d56dc6e3517ce68d33d"
+      },
+      "vendor_pages": [
+        {
+          "source": "https://www.risicar.ch/referenzen",
+          "sha256": "7d7a25bc4cbda35e9659d6592786a1d8edcafe1cb664e6ccbb207040fc2441eb",
+          "title": "Zufriedene Kunden — Risicar - neues erfahren"
+        },
+        {
+          "source": "https://www.risicar.ch/flotte",
+          "sha256": "6e30de0ed4124825992892d987df4f666a656c78781c79477d60974208c2c412",
+          "title": "Unsere Flotte — Risicar - neues erfahren"
+        },
+        {
+          "source": "https://www.risicar.ch/dienstleistungen",
+          "sha256": "c7d0aa848ed605d2feb6886843df0a1c85188a1018896e431d3a2741329ebdbd",
+          "title": "Dienstleistungen — Risicar - neues erfahren"
+        }
+      ],
+      "inspected_vendor_images": [
+        {
+          "page": "https://www.risicar.ch/referenzen",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/028910b2-4da8-4a3a-95fd-87638210dfb8/Bildschirmfoto+2023-12-22+um+08.54.29.png",
+          "sha256": "3fca35435b0797f1a22fb7b84d33b0d1f9d7aa7e195bd4ed1096e45f40e5bb56",
+          "native_size": [
+            1232,
+            1238
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/referenzen",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/728c13d6-8bb7-4b2b-8010-ecb04fab5cb5/Bus+53+im+Nebel.jpg",
+          "sha256": "c23f7d933288df3e10b687543fed7b956b379c89dc2ec53341336080facaa775",
+          "native_size": [
+            960,
+            1280
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/referenzen",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/24f2489f-b2f9-48cc-8671-78fd596ad722/52+Bobb-Bahn+Kopie.jpg",
+          "sha256": "846f3f08083c31fbe63a81c31095d4fe28da5afe2757684c7f30c7d5d317525b",
+          "native_size": [
+            2500,
+            1875
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/flotte",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/5cb75b17-6664-4318-9fc3-5c9b9beb620d/Bea_Risicar_DSC_5676.jpg",
+          "sha256": "66b5ed8ec7a05f34d6cc16408c76281a7f0127b3e842db7da9be2b3469158c78",
+          "native_size": [
+            2362,
+            988
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/flotte",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/8198e539-999e-4b87-ad68-36967eb93e8e/bea_Risicar_DSC_5666.jpg",
+          "sha256": "aba5f3b7ee22a37cb7b0ff3c3487242aceb2709d7bb5ea0332748b74f33159a1",
+          "native_size": [
+            2362,
+            1575
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/flotte",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/32b48ca9-45f8-4eb5-91a8-019dd887045b/Bea_Risicar_DSC_5744.jpg",
+          "sha256": "488a02a769834d679ddcf72252be2f8721507206698fecb65a23ae0d170feb85",
+          "native_size": [
+            2362,
+            1575
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/flotte",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/93e25674-5168-4cfd-a98c-fcca2ffc7327/bea_Risicar_DSC_5721.jpg",
+          "sha256": "ff2fc8aa48b56ff7488321c27d3026fbf32792dc039a6c504df54eb6867cff00",
+          "native_size": [
+            2362,
+            1575
+          ]
+        },
+        {
+          "page": "https://www.risicar.ch/flotte",
+          "url": "https://images.squarespace-cdn.com/content/v1/642d62fd6a725d2152eb52e0/6fed7741-eacc-4025-b39c-d4960e3d047f/Bea_Risicar_DSC_5682.jpg",
+          "sha256": "5a1d48add51531459a946e13ec4fc2926602f74010d7cff0fd432b371bf5b9ec",
+          "native_size": [
+            2362,
+            1575
+          ]
+        }
+      ],
+      "public_booking_app_example": {
+        "url": "https://play.google.com/store/apps/details?id=com.ioki.busalpin",
+        "route": "Vrin, Posta – Vrin, Puzzatsch",
+        "example_image": "https://play-lh.googleusercontent.com/YPqyOiLhCMds0IBqB4bqSQxFxXYaORM3kTq52Rwc8OKLkJyA8gg7j413ZS7AjdH9ShquFS3ntO8aIwamkPeqHA=w1052-h592",
+        "example_image_sha256": "ecad16215f474225dd3f1005165cc46ee11e713f2ce676866822e757350ec0f8",
+        "finding": "Die gezeigte Route führt nach Vrin. Die farbigen Bedienelemente und die nummernlose Kartenlinie sind keine direkte Quelle für die Linie 391."
+      },
+      "finding": "Der mit dem amtlichen Kursweg übereinstimmende Anbieterflyer nennt Risicar GmbH als ausführenden Betrieb. Die öffentliche Flotten- und Referenzgalerie zeigt verschiedene Fahrzeuge ohne belegte Zuweisung zum Lütholdsmatt-Kurs. Die öffentlichen App-Bilder führen das Beispiel Vrin. Türkis auf Hellgelb bleibt die Schätzung aus dem exakt bezeichneten Lütholdsmatt-Fahrplantitel."
+    },
+    "92-540-A-j27-1": {
+      "route": "92-540-A-j27-1",
+      "scheduled_operator_id": "636",
+      "operator": "Ernst Marti AG",
+      "mode": "700",
+      "public_service": "Bürgerbus Kallnach–Niederried–Golaten–Kerzers",
+      "line": "540",
+      "status": "estimated",
+      "original_stop_document": {
+        "url": "https://kallnach.ch/assets/uploads/Dokumente/Haltestellen-mit-Tafeln.pdf",
+        "sha256": "77b9b9f3241b8e9dd76398440799f6a4217e892db77bf9988b9994f0df64a1c4",
+        "bytes": 1104753,
+        "photos_reviewed": 7,
+        "strongest_photo": {
+          "name": "kallnach-original-stop-panels-page-3-image-2.jpeg",
+          "size": [
+            685,
+            951
+          ],
+          "sha256": "742b7e13ade38a5ccd5ec6af9059c0a8ccb91517689b572f5dafa4b258904b69"
+        }
+      },
+      "finding": "Die amtlichen Originalaufnahmen der eingerichteten Haltestellen, insbesondere Niederried Dorf, zeigen den jeweiligen Haltestellennamen, das Kallnacher Wappen und den Marti-Schriftzug. Die Tabelle ist ein gesonderter Aushang. Eine eigenständige nummerierte Linienplakette lässt sich auch in der Originalauflösung nicht belegen. Hellblau mit dunklem Blau aus dem aktuellen Fahrgastflyer bleibt die Schätzung; die technische Netzgrafik zeichnet die Verbindung rot."
+    }
+  }
+}

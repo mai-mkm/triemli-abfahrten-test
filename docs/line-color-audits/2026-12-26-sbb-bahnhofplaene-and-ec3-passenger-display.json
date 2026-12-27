@@ -1,0 +1,187 @@
+{
+  "checked_at": "2026-12-26T10:25:20+01:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "baseline_commit": "e1107c622508fa45156bc0bd9c6c196c10b95511",
+  "scope": "Öffentliche SBB-Fahrplanauskunft und gerenderte Originalaushänge mit den amtlichen Fahrten verglichen. Allgemeine Ersatzverkehrszeichen, konkrete Linienplaketten und Betriebsgültigkeit getrennt dokumentiert.",
+  "transport_poster_catalogue": [
+    {
+      "url": "https://data.sbb.ch/api/explore/v2.1/catalog/datasets/haltestelle-karte-trafimage/records?limit=100&offset=0&select=name_bahnhof%2Cbezeichnung_offiziell%2Cdidok_nr%2Curl_format_a4%2Curl_oev_plakat%2Cplan_owner",
+      "sha256": "309667d740377daac52cc9a3a3b72b85845d0fcd3c9c78f2e96bf0af10d64a2f",
+      "total_count": 63
+    }
+  ],
+  "verified_rendered_posters": [
+    {
+      "name_bahnhof": "Sargans",
+      "plan_owner": "SBB",
+      "url_oev_plakat": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-sargans-plakat.pdf"
+    },
+    {
+      "name_bahnhof": "Frauenfeld",
+      "plan_owner": "SBB",
+      "url_oev_plakat": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-frauenfeld-plakat.pdf"
+    },
+    {
+      "name_bahnhof": "Martigny",
+      "plan_owner": "SBB",
+      "url_oev_plakat": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-martigny-plakat.pdf"
+    }
+  ],
+  "published_trip_or_map_checks": {
+    "91-3-S-j27-1": {
+      "status": "estimated",
+      "recorded_palette": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "finding": "Die Online-Auskunft zeigt Kurs 30459 als EC 3 von Zürich HB nach Basel SBB (19.59–20.52, Gleis 13). Das angeforderte EC-3-Symbol hat weder Zeichenfläche noch SVG-Farbfüllungen. Die kontrollierten IR-37-, IR-36- sowie IC-3-Zeichen desselben Resultats werden dagegen mit 59 × 20 Pixeln in Rot und Weiss gerendert. Damit bleibt die CI-Farbe für den konkreten EC 3 eine Schätzung.",
+      "source": "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Basel+SBB_I8500010&day=2027-01-03&time=19_56&moment=dep",
+      "glyphs": {
+        "ec-3": {
+          "width": 0,
+          "height": 0,
+          "svg_fills": []
+        },
+        "ir-37": {
+          "width": 59,
+          "height": 20,
+          "svg_fills": [
+            "none",
+            "#EB0000",
+            "#FFFFFF"
+          ]
+        },
+        "ic-3": {
+          "width": 59,
+          "height": 20,
+          "svg_fills": [
+            "none",
+            "#EB0000",
+            "#FFFFFF"
+          ]
+        }
+      }
+    },
+    "92-435-A-j27-1": {
+      "status": "estimated",
+      "finding": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
+      "station_poster": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-sargans-plakat.pdf",
+      "official_course_control": [
+        {
+          "course": "51435",
+          "departure": "2026-12-26T07:44:00+01:00",
+          "station": "Heiligkreuz (Mels), Untergasse",
+          "destination": "Wangs, Talstation Pizolbahn",
+          "stops": [
+            "Heiligkreuz (Mels), Untergasse",
+            "Plons (Mels), Kaserne",
+            "Mels, Bahnhof",
+            "Mels, Bahnhofstrasse",
+            "Mels, Verrucano",
+            "Mels, Huob",
+            "Wangs, Talstation Pizolbahn"
+          ]
+        },
+        {
+          "course": "51436",
+          "departure": "2026-12-26T08:02:00+01:00",
+          "station": "Wangs, Talstation Pizolbahn",
+          "destination": "Heiligkreuz (Mels), Untergasse",
+          "stops": [
+            "Wangs, Talstation Pizolbahn",
+            "Heiligkreuz (Mels), Staatsstr.",
+            "Heiligkreuz (Mels), Untergasse"
+          ]
+        }
+      ]
+    },
+    "92-820-j27-1": {
+      "status": "default",
+      "finding": "Der Originalaushang Frauenfeld zeigt reguläre Stadtbusfarben zum Beispiel für 801 bis 805 und eine allgemeine orange EV-Plakette bei «Extrafahrten». In den dargestellten Buskanten findet sich keine Plakette 820. Die konkrete 820 vom 18. Januar wird im Fahrplan als B, unter anderem mit Halt Swiss Champion, geführt. Die allgemeine Markierung liefert keine eindeutige Zuordnung zur 820.",
+      "station_poster": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-frauenfeld-plakat.pdf",
+      "official_course_control": [
+        {
+          "course": "53900",
+          "departure": "2027-01-18T22:25:00+01:00",
+          "station": "Frauenfeld, Bahnhof",
+          "destination": "Frauenfeld, Bahnhof",
+          "stops": [
+            "Frauenfeld, Bahnhof",
+            "Frauenfeld, Swiss Champion",
+            "Frauenfeld, Schaffhauserplatz",
+            "Frauenfeld, Zeughausstrasse",
+            "Frauenfeld, Oberkirchstrasse",
+            "Frauenfeld, Zeughausstrasse",
+            "Frauenfeld, Bahnhof"
+          ]
+        }
+      ]
+    },
+    "92-EV3-V-j27-1": {
+      "status": "estimated",
+      "finding": "Die orange EV-Plakette am Perron Martigny belegt die generische Kennzeichnung für Ersatzverkehr. Die konkrete EV3 bedient Le Trétien–Les Marécottes und hält gemäss 2027er Kursprofil nicht in Martigny. Ihre eigene Linienplakette bleibt offen.",
+      "station_poster": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-martigny-plakat.pdf",
+      "official_course_control": [
+        {
+          "course": "326201",
+          "departure": "2027-10-04T05:21:00+02:00",
+          "station": "Le Trétien, entrée du village",
+          "destination": "Les Marécottes, gare",
+          "stops": [
+            "Le Trétien, entrée du village",
+            "La Médettaz, camping",
+            "Les Marécottes, gare"
+          ]
+        },
+        {
+          "course": "326200",
+          "departure": "2027-10-04T06:00:00+02:00",
+          "station": "Les Marécottes, gare",
+          "destination": "Le Trétien, entrée du village",
+          "stops": [
+            "Les Marécottes, gare",
+            "La Médettaz, camping",
+            "Le Trétien, entrée du village"
+          ]
+        }
+      ]
+    },
+    "92-A0C-D-j27-1": {
+      "status": "estimated",
+      "finding": "Der offizielle Bahnhofsaushang Martigny zeigt am betreffenden Bahnhof ein generisches orangefarbenes EV-Zeichen neben den gesonderten Zeichen 311 und N. Das stützt das bisherige Orange mit schwarzer Schrift. Die Linie EV4 ist im Jahresfahrplan erst für Oktober 2027 erfasst. Der Aushang nennt diese Nummer und den Zeitraum nicht.",
+      "station_poster": "https://www.sbb.ch/content/dam/infrastruktur/trafimage/bahnhofplaene/plan-martigny-plakat.pdf",
+      "official_course_control": [
+        {
+          "course": "426201",
+          "departure": "2027-10-04T05:12:00+02:00",
+          "station": "Finhaut, gare",
+          "destination": "Martigny, gare",
+          "stops": [
+            "Finhaut, gare",
+            "Martigny, gare"
+          ]
+        },
+        {
+          "course": "426200",
+          "departure": "2027-10-04T05:40:00+02:00",
+          "station": "Martigny, gare",
+          "destination": "Le Châtelard VS, Frontière",
+          "stops": [
+            "Martigny, gare",
+            "Finhaut, gare",
+            "Le Châtelard VS, gare",
+            "Le Châtelard VS, Frontière"
+          ]
+        }
+      ]
+    }
+  },
+  "summary": {
+    "cases_with_additional_evidence": 5,
+    "confirmed_color_cases": 0,
+    "color_records_changed": 0,
+    "open_cases": 46,
+    "open_variants": 47,
+    "weekly_confirmed": 298
+  }
+}

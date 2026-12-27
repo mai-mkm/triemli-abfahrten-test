@@ -1,0 +1,326 @@
+{
+  "checked_at": "2026-12-27T06:33:54+01:00",
+  "independent_sources": [
+    "Transport-API der Standard-App",
+    "SBB-Fahrplanauskunft",
+    "Search.ch",
+    "öffentlicher öV-Plus-Monitor"
+  ],
+  "native_monitor": {
+    "source": "https://freemonitor.oevplus.ch/monitor?showPlatform=false&stations=%5B%7B%22stationId%22%3A%228502286%22%7D%5D",
+    "checked_at": "2026-12-27T05:30:49.003Z",
+    "completed_at": "2026-12-27T05:30:53.775Z",
+    "http_status": 200
+  },
+  "same_time_scheduled_course_checks": [
+    {
+      "route": "92-619-j27-1",
+      "course": "19702",
+      "departure": "2026-12-27T06:33:00+01:00",
+      "from": "Unterägeri, Zentrum",
+      "destination": "Unterägeri, Chlösterli",
+      "public_standard_record": {
+        "gtfs_trip": ".ojp-92-619.1.TA.14.j27",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-27+06%3A31&limit=28",
+        "http_status": 200,
+        "checked_at": "2026-12-27T06:27:00+01:00",
+        "response_sha256": "4ec53205864216f65f9b70e47b7ddfecec6312ed9effff32718029a43cbc9bed",
+        "matching_rows": [
+          {
+            "name": "019702",
+            "number": "619",
+            "operator": "ZVB",
+            "category": "B",
+            "to": "Unterägeri, Chlösterli",
+            "service": {
+              "id": ".ojp-92-619.1.TA.14.j27",
+              "date": "2026-12-27"
+            },
+            "stop": {
+              "departure": "2026-12-27T06:33:00+0100",
+              "station": {
+                "id": "8502286",
+                "name": "Unterägeri, Zentrum",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.137631,
+                  "y": 8.581804
+                },
+                "distance": null
+              },
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              }
+            }
+          }
+        ]
+      },
+      "public_sbb_record": {
+        "route": "92-619-j27-1",
+        "course": "19702",
+        "source": "https://www.sbb.ch/de?stops=Unter%C3%A4geri%2C+Zentrum_I8502286~Unter%C3%A4geri%2C+Chl%C3%B6sterli_I8595727&day=2026-12-27&time=06_30&moment=dep",
+        "target_departure": "2026-12-27T06:33:00+01:00",
+        "current_exact_match": true,
+        "public_departure": "2026-12-27T06:33:00+01:00",
+        "public_arrival": "2026-12-27T06:38:00+01:00",
+        "public_product": "B 619",
+        "public_mode_icons": [
+          "picto:bus-right"
+        ],
+        "error": null
+      },
+      "public_searchch_record": {
+        "route": "92-619-j27-1",
+        "course": "19702",
+        "number": "619",
+        "gtfs_trip": ".ojp-92-619.1.TA.14.j27",
+        "departure": "2026-12-27T06:33:00+01:00",
+        "public_destination": "Unterägeri, Chlösterli",
+        "boarding_didok": "8502286",
+        "boarding_name": "Unterägeri, Zentrum",
+        "source": "https://search.ch/timetable/api/stationboard.json?stop=8502286&date=2026-12-27&time=06%3A31&limit=15&show_delays=1",
+        "checked_at": "2026-12-27T06:27:00+01:00",
+        "http_status": 200,
+        "response_sha256": "70b58449632f4ae793b5238e7dd725d0c8130678aa03d64a5ff01701f583a36a",
+        "reported_station": "Unterägeri, Zentrum",
+        "matches": [
+          {
+            "time": "2026-12-27 06:33:00",
+            "type": "bus",
+            "line": "619",
+            "operator": "ZVB",
+            "color": "~~",
+            "*G": "B",
+            "*L": "619",
+            "*Z": "019702",
+            "destination": "Unterägeri, Chlösterli"
+          }
+        ],
+        "messages": null
+      },
+      "original_native_monitor_row": {
+        "label": "619",
+        "classes": "grid min-h-[3.5rem] w-full min-w-[6rem] place-items-center rounded-lg border-2 px-4 py-1 text-[2.0625rem] text-row leading-none text-tertiary border-tertiary",
+        "letter": "rgb(29, 64, 80)",
+        "box": "rgb(255, 255, 255)",
+        "bounded_row_text": "619\nUnterägeri, Chlösterli\n06:33",
+        "surfaces": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "text": "rgb(29, 64, 80)"
+          },
+          {
+            "background": "rgb(1, 125, 167)",
+            "text": "rgb(255, 255, 255)"
+          },
+          {
+            "background": "rgba(0, 0, 0, 0)",
+            "text": "rgb(255, 255, 255)"
+          },
+          {
+            "background": "rgba(0, 0, 0, 0)",
+            "text": "rgb(255, 255, 255)"
+          },
+          {
+            "background": "rgba(0, 0, 0, 0)",
+            "text": "rgb(0, 0, 0)"
+          }
+        ]
+      },
+      "app_color_lookups": {
+        "route": "92-619-j27-1",
+        "course": "19702",
+        "departure": "2026-12-27T06:33:00+01:00",
+        "from": "Unterägeri, Zentrum",
+        "to": "Unterägeri, Chlösterli",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-27+06%3A31&limit=28",
+        "status": "estimated",
+        "standard": [
+          "#FFFFFF",
+          "#006600"
+        ],
+        "ojp": [
+          "#FFFFFF",
+          "#006600"
+        ],
+        "realTimeDeparture": null
+      }
+    },
+    {
+      "route": "92-619-j27-1",
+      "course": "19701",
+      "departure": "2026-12-27T06:33:00+01:00",
+      "from": "Unterägeri, Zentrum",
+      "destination": "Unterägeri, Klinik Adelheid",
+      "public_standard_record": {
+        "gtfs_trip": ".ojp-92-619.1.TA.62.j27",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-27+06%3A31&limit=28",
+        "http_status": 200,
+        "checked_at": "2026-12-27T06:27:00+01:00",
+        "response_sha256": "4ec53205864216f65f9b70e47b7ddfecec6312ed9effff32718029a43cbc9bed",
+        "matching_rows": [
+          {
+            "name": "019701",
+            "number": "619",
+            "operator": "ZVB",
+            "category": "B",
+            "to": "Unterägeri, Klinik Adelheid",
+            "service": {
+              "id": ".ojp-92-619.1.TA.62.j27",
+              "date": "2026-12-27"
+            },
+            "stop": {
+              "departure": "2026-12-27T06:33:00+0100",
+              "station": {
+                "id": "8502286",
+                "name": "Unterägeri, Zentrum",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.137631,
+                  "y": 8.581804
+                },
+                "distance": null
+              },
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              }
+            }
+          }
+        ]
+      },
+      "public_sbb_record": {
+        "route": "92-619-j27-1",
+        "course": "19701",
+        "source": "https://www.sbb.ch/de?stops=Unter%C3%A4geri%2C+Zentrum_I8502286~Unter%C3%A4geri%2C+Klinik+Adelheid_I8595726&day=2026-12-27&time=06_30&moment=dep",
+        "target_departure": "2026-12-27T06:33:00+01:00",
+        "current_exact_match": true,
+        "public_departure": "2026-12-27T06:33:00+01:00",
+        "public_arrival": "2026-12-27T06:40:00+01:00",
+        "public_product": "B 619",
+        "public_mode_icons": [
+          "picto:bus-right"
+        ],
+        "error": null
+      },
+      "public_searchch_record": {
+        "route": "92-619-j27-1",
+        "course": "19701",
+        "number": "619",
+        "gtfs_trip": ".ojp-92-619.1.TA.62.j27",
+        "departure": "2026-12-27T06:33:00+01:00",
+        "public_destination": "Unterägeri, Klinik Adelheid",
+        "boarding_didok": "8502286",
+        "boarding_name": "Unterägeri, Zentrum",
+        "source": "https://search.ch/timetable/api/stationboard.json?stop=8502286&date=2026-12-27&time=06%3A31&limit=15&show_delays=1",
+        "checked_at": "2026-12-27T06:27:00+01:00",
+        "http_status": 200,
+        "response_sha256": "70b58449632f4ae793b5238e7dd725d0c8130678aa03d64a5ff01701f583a36a",
+        "reported_station": "Unterägeri, Zentrum",
+        "matches": [
+          {
+            "time": "2026-12-27 06:33:00",
+            "type": "bus",
+            "line": "619",
+            "operator": "ZVB",
+            "color": "~~",
+            "*G": "B",
+            "*L": "619",
+            "*Z": "019701",
+            "destination": "Unterägeri, Klinik Adelheid"
+          }
+        ],
+        "messages": null
+      },
+      "original_native_monitor_row": {
+        "label": "619",
+        "classes": "grid min-h-[3.5rem] w-full min-w-[6rem] place-items-center rounded-lg border-2 px-4 py-1 text-[2.0625rem] text-row leading-none text-tertiary border-tertiary",
+        "letter": "rgb(29, 64, 80)",
+        "box": "rgb(255, 255, 255)",
+        "bounded_row_text": "619\nUnterägeri, Klinik Adelheid\n06:33",
+        "surfaces": [
+          {
+            "background": "rgb(255, 255, 255)",
+            "text": "rgb(29, 64, 80)"
+          },
+          {
+            "background": "rgb(0, 103, 138)",
+            "text": "rgb(255, 255, 255)"
+          },
+          {
+            "background": "rgba(0, 0, 0, 0)",
+            "text": "rgb(255, 255, 255)"
+          },
+          {
+            "background": "rgba(0, 0, 0, 0)",
+            "text": "rgb(255, 255, 255)"
+          },
+          {
+            "background": "rgba(0, 0, 0, 0)",
+            "text": "rgb(0, 0, 0)"
+          }
+        ]
+      },
+      "app_color_lookups": {
+        "route": "92-619-j27-1",
+        "course": "19701",
+        "departure": "2026-12-27T06:33:00+01:00",
+        "from": "Unterägeri, Zentrum",
+        "to": "Unterägeri, Klinik Adelheid",
+        "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-27+06%3A31&limit=28",
+        "status": "estimated",
+        "standard": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "ojp": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "realTimeDeparture": null
+      }
+    }
+  ],
+  "confirmed_native_monitor_colors_for_both": [
+    "#FFFFFF",
+    "#1D4050"
+  ],
+  "native_control_lines_with_same_style": [
+    {
+      "line": "634",
+      "background": "#FFFFFF",
+      "text": "#1D4050",
+      "observed": "06\n:\n30\nUnterägeri, Zentrum\nLinie\nRichtung / Ziel\nAbfahrt\nHinweis\n634\nBaar, Bahnhof\n601\nZug, Bahnhofplatz\n2'\n619\nUnterägeri, Chlösterli\n06:33\n619\nUnterägeri, Klinik Adelheid\n06:33\n601\nOberägeri, Station\n06"
+    },
+    {
+      "line": "601",
+      "background": "#FFFFFF",
+      "text": "#1D4050",
+      "observed": "601\nZug, Bahnhofplatz\n2'"
+    },
+    {
+      "line": "601",
+      "background": "#FFFFFF",
+      "text": "#1D4050",
+      "observed": "601\nOberägeri, Station\n06:55"
+    },
+    {
+      "line": "634",
+      "background": "#FFFFFF",
+      "text": "#1D4050",
+      "observed": "634\nOberägeri, Station\n06:56"
+    }
+  ],
+  "finding": "Beide Abfahrten der Linie 619 um 06.33 Uhr ab Unterägeri, Zentrum waren nach Ziel, Kursnummer und Uhrzeit eindeutig unterscheidbar. Standard und OJP-Farbauflösung liefern Dunkelgrün für Chlösterli und Schwarz für Klinik Adelheid. Der öffentliche öV-Plus-Monitor zeigt die beiden Zeilen und die Vergleichslinien mit demselben Petrol auf Weiss. Das allgemeine Monitor-Design liefert keine linieneigene Farbe für die Plakette. Die Standard-Abfrage enthielt für beide Soll-Abfahrten keine Abfahrtsprognose.",
+  "ojp_scope": "Die OJP-Farbauflösung wurde mit lokalen Testdaten zu den eindeutigen amtlichen Fahrtreferenzen geprüft.",
+  "catalogue_changed": false
+}

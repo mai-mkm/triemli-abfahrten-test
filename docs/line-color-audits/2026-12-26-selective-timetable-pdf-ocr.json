@@ -1,0 +1,29 @@
+{
+  "scope": "Gezielte Texterkennung für amtliche Fahrplanbilder in mehrseitigen Informationsmappen.",
+  "tool": "tools/find_timetable_pdf_pages.py",
+  "prerequisites": [
+    "Python 3.11 oder neuer",
+    "PyMuPDF",
+    "Tesseract mit installierter Sprache eng"
+  ],
+  "usage": "python tools/find_timetable_pdf_pages.py /tmp/Wintermappe.pdf '90\\.591|Latsch.*Stuls' --cache-dir /tmp/fahrplan-ocr",
+  "method": "Zuerst den PDF-Text nach Liniennummer und Namen durchsuchen. Anschliessend bildreiche Trefferseiten und ihre Nachbarseiten bis zum angegebenen OCR-Limit prüfen. Gibt es keine Texttreffer, beginnt die OCR bei den bildreichen Seiten. Am OCR-Limit noch offene Kandidatenseiten stehen in der Ausgabe. Farbangaben und Fahrtzuordnungen werden am Original geprüft.",
+  "reference": {
+    "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-12/Wintermappe%2026_27_klein.pdf",
+    "sha256": "a6bc636011226d6a3b842ac858dfa5de8c175d52c8c45de24af51a7827e358db",
+    "printed_page": 70,
+    "identified_image_heading": "Fahrplan Bus 90.591, Fahrplanjahr 2027",
+    "fixture_role": "Originale Bildseite der 591 mit einer vorgeschalteten Textseite, die auf den Fahrplan verweist. Eine nachfolgende Kontrollseite enthält keinen Streckenhinweis."
+  },
+  "measurements": {
+    "unit": "seconds",
+    "same_detected_lines": true,
+    "cold_four_ocr_threads": 18.354,
+    "cold_one_ocr_thread": 2.052,
+    "cached_one_ocr_thread": 0.226,
+    "cold_speed_multiple": 8.94,
+    "cached_speed_multiple": 81.21,
+    "limit": "Gemessen am Prüfdokument mit einer zu lesenden Bildseite."
+  },
+  "control": "Die Illustration auf dem amtlichen Melser Aushang wurde bei der OCR als «435 Wangs, Pizolbahn» gefunden. Der Prüftext dient zur Seitensuche und bestätigt keine offizielle Farbplakette."
+}

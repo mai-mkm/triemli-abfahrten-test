@@ -1,0 +1,462 @@
+{
+  "checked_at": "2026-12-26T09:41:30+01:00",
+  "review_baseline": "2a0f5bb563d6dae088b182ced7b1fe74ca5c2a1c",
+  "manual_run_status": "in_progress",
+  "previous_case_review": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+  "summary": {
+    "new_confirmed_color_cases": 0,
+    "new_documented_estimates": 1,
+    "open_cases": 46,
+    "open_variants": 47,
+    "weekly_confirmed": 298,
+    "open_variants_by_status": {
+      "estimated": 41,
+      "default": 6
+    }
+  },
+  "scope": "Die veröffentlichte Darstellung der Fahrten zum Chlösterli anhand des Aushangs, der Einführung des Frühkurses und aktueller Fahrtkennungen geprüft.",
+  "route_changes": {
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "before": {
+        "line": "619",
+        "status": "default"
+      },
+      "after": {
+        "line": "619",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "colorsByDestination": {
+          "Unterägeri, Chlösterli": [
+            "#FFFFFF",
+            "#006600"
+          ]
+        }
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "published_destination_specific_timetable_palette_estimate",
+        "operator": "839",
+        "mode": "700",
+        "line": "619",
+        "route_id": "92-619-j27-1",
+        "url": "https://www.chloesterli.ch/wp-content/uploads/2025/12/Busfahrplan-ab-15.12.2025.pdf",
+        "document_sha256": "780ff1777b8201b0b2c1f3345aecef35c40c59749d0f3442803831ebfb3ab347",
+        "publisher_index": "https://www.chloesterli.ch/informationen/kontakt/",
+        "publication_validity_shown": "gültig ab 15. Dezember 2025",
+        "public_route_name": "Unterägeri, Zentrum / Unterägeri, Chlösterli",
+        "role_of_fill": "Weisse und hellgraue Spalten wechseln je Wochentag. Weiss ist das im Aushang verwendete Hintergrundfeld für mehrere reguläre Wochentage.",
+        "placement": {
+          "page": 1,
+          "destination_schedule": "Abfahrt Unterägeri Zentrum",
+          "rendered_pixel_regions": {
+            "outbound_white_column": {
+              "bounds_rendered_pixels": [
+                235,
+                473,
+                315,
+                511
+              ],
+              "green": [
+                [
+                  "#006600",
+                  174
+                ],
+                [
+                  "#1B761B",
+                  9
+                ],
+                [
+                  "#227A22",
+                  8
+                ],
+                [
+                  "#2A7F2A",
+                  7
+                ],
+                [
+                  "#137113",
+                  7
+                ],
+                [
+                  "#106F10",
+                  7
+                ],
+                [
+                  "#0A6C0A",
+                  7
+                ],
+                [
+                  "#177417",
+                  6
+                ],
+                [
+                  "#066906",
+                  6
+                ],
+                [
+                  "#217A21",
+                  6
+                ],
+                [
+                  "#3B893B",
+                  5
+                ],
+                [
+                  "#358635",
+                  5
+                ],
+                [
+                  "#167316",
+                  5
+                ],
+                [
+                  "#127112",
+                  5
+                ]
+              ],
+              "neutral": [
+                [
+                  "#FFFFFF",
+                  2385
+                ],
+                [
+                  "#FEFEFE",
+                  6
+                ],
+                [
+                  "#F9FBF9",
+                  6
+                ],
+                [
+                  "#EEF4EE",
+                  5
+                ],
+                [
+                  "#F6F9F6",
+                  4
+                ]
+              ]
+            },
+            "other_outbound_white_column": {
+              "bounds_rendered_pixels": [
+                525,
+                470,
+                623,
+                736
+              ],
+              "green": [
+                [
+                  "#006600",
+                  605
+                ],
+                [
+                  "#1E781E",
+                  60
+                ],
+                [
+                  "#1B761B",
+                  58
+                ],
+                [
+                  "#1A751A",
+                  31
+                ],
+                [
+                  "#0F6F0F",
+                  30
+                ],
+                [
+                  "#1F781F",
+                  28
+                ],
+                [
+                  "#277D27",
+                  27
+                ],
+                [
+                  "#076A07",
+                  26
+                ],
+                [
+                  "#167316",
+                  25
+                ],
+                [
+                  "#247B24",
+                  21
+                ],
+                [
+                  "#227A22",
+                  21
+                ],
+                [
+                  "#197519",
+                  21
+                ],
+                [
+                  "#056905",
+                  17
+                ],
+                [
+                  "#127112",
+                  16
+                ]
+              ],
+              "neutral": [
+                [
+                  "#FFFFFF",
+                  23701
+                ],
+                [
+                  "#F9FBF9",
+                  15
+                ],
+                [
+                  "#FDFDFD",
+                  14
+                ],
+                [
+                  "#FCFDFC",
+                  13
+                ],
+                [
+                  "#F0F6F0",
+                  11
+                ]
+              ]
+            },
+            "return_white_column": {
+              "bounds_rendered_pixels": [
+                242,
+                1082,
+                321,
+                1397
+              ],
+              "green": [
+                [
+                  "#006600",
+                  776
+                ],
+                [
+                  "#1A751A",
+                  74
+                ],
+                [
+                  "#187418",
+                  71
+                ],
+                [
+                  "#1B761B",
+                  44
+                ],
+                [
+                  "#137113",
+                  35
+                ],
+                [
+                  "#1E781E",
+                  33
+                ],
+                [
+                  "#076A07",
+                  30
+                ],
+                [
+                  "#167316",
+                  29
+                ],
+                [
+                  "#287E28",
+                  29
+                ],
+                [
+                  "#2B802B",
+                  26
+                ],
+                [
+                  "#117011",
+                  25
+                ],
+                [
+                  "#277D27",
+                  25
+                ],
+                [
+                  "#066906",
+                  22
+                ],
+                [
+                  "#197519",
+                  21
+                ]
+              ],
+              "neutral": [
+                [
+                  "#FFFFFF",
+                  21848
+                ],
+                [
+                  "#FEFEFE",
+                  29
+                ],
+                [
+                  "#EEF4EE",
+                  20
+                ],
+                [
+                  "#FCFDFC",
+                  17
+                ],
+                [
+                  "#F9FBF9",
+                  17
+                ]
+              ]
+            },
+            "white_table_paper": {
+              "bounds_rendered_pixels": [
+                234,
+                460,
+                320,
+                464
+              ],
+              "green": [],
+              "neutral": [
+                [
+                  "#FFFFFF",
+                  344
+                ]
+              ]
+            },
+            "grey_alternating_column": {
+              "bounds_rendered_pixels": [
+                85,
+                460,
+                156,
+                464
+              ],
+              "green": [],
+              "neutral": [
+                [
+                  "#DADADA",
+                  284
+                ]
+              ]
+            }
+          }
+        },
+        "prior_introduction": {
+          "url": "https://www.chloesterli.ch/wp-content/uploads/2024/12/Echo-Maerz-24.pdf",
+          "sha256": "4bf945a6e3685f1cfaadbf75e2a69a17604d0613b55a3774a9f82f631a1e5aa6",
+          "original_page": 3,
+          "finding": "Das Chlösterli dokumentiert den neuen Frühkurs mit einem hauseigenen Kleinbus und zeigt einen der früheren öffentlichen Kurse der Linie 619 zum Chlösterli."
+        },
+        "national_2027_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.619.pdf",
+          "document_sha256": "20ea33dde1b851209b1fb19b9bb75e955e2068f84a8d4920165b418584dcc678",
+          "field": "60.619",
+          "pages": 2
+        },
+        "public_stationboard_examples": [
+          {
+            "trip": {
+              "id": ".ojp-92-619.1.TA.73.j27",
+              "date": "2026-12-28"
+            },
+            "line": "619",
+            "course_name": "019001",
+            "departure": "2026-12-28T06:32:00+0100",
+            "operator": "ZVB",
+            "destination": "Unterägeri, Klinik Adelheid",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-28+06%3A29&limit=24",
+            "response_sha256": "4080c9b6e6afab4b4bb58289bf263004941786be4f1ffe131d73639e6713af6a"
+          },
+          {
+            "trip": {
+              "id": ".ojp-92-619.1.TA.10.j27",
+              "date": "2026-12-28"
+            },
+            "line": "619",
+            "course_name": "019002",
+            "departure": "2026-12-28T06:33:00+0100",
+            "operator": "ZVB",
+            "destination": "Unterägeri, Chlösterli",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-28+06%3A29&limit=24",
+            "response_sha256": "4080c9b6e6afab4b4bb58289bf263004941786be4f1ffe131d73639e6713af6a"
+          },
+          {
+            "trip": {
+              "id": ".ojp-92-619.1.TA.5.j27",
+              "date": "2026-12-28"
+            },
+            "line": "619",
+            "course_name": "019018",
+            "departure": "2026-12-28T11:35:00+0100",
+            "operator": "ZVB",
+            "destination": "Unterägeri, Chlösterli",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-28+11%3A31&limit=24",
+            "response_sha256": "931160f35b3da6f04d678a8326b4a83d6a95a8329ceaa87a2052c153db86e620"
+          },
+          {
+            "trip": {
+              "id": ".ojp-92-619.1.TA.72.j27",
+              "date": "2026-12-28"
+            },
+            "line": "619",
+            "course_name": "019015",
+            "departure": "2026-12-28T11:41:00+0100",
+            "operator": "ZVB",
+            "destination": "Unterägeri, Klinik Adelheid",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-28+11%3A31&limit=24",
+            "response_sha256": "931160f35b3da6f04d678a8326b4a83d6a95a8329ceaa87a2052c153db86e620"
+          },
+          {
+            "trip": {
+              "id": ".ojp-92-619.1.TA.73.j27",
+              "date": "2027-01-04"
+            },
+            "line": "619",
+            "course_name": "019001",
+            "departure": "2027-01-04T06:32:00+0100",
+            "operator": "ZVB",
+            "destination": "Unterägeri, Klinik Adelheid",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2027-01-04+06%3A30&limit=24",
+            "response_sha256": "98a6410b1e71b4f972083974592105ca3183af5ab206fa56a515b9e1eb968aec"
+          },
+          {
+            "trip": {
+              "id": ".ojp-92-619.1.TA.10.j27",
+              "date": "2027-01-04"
+            },
+            "line": "619",
+            "course_name": "019002",
+            "departure": "2027-01-04T06:33:00+0100",
+            "operator": "ZVB",
+            "destination": "Unterägeri, Chlösterli",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2027-01-04+06%3A30&limit=24",
+            "response_sha256": "98a6410b1e71b4f972083974592105ca3183af5ab206fa56a515b9e1eb968aec"
+          }
+        ],
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "method": "Das Chlösterli veröffentlicht die Zeiten dieses Angebots in dunkelgrüner Schrift. Der aktuelle Fahrplan bestätigt für dieselbe Linie und dasselbe Ziel unter anderem die Kurse 19002 und 19018 um 06.33 und 11.35 Uhr. Weiss mit dunkelgrüner Schrift ist für Fahrten mit Ziel Chlösterli damit eine begründete Schätzung. Ein eigenes Linienzeichen 619 bleibt offen. Der Rückfallwert gilt auch für gemeinsam verwendete Ziele wie Unterägeri Zentrum und für Fahrten zur Klinik Adelheid."
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "checked_at": "2026-12-26T19:25:43+01:00",
+  "review_baseline": "390e5beccbf7970ba3c1a747e1d816cb20f108a6",
+  "source_operator_app": "https://www.zvb.ch/fahrplan/oev-plus-app/",
+  "record": {
+    "observed_at": "2026-12-26T19:25:00+01:00",
+    "source": "https://transport.opendata.ch/v1/stationboard?id=8502286&datetime=2026-12-26+19%3A28&limit=16",
+    "gtfs_target": {
+      "route": "92-619-j27-1",
+      "number": "619",
+      "gtfs_agency": "839",
+      "service_date": "2026-12-26",
+      "departure": "2026-12-26T19:30:00+01:00",
+      "gtfs_trip": ".ojp-92-619.1.TA.66.j27",
+      "course": "19723",
+      "public_destination": "Unterägeri, Klinik Adelheid",
+      "boarding_didok": "8502286",
+      "boarding_name": "Unterägeri, Zentrum"
+    },
+    "source_sha256": "e42bee60e940dfd6136a5f0c82838145ab7d044214c8c8b8325c796d354732e7",
+    "standard_exact_matches": 1,
+    "measured_route_lookups": [
+      {
+        "service": {
+          "id": ".ojp-92-619.1.TA.66.j27",
+          "date": "2026-12-26"
+        },
+        "operator": "ZVB",
+        "publicNumber": "619",
+        "publicDestination": "Unterägeri, Klinik Adelheid",
+        "publishedDeparture": "2026-12-26T19:30:00+0100",
+        "realtimeDeparture": null,
+        "paletteUsingPublicStandardPayload": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "paletteUsingEquivalentLocalOjpFixture": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      }
+    ],
+    "public_operator_monitor": {
+      "source": "https://freemonitor.oevplus.ch/monitor?showPlatform=false&stations=%5B%7B%22stationId%22%3A%228502286%22%7D%5D",
+      "opened_at": "2026-12-26T18:25:03.029Z",
+      "status": 200,
+      "compatible_destination_badges": [
+        {
+          "label": "619",
+          "classes": "grid min-h-[3.5rem] w-full min-w-[6rem] place-items-center rounded-lg border-2 px-4 py-1 text-[2.0625rem] text-row leading-none text-tertiary border-tertiary",
+          "letter": "rgb(29, 64, 80)",
+          "box": "rgb(255, 255, 255)",
+          "bounded_row_text": "619\nUnterägeri, Klinik Adelheid\n19:30",
+          "surfaces": [
+            {
+              "background": "rgb(255, 255, 255)",
+              "text": "rgb(29, 64, 80)"
+            },
+            {
+              "background": "rgb(1, 125, 167)",
+              "text": "rgb(255, 255, 255)"
+            },
+            {
+              "background": "rgba(0, 0, 0, 0)",
+              "text": "rgb(255, 255, 255)"
+            },
+            {
+              "background": "rgba(0, 0, 0, 0)",
+              "text": "rgb(255, 255, 255)"
+            },
+            {
+              "background": "rgba(0, 0, 0, 0)",
+              "text": "rgb(0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "observed_619_badges": [
+        {
+          "label": "619",
+          "classes": "grid min-h-[3.5rem] w-full min-w-[6rem] place-items-center rounded-lg border-2 px-4 py-1 text-[2.0625rem] text-row leading-none text-tertiary border-tertiary",
+          "letter": "rgb(29, 64, 80)",
+          "box": "rgb(255, 255, 255)",
+          "bounded_row_text": "619\nUnterägeri, Klinik Adelheid\n19:30",
+          "surfaces": [
+            {
+              "background": "rgb(255, 255, 255)",
+              "text": "rgb(29, 64, 80)"
+            },
+            {
+              "background": "rgb(1, 125, 167)",
+              "text": "rgb(255, 255, 255)"
+            },
+            {
+              "background": "rgba(0, 0, 0, 0)",
+              "text": "rgb(255, 255, 255)"
+            },
+            {
+              "background": "rgba(0, 0, 0, 0)",
+              "text": "rgb(255, 255, 255)"
+            },
+            {
+              "background": "rgba(0, 0, 0, 0)",
+              "text": "rgb(0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "visible_board_excerpt": [
+        "19",
+        ":",
+        "25",
+        "Unterägeri, Zentrum",
+        "Linie",
+        "Richtung / Ziel",
+        "Abfahrt",
+        "Hinweis",
+        "601",
+        "Oberägeri, Station",
+        "634",
+        "Baar, Bahnhof",
+        "4'",
+        "619",
+        "Unterägeri, Klinik Adelheid",
+        "19:30",
+        "634",
+        "Oberägeri, Station",
+        "5'",
+        "601",
+        "Zug, Bahnhofplatz",
+        "7'",
+        "601",
+        "Oberägeri, Station",
+        "19:55",
+        "634",
+        "Oberägeri, Station",
+        "19:59",
+        "634",
+        "Baar, Bahnhof",
+        "19:59",
+        "601",
+        "Zug, Bahnhofplatz",
+        "20:02"
+      ]
+    },
+    "published_monitor_finding": "Das öV-Plus-Monitor-Design wird als Betriebsanzeige geprüft. Es bestimmt die bestätigte Linienplakette nur bei einer nachweislich linieneigenen Farbzuordnung."
+  },
+  "comparison_monitor_controls": [
+    {
+      "label": "601",
+      "letter": "rgb(29, 64, 80)",
+      "box": "rgb(255, 255, 255)",
+      "classes": "grid min-h-[3.5rem] w-full min-w-[6rem] place-items-center rounded-lg border-2 px-4 py-1 text-[2.0625rem] text-row leading-none text-tertiary border-tertiary",
+      "bounded_row_text": "601\nOberägeri, Station"
+    },
+    {
+      "label": "634",
+      "letter": "rgb(29, 64, 80)",
+      "box": "rgb(255, 255, 255)",
+      "classes": "grid min-h-[3.5rem] w-full min-w-[6rem] place-items-center rounded-lg border-2 px-4 py-1 text-[2.0625rem] text-row leading-none text-tertiary border-tertiary",
+      "bounded_row_text": "19\n:\n25\nUnterägeri, Zentrum\nLinie\nRichtung / Ziel\nAbfahrt\nHinweis\n601\nOberägeri, Station\n634\nBaar, Bahnhof\n4'\n619\nUnterägeri, Klinik Adelheid\n19:30\n634\nOberägeri, Station\n5'\n601\nZug, Bahnhofplatz\n7'\n601\nOb"
+    }
+  ],
+  "prior_control_source": "docs/line-color-audits/2026-12-26-zvb-oev-plus-monitor-and-bergun-winter-sources.json",
+  "operator_passenger_timetable_review": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-passenger-timetable-colour.json",
+  "method": "Der öffentliche Abfahrtsmonitor und die Standard-Stationsauskunft wurden um 19.25 Uhr für denselben Halt geöffnet. Die Nummer im Monitor wurde der Kombination aus 19.30 Uhr und Klinik Adelheid zugeordnet. Die Standard-Antwort wurde über Datum und exakte Fahrtreferenz mit dem amtlichen Fahrplan abgeglichen.",
+  "finding": "Der letzte vor der Pause angesetzte Abendkurs der 619 ist für 19.30 Uhr ab Unterägeri, Zentrum nach Klinik Adelheid durch die exakte Standard-Abfrage und die Abfahrtsanzeige von öV Plus bestätigt. Die sichtbare 619 und die Vergleichsnummern tragen dort dieselbe Textfarbe #1D4050 auf Weiss. Die Paletten der regulären Vergleichslinien im ZVB-Netzplan sind verschieden. Die beiden App-Lookups ordnen die beobachtete Fahrt der weissen Darstellung mit schwarzer Schrift zu.",
+  "new_confirmed_palettes": 0
+}

@@ -1,0 +1,2924 @@
+{
+  "publication_date": "2026-12-27",
+  "prepared_at": "2026-12-27T13:48:25+01:00",
+  "publication_type": "manual_user_authorized",
+  "release_target": "mai-mkm/triemli-abfahrten-test/main",
+  "previous_published_commit": "0f30b182bd4c474c553f31742513872c5f25fb85",
+  "reviewed_snapshot_commit": "89e3e3ded67b4a245ffb3ddaae118d7a924f7135",
+  "applications": [
+    "https://mai-mkm.github.io/triemli-abfahrten-test/",
+    "https://mai-mkm.github.io/triemli-abfahrten-test/ojp/"
+  ],
+  "week": {
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "goal": 200,
+    "confirmed_cases": 298,
+    "open_cases": 45,
+    "open_route_variants": 46,
+    "open_default_route_variants": 3
+  },
+  "review_and_sources": [
+    "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json"
+  ],
+  "verification": {
+    "node_tests_passed": 52,
+    "node_syntax_check": "passed",
+    "app_catalog_copies_match": true,
+    "app_evidence_copies_match": true,
+    "review_commit_ci": "https://github.com/mai-mkm/triemli-abfahrten-test/actions/runs/52082713011",
+    "review_commit_ci_jobs_passed": [
+      "test",
+      "browser",
+      "safari-webkit"
+    ],
+    "timetable_inventory_source": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+    "sha256": {
+      "index.html": "1e8b5c4573e62a516ab84e77b036b5232820c3dd79f67c5d23842f92625b44d7",
+      "js/domain/line-colors.js": "91fc11f0137ccb79b90f812a197902bcffbb597f35b1f3fd8014b9d3a11cab66",
+      "data/national-line-colors.json": "826638d0b4cf3841b42d3ce8959b356a5b5eea64b96bed92d63a3be38f6b58d9",
+      "data/national-line-color-evidence.json": "7c9914ab63d4f3e427d0707e51c03b24e8e51fec5dffdd19f681d479c4587886",
+      "ojp/index.html": "8061cb2b3ea34761502083f6ec3bedbd158d4c8d8c8c6645a98bc1d6ac5cdff2",
+      "ojp/js/domain/line-colors.js": "7a3a841d3474f1d940b040e80311b36c101f15fce3bd6b77c399f2951197706b",
+      "ojp/data/national-line-colors.json": "826638d0b4cf3841b42d3ce8959b356a5b5eea64b96bed92d63a3be38f6b58d9",
+      "ojp/data/national-line-color-evidence.json": "7c9914ab63d4f3e427d0707e51c03b24e8e51fec5dffdd19f681d479c4587886"
+    }
+  },
+  "changes_total": 121,
+  "visible_color_changes": 89,
+  "new_route_records": 20,
+  "record_changes_by_status": {
+    "estimated": 42,
+    "rail_category_neutral": 10,
+    "official_badge": 68,
+    "default": 1
+  },
+  "display_policy_changes": [],
+  "rollback": "Die Veröffentlichung ist ein Merge-Commit mit dem bisherigen veröffentlichten Stand als erstem Elterncommit. Ein neuer Rücknahmecommit mit git revert -m 1 kann die gesamte Veröffentlichung zurücknehmen. Die Änderungsliste enthält alte und neue Werte für eine gezielte Rücknahme einzelner Routen. Spätere Änderungen berücksichtigen und beide Katalogkopien gemeinsam testen.",
+  "changes": [
+    {
+      "year": "2027",
+      "operator": "104",
+      "operator_name": "Brienz Rothorn Bahn AG",
+      "mode": "116",
+      "route_id": "93-T7-j27-1",
+      "line": "T7",
+      "before": null,
+      "after": {
+        "line": "T7",
+        "status": "estimated",
+        "colors": [
+          "#C72219",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://brienz-rothorn-bahn.ch/wp-content/uploads/2024/02/Titelbild_1_4zu3.jpg",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "11",
+      "operator_name": "Schweizerische Bundesbahnen SBB",
+      "mode": "106",
+      "route_id": "91-5-Y-j27-1",
+      "line": "R",
+      "before": {
+        "line": "R",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "R",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Biel%2FBienne_I8504300~Courtelary_I8504307&day=2027-03-30&time=04_56&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "11",
+      "operator_name": "Schweizerische Bundesbahnen SBB",
+      "mode": "117",
+      "route_id": "91-1O-Y-j27-1",
+      "line": "AG",
+      "before": {
+        "line": "AG",
+        "status": "default"
+      },
+      "after": {
+        "line": "AG",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://data.opentransportdata.swiss/dataset/timetable-54-2027-hrdf/permalink",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "11",
+      "operator_name": "Schweizerische Bundesbahnen SBB",
+      "mode": "117",
+      "route_id": "91-1P-Y-j27-1",
+      "line": "AG",
+      "before": {
+        "line": "AG",
+        "status": "default"
+      },
+      "after": {
+        "line": "AG",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://data.opentransportdata.swiss/dataset/timetable-54-2027-hrdf/permalink",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "11",
+      "operator_name": "Schweizerische Bundesbahnen SBB",
+      "mode": "117",
+      "route_id": "91-1S-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Kemptthal_I8503304~Z%C3%BCrich+Altstetten_I8503001&day=2027-06-18&time=23_45&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "11",
+      "operator_name": "Schweizerische Bundesbahnen SBB",
+      "mode": "117",
+      "route_id": "91-5G-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Lugano_I8505300&day=2027-05-10&time=08_31&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "138",
+      "operator_name": "Bus Ostschweiz",
+      "mode": "700",
+      "route_id": "92-435-A-j27-1",
+      "line": "435",
+      "before": {
+        "line": "435",
+        "status": "default"
+      },
+      "after": {
+        "line": "435",
+        "status": "estimated",
+        "colors": [
+          "#42404B",
+          "#E3B16A"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.instagram.com/p/DhF9_tTIr6U/",
+      "evidence_status": "official_post_launch_vehicle_display_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "138",
+      "operator_name": "Bus Ostschweiz",
+      "mode": "715",
+      "route_id": "92-700-j27-1",
+      "line": "700",
+      "before": {
+        "line": "700",
+        "status": "estimated",
+        "colors": [
+          "#272A27",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "700",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#1F92D1"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.salue-mobile.ch/fileadmin/shared/logos/logo-salue.svg",
+      "evidence_status": "official_named_passenger_booking_service_plaque"
+    },
+    {
+      "year": "2027",
+      "operator": "160",
+      "operator_name": "Dampfbahn Furka-Bergstrecke",
+      "mode": "116",
+      "route_id": "93-T1-j27-1",
+      "line": "T1",
+      "before": {
+        "line": "T1",
+        "status": "default"
+      },
+      "after": {
+        "line": "T1",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#143A84"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.dfb.ch/themes/dfb/assets/logo.svg",
+      "evidence_status": "estimated_from_named_current_route_operator_sign"
+    },
+    {
+      "year": "2027",
+      "operator": "222",
+      "operator_name": "Sportbahnen Melchsee-Frutt (lsm)",
+      "mode": "700",
+      "route_id": "92-349-j27-1",
+      "line": "349",
+      "before": {
+        "line": "349",
+        "status": "default"
+      },
+      "after": {
+        "line": "349",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://infosnow.ch/~apgmontagne/?id=117&tab=map-su&lang=de&mini=1&tv=1&fit=2",
+      "evidence_status": "official_named_digital_route_mark"
+    },
+    {
+      "year": "2027",
+      "operator": "232",
+      "operator_name": "Rhäzüns-Feldis/Veulden",
+      "mode": "700",
+      "route_id": "92-EV-H-j27-1",
+      "line": "EV",
+      "before": null,
+      "after": {
+        "line": "EV",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Rh%C3%A4z%C3%BCns%2C+Luftseilbahn+LRF_I8573042~Feldis%2FVeulden%2C+Dorfplatz_I8580180&day=2027-04-05&time=08_30&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "3002",
+      "operator_name": "Aletsch-Express Riederalp-Bettmeralp",
+      "mode": "700",
+      "route_id": "92-641-j27-1",
+      "line": "641",
+      "before": {
+        "line": "641",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#4C4C4E"
+        ]
+      },
+      "after": {
+        "line": "641",
+        "status": "estimated",
+        "colors": [
+          "#705C6A",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://dam.destination.one/2393101/9151c62735f5be17b2f09d620060629cc6cfbb78483f8142e5c89aad8ed8c2b4/aletsch-express-taxi-bettmeralp-aletsch-arena-nico-brenner-02-jpg.jpg",
+      "evidence_status": "estimated_from_photographed_route_destination_board"
+    },
+    {
+      "year": "2027",
+      "operator": "3042",
+      "operator_name": "Sesselbahn Fatschel - Triemel",
+      "mode": "700",
+      "route_id": "92-43-j27-1",
+      "line": "43",
+      "before": {
+        "line": "43",
+        "status": "default"
+      },
+      "after": {
+        "line": "43",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://static.wixstatic.com/media/4bf2a0_3bf3564f72154ad4b8031436253b8909~mv2.png",
+      "evidence_status": "official_route_linked_shuttle_illustration_used_as_color_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "3183",
+      "operator_name": "Schiffahrtsunternehmung Silsersee",
+      "mode": "700",
+      "route_id": "92-621-A-j27-1",
+      "line": "621",
+      "before": {
+        "line": "621",
+        "status": "default"
+      },
+      "after": {
+        "line": "621",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#676C6E"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://api.sils.ch/fileadmin/user_upload/sils/PDF/2026_Sils_OrstbusFahrplan_A3_Haltestellen_Rahmen_RZ_low_1.pdf",
+      "evidence_status": "official_number_lettering_with_separate_map_stroke"
+    },
+    {
+      "year": "2027",
+      "operator": "3205",
+      "operator_name": "Verein Bus alpin",
+      "mode": "700",
+      "route_id": "92-391-A-j27-1",
+      "line": "391",
+      "before": {
+        "line": "391",
+        "status": "default"
+      },
+      "after": {
+        "line": "391",
+        "status": "estimated",
+        "colors": [
+          "#FEE59D",
+          "#07929B"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/Bus_Alpin_210x148mm_web.pdf",
+      "evidence_status": "estimated_from_named_route_timetable_banner"
+    },
+    {
+      "year": "2027",
+      "operator": "3257",
+      "operator_name": "La Punt Ferien",
+      "mode": "715",
+      "route_id": "92-593-A-j27-1",
+      "line": "593",
+      "before": {
+        "line": "593",
+        "status": "estimated",
+        "colors": [
+          "#CEE7F8",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "593",
+        "status": "estimated",
+        "colors": [
+          "#0062AD",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+      "evidence_status": "estimate_from_official_mapped_route_stroke"
+    },
+    {
+      "year": "2027",
+      "operator": "33",
+      "operator_name": "BLS AG (bls)",
+      "mode": "102",
+      "route_id": "91-43-Y-j27-1",
+      "line": "IC",
+      "before": {
+        "line": "IC",
+        "status": "default"
+      },
+      "after": {
+        "line": "IC",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Del%C3%A9mont_I8500109~Grenchen+Nord_I8500159&day=2027-03-26&time=05_08&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "33",
+      "operator_name": "BLS AG (bls)",
+      "mode": "103",
+      "route_id": "91-35-D-j27-1",
+      "line": "IR35",
+      "before": null,
+      "after": {
+        "line": "IR35",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Olten_I8500218~Zollikofen_I8504410&day=2027-04-10&time=05_33&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "33",
+      "operator_name": "BLS AG (bls)",
+      "mode": "106",
+      "route_id": "91-4S-Y-j27-1",
+      "line": "RE",
+      "before": null,
+      "after": {
+        "line": "RE",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Spiez_I8507483~Zollikofen_I8504410&day=2027-04-11&time=00_20&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "33",
+      "operator_name": "BLS AG (bls)",
+      "mode": "109",
+      "route_id": "91-4Q-Y-j27-1",
+      "line": "S",
+      "before": null,
+      "after": {
+        "line": "S",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Spiez_I8507483~Thun_I8507100&day=2027-04-10&time=05_22&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "33",
+      "operator_name": "BLS AG (bls)",
+      "mode": "109",
+      "route_id": "91-Y-Y-j27-1",
+      "line": "S",
+      "before": null,
+      "after": {
+        "line": "S",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Biel%2FBienne_I8504300~Thun_I8507100&day=2027-04-10&time=05_03&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "48",
+      "operator_name": "Matterhorn Gotthard Bahn (fo)",
+      "mode": "117",
+      "route_id": "91-EXT-2-j27-1",
+      "line": "EXT2",
+      "before": {
+        "line": "EXT2",
+        "status": "default"
+      },
+      "after": {
+        "line": "EXT2",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Bettmeralp+Talstation_I8501675~Brig+Bahnhofplatz_I8515296&day=2026-12-25&time=20_44&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "48",
+      "operator_name": "Matterhorn Gotthard Bahn (fo)",
+      "mode": "117",
+      "route_id": "91-EXT-3-j27-1",
+      "line": "EXT3",
+      "before": {
+        "line": "EXT3",
+        "status": "default"
+      },
+      "after": {
+        "line": "EXT3",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Brig+Bahnhofplatz_I8515296~Bettmeralp+Talstation_I8501675&day=2026-12-25&time=20_20&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "53",
+      "operator_name": "Transports publics fribourgeois",
+      "mode": "117",
+      "route_id": "91-3C-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "default"
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Neuch%C3%A2tel_I8504221~Fribourg%2FFreiburg_I8504100&day=2027-06-11&time=00_53&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "602",
+      "operator_name": "Bergbahnen Adelboden AG",
+      "mode": "700",
+      "route_id": "92-233-A-j27-1",
+      "line": "233",
+      "before": {
+        "line": "233",
+        "status": "default"
+      },
+      "after": {
+        "line": "233",
+        "status": "official_badge",
+        "colors": [
+          "#ACA700",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+      "evidence_status": "official_current_numbered_regional_network_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "602",
+      "operator_name": "Bergbahnen Adelboden AG",
+      "mode": "700",
+      "route_id": "92-234-A-j27-1",
+      "line": "234",
+      "before": {
+        "line": "234",
+        "status": "default"
+      },
+      "after": {
+        "line": "234",
+        "status": "official_badge",
+        "colors": [
+          "#F59800",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+      "evidence_status": "official_current_numbered_regional_network_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "603",
+      "operator_name": "Bergbahnen Adelboden AG",
+      "mode": "700",
+      "route_id": "92-233-B-j27-1",
+      "line": "233",
+      "before": {
+        "line": "233",
+        "status": "default"
+      },
+      "after": {
+        "line": "233",
+        "status": "official_badge",
+        "colors": [
+          "#ACA700",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+      "evidence_status": "official_current_numbered_regional_network_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "617",
+      "operator_name": "Alpintrans GmbH",
+      "mode": "900",
+      "route_id": "91-619-j27-1",
+      "line": "619",
+      "before": {
+        "line": "619",
+        "status": "default"
+      },
+      "after": {
+        "line": "619",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#C4181F"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://alpintrans.ch/wp-content/uploads/2015/04/Express-Parc-Naziunel.png",
+      "evidence_status": "exact_native_passenger_wordmark_foreground_with_neutral_background"
+    },
+    {
+      "year": "2027",
+      "operator": "636",
+      "operator_name": "Ernst Marti AG",
+      "mode": "700",
+      "route_id": "92-540-A-j27-1",
+      "line": "540",
+      "before": {
+        "line": "540",
+        "status": "default"
+      },
+      "after": {
+        "line": "540",
+        "status": "estimated",
+        "colors": [
+          "#EAF1F8",
+          "#001F5F"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://kallnach.ch/assets/uploads/Dokumente/Fyler_Buergerbus_nach-Beschluss-Gemeindeversammlung.pdf",
+      "evidence_status": "current_service_title_palette_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-584-A-j27-1",
+      "line": "584",
+      "before": {
+        "line": "584",
+        "status": "default"
+      },
+      "after": {
+        "line": "584",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-585-A-j27-1",
+      "line": "585",
+      "before": {
+        "line": "585",
+        "status": "default"
+      },
+      "after": {
+        "line": "585",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-586-A-j27-1",
+      "line": "586",
+      "before": {
+        "line": "586",
+        "status": "default"
+      },
+      "after": {
+        "line": "586",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-587-A-j27-1",
+      "line": "587",
+      "before": {
+        "line": "587",
+        "status": "default"
+      },
+      "after": {
+        "line": "587",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-588-A-j27-1",
+      "line": "588",
+      "before": {
+        "line": "588",
+        "status": "default"
+      },
+      "after": {
+        "line": "588",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-589-A-j27-1",
+      "line": "589",
+      "before": {
+        "line": "589",
+        "status": "default"
+      },
+      "after": {
+        "line": "589",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "637",
+      "operator_name": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "route_id": "92-599-A-j27-1",
+      "line": "599",
+      "before": {
+        "line": "599",
+        "status": "default"
+      },
+      "after": {
+        "line": "599",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+      "evidence_status": "estimated_from_shared_operator_booking_offer_and_calendar"
+    },
+    {
+      "year": "2027",
+      "operator": "65",
+      "operator_name": "THURBO",
+      "mode": "103",
+      "route_id": "91-75-A-j27-1",
+      "line": "IR75",
+      "before": {
+        "line": "IR75",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "IR75",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Kreuzlingen_I8506131~Konstanz_I8014586&day=2027-04-11&time=22_43&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "65",
+      "operator_name": "THURBO",
+      "mode": "106",
+      "route_id": "91-1H-Y-j27-1",
+      "line": "RE",
+      "before": {
+        "line": "RE",
+        "status": "default"
+      },
+      "after": {
+        "line": "RE",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Chur_I8509000~Winterthur_I8506000&day=2027-09-26&time=01_08&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "65",
+      "operator_name": "THURBO",
+      "mode": "117",
+      "route_id": "91-3I-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "default"
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Pfungen_I8506042~B%C3%BClach_I8503400&day=2027-05-24&time=00_45&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "654",
+      "operator_name": "Gander Autocar Sàrl",
+      "mode": "700",
+      "route_id": "92-188-B-j27-1",
+      "line": "188",
+      "before": {
+        "line": "188",
+        "status": "default"
+      },
+      "after": {
+        "line": "188",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "colorsByDestination": {
+          "Rougemont, La Videmanette": [
+            "#FFFFFF",
+            "#1D4ED8"
+          ],
+          "Rougemont, Les Allamans": [
+            "#FFFFFF",
+            "#B45309"
+          ]
+        }
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://web-prod.o-i.ch/uploads/760501948345355e0dae165c4f6a6d6d/documents/Affiche_horaires_2026-2027_1796827909.pdf",
+      "evidence_status": "official_current_numbered_line_heading"
+    },
+    {
+      "year": "2027",
+      "operator": "654",
+      "operator_name": "Gander Autocar Sàrl",
+      "mode": "700",
+      "route_id": "92-189-A-j27-1",
+      "line": "189",
+      "before": {
+        "line": "189",
+        "status": "default"
+      },
+      "after": {
+        "line": "189",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#0F766E"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://web-prod.o-i.ch/uploads/760501948345355e0dae165c4f6a6d6d/documents/Affiche_horaires_2026-2027_1796827909.pdf",
+      "evidence_status": "official_current_numbered_line_heading"
+    },
+    {
+      "year": "2027",
+      "operator": "682",
+      "operator_name": "Gemeinde Wildhaus-Alt St. Johann",
+      "mode": "700",
+      "route_id": "92-793-j27-1",
+      "line": "793",
+      "before": {
+        "line": "793",
+        "status": "default"
+      },
+      "after": {
+        "line": "793",
+        "status": "official_badge",
+        "colors": [
+          "#FFCC66",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.abderhalden.net/fileadmin/user_upload/Skibusfahrplan_2026-27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "682",
+      "operator_name": "Gemeinde Wildhaus-Alt St. Johann",
+      "mode": "700",
+      "route_id": "92-794-j27-1",
+      "line": "794",
+      "before": {
+        "line": "794",
+        "status": "default"
+      },
+      "after": {
+        "line": "794",
+        "status": "official_badge",
+        "colors": [
+          "#B8CCE4",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.abderhalden.net/fileadmin/user_upload/Skibusfahrplan_2026-27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "682",
+      "operator_name": "Gemeinde Wildhaus-Alt St. Johann",
+      "mode": "700",
+      "route_id": "92-795-B-j27-1",
+      "line": "795",
+      "before": {
+        "line": "795",
+        "status": "default"
+      },
+      "after": {
+        "line": "795",
+        "status": "official_badge",
+        "colors": [
+          "#C3D69A",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.abderhalden.net/fileadmin/user_upload/Skibusfahrplan_2026-27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "7000",
+      "operator_name": "Interimsfahrplan / Horaire interimaire / Orario ad interim",
+      "mode": "700",
+      "route_id": "92-EV-N-j27-1",
+      "line": "EV",
+      "before": {
+        "line": "EV",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://icons.app.sbb.ch/icons/ev.svg",
+      "evidence_status": "official_digital_badge_observed_both_directions_operator_to_verify"
+    },
+    {
+      "year": "2027",
+      "operator": "7005",
+      "operator_name": "Riffelalp Resort AG Zermatt",
+      "mode": "900",
+      "route_id": "91-580-j27-1",
+      "line": "580",
+      "before": {
+        "line": "580",
+        "status": "default"
+      },
+      "after": {
+        "line": "580",
+        "status": "estimated",
+        "colors": [
+          "#F3E3C2",
+          "#433B32"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.riffelalp.com/media/khadckns/outdoor_106.jpg?width=2000&height=1125&quality=80&v=1dd17bf93a15880",
+      "evidence_status": "estimated_named_service_printed_vehicle_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "7017",
+      "operator_name": "Gemeinde St. Gallenkappel",
+      "mode": "700",
+      "route_id": "92-624-j27-1",
+      "line": "624",
+      "before": {
+        "line": "624",
+        "status": "default"
+      },
+      "after": {
+        "line": "624",
+        "status": "estimated",
+        "colors": [
+          "#202220",
+          "#98A24D"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://waespi-reisen.ch/images/flotte/postauto.jpg",
+      "evidence_status": "official_route_assigned_vehicle_destination_display_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "7025",
+      "operator_name": "Busbetrieb Kandersteg - Gasterntal",
+      "mode": "700",
+      "route_id": "92-240-j27-1",
+      "line": "240",
+      "before": {
+        "line": "240",
+        "status": "default"
+      },
+      "after": {
+        "line": "240",
+        "status": "official_badge",
+        "colors": [
+          "#F59800",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+      "evidence_status": "official_current_numbered_regional_network_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "7027",
+      "operator_name": "Walker's Söhne Urnerboden",
+      "mode": "700",
+      "route_id": "92-551-A-j27-1",
+      "line": "551",
+      "before": {
+        "line": "551",
+        "status": "default"
+      },
+      "after": {
+        "line": "551",
+        "status": "official_badge",
+        "colors": [
+          "#F7941D",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/sbb-glarnerland-2027.pdf",
+      "evidence_status": "official_numbered_network_and_legend_plaque"
+    },
+    {
+      "year": "2027",
+      "operator": "7038",
+      "operator_name": "Autobusbetrieb LEE",
+      "mode": "715",
+      "route_id": "92-231-A-j27-1",
+      "line": "231",
+      "before": {
+        "line": "231",
+        "status": "default"
+      },
+      "after": {
+        "line": "231",
+        "status": "official_badge",
+        "colors": [
+          "#9C9E9D",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://afabus.ch/app/u/2026/12/lay-42-kander-engstligental-dina3-quer-2027-v2-gzd.pdf",
+      "evidence_status": "official_current_numbered_regional_network_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "7045",
+      "operator_name": "Bürgerbus Gondiswil-Huttwil-Ufhusen",
+      "mode": "715",
+      "route_id": "92-492-C-j27-1",
+      "line": "492",
+      "before": {
+        "line": "492",
+        "status": "default"
+      },
+      "after": {
+        "line": "492",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://sde192c6062e1ae76.jimcontent.com/download/version/1794572180/module/9498304076/name/BB%20Fahrplan%202024.pdf",
+      "evidence_status": "official_municipal_service_badge_with_current_identity"
+    },
+    {
+      "year": "2027",
+      "operator": "7046",
+      "operator_name": null,
+      "mode": "700",
+      "route_id": "92-90-j27-1",
+      "line": "90",
+      "before": null,
+      "after": {
+        "line": "90",
+        "status": "official_badge",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://walterswil-be.ch/wp-content/uploads/2025/08/Fahrplan-fuer-Haltestellen_Version-Website-V4.pdf",
+      "evidence_status": "official_regular_and_current_special_timetable_number"
+    },
+    {
+      "year": "2027",
+      "operator": "7047",
+      "operator_name": "Vischnaunca Sumvitg",
+      "mode": "700",
+      "route_id": "92-475-A-j27-1",
+      "line": "475",
+      "before": {
+        "line": "475",
+        "status": "default"
+      },
+      "after": {
+        "line": "475",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#92268F"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+      "evidence_status": "official_stable_route_specific_map_symbol"
+    },
+    {
+      "year": "2027",
+      "operator": "7049",
+      "operator_name": "Förderverein Region Gantrisch",
+      "mode": "700",
+      "route_id": "92-616-j27-1",
+      "line": "616",
+      "before": {
+        "line": "616",
+        "status": "default"
+      },
+      "after": {
+        "line": "616",
+        "status": "official_badge",
+        "colors": [
+          "#ACA700",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-laengenberg-schwarzenburg-27.pdf?vs=7",
+      "evidence_status": "official_numbered_transport_network_badge_verified_in_three_places"
+    },
+    {
+      "year": "2027",
+      "operator": "7055",
+      "operator_name": "Funicar AG",
+      "mode": "700",
+      "route_id": "92-79-j27-1",
+      "line": "79",
+      "before": {
+        "line": "79",
+        "status": "default"
+      },
+      "after": {
+        "line": "79",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#221F1F"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.evilard.ch/wAssets/docs/Aushangfahrplan_Linie_79_ab_13.12.2026_par-arret.pdf",
+      "evidence_status": "official_printed_line_designation"
+    },
+    {
+      "year": "2027",
+      "operator": "7062",
+      "operator_name": "Office du tourisme de Leysin",
+      "mode": "700",
+      "route_id": "92-170-B-j27-1",
+      "line": "170",
+      "before": {
+        "line": "170",
+        "status": "estimated",
+        "colors": [
+          "#E1EEF7",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "170",
+        "status": "official_badge",
+        "colors": [
+          "#B3DCF3",
+          "#221F1F"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://tpc.ch/wp-content/uploads/Bus-navette-Leysin-26-27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "7062",
+      "operator_name": "Office du tourisme de Leysin",
+      "mode": "700",
+      "route_id": "92-171-A-j27-1",
+      "line": "171",
+      "before": {
+        "line": "171",
+        "status": "estimated",
+        "colors": [
+          "#FBCFDE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "171",
+        "status": "official_badge",
+        "colors": [
+          "#FBD0D1",
+          "#221F1F"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://tpc.ch/wp-content/uploads/Bus-navette-Leysin-26-27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "7065",
+      "operator_name": "Bus de la commune de Riddes",
+      "mode": "700",
+      "route_id": "92-393-A-j27-1",
+      "line": "393",
+      "before": {
+        "line": "393",
+        "status": "estimated",
+        "colors": [
+          "#E3001B",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "393",
+        "status": "official_badge",
+        "colors": [
+          "#ED1C24",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://latzoumaz.buchard.ch/img/logo.png",
+      "evidence_status": "official_shared_passenger_service_plaque_with_distinct_verified_routes"
+    },
+    {
+      "year": "2027",
+      "operator": "7065",
+      "operator_name": "Bus de la commune de Riddes",
+      "mode": "700",
+      "route_id": "92-394-A-j27-1",
+      "line": "394",
+      "before": {
+        "line": "394",
+        "status": "estimated",
+        "colors": [
+          "#E3001B",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "394",
+        "status": "official_badge",
+        "colors": [
+          "#ED1C24",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://latzoumaz.buchard.ch/img/logo.png",
+      "evidence_status": "official_shared_passenger_service_plaque_with_distinct_verified_routes"
+    },
+    {
+      "year": "2027",
+      "operator": "7067",
+      "operator_name": "Busbetrieb Oberems-Gruben",
+      "mode": "700",
+      "route_id": "92-224-6-j27-1",
+      "line": "2246",
+      "before": {
+        "line": "2246",
+        "status": "default"
+      },
+      "after": {
+        "line": "2246",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+      "evidence_status": "official_named_route_timetable_heading_color_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "7070",
+      "operator_name": "Taxi, Bau- und Traxarbeiten Willi Schaad",
+      "mode": "700",
+      "route_id": "92-159-A-j27-1",
+      "line": "159",
+      "before": {
+        "line": "159",
+        "status": "default"
+      },
+      "after": {
+        "line": "159",
+        "status": "official_badge",
+        "colors": [
+          "#EFD100",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/berner-oberland/liniennetz-brienz-meiringen-hasliberg-27.pdf?vs=5",
+      "evidence_status": "official_numbered_map_plaque_and_current_official_field"
+    },
+    {
+      "year": "2027",
+      "operator": "7078",
+      "operator_name": "Busbetrieb Gemeinde Bergün",
+      "mode": "700",
+      "route_id": "92-591-A-j27-1",
+      "line": "591",
+      "before": null,
+      "after": {
+        "line": "591",
+        "status": "official_badge",
+        "colors": [
+          "#4E769C",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-12/Wintermappe%2026_27_klein.pdf",
+      "evidence_status": "official_exact_numbered_timetable_title"
+    },
+    {
+      "year": "2027",
+      "operator": "7078",
+      "operator_name": "Busbetrieb Gemeinde Bergün",
+      "mode": "715",
+      "route_id": "92-591-B-j27-1",
+      "line": "591",
+      "before": null,
+      "after": {
+        "line": "591",
+        "status": "official_badge",
+        "colors": [
+          "#4E769C",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-12/Wintermappe%2026_27_klein.pdf",
+      "evidence_status": "official_exact_numbered_timetable_title"
+    },
+    {
+      "year": "2027",
+      "operator": "7078",
+      "operator_name": "Busbetrieb Gemeinde Bergün",
+      "mode": "715",
+      "route_id": "92-592-j27-1",
+      "line": "592",
+      "before": {
+        "line": "592",
+        "status": "estimated",
+        "colors": [
+          "#CEE7F8",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "592",
+        "status": "estimated",
+        "colors": [
+          "#F69E00",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+      "evidence_status": "estimate_from_official_mapped_route_stroke"
+    },
+    {
+      "year": "2027",
+      "operator": "7080",
+      "operator_name": "Bus alpin Lombachalp",
+      "mode": "700",
+      "route_id": "92-107-D-j27-1",
+      "line": "107",
+      "before": {
+        "line": "107",
+        "status": "estimated",
+        "colors": [
+          "#3A4654",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "107",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Habkern-Lombachalp/Sommerprospekt_2026.pdf",
+      "evidence_status": "official_route_specific_map_symbol"
+    },
+    {
+      "year": "2027",
+      "operator": "7081",
+      "operator_name": "Verein Naturpark Beverin",
+      "mode": "700",
+      "route_id": "92-553-A-j27-1",
+      "line": "553",
+      "before": {
+        "line": "553",
+        "status": "default"
+      },
+      "after": {
+        "line": "553",
+        "status": "official_badge",
+        "colors": [
+          "#25ACDF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+      "evidence_status": "official_route_map_stop_marker_verified_across_editions"
+    },
+    {
+      "year": "2027",
+      "operator": "7081",
+      "operator_name": "Verein Naturpark Beverin",
+      "mode": "700",
+      "route_id": "92-557-A-j27-1",
+      "line": "557",
+      "before": {
+        "line": "557",
+        "status": "default"
+      },
+      "after": {
+        "line": "557",
+        "status": "official_badge",
+        "colors": [
+          "#25ACDF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+      "evidence_status": "official_route_map_stop_marker_verified_across_editions"
+    },
+    {
+      "year": "2027",
+      "operator": "7088",
+      "operator_name": "Trägerverein Historische Postautolinie",
+      "mode": "700",
+      "route_id": "92-272-B-j27-1",
+      "line": "272",
+      "before": {
+        "line": "272",
+        "status": "default"
+      },
+      "after": {
+        "line": "272",
+        "status": "estimated",
+        "colors": [
+          "#FCB81C",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://oldiepost.ch/wp-content/uploads/2025/04/DIGI1559_FBW-50-U-bei-Arni-BE-am-6.8.2017-1024x768.jpg",
+      "evidence_status": "estimated_named_service_vehicle_graphics"
+    },
+    {
+      "year": "2027",
+      "operator": "7094",
+      "operator_name": "Gemeinde Luzein",
+      "mode": "700",
+      "route_id": "92-226-j27-1",
+      "line": "226",
+      "before": {
+        "line": "226",
+        "status": "estimated",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "226",
+        "status": "official_badge",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+      "evidence_status": "official_numbered_badge_unchanged_across_seasons"
+    },
+    {
+      "year": "2027",
+      "operator": "7094",
+      "operator_name": "Gemeinde Luzein",
+      "mode": "700",
+      "route_id": "92-227-j27-1",
+      "line": "227",
+      "before": {
+        "line": "227",
+        "status": "estimated",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "227",
+        "status": "official_badge",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+      "evidence_status": "official_numbered_badge_unchanged_across_seasons"
+    },
+    {
+      "year": "2027",
+      "operator": "7094",
+      "operator_name": "Gemeinde Luzein",
+      "mode": "700",
+      "route_id": "92-228-j27-1",
+      "line": "228",
+      "before": {
+        "line": "228",
+        "status": "estimated",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "228",
+        "status": "official_badge",
+        "colors": [
+          "#BCD7EE",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Pany-St.Antoenien/Fahrplan_Flyer_2026_def.pdf",
+      "evidence_status": "official_numbered_badge_unchanged_across_seasons"
+    },
+    {
+      "year": "2027",
+      "operator": "7095",
+      "operator_name": "Ortsbus Andermatt",
+      "mode": "700",
+      "route_id": "92-421-D-j27-1",
+      "line": "421",
+      "before": {
+        "line": "421",
+        "status": "default"
+      },
+      "after": {
+        "line": "421",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#BE1E2D"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://assets.contenthub.dev/u5sjtnkypgsp/ccb5f585dc647676d356fe88e9bbf0e3/Busfahrplan_Winter%2026_27.pdf",
+      "evidence_status": "official_current_numbered_line_heading"
+    },
+    {
+      "year": "2027",
+      "operator": "7095",
+      "operator_name": "Ortsbus Andermatt",
+      "mode": "700",
+      "route_id": "92-422-D-j27-1",
+      "line": "422",
+      "before": {
+        "line": "422",
+        "status": "default"
+      },
+      "after": {
+        "line": "422",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#00904C"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://assets.contenthub.dev/u5sjtnkypgsp/ccb5f585dc647676d356fe88e9bbf0e3/Busfahrplan_Winter%2026_27.pdf",
+      "evidence_status": "official_current_numbered_line_heading"
+    },
+    {
+      "year": "2027",
+      "operator": "7095",
+      "operator_name": "Ortsbus Andermatt",
+      "mode": "700",
+      "route_id": "92-423-B-j27-1",
+      "line": "423",
+      "before": {
+        "line": "423",
+        "status": "default"
+      },
+      "after": {
+        "line": "423",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#009BDF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://assets.contenthub.dev/u5sjtnkypgsp/ccb5f585dc647676d356fe88e9bbf0e3/Busfahrplan_Winter%2026_27.pdf",
+      "evidence_status": "official_current_numbered_line_heading"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "109",
+      "route_id": "91-89-A-j27-1",
+      "line": "S89",
+      "before": null,
+      "after": {
+        "line": "S89",
+        "status": "default"
+      },
+      "visible_color_change": false,
+      "evidence_url": null,
+      "evidence_status": "no_reliable_color_default"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-15-F-j27-1",
+      "line": "15",
+      "before": null,
+      "after": {
+        "line": "15",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=13_18&moment=dep",
+      "evidence_status": "same_operator_badge_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-19-j27-1",
+      "line": "19",
+      "before": null,
+      "after": {
+        "line": "19",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=13_18&moment=dep",
+      "evidence_status": "same_operator_badge_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-2-D-j27-1",
+      "line": "2",
+      "before": null,
+      "after": {
+        "line": "2",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=13_18&moment=dep",
+      "evidence_status": "same_operator_badge_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-3-V-j27-1",
+      "line": "3",
+      "before": {
+        "line": "3",
+        "status": "default"
+      },
+      "after": {
+        "line": "3",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=13_18&moment=dep",
+      "evidence_status": "same_operator_badge_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-38-C-j27-1",
+      "line": "38",
+      "before": {
+        "line": "38",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "38",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "replacementWindows": [
+          {
+            "from": "2026-12-25",
+            "through": "2027-01-03"
+          }
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://icons.app.sbb.ch/icons/ext.svg",
+      "evidence_status": "published_extra_train_palette_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-4-B-j27-1",
+      "line": "4",
+      "before": null,
+      "after": {
+        "line": "4",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=13_18&moment=dep",
+      "evidence_status": "same_operator_badge_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-46-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=13_18&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-5C-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "EXT",
+        "status": "official_badge",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Landquart_I8509002~Davos+Platz_I8509073&day=2026-12-26&time=09_52&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "72",
+      "operator_name": "Rhätische Bahn",
+      "mode": "117",
+      "route_id": "91-8R-Y-j27-1",
+      "line": "EXT",
+      "before": {
+        "line": "EXT",
+        "status": "default"
+      },
+      "after": {
+        "line": "EXT",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Landquart_I8509002~Davos+Platz_I8509073&day=2026-12-26&time=09_52&moment=dep",
+      "evidence_status": "same_operator_badge_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-A02-T-j27-1",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Sargans,+Bahnhof_I8574614~Chur,+G%C3%BCrtelstrasse/Bahnhof_I8572111&day=2027-06-22&time=01_25&moment=dep",
+      "evidence_status": "official_badge_transfer_confirmed_same_scheduled_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-A02-V-j27-1",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Lausanne%2C+gare_I8592050~Yverdon-les-Bains%2C+gare_I8504774&day=2027-01-24&time=00_01&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-A03-4-j27-1",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=St%C3%A4fa%2C+Bahnhof_I8576101~Uetikon+am+See%2C+Bahnhof_I8587951&day=2027-03-26&time=01_21&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-A0A-X-j27-1",
+      "line": "EV3",
+      "before": {
+        "line": "EV3",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV3",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Birmensdorf+ZH%2C+Bahnhof_I8573718~Knonau%2C+Bahnhof_I8583364&day=2027-04-24&time=01_13&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-EV1-O-j27-1",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Rorschach%2C+Bahnhofplatz_I8577228~Heerbrugg%2C+Bahnhof_I8574137&day=2027-02-28&time=23_34&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-EV2-J-j27-1",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Zwingen%2C+Bahnhof_I8572180~Del%C3%A9mont%2C+gare_I8571965&day=2027-04-16&time=21_33&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-EV2-S-j27-1",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Bonstetten-Wettswil%2C+Bahnhof_I8573726~Schlieren%2C+Zentrum%2FBahnhof_I8590805&day=2027-04-04&time=21_31&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-EV2-W-j27-1",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Zwingen%2C+Bahnhof_I8572180~Del%C3%A9mont%2C+gare_I8571965&day=2027-04-16&time=21_33&moment=dep",
+      "evidence_status": "official_badge_transfer_confirmed_same_scheduled_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7231",
+      "operator_name": "SBB Infrastruktur AG Bahnersatz",
+      "mode": "700",
+      "route_id": "92-EV9-B-j27-1",
+      "line": "EV9",
+      "before": {
+        "line": "EV9",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV9",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://icons.app.sbb.ch/icons/ev-9.svg",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "7257",
+      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
+      "mode": "700",
+      "route_id": "92-A0C-B-j27-1",
+      "line": "EV1",
+      "before": {
+        "line": "EV1",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV1",
+        "status": "official_badge",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+      "evidence_status": "transferred_official_numbered_operator_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "7257",
+      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
+      "mode": "700",
+      "route_id": "92-A0C-C-j27-1",
+      "line": "EV2",
+      "before": {
+        "line": "EV2",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV2",
+        "status": "official_badge",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+      "evidence_status": "transferred_official_numbered_operator_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "7257",
+      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
+      "mode": "700",
+      "route_id": "92-A0C-D-j27-1",
+      "line": "EV4",
+      "before": {
+        "line": "EV4",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV4",
+        "status": "estimated",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+      "evidence_status": "estimated_shared_operator_replacement_design"
+    },
+    {
+      "year": "2027",
+      "operator": "7257",
+      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
+      "mode": "700",
+      "route_id": "92-EV3-V-j27-1",
+      "line": "EV3",
+      "before": {
+        "line": "EV3",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV3",
+        "status": "estimated",
+        "colors": [
+          "#F36E2B",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+      "evidence_status": "estimated_shared_operator_replacement_design"
+    },
+    {
+      "year": "2027",
+      "operator": "7274",
+      "operator_name": "Lugano-Ponte Tresa Ersatzverkehr",
+      "mode": "700",
+      "route_id": "92-A09-O-j27-1",
+      "line": "EV",
+      "before": {
+        "line": "EV",
+        "status": "default"
+      },
+      "after": {
+        "line": "EV",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.sbb.ch/de?stops=Ponte+Tresa%2C+Stazione_I8575657~Agno%2C+Stazione_I8575394&day=2027-08-02&time=04_51&moment=dep",
+      "evidence_status": "official_digital_badge_observed_for_exact_service"
+    },
+    {
+      "year": "2027",
+      "operator": "773",
+      "operator_name": "Verkehrsbetriebe Glattal",
+      "mode": "700",
+      "route_id": "92-E-C-j27-1",
+      "line": "E",
+      "before": {
+        "line": "E",
+        "status": "default"
+      },
+      "after": {
+        "line": "E",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://web.archive.org/web/20231021024559id_/https://www.vbg.ch/app/uploads/2022/10/435_Ruftaxi_Oberkempttal.pdf",
+      "evidence_status": "estimated_from_original_vbg_booking_route_badge_and_exact_scheduled_service_continuity"
+    },
+    {
+      "year": "2027",
+      "operator": "792",
+      "operator_name": "Transports Publics Neuchâtelois SA (tc)",
+      "mode": "700",
+      "route_id": "92-16-H-j27-1",
+      "line": "16",
+      "before": {
+        "line": "16",
+        "status": "default"
+      },
+      "after": {
+        "line": "16",
+        "status": "estimated",
+        "colors": [
+          "#7BB600",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+      "evidence_status": "estimated_from_first_party_timetable_number_badge_default_style"
+    },
+    {
+      "year": "2027",
+      "operator": "797",
+      "operator_name": "Stadtbus Frauenfeld",
+      "mode": "700",
+      "route_id": "92-820-j27-1",
+      "line": "820",
+      "before": null,
+      "after": {
+        "line": "820",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://web.archive.org/web/20260118004055id_/https://www.frauenfeld.ch/public/upload/assets/47067/Busfahrplan%20Bechtelisnacht.PNG?fp=1768549530577",
+      "evidence_status": "estimated_from_archived_official_special_service_timetable"
+    },
+    {
+      "year": "2027",
+      "operator": "797",
+      "operator_name": "Stadtbus Frauenfeld",
+      "mode": "700",
+      "route_id": "92-NT-A-j27-1",
+      "line": "NT",
+      "before": {
+        "line": "NT",
+        "status": "default"
+      },
+      "after": {
+        "line": "NT",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://ilg-taxi.ch/media/files/Nachttaxi-01.pdf",
+      "evidence_status": "official_named_night_service_timetable_plaque"
+    },
+    {
+      "year": "2027",
+      "operator": "807",
+      "operator_name": "Automobildienst SZU",
+      "mode": "700",
+      "route_id": "92-E-K-j27-1",
+      "line": "E",
+      "before": {
+        "line": "E",
+        "status": "default"
+      },
+      "after": {
+        "line": "E",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.zvv.ch/de/fahrplan-und-informationen/fahrplan.html",
+      "evidence_status": "official_dated_journey_planner_number_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "812",
+      "operator_name": "Auto AG Rothenburg",
+      "mode": "700",
+      "route_id": "92-318-j27-1",
+      "line": "318",
+      "before": {
+        "line": "318",
+        "status": "default"
+      },
+      "after": {
+        "line": "318",
+        "status": "estimated",
+        "colors": [
+          "#2F75B5",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.schule-ennetbuergen.ch/_doc/474139",
+      "evidence_status": "estimated_colors_from_local_official_course_labels"
+    },
+    {
+      "year": "2027",
+      "operator": "82",
+      "operator_name": "Schweizerische Südostbahn (sob)",
+      "mode": "103",
+      "route_id": "91-39-Y-j27-1",
+      "line": "IR",
+      "before": {
+        "line": "IR",
+        "status": "default"
+      },
+      "after": {
+        "line": "IR",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=G%C3%B6schenen_I8505119~Luzern_I8505000&day=2027-01-03&time=17_00&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "82",
+      "operator_name": "Schweizerische Südostbahn (sob)",
+      "mode": "103",
+      "route_id": "91-4D-Y-j27-1",
+      "line": "IR",
+      "before": null,
+      "after": {
+        "line": "IR",
+        "status": "rail_category_neutral",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Locarno_I8505400&day=2027-03-26&time=07_42&moment=dep",
+      "evidence_status": "rail_category_without_public_line_number"
+    },
+    {
+      "year": "2027",
+      "operator": "82",
+      "operator_name": "Schweizerische Südostbahn (sob)",
+      "mode": "109",
+      "route_id": "91-42-F-j27-1",
+      "line": "S42",
+      "before": null,
+      "after": {
+        "line": "S42",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "visible_color_change": false,
+      "evidence_url": "https://icons.app.sbb.ch/icons/s-42.svg",
+      "evidence_status": "official_sbb_rendered_route_badge_both_courses"
+    },
+    {
+      "year": "2027",
+      "operator": "83",
+      "operator_name": "VerticAlp SA",
+      "mode": "106",
+      "route_id": "91-T4-j27-1",
+      "line": "T4",
+      "before": {
+        "line": "T4",
+        "status": "default"
+      },
+      "after": {
+        "line": "T4",
+        "status": "official_badge",
+        "colors": [
+          "#C51A1B",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.verticalp-emosson.ch/UserFiles/File/organisme/UserFiles-verticalp-emosson/File/Les%20transports/Verticalp-plan-global-A4-2025.pdf",
+      "evidence_status": "official_map_named_service_label"
+    },
+    {
+      "year": "2027",
+      "operator": "835",
+      "operator_name": "Service d'automobiles TMR",
+      "mode": "700",
+      "route_id": "92-226-B-j27-1",
+      "line": "226",
+      "before": {
+        "line": "226",
+        "status": "estimated",
+        "colors": [
+          "#F5821F",
+          "#231F20"
+        ]
+      },
+      "after": {
+        "line": "226",
+        "status": "official_badge",
+        "colors": [
+          "#FED6B3",
+          "#211205"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.tmrsa.ch/wp-content/uploads/2026/12/horaire_bus_hiver_150x185mm_26_27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "835",
+      "operator_name": "Service d'automobiles TMR",
+      "mode": "700",
+      "route_id": "92-256-j27-1",
+      "line": "256",
+      "before": {
+        "line": "256",
+        "status": "default"
+      },
+      "after": {
+        "line": "256",
+        "status": "estimated",
+        "colors": [
+          "#ED2C28",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://web.archive.org/web/20260721104926id_/https://www.verbier.ch/app/uploads/ot-verbier/2026/07/TMR-Cabane-Brunet.pdf",
+      "evidence_status": "estimated_from_latest_archived_exact_passenger_timetable"
+    },
+    {
+      "year": "2027",
+      "operator": "835",
+      "operator_name": "Service d'automobiles TMR",
+      "mode": "700",
+      "route_id": "92-258-A-j27-1",
+      "line": "258",
+      "before": {
+        "line": "258",
+        "status": "default"
+      },
+      "after": {
+        "line": "258",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#1D1D1B"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.valdebagnes.ch/_docn/7441006/Mobility_2026-hiver-WEB.pdf",
+      "evidence_status": "official_named_route_in_framed_timetable_panel"
+    },
+    {
+      "year": "2027",
+      "operator": "839",
+      "operator_name": "Zugerland Verkehrsbetriebe",
+      "mode": "700",
+      "route_id": "92-619-j27-1",
+      "line": "619",
+      "before": {
+        "line": "619",
+        "status": "default"
+      },
+      "after": {
+        "line": "619",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "colorsByDestination": {
+          "Unterägeri, Chlösterli": [
+            "#FFFFFF",
+            "#006600"
+          ]
+        },
+        "colorsByBoardingStopId": {
+          "8595727": [
+            "#FFFFFF",
+            "#006600"
+          ]
+        }
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.chloesterli.ch/wp-content/uploads/2025/12/Busfahrplan-ab-15.12.2025.pdf",
+      "evidence_status": "published_service_specific_timetable_palette_estimate"
+    },
+    {
+      "year": "2027",
+      "operator": "841",
+      "operator_name": "Auto AG Schwyz",
+      "mode": "700",
+      "route_id": "92-41-E-j27-1",
+      "line": "41",
+      "before": {
+        "line": "41",
+        "status": "default"
+      },
+      "after": {
+        "line": "41",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#E31A23"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "evidence_status": "estimated_from_same_operator_matching_corridor"
+    },
+    {
+      "year": "2027",
+      "operator": "841",
+      "operator_name": "Auto AG Schwyz",
+      "mode": "700",
+      "route_id": "92-E-G-j27-1",
+      "line": "E",
+      "before": null,
+      "after": {
+        "line": "E",
+        "status": "estimated",
+        "colors": [
+          "#0068B3",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "evidence_status": "estimated_from_same_operator_matching_corridor"
+    },
+    {
+      "year": "2027",
+      "operator": "841",
+      "operator_name": "Auto AG Schwyz",
+      "mode": "700",
+      "route_id": "92-E-H-j27-1",
+      "line": "E",
+      "before": null,
+      "after": {
+        "line": "E",
+        "status": "estimated",
+        "colors": [
+          "#0068B3",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "evidence_status": "estimated_from_same_operator_matching_corridor"
+    },
+    {
+      "year": "2027",
+      "operator": "855",
+      "operator_name": "Auto Leuk-Leukerbad",
+      "mode": "700",
+      "route_id": "92-481-j27-1",
+      "line": "481",
+      "before": {
+        "line": "481",
+        "status": "default"
+      },
+      "after": {
+        "line": "481",
+        "status": "estimated",
+        "colors": [
+          "#161A1B",
+          "#79954E"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.bus-bild.de/1024/llb-citaro-i-ringjet-leukerbad-beim-136092.jpg",
+      "evidence_status": "estimated_from_historic_named_route_vehicle_sign"
+    },
+    {
+      "year": "2027",
+      "operator": "856",
+      "operator_name": "Autobetrieb Sernftal",
+      "mode": "715",
+      "route_id": "92-554-A-j27-1",
+      "line": "554",
+      "before": {
+        "line": "554",
+        "status": "estimated",
+        "colors": [
+          "#91B7D4",
+          "#1A1A18"
+        ]
+      },
+      "after": {
+        "line": "554",
+        "status": "official_badge",
+        "colors": [
+          "#C65A12",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://berghotel-mettmen.ch/fileadmin/files/PDF-Dateien/2027/Fahrplan_Mettmenbus_Winter_2026_27.pdf",
+      "evidence_status": "official_current_season_numbered_map_badge"
+    },
+    {
+      "year": "2027",
+      "operator": "873",
+      "operator_name": "Regionalbus Lenzburg",
+      "mode": "700",
+      "route_id": "92-945-j27-1",
+      "line": "945",
+      "before": null,
+      "after": {
+        "line": "945",
+        "status": "estimated",
+        "colors": [
+          "#2A2170",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.tga.ch/artour/Fahrplan",
+      "evidence_status": "estimated_from_current_service_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "9028",
+      "operator_name": "Gemeinde Celerina/Schlarigna",
+      "mode": "700",
+      "route_id": "92-614-A-j27-1",
+      "line": "614",
+      "before": {
+        "line": "614",
+        "status": "default"
+      },
+      "after": {
+        "line": "614",
+        "status": "official_badge",
+        "colors": [
+          "#FFD500",
+          "#084D78"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.gemeinde-celerina.ch/fileadmin/user_upload/Dokumente/PDF/Tourismus/Skibusplan_26_27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "9028",
+      "operator_name": "Gemeinde Celerina/Schlarigna",
+      "mode": "700",
+      "route_id": "92-615-B-j27-1",
+      "line": "615",
+      "before": {
+        "line": "615",
+        "status": "default"
+      },
+      "after": {
+        "line": "615",
+        "status": "official_badge",
+        "colors": [
+          "#084D78",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://www.gemeinde-celerina.ch/fileadmin/user_upload/Dokumente/PDF/Tourismus/Skibusplan_26_27.pdf",
+      "evidence_status": "route_specific_timetable_palette"
+    },
+    {
+      "year": "2027",
+      "operator": "908",
+      "operator_name": "Dampfbahn-Verein Zürcher Oberland",
+      "mode": "700",
+      "route_id": "92-93-Y-j27-1",
+      "line": "B",
+      "before": {
+        "line": "B",
+        "status": "default"
+      },
+      "after": {
+        "line": "B",
+        "status": "estimated",
+        "colors": [
+          "#EC174A",
+          "#FFFFFF"
+        ]
+      },
+      "visible_color_change": true,
+      "evidence_url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Zueri_Oberland/DVZO-Fahrplanflyer-2021-DIGITAL_.pdf",
+      "evidence_status": "estimated_from_identified_historical_passenger_service_badge"
+    }
+  ]
+}

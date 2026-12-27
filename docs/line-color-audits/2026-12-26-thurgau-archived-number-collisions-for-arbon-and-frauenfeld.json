@@ -1,0 +1,192 @@
+{
+  "checked_at": "2026-12-26T19:10:57+01:00",
+  "review_baseline": "cdade27458843225c8333db6f5888de324bf3d92",
+  "scope": "Frühere Vergabe gleicher öffentlicher Liniennummern in den Originaldokumenten des Kantons Thurgau vom heutigen Fahrplanbestand trennen.",
+  "public_canton_originals": [
+    {
+      "title": "Fahrplanänderungen 2027",
+      "publisher": "https://oev.tg.ch/",
+      "source": "https://oev.tg.ch/public/upload/assets/193002/Kt.%20TG%20Fahrplan%C3%A4nderungen%20auf%20Fahrplan%202027.pdf?fp=1",
+      "sha256": "3c56fb5ef06633e8e0f26958fb46e0d8f25520cc1130a8015e54e145d8b9b5d5",
+      "http_status": 200,
+      "pages": 3,
+      "term_totals": {
+        "945": 0,
+        "820": 0,
+        "Bechteli": 0,
+        "ARTOUR": 0,
+        "autonom": 0,
+        "Arbon": 2,
+        "Frauenfeld": 12
+      }
+    },
+    {
+      "title": "Vergabeabsicht Ausschreibung 2027",
+      "publisher": "https://oev.tg.ch/",
+      "source": "https://oev.tg.ch/public/upload/assets/189297/260605_DIV_Vergabeabsicht.pdf?fp=1",
+      "sha256": "4daebad935228344c0cc41828a366dbaa50eff7cc853003167c2c28a64aba45d",
+      "http_status": 200,
+      "pages": 3,
+      "term_totals": {
+        "945": 0,
+        "820": 0,
+        "Bechteli": 0,
+        "ARTOUR": 0,
+        "autonom": 0,
+        "Arbon": 0,
+        "Frauenfeld": 0
+      }
+    },
+    {
+      "title": "ÖV-Konzept 2025-2030",
+      "publisher": "https://oev.tg.ch/",
+      "source": "https://oev.tg.ch/public/upload/assets/167085/TG_OEV-Konzept_Thurgau_2025-2030_Schlussbericht.pdf?fp=2",
+      "sha256": "ea5326cb78bb062656ee556ed302e2a131ac6fb1381c279243c924bb556df1e2",
+      "http_status": 200,
+      "pages": 142,
+      "term_totals": {
+        "945": 1,
+        "820": 5,
+        "Bechteli": 0,
+        "ARTOUR": 0,
+        "autonom": 1,
+        "Arbon": 45,
+        "Frauenfeld": 136
+      }
+    },
+    {
+      "title": "Netzgrafik Fahrplan 2027",
+      "publisher": "https://oev.tg.ch/",
+      "source": "https://oev.tg.ch/public/upload/assets/194555/Netzgrafik_Fahrplan_2027.pdf?fp=1",
+      "sha256": "16fe0594c5648c3395ad28a9df8b9d70904bac94fd85b1c617415e8f8719c45a",
+      "http_status": 200,
+      "pages": 3,
+      "term_totals": {
+        "945": 0,
+        "820": 0,
+        "Bechteli": 0,
+        "ARTOUR": 0,
+        "autonom": 0,
+        "Arbon": 3,
+        "Frauenfeld": 3
+      }
+    }
+  ],
+  "historical_network_plan_excerpt": {
+    "source": "https://oev.tg.ch/public/upload/assets/167085/TG_OEV-Konzept_Thurgau_2025-2030_Schlussbericht.pdf?fp=2",
+    "sha256": "ea5326cb78bb062656ee556ed302e2a131ac6fb1381c279243c924bb556df1e2",
+    "native_numbered_examples": [
+      {
+        "pagenum": 43,
+        "query": "945",
+        "native_local_text": "Linien-\nnummer \nStreckenabschnitt \nAn\nfu\nFa\n944 \nAmriswil –  \nObersommeri \n945 \nHohentannen –  \nSchweizersholz \n950 \nBischofszell –  \nSt. Pelagiberg \n \n  \nSchwellenwert erreicht oder ü\n  \nSchwellenwert nicht erreicht \n",
+        "text_coordinates": [
+          93.0,
+          175.30999755859375,
+          106.94300079345703,
+          184.30999755859375
+        ],
+        "source_crop": [
+          0.0,
+          105.30999755859375,
+          231.9429931640625,
+          259.30999755859375
+        ]
+      },
+      {
+        "pagenum": 32,
+        "query": "SN 820",
+        "native_local_text": "nummer /  \nFahrplan-\nfeld \n[Kurs\nNäc\nSa/So\nNBus 202 \nSt. Gallen – Arbon \nSN 820 \nSchaffhausen –  \nStein am Rhein \nNBus 820 \nStein am Rhein –  \nKreuzlingen \n",
+        "text_coordinates": [
+          93.02400207519531,
+          279.01995849609375,
+          119.14201354980469,
+          288.01995849609375
+        ],
+        "source_crop": [
+          0.0,
+          209.01995849609375,
+          244.1420135498047,
+          363.01995849609375
+        ]
+      },
+      {
+        "pagenum": 32,
+        "query": "SN 820",
+        "native_local_text": "Stein am Rhein \nNBus 820 \nStein am Rhein –  \nKreuzlingen \nSN 820 \nKreuzlingen –  \nRomanshorn \nSN 830 \nKonstanz –  \nWeinfelden \nNBus 835 \nWeinfelden – Wil \nSN 840 \nWinterthur –  \n",
+        "text_coordinates": [
+          93.02400207519531,
+          364.0999755859375,
+          119.14201354980469,
+          373.0999755859375
+        ],
+        "source_crop": [
+          0.0,
+          294.0999755859375,
+          244.1420135498047,
+          448.0999755859375
+        ]
+      },
+      {
+        "pagenum": 45,
+        "query": "820 N",
+        "native_local_text": "Tabelle 16: Erfolgskontrolle Nachtnetz \n \nLinien-\nnummer /  \nFahrplan-\nfeld \nStreckenabschnitt \nAng.\nFunk\ntion \n820 N \nSN Schaffhausen –  \nStein am Rhein \nb \n \nNBus Stein am \nRhein – Kreuzlingen \nb \n820 N \nSN Kreuzlingen –  \nRomanshorn \nb \n830 N \nSN Konstanz –  \nb \n",
+        "text_coordinates": [
+          93.02400207519531,
+          250.19000244140625,
+          115.02900695800781,
+          259.19000244140625
+        ],
+        "source_crop": [
+          0.0,
+          180.19000244140625,
+          240.0290069580078,
+          334.19000244140625
+        ]
+      },
+      {
+        "pagenum": 45,
+        "query": "820 N",
+        "native_local_text": "Fahrplan-\nfeld \ntion \n820 N \nSN Schaffhausen –  \nStein am Rhein \nb \n \nNBus Stein am \nRhein – Kreuzlingen \nb \n820 N \nSN Kreuzlingen –  \nRomanshorn \nb \n830 N \nSN Konstanz –  \nWeinfelden \nb \n840 N \nSN Winterthur –  \nRomanshorn \nb \n841 N \nSN Frauenfeld – Wil \nb \n",
+        "text_coordinates": [
+          93.02400207519531,
+          299.41998291015625,
+          115.02900695800781,
+          308.41998291015625
+        ],
+        "source_crop": [
+          0.0,
+          229.41998291015625,
+          240.0290069580078,
+          383.41998291015625
+        ]
+      }
+    ]
+  },
+  "current_arbon_945_course": {
+    "date": "2026-12-26",
+    "course": "94528",
+    "public_number": "945",
+    "public_operator": "RBL",
+    "expected_route_id": "92-945-j27-1",
+    "gtfs_agency_id": "873",
+    "source": "https://transport.opendata.ch/v1/stationboard?id=8507329&datetime=2026-12-26+16%3A34&limit=28",
+    "response_sha256": "961579dd3e9de45084ff71381e45f2c68f51760cc4fe86a52b78123bbbf5263f",
+    "exact_timetable_trip": {
+      "id": ".ojp-92-945.1.TA.4.j27",
+      "date": "2026-12-26"
+    },
+    "departure": "2026-12-26T16:36:00+01:00",
+    "boarding": "Arbon, Bahnhof Ost",
+    "advertised_destination": "Arbon, Bahnhof Ost",
+    "passenger_facing_service": "https://www.tga.ch/artour/Fahrplan"
+  },
+  "current_frauenfeld_820_evidence": "docs/line-color-audits/2026-12-26-frauenfeld-official-bechtelisnacht-archive-and-route-style.json",
+  "findings": {
+    "92-945-j27-1": "Das Thurgauer ÖV-Konzept nennt unter 945 den älteren Abschnitt Hohentannen–Schweizersholz. Die exakte Stationsauskunft am 26. Dezember 2026 ordnet die heutige 945 dem Rundkurs ab Arbon Bahnhof Ost und dem Kürzel RBL zu. Die Fahrgastinformation der TGA bezeichnet denselben Rundkurs als ARTOUR. Die ältere Thurgauer Nummer gehört zu einer anderen Verbindung. Die indigo gestaltete aktuelle TGA-Fahrplantabelle bleibt die Schätzgrundlage.",
+    "92-820-j27-1": "Das Thurgauer ÖV-Konzept verwendet 820 im kantonalen Nachtnetz für Strecken zwischen Schaffhausen, Stein am Rhein, Kreuzlingen und Romanshorn. Für den Bechtelisnacht-Rundkurs 820 in Frauenfeld gilt der separate städtische Aushang. Ein Farbwert aus den Nachtlinien wäre einer anderen Verbindung zugeordnet."
+  },
+  "new_confirmed_palettes": 0,
+  "open_cases": 45,
+  "open_variants": 46
+}

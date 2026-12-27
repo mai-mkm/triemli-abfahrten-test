@@ -1,0 +1,207 @@
+{
+  "checked_at": "2026-12-26T17:41:56.321Z",
+  "review_baseline": "1d5991fc33606e7ecb5cfad5498a4e40fc2cbe65",
+  "official_source": "https://www.sbb.ch/de",
+  "scope": "Zehn datierte Verbindungen für Museumslinien, Zahnradbahnen, den Riffelalp-Tram und RhB-Marathon-Extrazüge.",
+  "route_join": "Abgleich des genauen Kurses anhand der öffentlichen Nummer, der Kursnummer, der angefragten Haltestellen und der Abfahrtszeit im amtlichen Fahrplan 2027.",
+  "requested_courses": 10,
+  "matched_courses": 9,
+  "newly_confirmed_palettes": 0,
+  "findings": [
+    "Bei den vier sichtbaren RhB-Extrazügen am 14. März 2027 wurden die angeforderten nummerierten EXT-Symbole mit HTTP 403 beantwortet. Reguläre R- und RE-Symbole aus derselben Auskunft sind abrufbar. Der konkrete RhB-Spezialfahrplan bleibt die priorisierte Farbquelle.",
+    "Bei T2, T3, T1, T7 und 580 stimmt die öffentliche Nummer im SBB-Fahrplan mit der zugeordneten Fahrt überein. Ein separat verwertbares Farbsymbol für diese Nummer wurde in den überprüften Fahrten nicht angefordert."
+  ],
+  "open_cases": 45,
+  "open_variants": 46,
+  "samples": [
+    {
+      "route": "91-T2-j27-1",
+      "course": "9",
+      "from": "Blonay",
+      "to": "Chamby-Musée",
+      "departure": "2027-05-01T10:10:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Blonay_I8501281~Chamby-Mus%C3%A9e_I8501306&day=2027-05-01&time=10_07&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-05-01T10:30:00+02:00",
+      "public_product": "R T2 9",
+      "public_line": "T2",
+      "visible_mode_icons": [
+        "picto:train-right"
+      ],
+      "timetable_line_icon_responses": {}
+    },
+    {
+      "route": "91-T3-A-j27-1",
+      "course": "1716",
+      "from": "Blonay",
+      "to": "Vevey",
+      "departure": "2027-05-30T09:28:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Blonay_I8501281~Vevey_I8501200&day=2027-05-30&time=09_25&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-05-30T09:50:00+02:00",
+      "public_product": "R T3 1716",
+      "public_line": "T3",
+      "visible_mode_icons": [
+        "picto:bus-right",
+        "picto:train-right"
+      ],
+      "timetable_line_icon_responses": {
+        "https://icons.app.sbb.ch/icons/r-35.svg": 200
+      }
+    },
+    {
+      "route": "91-580-j27-1",
+      "course": "58001",
+      "from": "Riffelalp, Hotel",
+      "to": "Riffelalp, Station",
+      "departure": "2027-06-20T11:20:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Riffelalp%2C+Hotel_I8594342~Riffelalp%2C+Station_I8594341&day=2027-06-20&time=11_17&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-06-20T11:27:00+02:00",
+      "public_product": "T 580 58001",
+      "public_line": "580",
+      "visible_mode_icons": [],
+      "timetable_line_icon_responses": {}
+    },
+    {
+      "route": "91-19-j27-1",
+      "course": "2618",
+      "from": "Pontresina",
+      "to": "St. Moritz",
+      "departure": "2027-03-14T06:28:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Pontresina_I8509255~St.+Moritz_I8509253&day=2027-03-14&time=06_25&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-03-14T06:36:00+01:00",
+      "public_product": "EXT 19 2618",
+      "public_line": "19",
+      "visible_mode_icons": [
+        "ext-19",
+        "picto:bus-right",
+        "picto:train-right"
+      ],
+      "timetable_line_icon_responses": {
+        "https://icons.app.sbb.ch/icons/r-15.svg": 200,
+        "https://icons.app.sbb.ch/icons/ext-19.svg": 403
+      }
+    },
+    {
+      "route": "91-4-B-j27-1",
+      "course": "2907",
+      "from": "Scuol-Tarasp",
+      "to": "St. Moritz",
+      "departure": "2027-03-14T05:26:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Scuol-Tarasp_I8509268~St.+Moritz_I8509253&day=2027-03-14&time=05_23&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-03-14T06:58:00+01:00",
+      "public_product": "EXT 4 2907",
+      "public_line": "4",
+      "visible_mode_icons": [
+        "ext-4",
+        "picto:bus-right",
+        "picto:train-right",
+        "r-4"
+      ],
+      "timetable_line_icon_responses": {
+        "https://icons.app.sbb.ch/icons/ext-4.svg": 403,
+        "https://icons.app.sbb.ch/icons/r-4.svg": 200,
+        "https://icons.app.sbb.ch/icons/r-15.svg": 200
+      }
+    },
+    {
+      "route": "93-T7-j27-1",
+      "course": "71",
+      "from": "Brienz BRB",
+      "to": "Planalp",
+      "departure": "2027-05-08T09:45:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Brienz+BRB_I8508350~Planalp_I8508351&day=2027-05-08&time=09_42&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-05-08T10:15:00+02:00",
+      "public_product": "CC T7 71",
+      "public_line": "T7",
+      "visible_mode_icons": [],
+      "timetable_line_icon_responses": {}
+    },
+    {
+      "route": "93-T1-j27-1",
+      "course": "325",
+      "from": "Realp DFB",
+      "to": "Oberwald",
+      "departure": "2027-06-17T09:15:00+02:00",
+      "source": "https://www.sbb.ch/de?stops=Realp+DFB_I8530612~Oberwald_I8501661&day=2027-06-17&time=09_12&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-06-17T10:45:00+02:00",
+      "public_product": "CC T1 325",
+      "public_line": "T1",
+      "visible_mode_icons": [
+        "picto:train-right"
+      ],
+      "timetable_line_icon_responses": {
+        "https://icons.app.sbb.ch/icons/r-43.svg": 200
+      }
+    },
+    {
+      "route": "91-15-F-j27-1",
+      "course": "2981",
+      "from": "Samedan",
+      "to": "Pontresina",
+      "departure": "2027-03-14T16:18:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Samedan_I8509251~Pontresina_I8509255&day=2027-03-14&time=16_15&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-03-14T16:24:00+01:00",
+      "public_product": "EXT 15 2981",
+      "public_line": "15",
+      "visible_mode_icons": [
+        "ext-15",
+        "picto:bus-right",
+        "picto:train-right",
+        "r-15"
+      ],
+      "timetable_line_icon_responses": {
+        "https://icons.app.sbb.ch/icons/r-15.svg": 200,
+        "https://icons.app.sbb.ch/icons/ext-15.svg": 403
+      }
+    },
+    {
+      "route": "91-2-D-j27-1",
+      "course": "2101",
+      "from": "Davos Dorf",
+      "to": "St. Moritz",
+      "departure": "2027-03-14T05:04:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Davos+Dorf_I8509072~St.+Moritz_I8509253&day=2027-03-14&time=05_01&moment=dep",
+      "page_status": 200,
+      "matched": true,
+      "arrival": "2027-03-14T06:38:00+01:00",
+      "public_product": "EXT 2 2101",
+      "public_line": "2",
+      "visible_mode_icons": [
+        "ext-2",
+        "picto:bus-right",
+        "picto:train-right",
+        "re-2"
+      ],
+      "timetable_line_icon_responses": {
+        "https://icons.app.sbb.ch/icons/ext-2.svg": 403,
+        "https://icons.app.sbb.ch/icons/re-2.svg": 200
+      }
+    },
+    {
+      "route": "91-3-V-j27-1",
+      "course": "2307",
+      "from": "Landquart",
+      "to": "St. Moritz",
+      "departure": "2027-03-14T04:11:00+01:00",
+      "source": "https://www.sbb.ch/de?stops=Landquart_I8509002~St.+Moritz_I8509253&day=2027-03-14&time=04_08&moment=dep",
+      "page_status": 200,
+      "matched": false,
+      "finding": "Die Seite wurde erreicht. Innerhalb des Prüfintervalls wurde kein auswertbarer Ergebnisdatensatz empfangen."
+    }
+  ]
+}

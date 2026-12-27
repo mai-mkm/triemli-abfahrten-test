@@ -1,0 +1,1281 @@
+{
+  "checked_at": "2026-12-26T14:44:05+01:00",
+  "base_review_commit": "473795cd406e841da6ca263ae67053a5125c0514",
+  "purpose": "Zeitnahe öffentliche Abfahrtsdaten mit der konkreten GTFS-Fahrt und der Farbzuordnung der beiden Test-Apps vergleichen.",
+  "reference_gtfs_snapshot_date": "20261219",
+  "remaining_cases": 46,
+  "remaining_variants": 47,
+  "weekly_confirmed": 297,
+  "published_trip_data_notes": [
+    "Die öffentliche Standard-Schnittstelle liefert Kursnummer, Linie, Ziel und je nach Fahrt eine Prognose. Die Stichproben zeigen die publizierte Fahrt und gegebenenfalls die Prognose vor der Abfahrt.",
+    "Die beiden gekürzten 613-Fahrten und die getrennten RhB-Extrazüge werden über die konkreten Kurse und ihre Halte zugeordnet.",
+    "Die Neutralregel für RhB EXT 38 bleibt auf den 25. Dezember bis 3. Januar begrenzt. Die Kontrollfahrt IR38 behält ihr orangefarbenes Linienzeichen. Für den Engadin Skimarathon steht der eigene Beleg weiter aus.",
+    "Die Grün-auf-Weiss-Schätzung der ZVB 619 hängt am belegten Fahrziel oder an der Chlösterli-Haltestellenkennung. Der Klinik-Kurs zur selben Liniennummer hat im Prüfstand Weiss mit Schwarz.",
+    "Die beiden App-Versionen wurden in Chromium gerendert. Bei vier Standard-Szenarien wurde die zuvor unverändert aufgezeichnete Zeile wiedergegeben. Die OJP-Szenarien verwenden lokale Antwortdaten mit den amtlichen Fahrt- oder Haltereferenzen."
+  ],
+  "local_chromium_checks_by_app": {
+    "standard": 15,
+    "ojp": 15
+  },
+  "timed_public_board_samples": [
+    {
+      "route_id": "92-619-j27-1",
+      "trip_id": ".ojp-92-619.1.TA.8.j27",
+      "course": "19710",
+      "origin_stop": "Unterägeri, Zentrum",
+      "origin_didok": "8502286",
+      "scheduled_departure": "2026-12-26T13:20:00+01:00",
+      "direction": "0",
+      "destination": "Unterägeri, Chlösterli",
+      "checked_at": "2026-12-26T13:13:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-26+13%3A17&limit=32",
+      "http_status": 200,
+      "sha256": "98c2e39d01dad7b3147a9c090b0729f6134a83b753b32147236c4727a08e42aa",
+      "matching_course": [
+        {
+          "course_name": "019710",
+          "number": "619",
+          "category": "B",
+          "operator": "ZVB",
+          "destination": "Unterägeri, Chlösterli",
+          "departure": "2026-12-26T13:20:00+0100",
+          "real_time_departure": null
+        }
+      ],
+      "nearby": [
+        {
+          "course_name": "001751",
+          "number": "601",
+          "category": "B",
+          "operator": "ZVB",
+          "destination": "Zug, Bahnhofplatz",
+          "departure": "2026-12-26T13:17:00+0100",
+          "real_time_departure": "2026-12-26T13:17:00+0100"
+        }
+      ]
+    },
+    {
+      "route_id": "92-619-j27-1",
+      "trip_id": ".ojp-92-619.1.TA.81.j27",
+      "course": "19709",
+      "origin_stop": "Unterägeri, Chlösterli",
+      "origin_didok": "8595727",
+      "scheduled_departure": "2026-12-26T13:20:00+01:00",
+      "direction": "1",
+      "destination": "Unterägeri, Zentrum",
+      "checked_at": "2026-12-26T13:13:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Chl%C3%B6sterli&datetime=2026-12-26+13%3A17&limit=32",
+      "http_status": 200,
+      "sha256": "45a2ac4fe8fc5e3898c8087d70c0b84e009b9e4970288c2cd4959a5e4d449c7b",
+      "matching_course": [
+        {
+          "course_name": "019709",
+          "number": "619",
+          "category": "B",
+          "operator": "ZVB",
+          "destination": "Unterägeri, Zentrum",
+          "departure": "2026-12-26T13:20:00+0100",
+          "real_time_departure": null
+        }
+      ],
+      "nearby": []
+    },
+    {
+      "route_id": "92-613-A-j27-1",
+      "trip_id": ".ojp-92-613-A.1.TA.5.j27",
+      "course": "3341",
+      "origin_stop": "Zuoz, staziun",
+      "origin_didok": "8587889",
+      "scheduled_departure": "2026-12-26T13:53:00+01:00",
+      "direction": "0",
+      "destination": "Samedan, Bahnhof",
+      "role": "comparison for documented seasonal replacement on EXT 38",
+      "checked_at": "2026-12-26T13:46:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=Zuoz%2C+staziun&datetime=2026-12-26+13%3A50&limit=32",
+      "http_status": 200,
+      "sha256": "5733bc9e3481a323a108be099e7a2fb80f194b3890404980828e8396a836841f",
+      "matching_course": [
+        {
+          "course_name": "003341",
+          "number": "613",
+          "category": "B",
+          "operator": "RhB Auto",
+          "destination": "Samedan, Bahnhof",
+          "departure": "2026-12-26T13:53:00+0100",
+          "real_time_departure": "2026-12-26T13:53:00+0100"
+        }
+      ],
+      "nearby": []
+    },
+    {
+      "route_id": "92-619-j27-1",
+      "trip_id": ".ojp-92-619.1.TA.56.j27",
+      "course": "19711",
+      "origin_stop": "Unterägeri, Zentrum",
+      "origin_didok": "8502286",
+      "scheduled_departure": "2026-12-26T14:02:00+01:00",
+      "direction": "1",
+      "destination": "Unterägeri, Klinik Adelheid",
+      "checked_at": "2026-12-26T13:55:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-26+13%3A59&limit=32",
+      "http_status": 200,
+      "sha256": "ab0bac39bf1236a34c01bedd25d27c9d687a5350b0c17bab1c04c65de7000bf6",
+      "matching_course": [
+        {
+          "course_name": "019711",
+          "number": "619",
+          "category": "B",
+          "operator": "ZVB",
+          "destination": "Unterägeri, Klinik Adelheid",
+          "departure": "2026-12-26T14:02:00+0100",
+          "real_time_departure": null
+        }
+      ],
+      "nearby": [
+        {
+          "course_name": "034730",
+          "number": "634",
+          "category": "B",
+          "operator": "ZVB",
+          "destination": "Oberägeri, Station",
+          "departure": "2026-12-26T13:59:00+0100",
+          "real_time_departure": "2026-12-26T13:59:00+0100"
+        },
+        {
+          "course_name": "001757",
+          "number": "601",
+          "category": "B",
+          "operator": "ZVB",
+          "destination": "Zug, Bahnhofplatz",
+          "departure": "2026-12-26T14:02:00+0100",
+          "real_time_departure": "2026-12-26T14:02:00+0100"
+        }
+      ]
+    },
+    {
+      "route_id": "91-38-C-j27-1",
+      "trip_id": ".ojp-91-38-C.1.TA.1.j27",
+      "course": "2141",
+      "origin_stop": "Samedan",
+      "origin_didok": "8509251",
+      "scheduled_departure": "2026-12-26T14:17:00+01:00",
+      "direction": "0",
+      "destination": "St. Moritz",
+      "checked_at": "2026-12-26T14:10:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-26+14%3A14&limit=32",
+      "http_status": 200,
+      "sha256": "d92658d5086bd12c5ba8cdbb4e7331c1268e2eab51cf8c73a9ad67a0b54d68ab",
+      "matching_course": [
+        {
+          "course_name": "002141",
+          "number": "38",
+          "category": "EXT",
+          "operator": "RhB",
+          "destination": "St. Moritz",
+          "departure": "2026-12-26T14:17:00+0100",
+          "real_time_departure": "2026-12-26T14:17:00+0100"
+        }
+      ],
+      "nearby": [
+        {
+          "course_name": "001148",
+          "number": "38",
+          "category": "IR",
+          "operator": "RhB",
+          "destination": "Chur",
+          "departure": "2026-12-26T14:15:00+0100",
+          "real_time_departure": "2026-12-26T14:15:00+0100"
+        },
+        {
+          "course_name": "001948",
+          "number": "15",
+          "category": "R",
+          "operator": "RhB",
+          "destination": "Scuol-Tarasp",
+          "departure": "2026-12-26T14:16:00+0100",
+          "real_time_departure": "2026-12-26T14:16:00+0100"
+        }
+      ]
+    },
+    {
+      "route_id": "92-43-j27-1",
+      "trip_id": ".ojp-92-43.1.TA.126.j27",
+      "course": "4302",
+      "origin_stop": "St. Peter Fatschel, Hochwang",
+      "origin_didok": "8509565",
+      "scheduled_departure": "2026-12-26T14:35:00+01:00",
+      "direction": "1",
+      "destination": "Molinis, Dorf",
+      "checked_at": "2026-12-26T14:28:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=St.+Peter+Fatschel%2C+Hochwang&datetime=2026-12-26+14%3A32&limit=32",
+      "http_status": 200,
+      "sha256": "30fdb2fb7589552b8f120ca07b5f90ec57659a9dd03412227bf059518b2b16d6",
+      "matching_course": [
+        {
+          "course_name": "004302",
+          "number": "43",
+          "category": "B",
+          "operator": "SFT",
+          "destination": "Molinis, Dorf",
+          "departure": "2026-12-26T14:35:00+0100",
+          "real_time_departure": null
+        }
+      ],
+      "nearby": []
+    },
+    {
+      "route_id": "91-38-C-j27-1",
+      "trip_id": ".ojp-91-38-C.1.TA.9.j27",
+      "course": "2150",
+      "origin_stop": "St. Moritz",
+      "origin_didok": "8509253",
+      "scheduled_departure": "2026-12-26T14:36:00+01:00",
+      "direction": "1",
+      "destination": "Samedan",
+      "checked_at": "2026-12-26T14:29:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-26+14%3A33&limit=32",
+      "http_status": 200,
+      "sha256": "a5ac88fed1e0febc323b313781282bdcc16eddfc6f013ab53968893e121ccf8d",
+      "matching_course": [
+        {
+          "course_name": "002150",
+          "number": "38",
+          "category": "EXT",
+          "operator": "RhB",
+          "destination": "Samedan",
+          "departure": "2026-12-26T14:36:00+0100",
+          "real_time_departure": "2026-12-26T14:36:00+0100"
+        }
+      ],
+      "nearby": []
+    },
+    {
+      "route_id": "92-613-A-j27-1",
+      "trip_id": ".ojp-92-613-A.1.TA.34.j27",
+      "course": "3348",
+      "origin_stop": "Samedan, Bahnhof",
+      "origin_didok": "8574974",
+      "scheduled_departure": "2026-12-26T14:48:00+01:00",
+      "direction": "1",
+      "destination": "Zuoz, staziun",
+      "role": "comparison for documented seasonal replacement on EXT 38",
+      "checked_at": "2026-12-26T14:41:00+01:00",
+      "source": "https://transport.opendata.ch/v1/stationboard?station=Samedan%2C+Bahnhof&datetime=2026-12-26+14%3A45&limit=32",
+      "http_status": 200,
+      "sha256": "90cd80cebf869a653846379e00459d7cab6b4488c314c946c1d583b34fd9e71a",
+      "matching_course": [
+        {
+          "course_name": "003348",
+          "number": "613",
+          "category": "B",
+          "operator": "RhB Auto",
+          "destination": "Zuoz, staziun",
+          "departure": "2026-12-26T14:48:00+0100",
+          "real_time_departure": "2026-12-26T14:48:00+0100"
+        }
+      ],
+      "nearby": [
+        {
+          "course_name": "031156",
+          "number": "603",
+          "category": "B",
+          "operator": "BuS/eb",
+          "destination": "Samedan, Porta Samedan",
+          "departure": "2026-12-26T14:47:00+0100",
+          "real_time_departure": "2026-12-26T14:47:00+0100"
+        }
+      ]
+    }
+  ],
+  "holiday_services_and_date_controls": {
+    "verifiedAt": "2026-12-26T13:44:01.184Z",
+    "stopDate": "2026-12-26T15:00:00.000Z",
+    "operatingDayEuropeZurich": "2026-12-26",
+    "officialEvidence": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json",
+    "fields": "Neben dem veröffentlichten Kurs werden, falls geliefert, die Prognosen protokolliert. Die App-Prüfung verwendet die amtlichen Routenschlüssel. Die OJP-Fahrtreferenzen stammen aus dem amtlichen GTFS und laufen lokal durch die Farbabfrage.",
+    "plannedControls": 4,
+    "observedControls": 4,
+    "confirmedCourseAndDestination": 4,
+    "realTimeDeparturePresent": 4,
+    "courses": [
+      {
+        "scheduled": {
+          "trip_id": ".ojp-91-38-C.1.TA.1.j27",
+          "course": "2141",
+          "destination": "St. Moritz",
+          "stops": [
+            {
+              "name": "Samedan",
+              "didok": "8509251",
+              "arrival": "14:17:00",
+              "departure": "14:17:00"
+            },
+            {
+              "name": "Celerina",
+              "didok": "8509252",
+              "arrival": "14:20:00",
+              "departure": "14:21:00"
+            },
+            {
+              "name": "St. Moritz",
+              "didok": "8509253",
+              "arrival": "14:25:00",
+              "departure": "14:25:00"
+            }
+          ]
+        },
+        "observation": {
+          "route_id": "91-38-C-j27-1",
+          "trip_id": ".ojp-91-38-C.1.TA.1.j27",
+          "course": "2141",
+          "origin_stop": "Samedan",
+          "origin_didok": "8509251",
+          "scheduled_departure": "2026-12-26T14:17:00+01:00",
+          "direction": "0",
+          "destination": "St. Moritz",
+          "checked_at": "2026-12-26T14:10:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-26+14%3A14&limit=32",
+          "http_status": 200,
+          "sha256": "d92658d5086bd12c5ba8cdbb4e7331c1268e2eab51cf8c73a9ad67a0b54d68ab",
+          "matching_course": [
+            {
+              "course_name": "002141",
+              "number": "38",
+              "category": "EXT",
+              "operator": "RhB",
+              "destination": "St. Moritz",
+              "departure": "2026-12-26T14:17:00+0100",
+              "real_time_departure": "2026-12-26T14:17:00+0100"
+            }
+          ],
+          "nearby": [
+            {
+              "course_name": "001148",
+              "number": "38",
+              "category": "IR",
+              "operator": "RhB",
+              "destination": "Chur",
+              "departure": "2026-12-26T14:15:00+0100",
+              "real_time_departure": "2026-12-26T14:15:00+0100"
+            },
+            {
+              "course_name": "001948",
+              "number": "15",
+              "category": "R",
+              "operator": "RhB",
+              "destination": "Scuol-Tarasp",
+              "departure": "2026-12-26T14:16:00+0100",
+              "real_time_departure": "2026-12-26T14:16:00+0100"
+            }
+          ]
+        },
+        "catalogLookups": {
+          "standard": [
+            "#FFFFFF",
+            "#000000"
+          ],
+          "ojp": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "scheduled": {
+          "trip_id": ".ojp-91-38-C.1.TA.9.j27",
+          "course": "2150",
+          "destination": "Samedan",
+          "stops": [
+            {
+              "name": "St. Moritz",
+              "didok": "8509253",
+              "arrival": "14:36:00",
+              "departure": "14:36:00"
+            },
+            {
+              "name": "Celerina",
+              "didok": "8509252",
+              "arrival": "14:39:00",
+              "departure": "14:40:00"
+            },
+            {
+              "name": "Samedan",
+              "didok": "8509251",
+              "arrival": "14:44:00",
+              "departure": "14:44:00"
+            }
+          ]
+        },
+        "observation": {
+          "route_id": "91-38-C-j27-1",
+          "trip_id": ".ojp-91-38-C.1.TA.9.j27",
+          "course": "2150",
+          "origin_stop": "St. Moritz",
+          "origin_didok": "8509253",
+          "scheduled_departure": "2026-12-26T14:36:00+01:00",
+          "direction": "1",
+          "destination": "Samedan",
+          "checked_at": "2026-12-26T14:29:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=St.+Moritz&datetime=2026-12-26+14%3A33&limit=32",
+          "http_status": 200,
+          "sha256": "a5ac88fed1e0febc323b313781282bdcc16eddfc6f013ab53968893e121ccf8d",
+          "matching_course": [
+            {
+              "course_name": "002150",
+              "number": "38",
+              "category": "EXT",
+              "operator": "RhB",
+              "destination": "Samedan",
+              "departure": "2026-12-26T14:36:00+0100",
+              "real_time_departure": "2026-12-26T14:36:00+0100"
+            }
+          ],
+          "nearby": []
+        },
+        "catalogLookups": {
+          "standard": [
+            "#FFFFFF",
+            "#000000"
+          ],
+          "ojp": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "scheduled": {
+          "trip_id": ".ojp-92-613-A.1.TA.5.j27",
+          "course": "3341",
+          "destination": "Samedan, Bahnhof",
+          "stops": [
+            {
+              "name": "Zuoz, staziun",
+              "didok": "8587889",
+              "arrival": "13:53:00",
+              "departure": "13:53:00"
+            },
+            {
+              "name": "Madulain, vih",
+              "didok": "8587850",
+              "arrival": "13:58:00",
+              "departure": "13:58:00"
+            },
+            {
+              "name": "Bever, Bahnhof",
+              "didok": "8574973",
+              "arrival": "14:06:00",
+              "departure": "14:06:00"
+            },
+            {
+              "name": "Samedan, Bahnhof",
+              "didok": "8574974",
+              "arrival": "14:11:00",
+              "departure": "14:11:00"
+            }
+          ]
+        },
+        "observation": {
+          "route_id": "92-613-A-j27-1",
+          "trip_id": ".ojp-92-613-A.1.TA.5.j27",
+          "course": "3341",
+          "origin_stop": "Zuoz, staziun",
+          "origin_didok": "8587889",
+          "scheduled_departure": "2026-12-26T13:53:00+01:00",
+          "direction": "0",
+          "destination": "Samedan, Bahnhof",
+          "role": "comparison for documented seasonal replacement on EXT 38",
+          "checked_at": "2026-12-26T13:46:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Zuoz%2C+staziun&datetime=2026-12-26+13%3A50&limit=32",
+          "http_status": 200,
+          "sha256": "5733bc9e3481a323a108be099e7a2fb80f194b3890404980828e8396a836841f",
+          "matching_course": [
+            {
+              "course_name": "003341",
+              "number": "613",
+              "category": "B",
+              "operator": "RhB Auto",
+              "destination": "Samedan, Bahnhof",
+              "departure": "2026-12-26T13:53:00+0100",
+              "real_time_departure": "2026-12-26T13:53:00+0100"
+            }
+          ],
+          "nearby": []
+        },
+        "catalogLookups": {
+          "standard": [
+            "#383937",
+            "#FFFFFF"
+          ],
+          "ojp": [
+            "#383937",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "scheduled": {
+          "trip_id": ".ojp-92-613-A.1.TA.34.j27",
+          "course": "3348",
+          "destination": "Zuoz, staziun",
+          "stops": [
+            {
+              "name": "Samedan, Bahnhof",
+              "didok": "8574974",
+              "arrival": "14:48:00",
+              "departure": "14:48:00"
+            },
+            {
+              "name": "Bever, Bahnhof",
+              "didok": "8574973",
+              "arrival": "14:53:00",
+              "departure": "14:53:00"
+            },
+            {
+              "name": "Madulain, vih",
+              "didok": "8587850",
+              "arrival": "15:01:00",
+              "departure": "15:01:00"
+            },
+            {
+              "name": "Zuoz, staziun",
+              "didok": "8587889",
+              "arrival": "15:06:00",
+              "departure": "15:06:00"
+            }
+          ]
+        },
+        "observation": {
+          "route_id": "92-613-A-j27-1",
+          "trip_id": ".ojp-92-613-A.1.TA.34.j27",
+          "course": "3348",
+          "origin_stop": "Samedan, Bahnhof",
+          "origin_didok": "8574974",
+          "scheduled_departure": "2026-12-26T14:48:00+01:00",
+          "direction": "1",
+          "destination": "Zuoz, staziun",
+          "role": "comparison for documented seasonal replacement on EXT 38",
+          "checked_at": "2026-12-26T14:41:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Samedan%2C+Bahnhof&datetime=2026-12-26+14%3A45&limit=32",
+          "http_status": 200,
+          "sha256": "90cd80cebf869a653846379e00459d7cab6b4488c314c946c1d583b34fd9e71a",
+          "matching_course": [
+            {
+              "course_name": "003348",
+              "number": "613",
+              "category": "B",
+              "operator": "RhB Auto",
+              "destination": "Zuoz, staziun",
+              "departure": "2026-12-26T14:48:00+0100",
+              "real_time_departure": "2026-12-26T14:48:00+0100"
+            }
+          ],
+          "nearby": [
+            {
+              "course_name": "031156",
+              "number": "603",
+              "category": "B",
+              "operator": "BuS/eb",
+              "destination": "Samedan, Porta Samedan",
+              "departure": "2026-12-26T14:47:00+0100",
+              "real_time_departure": "2026-12-26T14:47:00+0100"
+            }
+          ]
+        },
+        "catalogLookups": {
+          "standard": [
+            "#383937",
+            "#FFFFFF"
+          ],
+          "ojp": [
+            "#383937",
+            "#FFFFFF"
+          ]
+        }
+      }
+    ],
+    "dateAndRouteControls": [
+      {
+        "route": "91-38-C-j27-1",
+        "date": "2026-12-24",
+        "label": "38",
+        "palette": {
+          "standard": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "ojp": [
+            "#EB0000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "route": "91-38-C-j27-1",
+        "date": "2026-12-25",
+        "label": "38",
+        "palette": {
+          "standard": [
+            "#FFFFFF",
+            "#000000"
+          ],
+          "ojp": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "route": "91-38-C-j27-1",
+        "date": "2027-01-03",
+        "label": "38",
+        "palette": {
+          "standard": [
+            "#FFFFFF",
+            "#000000"
+          ],
+          "ojp": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "route": "91-38-C-j27-1",
+        "date": "2027-01-04",
+        "label": "38",
+        "palette": {
+          "standard": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "ojp": [
+            "#EB0000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "route": "91-38-C-j27-1",
+        "date": "2027-03-14",
+        "label": "38",
+        "palette": {
+          "standard": [
+            "#EB0000",
+            "#FFFFFF"
+          ],
+          "ojp": [
+            "#EB0000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "route": "91-38-j27-1",
+        "date": "2026-12-26",
+        "label": "IR38",
+        "palette": {
+          "standard": [
+            "#EA8F16",
+            "#FFFFFF"
+          ],
+          "ojp": [
+            "#EA8F16",
+            "#FFFFFF"
+          ]
+        }
+      }
+    ]
+  },
+  "both_apps_rendered_results": {
+    "checked_at": "2026-12-26T12:59:10.208Z",
+    "engine": "Chromium 156.0.8078.79",
+    "network_source": "Die Tests laufen lokal. Vier Standard-Szenarien verwenden aufgezeichnete öffentliche Originalzeilen. Die OJP-Antworten sind simuliert.",
+    "tested": 30,
+    "replayedOriginalStandardRows": 4,
+    "mismatches": 0,
+    "results": [
+      {
+        "app": "standard",
+        "case": "rhB-first-holiday",
+        "route": "91-38-C-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "EXT",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "rhB-ski-marathon",
+        "route": "91-38-C-j27-1",
+        "date": "2027-03-14",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "EXT",
+          "colors": [
+            "rgb(235, 0, 0)",
+            "rgb(255, 255, 255)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "rhB-normal-ir38",
+        "route": "91-38-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "IR38",
+          "colors": [
+            "rgb(234, 143, 22)",
+            "rgb(255, 255, 255)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "Rougemont-La-Videmanette",
+        "route": "92-188-B-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "188",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(29, 78, 216)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "Rougemont-Les-Allamans",
+        "route": "92-188-B-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "188",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(180, 83, 9)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-Chloesterli",
+        "route": "92-619-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-Klinik-Adelheid",
+        "route": "92-619-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-Return-from-Chloesterli",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595727",
+          "name": "Unterägeri, Chlösterli"
+        },
+        "requestedStations": [
+          "8595727"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-Return-from-Klinik",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595726",
+          "name": "Unterägeri, Klinik Adelheid"
+        },
+        "requestedStations": [
+          "8595726"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "VBG-E-Oberkempttal",
+        "route": "92-E-C-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "E",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(35, 31, 32)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "Waespi-624-Ortsbus",
+        "route": "92-624-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "8503610"
+        ],
+        "observed": {
+          "name": "624",
+          "colors": [
+            "rgb(32, 34, 32)",
+            "rgb(152, 162, 77)"
+          ]
+        }
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-original-row-19710",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8502286",
+          "name": "Unterägeri, Zentrum"
+        },
+        "requestedStations": [
+          "8502286"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        },
+        "originalSource": "https://transport.opendata.ch/v1/stationboard?station=8502286&datetime=2026-12-26+13%3A17&limit=15"
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-original-row-19709",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595727",
+          "name": "Unterägeri, Chlösterli"
+        },
+        "requestedStations": [
+          "8595727"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        },
+        "originalSource": "https://transport.opendata.ch/v1/stationboard?station=8595727&datetime=2026-12-26+13%3A17&limit=15"
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-original-row-19712",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595726",
+          "name": "Unterägeri, Klinik Adelheid"
+        },
+        "requestedStations": [
+          "8595726"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        },
+        "originalSource": "https://transport.opendata.ch/v1/stationboard?station=8595726&datetime=2026-12-26+13%3A52&limit=15"
+      },
+      {
+        "app": "standard",
+        "case": "ZVB-619-original-row-19715",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "Standard-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595727",
+          "name": "Unterägeri, Chlösterli"
+        },
+        "requestedStations": [
+          "8595727"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        },
+        "originalSource": "https://transport.opendata.ch/v1/stationboard?station=8595727&datetime=2026-12-26+15%3A47&limit=15"
+      },
+      {
+        "app": "ojp",
+        "case": "rhB-first-holiday",
+        "route": "91-38-C-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "EXT",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "rhB-ski-marathon",
+        "route": "91-38-C-j27-1",
+        "date": "2027-03-14",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "EXT",
+          "colors": [
+            "rgb(235, 0, 0)",
+            "rgb(255, 255, 255)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "rhB-normal-ir38",
+        "route": "91-38-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "IR38",
+          "colors": [
+            "rgb(234, 143, 22)",
+            "rgb(255, 255, 255)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "Rougemont-La-Videmanette",
+        "route": "92-188-B-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "188",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(29, 78, 216)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "Rougemont-Les-Allamans",
+        "route": "92-188-B-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "188",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(180, 83, 9)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-Chloesterli",
+        "route": "92-619-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-Klinik-Adelheid",
+        "route": "92-619-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-Return-from-Chloesterli",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595727",
+          "name": "Unterägeri, Chlösterli"
+        },
+        "requestedStations": [
+          "ch:1:sloid:95727"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-Return-from-Klinik",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595726",
+          "name": "Unterägeri, Klinik Adelheid"
+        },
+        "requestedStations": [
+          "ch:1:sloid:95726"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "VBG-E-Oberkempttal",
+        "route": "92-E-C-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "E",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(35, 31, 32)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "Waespi-624-Ortsbus",
+        "route": "92-624-j27-1",
+        "date": "2026-12-28",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": null,
+        "requestedStations": [
+          "ch:1:sloid:3610"
+        ],
+        "observed": {
+          "name": "624",
+          "colors": [
+            "rgb(32, 34, 32)",
+            "rgb(152, 162, 77)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-original-row-19710",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8502286",
+          "name": "Unterägeri, Zentrum"
+        },
+        "requestedStations": [
+          "ch:1:sloid:2286"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-original-row-19709",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595727",
+          "name": "Unterägeri, Chlösterli"
+        },
+        "requestedStations": [
+          "ch:1:sloid:95727"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-original-row-19712",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595726",
+          "name": "Unterägeri, Klinik Adelheid"
+        },
+        "requestedStations": [
+          "ch:1:sloid:95726"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 0, 0)"
+          ]
+        }
+      },
+      {
+        "app": "ojp",
+        "case": "ZVB-619-original-row-19715",
+        "route": "92-619-j27-1",
+        "date": "2026-12-26",
+        "checked_network_route": "OJP-Abfahrt",
+        "initialBoardingStop": {
+          "id": "8595727",
+          "name": "Unterägeri, Chlösterli"
+        },
+        "requestedStations": [
+          "ch:1:sloid:95727"
+        ],
+        "observed": {
+          "name": "619",
+          "colors": [
+            "rgb(255, 255, 255)",
+            "rgb(0, 102, 0)"
+          ]
+        }
+      }
+    ]
+  },
+  "route_changes": {}
+}

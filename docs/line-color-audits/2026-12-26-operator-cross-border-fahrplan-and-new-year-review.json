@@ -1,0 +1,791 @@
+{
+  "checked_at": "2026-12-26T05:00:45+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 23267,
+  "active_review_time_seconds": null,
+  "review_baseline": "1fcc2b706b40337f112f1c018fa61b44ec5d653f",
+  "previous_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Amtliche Schweizer und österreichische Fahrplanauskünfte zu den beiden grenzüberschreitenden Ersatzbuskursen verglichen.",
+    "Die aktuelle Silvesterpublikation, die Mobilitätshinweise der Veranstaltungsstätte und den älteren amtlichen Nachtbusplan ausgewertet."
+  ],
+  "summary": {
+    "initial_cases": 53,
+    "initial_variants": 54,
+    "variants_with_new_operator_evidence": 1,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 53,
+    "open_variants": 54,
+    "active_fallback_counts": {
+      "estimated": 41,
+      "default": 13
+    },
+    "weekly_confirmed": 294,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.petzi.ch/fr/events/65558-case-a-chocs-nouvel-an-2026-2027/",
+            "sha256": "9df2414d313f155ea06feafec8fe70fb43ff337712f74b4f6a124e689560d5cd"
+          },
+          "finding": "Die Veranstalterpublikation bestätigt die Silvesterveranstaltung in der Case à Chocs am 31. Dezember ab 23 Uhr. Sie nennt keine Sonderbusnummer oder eigene Busdarstellung.",
+          "regular_venue_mobility": {
+            "url": "https://case-a-chocs.ch/acces/",
+            "sha256": "610e50925fa4225471b3e6b3bf1862cb35b5d3ee16fc67e5bdb7a37b425bac68",
+            "public_line": "450 NoctamRUN",
+            "departures": [
+              "02:00",
+              "04:00"
+            ],
+            "finding": "Die Anreiseseite der Veranstaltungsstätte nennt am gleichnamigen Halt den regulären NoctamRUN Richtung La Chaux-de-Fonds und Le Locle."
+          },
+          "historical_municipal_timetable": {
+            "url": "https://www.val-de-ruz.ch/fileadmin/SICO/Val-de-Ruz/Documents/Transports_et_mobilite/NoctamRun_01.11.2023.pdf",
+            "sha256": "c8510f154f5bd5da00163422d01d0813b625a38ccbb18b9379ecdc1f5cb1f8b7",
+            "public_line": "450 NoctamRUN",
+            "identified_stop": "Morgarten",
+            "finding": "Der frühere amtliche Aushang dokumentiert eine räumliche Überlappung mit der 16, aber eine andere öffentliche Nummer."
+          },
+          "secondary_derivative": {
+            "url": "https://spickme.ch/fr/ligne/16-la-chaux-de-fonds",
+            "sha256": "bcc2979ec9a9d97ac6a133055f4e14fca2fbf298faf846aa3b18111b59e71d8e",
+            "feed_version": "20261219",
+            "stop": "Neuchâtel, Case à Chocs",
+            "finding": "Der aus demselben GTFS-Stand aufbereitete Linienindex bestätigt die Haltefolge. Er liefert keinen unabhängigen Farbnachweis."
+          },
+          "conclusion": "Der Halt bei der Silvesterveranstaltung bestätigt keine Übertragung des NoctamRUN-Designs auf die gesonderte 16. Weiss mit Schwarz bleibt der Rückfallwert."
+        }
+      ],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die Abfahrten 4022 und 4023 Anfang Februar und kurz vor dem geplanten Betriebstermin mit datierten Mitteilungen aus beiden Ländern vergleichen.",
+      "Für die Neuenburger Linie 16 aktuelle Sonderfahrgasthinweise von transN zur Silvesternacht prüfen."
+    ]
+  },
+  "parallel_source_checks": {
+    "cross_border_rail_bus_comparison": {
+      "route_id": "92-EV-N-j27-1",
+      "checked_at": "2026-12-26T05:00:45+01:00",
+      "branches": [
+        {
+          "direction": "Lustenau–St. Margrethen",
+          "oebb_url": "https://fahrplan.oebb.at/webapp/?context=TP&SID=A%3D1%40O%3DLustenau%40X%3D9667296%40Y%3D47450621%40U%3D81%40L%3D1180303%40p%3D1798018098%40&ZID=A%3D1%40O%3DST.%20MARGRETHEN%20SG%40X%3D9638261%40Y%3D47453219%40U%3D81%40L%3D8598502%40p%3D1798018098%40&date=01.03.2027&timeSel=1&returnTimeSel=1&journeyProducts=7167&start=1&time=00:00:00",
+          "oebb_rail": {
+            "service": "S3",
+            "course": "11394",
+            "departure": "00:00",
+            "arrival": "00:04",
+            "boarding_platform": "1"
+          },
+          "swiss_planned_bus": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lustenau%2C+Bahnhof&datetime=2027-02-28+23%3A57&limit=30",
+            "sha256": "80050d1c231d1f36e0dcf12ed77778fa5a87ec0c2915f3737f8271deb5cd12f4",
+            "station": {
+              "id": "1201430",
+              "name": "Lustenau, Bahnhof",
+              "score": null,
+              "coordinate": {
+                "type": "WGS84",
+                "x": 47.450611,
+                "y": 9.666582
+              },
+              "distance": null
+            },
+            "rows": [
+              {
+                "run": "004022",
+                "line": "004022",
+                "category": "EV",
+                "operator": "Extrabus",
+                "destination": "St. Margrethen SG, Bahnhof",
+                "time": "2027-03-01T00:01:00+0100"
+              }
+            ]
+          }
+        },
+        {
+          "direction": "St. Margrethen–Lustenau",
+          "oebb_url": "https://fahrplan.oebb.at/webapp/?context=TP&SID=A%3D1%40O%3DST.%20MARGRETHEN%20SG%40X%3D9638261%40Y%3D47453219%40U%3D81%40L%3D8598502%40p%3D1798018098%40&ZID=A%3D1%40O%3DLustenau%40X%3D9667296%40Y%3D47450621%40U%3D81%40L%3D1180303%40p%3D1798018098%40&date=01.03.2027&timeSel=1&returnTimeSel=1&journeyProducts=7167&start=1&time=00:20:00",
+          "oebb_rail": {
+            "service": "S3",
+            "course": "11351",
+            "departure": "00:25"
+          },
+          "swiss_planned_bus": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=8574111&datetime=2027-03-01+00%3A21&limit=30",
+            "sha256": "851db27d3d8859afb79a0f8c3b458c01ff7b93ddba02b14283f4776f07ae29cf",
+            "station": {
+              "id": "8574111",
+              "name": "St. Margrethen SG, Bahnhof",
+              "score": null,
+              "coordinate": {
+                "type": "WGS84",
+                "x": 47.453217,
+                "y": 9.637153
+              },
+              "distance": null
+            },
+            "rows": [
+              {
+                "run": "004023",
+                "line": "004023",
+                "category": "EV",
+                "operator": "Extrabus",
+                "destination": "Lustenau, Bahnhof",
+                "time": "2027-03-01T00:25:00+0100"
+              }
+            ]
+          }
+        }
+      ],
+      "additional_rail_feed": {
+        "source": {
+          "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+        },
+        "members_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e",
+          "calendar.txt": "a7280eed",
+          "calendar_dates.txt": "8243d777"
+        },
+        "date_interval_service_days": [
+          "20270227",
+          "20270304"
+        ],
+        "matching_courses": [
+          {
+            "route_id": "91-3-W-j27-1",
+            "label": "S3",
+            "agency": "65",
+            "run": "11394",
+            "headsign": "St. Margrethen SG",
+            "active_service_days": [
+              "20270227",
+              "20270303",
+              "20270304"
+            ],
+            "trip": ".ojp-91-3-W.1.TA.165.j27"
+          },
+          {
+            "route_id": "91-3-W-j27-1",
+            "label": "S3",
+            "agency": "65",
+            "run": "11394",
+            "headsign": "St. Margrethen SG",
+            "active_service_days": [],
+            "trip": ".ojp-91-3-W.1.TA.166.j27"
+          },
+          {
+            "route_id": "91-3-W-j27-1",
+            "label": "S3",
+            "agency": "65",
+            "run": "11394",
+            "headsign": "St. Gallen",
+            "active_service_days": [],
+            "trip": ".ojp-91-3-W.1.TA.176.j27"
+          },
+          {
+            "route_id": "91-3-W-j27-1",
+            "label": "S3",
+            "agency": "65",
+            "run": "11351",
+            "headsign": "Lustenau",
+            "active_service_days": [
+              "20270227",
+              "20270228",
+              "20270304"
+            ],
+            "trip": ".ojp-91-3-W.1.TA.43.j27"
+          },
+          {
+            "route_id": "91-3-W-j27-1",
+            "label": "S3",
+            "agency": "65",
+            "run": "11351",
+            "headsign": "Lustenau",
+            "active_service_days": [],
+            "trip": ".ojp-91-3-W.1.TA.44.j27"
+          },
+          {
+            "route_id": "92-EV-N-j27-1",
+            "label": "EV",
+            "agency": "7000",
+            "run": "4022",
+            "headsign": "St. Margrethen SG, Bahnhof",
+            "active_service_days": [
+              "20270228",
+              "20270301",
+              "20270302"
+            ],
+            "trip": ".ojp-92-EV-N.1.TA.1.j27"
+          },
+          {
+            "route_id": "92-EV-N-j27-1",
+            "label": "EV",
+            "agency": "7000",
+            "run": "4023",
+            "headsign": "Lustenau, Bahnhof",
+            "active_service_days": [
+              "20270228",
+              "20270301",
+              "20270302"
+            ],
+            "trip": ".ojp-92-EV-N.1.TA.2.j27"
+          }
+        ]
+      },
+      "finding": "Scotty zeigt in der ersten Nacht in beiden Richtungen reguläre S3-Züge. In den Schweizer Fahrgastdaten erscheinen zu fast derselben bzw. zur gleichen Abfahrtszeit die separat publizierten Extrabusse. Die in Scotty in der Nähe angezeigten EV1-Verbindungen bedienen den anderen Abschnitt zwischen Au SG und St. Margrethen.",
+      "conclusion": "Der sichtbare orange-schwarze SBB-Beleg gehört zu den beiden Schweizer Fahrplaneinträgen. Die abweichenden ÖBB-Einträge machen eine erneute Prüfung des Betriebsfensters erforderlich. Die Durchführung, die Kurzfristigkeit und der Sitz eines ausführenden Busunternehmens bleiben ungeklärt. Die Betreiberkennungen des S3-Zugs und des EV1 bei Au SG werden nicht auf die Extrabusse übertragen.",
+      "follow_up": "Vor der ersten Fahrt Schweizer und österreichischen Fahrplan auf denselben Tagesstand bringen und die datierte Betriebsmeldung mit dem tatsächlichen Busunternehmen prüfen."
+    }
+  }
+}

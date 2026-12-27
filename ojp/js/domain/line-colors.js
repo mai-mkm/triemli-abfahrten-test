@@ -13,9 +13,13 @@ function normalize(value) {
     .toLowerCase().replace(/[^a-z0-9]+/g, '');
 }
 
-function timetableYear(departure) {
+function departureServiceDate(departure) {
   const scheduled = new Date(departure.stop?.departure ?? NaN);
-  const date = departure.trip?.date || (Number.isFinite(+scheduled) ? serviceDate.format(scheduled) : '');
+  return departure.trip?.date || (Number.isFinite(+scheduled) ? serviceDate.format(scheduled) : '');
+}
+
+function timetableYear(departure) {
+  const date = departureServiceDate(departure);
   if (date >= '2025-12-14' && date < '2026-12-13') return '2026';
   if (date >= '2026-12-13' && date < '2027-12-12') return '2027';
 }
@@ -36,9 +40,12 @@ function ojpLineReference(value) {
   return value.slice(4).replace(/_x([\da-f]{4})_/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16))).trim();
 }
 
-function indexColors(index, key, colors) {
-  if (!index.has(key)) index.set(key, colors);
-  else if (index.get(key)?.join() !== colors.join()) index.set(key, null);
+function indexPalette(index, key, palette) {
+  if (!index.has(key)) {
+    index.set(key, palette);
+  } else if (index.get(key)?.signature !== palette.signature) {
+    index.set(key, null);
+  }
 }
 
 export function createLineColorLookup(catalog, evidence) {
@@ -67,10 +74,26 @@ export function createLineColorLookup(catalog, evidence) {
         const group = modeGroup(mode);
         for (const [id, entry] of Object.entries(entries)) {
           const colors = entry.colors ?? defaults;
-          routes.set(id, colors);
+          const byDestination = entry.colorsByDestination
+            ? new Map(Object.entries(entry.colorsByDestination)
+              .map(([destination, colors]) => [normalize(destination), colors]))
+            : null;
+          const byBoardingStop = entry.colorsByBoardingStopId
+            ? new Map(Object.entries(entry.colorsByBoardingStopId))
+            : null;
+          const signature = byDestination || byBoardingStop
+            ? JSON.stringify([colors, [...(byDestination ?? [])].sort(), [...(byBoardingStop ?? [])].sort()])
+            : colors.join();
+          const replacementWindows = entry.replacementWindows;
+          const palette = { colors, byDestination, byBoardingStop, signature, replacementWindows };
+          routes.set(id, palette);
           const lineRef = catalogLineReference(id);
-          if (lineRef) indexColors(lineRefs, lineRef, colors);
-          indexColors(labels, [agency, group, normalize(entry.line)].join('/'), colors);
+          if (lineRef) {
+            indexPalette(lineRefs, lineRef, replacementWindows
+              ? { ...palette, signature: JSON.stringify([signature, replacementWindows]) }
+              : palette);
+          }
+          indexPalette(labels, [agency, group, normalize(entry.line)].join('/'), palette);
         }
       }
     }
@@ -91,14 +114,26 @@ export function createLineColorLookup(catalog, evidence) {
     if (vehicle === 'Standseilbahn' && funicular?.colors) return funicular.colors;
     if (postAuto?.colors && postAutoAgencies.has(agency)) return postAuto.colors;
     if (!index) return defaults;
-    if (routeId) return index.routes.get(routeId) ?? defaults;
+    const resolve = (palette) => palette?.byDestination?.get(normalize(departure.to))
+      ?? palette?.byBoardingStop?.get(String(departure.stop?.station?.id ?? ''))
+      ?? palette?.colors ?? defaults;
+    const resolveMatchedRoute = (palette) => {
+      if (palette?.replacementWindows?.length) {
+        const date = departureServiceDate(departure);
+        if (date && palette.replacementWindows.some(({ from, through }) => from <= date && date <= through)) {
+          return neutral;
+        }
+      }
+      return resolve(palette);
+    };
+    if (routeId) return resolveMatchedRoute(index.routes.get(routeId));
 
-    const colors = index.lineRefs.get(ojpLineReference(departure.lineRef));
-    if (colors) return colors;
+    const palette = index.lineRefs.get(ojpLineReference(departure.lineRef));
+    if (palette) return resolveMatchedRoute(palette);
 
     const mode = { Bus: '700', Tram: '900', Metro: '401', Zug: '100', 'S-Bahn': '100',
       Schiff: '1000', Fähre: '1000', Standseilbahn: '1400', Seilbahn: '1300' }[vehicle];
-    return index.labels.get([agency, mode, normalize(label)].join('/')) ?? defaults;
+    return resolve(index.labels.get([agency, mode, normalize(label)].join('/')));
   };
 }
 

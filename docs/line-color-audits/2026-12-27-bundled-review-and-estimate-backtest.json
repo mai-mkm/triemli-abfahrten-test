@@ -1,0 +1,2688 @@
+{
+  "state": "source_bundles_reviewed_and_historical_estimate_backtest_complete",
+  "checked_at": "2026-12-27T09:38:32+01:00",
+  "timezone": "Europe/Zurich",
+  "first_measured_tool_timestamp": "2026-12-27T09:26:27+01:00",
+  "measured_minutes_until_documentation": 12.1,
+  "active_review_time_seconds": null,
+  "reference_commit": "929f6b945f0659d944f2247bbdfe7e67fead9d9b",
+  "open_cases_reviewed": 45,
+  "route_variants_reviewed": 46,
+  "open_cases_at_end": 45,
+  "variant_statuses": {
+    "estimated": 43,
+    "default": 3
+  },
+  "new_fully_confirmed_color_pairs": 0,
+  "changed_catalogue_colors": 0,
+  "routes_with_additional_role_specific_evidence": [
+    "92-641-j27-1",
+    "92-272-B-j27-1",
+    "92-16-H-j27-1",
+    "92-256-j27-1",
+    "92-318-j27-1",
+    "92-435-A-j27-1",
+    "93-T1-j27-1",
+    "92-945-j27-1"
+  ],
+  "weekly_goal": 200,
+  "weekly_confirmed": 298,
+  "source_groups": {
+    "Val Surses, Wanderbusse": {
+      "route_variants": 7,
+      "finding": "Die publizierte gemeinsame Angebotsseite nennt noch den Zeitraum Juni–Oktober 2026. Die Zielorte und 2027er Kurse sind bereits zugeordnet. Der Sommerfahrplan 2027 mit einer linienweisen Fahrgastdarstellung ist der nächste gemeinsame Prüfschritt."
+    },
+    "Parc Ela und Bus alpin": {
+      "route_variants": 4,
+      "finding": "Die drei Regionalmitteilungen und die Parc-Ela-Broschüren wurden im Paket geprüft. Bergün, Albulapass, Val Tuors, Alp Flix und Lütholdsmatt sind unterscheidbar. Die neuen Dokumente enthalten übertragbare Angebotsnamen und Abfahrtsangaben. Die eigenen Nummernplaketten warten auf die passenden saisonalen Originale."
+    },
+    "RhB und Engadin Skimarathon": {
+      "route_variants": 6,
+      "finding": "Veranstaltungsseite, Reglement 2027, Marathonwoche und Zielplan 2026 wurden für alle sechs Linien gemeinsam geprüft. Der Zielplan kennzeichnet Rückfahrten nach Region beziehungsweise Bahnhof. Der angekündigte Spezialfahrplan mit den einzelnen 2027er Kursen und Zeichen bleibt die nächste gemeinsame Quelle."
+    },
+    "Walliser Orts- und Saisonbusse": {
+      "route_variants": 5,
+      "finding": "Fahrplanfeld, Aletsch-Richtungsköpfe, Oberemser Sommerlinie und Ersatzbus bei Bahnausfall sowie die kommunale Verbier-Winterkarte wurden nach Endpunkten getrennt. Die namensähnlichen Winterangebote sind ungeeignet als Nachweis für die Sommerplaketten."
+    },
+    "TMR Mont-Blanc Express, Bauphase Herbst 2027": {
+      "route_variants": 2,
+      "finding": "Die Originalpläne und das Betreiberarchiv für Baustellen wurden gemeinsam mit der 2027er Kurszuordnung verglichen. Konkrete Plaketten für Le Trétien–Les Marécottes und Finhaut–Martigny sind für die Oktoberphase offen."
+    },
+    "Historische und touristische Einzelangebote": {
+      "route_variants": 8,
+      "finding": "Die offiziellen Fahrgastprogramme, Originalfahrpläne und einschlägigen Archivdarstellungen wurden nach tatsächlichem Angebot unterschieden. Die Farbwerte von Fahrzeug, Anbieterzeichen, Überschrift und Linienplakette werden separat belegt."
+    },
+    "Schul-, Bürger- und Ortsbusse": {
+      "route_variants": 6,
+      "finding": "Kommunale Fahrgastinformationen und Betreiberquellen wurden mit den benannten Kursen verglichen. Für Effretikon bleibt die Übereinstimmung mit einem tatsächlich laufenden Kurs oder einer aktuellen Betriebsmeldung der nächste Nachweis."
+    },
+    "Fasnachtsfahrten der Auto AG Schwyz": {
+      "route_variants": 2,
+      "finding": "Die beiden Fahrwege wurden gegen die aktuellen AAGS-Fahrgastinformationen geprüft. Der bereits abgeglichene Luzerner Kartenbestand zeigt die regulären Vergleichslinien. Für beide E-Korridore bleibt der neue Sonderaushang der passende Farbtest."
+    },
+    "Winter-, Fest- und Stadtverkehr": {
+      "route_variants": 5,
+      "finding": "Aktuelle Winternetzpläne, Tourismusangebote, Veranstaltungsseiten sowie das ARTOUR-Betriebsportal wurden geprüft. Rückfahrten und gleichlautende ältere Liniennummern wurden nach Betreiber und Fahrweg abgegrenzt."
+    },
+    "SBB EuroCity": {
+      "route_variants": 1,
+      "finding": "Die öffentliche Verbindung und der vorhandene direkte SVG-Vergleich wurden erneut dem Kurs 30459 zugeordnet. Der allgemeine EC-Farbwert bleibt die Schätzung für den einzelnen EC 3."
+    }
+  },
+  "distinct_source_urls": 115,
+  "distinct_sources_reached": 106,
+  "source_register": [
+    {
+      "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+      "reachable": true,
+      "sha256": "330483e5dcf4d6ef213bda87a6f1db22e868bc19e683af149eb04720d16b5e3c"
+    },
+    {
+      "url": "https://kallnach.ch/aktuelles/projektstart-buergerbus",
+      "reachable": true,
+      "sha256": "91e26c0dcf483fe329e3dd4d1b6b60303cf96b4f606f131c93dff160cecd774a",
+      "title": "Gemeinde Kallnach - Projektstart Bürgerbus"
+    },
+    {
+      "url": "https://kallnach.ch/assets/uploads/Dokumente/Botschaft-GV-28.11.2026.pdf",
+      "reachable": true,
+      "sha256": "d6bdb04b33cd13b23eaccb807c3276cd48ec28fbab5c274f3fa566c66b41bcdf"
+    },
+    {
+      "url": "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+      "reachable": true,
+      "sha256": "739434deb739f891a7e315fed35f3741dd84f41948dd373697ad4a6f0b18350e",
+      "title": "Bus Alpin"
+    },
+    {
+      "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+      "reachable": true,
+      "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931",
+      "title": "Bike- & Wanderbus | Val Surses Savognin Bivio"
+    },
+    {
+      "url": "https://busalpin.ch/",
+      "reachable": true,
+      "sha256": "a76bb27ec87eb67161a4e14cb22a049f81b423effc054578c46cb1bca5673795",
+      "title": "Bus alpin - ÖV-Erschliessung im Schweizer Berggebiet"
+    },
+    {
+      "url": "https://www.eschenbach.ch/dienstleistungen/117061",
+      "reachable": true,
+      "sha256": "436b570ae98645381e764fe3451655de78929fab3bd22ee2edaa72ee2932de86",
+      "title": "Eschenbach SG - Ortsbus St. Gallenkappel"
+    },
+    {
+      "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+      "reachable": true,
+      "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1"
+    },
+    {
+      "url": "https://waespi-reisen.ch/index.php/carreisen/flotte",
+      "reachable": true,
+      "sha256": "332795a6f3cfd3dca4dba794655a23b2893050487a483163767ca7c4787b1bd0",
+      "title": "Flotte"
+    },
+    {
+      "url": "https://www.schule-ennetbuergen.ch/schulortsbus",
+      "reachable": true,
+      "sha256": "bbd658f315efa00822a754d947e9a0b98740d4b9d5154f8453c3e46fe4357f8e",
+      "title": "Schule Ennetbürgen - Der offene Schul- und Ortsbus"
+    },
+    {
+      "url": "https://www.ennetbuergen.ch/dienstleistungen/65249",
+      "reachable": true,
+      "sha256": "8a96d23d95ace8b52e6ef1f427f1c7b5c6aedebfe52349740c377cd179bb1f09",
+      "title": "EnnetbÃ¼rgen - Ortsbus am BÃ¼rgenberg"
+    },
+    {
+      "url": "https://www.chloesterli.ch/informationen/kontakt/",
+      "reachable": true,
+      "sha256": "e0ed9cc6f45ffb35baa2ff9906753593f990f56718cfa60f883f7e9f58da5f7c",
+      "title": "Kontakt | Chlösterli"
+    },
+    {
+      "url": "https://www.zvb.ch/fahrplan/fahrplan-zvb-2027/",
+      "reachable": true,
+      "sha256": "9eed82b2b540b355d674c741867d0bf5730501d355300241e81cdf87e8d66fd6",
+      "title": "Fahrplan ZVB 2027"
+    },
+    {
+      "url": "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate?tab=tab-2",
+      "reachable": true,
+      "sha256": "b031ec0b4a4686168bd6b13d48a201eafb4e29508a8f4eb47cc96d3d23676805",
+      "title": "Fahrplanabfrage, Streckenfahrplan und Abfahrtsplakate | öv-info.ch"
+    },
+    {
+      "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+      "reachable": true,
+      "sha256": "9a3bff8e8496405a5c057589bf38024343bcd2528983a1644441b2bdc2fc383b",
+      "title": "Aktuelle Betriebsmeldungen | Auto AG Schwyz"
+    },
+    {
+      "url": "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Basel+SBB_I8500010&day=2027-01-03&time=19_56&moment=dep",
+      "reachable": true,
+      "sha256": "0d61e52fd87468474c9fe76ba0baf5b790f5565c836c878435cb35aaf0ecfc4b",
+      "title": "Das Online-Portal der SBB für Fahrplan, Zug und ÖV"
+    },
+    {
+      "url": "https://www.bsw-bus.ch/",
+      "reachable": true,
+      "sha256": "57643b8cb9e3fe5cf2ad23c39df195f07c822100c037f6fec687bf88648d3c4d",
+      "title": "BUS Sarganserland Werdenberg: Entdecken Sie mit uns die schönsten Seiten der Region Werdenberg"
+    },
+    {
+      "url": "https://pizol.com/planen-buchen/anreise/",
+      "reachable": true,
+      "sha256": "d261dd865b7f48a50da301373d595a6dbff1c7a80ef4de5563e81f91625c248e",
+      "title": "Anreise | Pizol Bad Ragaz â Wangs"
+    },
+    {
+      "url": "https://www.sarganserland-werdenberg.ch/medien/skibus-mels-wangs-pizolbahn-faehrt-ab-13-dezember-2026",
+      "reachable": true,
+      "sha256": "44b4237c3113ebfb4ad02e1cb23581f6eb9f10ab6aa7766425bac198053b8fb0",
+      "title": "Skibus Mels-Wangs-Pizolbahn fährt ab 13. Dezember 2026 :: Region Sarganserland Werdenberg"
+    },
+    {
+      "url": "https://www.sbb.ch/de?stops=Staldenried%2C+Z%27Furrersch+H%C3%BCs_I8571035~Staldenried%2C+R%C3%A4bwier_I8571142&day=2026-12-26&time=06_49&moment=dep",
+      "reachable": true,
+      "sha256": "0d61e52fd87468474c9fe76ba0baf5b790f5565c836c878435cb35aaf0ecfc4b",
+      "title": "Das Online-Portal der SBB für Fahrplan, Zug und ÖV"
+    },
+    {
+      "url": "https://www.aletscharena.ch/planen-buchen/angebote-erlebnisse/aletsch-express",
+      "reachable": true,
+      "sha256": "9d7f4664c3cb60d143d44b553c1f566a4e05e70385314f7ba484e02f86f457eb",
+      "title": "Aletsch Express"
+    },
+    {
+      "url": "https://busalpin.ch/regionen/luetholdsmatt/sommer",
+      "reachable": true,
+      "sha256": "518ee2a0681a8dae7fb649cf4fe0e528addf419c18ca2708ba4358b99abeaddc",
+      "title": "Region Lütholdsmatt - Sommer"
+    },
+    {
+      "url": "https://www.parc-ela.ch/de/downloads",
+      "reachable": true,
+      "sha256": "946e46eb59060738f4c909cfa6a5e19080f1e14c4a79a761734641e6a858852b",
+      "title": "Downloads | Parc Ela - Naturpark Schweiz"
+    },
+    {
+      "url": "https://www.parc-ela.ch/de/bus-alpin",
+      "reachable": true,
+      "sha256": "791c318ab82869888081c11807b9c5e238bcb5df4f235b05f5c1631abb2a5f14",
+      "title": "Bus alpin | Parc Ela"
+    },
+    {
+      "url": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+      "reachable": true,
+      "sha256": "083a2f3f20ab7e1a7b72d30b0d6b238136ab03b3d9838e4aeb9dc8a0c30df333",
+      "title": "Region Bergün-Albulapass - Sommer"
+    },
+    {
+      "url": "https://blonay-chamby.ch/horaires-tarifs/",
+      "reachable": true,
+      "sha256": "743115b0fcf6430b584303e1726492cf88adae1f68271d89a9933bae2fbae9b0",
+      "title": "Horaires | Chemin de fer-musée Blonay-Chamby"
+    },
+    {
+      "url": "https://alpintrans.ch/",
+      "reachable": true,
+      "sha256": "6b7d4ba85b6eec499440f16f6556e58bed3a35b2674852b8d3699d378a337dd9",
+      "title": "Alpintrans.ch, der Zug zum Nationalpark"
+    },
+    {
+      "url": "https://reservation.alpintrans.ch/",
+      "reachable": true,
+      "sha256": "85e683a7e8f087211468d27b19e60911dbe1411eb9fd96b723792feddb39dc2d",
+      "title": "Alpintrans – Gruppenreservationen"
+    },
+    {
+      "url": "https://www.riffelalp.com/de/entdecken/die-riffelalp-tram/",
+      "reachable": true,
+      "sha256": "23143ae64066707f56b9bfa75cbcad69d37cceda631d9e65d9e99623629aea6e",
+      "title": "Die Riffelalp Tram | Riffelalp Resort"
+    },
+    {
+      "url": "https://www.gornergrat.ch/de/stories/geschichte-riffelalp-hoechstgelegene-trambahn-europas",
+      "reachable": true,
+      "sha256": "808ec3371b73a01d9b0a4219709478cd4ffe40c25c8b8078d50e873121d29e12",
+      "title": "Das Riffelalp-Tram: Höchstgelegene Trambahn Europas"
+    },
+    {
+      "url": "https://www.oberems.ch/tourismus/anreise-fahrplaene",
+      "reachable": true,
+      "sha256": "a0b3a70c3d9500485742aa3627bf3addc7ecb64ae908f53ca66fa1189042bbfa",
+      "title": "Anreise / Fahrpläne"
+    },
+    {
+      "url": "https://alplift.ch/horaire-fahrplan",
+      "reachable": true,
+      "sha256": "7c935c1b1eef422862a29af50299fe1f6174539e9ba2ff9d4b6bbcaaaa6c2b96",
+      "title": "Horaire/Fahrplan — ALPLIFT SA"
+    },
+    {
+      "url": "https://oldiepost.ch/fahrplan/",
+      "reachable": true,
+      "sha256": "76f58552c2f762b86e2851806ef9fc4bab5632dd916f58021848eded350aa778",
+      "title": "Fahrplan – Historische Postautolinie Emmental"
+    },
+    {
+      "url": "https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus/fahrplan.html/680",
+      "reachable": true,
+      "sha256": "fa4176ba196d39561f6c6dd3223b32c7fa0387a360ef78e0f0fde985006fa67b",
+      "title": "Fahrpläne und Informationen – Stadt Frauenfeld"
+    },
+    {
+      "url": "https://www.buergergemeinde-frauenfeld.ch/aktuell/veranstaltungen/",
+      "reachable": true,
+      "sha256": "503f1c9cdd9656ea0163a3028dbbcbd4e833614c8b887940619c0468fe2bdd4a",
+      "title": "Bürgergemeinde Frauenfeld ~ Veranstaltungen"
+    },
+    {
+      "url": "https://www.valdebagnes.ch/",
+      "reachable": true,
+      "sha256": "1f677bddc745a5ce30cb4512e51665ab7db974b2ac1e000a90ad2157617bd633",
+      "title": "Val de Bagnes"
+    },
+    {
+      "url": "https://www.tmrsa.ch/info-live/",
+      "reachable": true,
+      "sha256": "ae12f45e3c9fc9bcc741bc10dcd176280443a8ac1d71ed3b5b08a10dd6e65cf8",
+      "title": "Info trafic en temps réel | TMR SA"
+    },
+    {
+      "url": "https://tga.ch/artour/Fahrplan",
+      "reachable": true,
+      "sha256": "b42c0823ee83d6662f06a5fe41b0e1f1dd8c102f2c68c1cd4ac6dc796f171423",
+      "title": "Fahrplan - ARTOUR - TGA"
+    },
+    {
+      "url": "https://engadin-skimarathon.ch/service/anreise",
+      "reachable": true,
+      "sha256": "f243a322bd19994fa2af00a8557f2a67ed00d9ef8a5a2ac50bd22e2fc74ec15a",
+      "title": "Engadin Skimarathon | Alles zur Anreise und zu den Strassensperrungen"
+    },
+    {
+      "url": "https://www.gemeinde-stmoritz.ch/aktuelles/news/detail/massnahmen-zur-entlastung-der-berninalinie-und-der-strassen",
+      "reachable": true,
+      "sha256": "e8974458324ef29bb82b4fb61fa6b6e2ecc3542c7ebd2c6e31117648a46f19cf",
+      "title": "Massnahmen zur Entlastung der Berninalinie und der Strassen"
+    },
+    {
+      "url": "https://brienz-rothorn-bahn.ch/fahrplan-preise/",
+      "reachable": true,
+      "sha256": "d45c31ccb8871645654ebc7895d8e6a5063a4b062fa99d7e29953daf41365b13",
+      "title": "Brienz Rothorn Bahn - Fahrplan & Preise 2027"
+    },
+    {
+      "url": "https://www.dfb.ch/de/",
+      "reachable": true,
+      "sha256": "4107375a1d6e54288a4167564783688b93dcb8cdabcd07f5f5f7b24b4ff17cfb",
+      "title": "Dampfbahn-Furka-Bergstrecke"
+    },
+    {
+      "url": "https://www.hochwang.ch/shuttlebus",
+      "reachable": true,
+      "sha256": "8701675ced64ec8af9c989eb136f9da6e64b69b2bfef87019f0e7329cbe6d6a2",
+      "title": "Shuttlebus | Sportbahnen Hochwang | Graubünden"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/4bf2a0_3bf3564f72154ad4b8031436253b8909~mv2.png",
+      "reachable": true,
+      "sha256": "01e6a4bc6033700dd430c03342967ae27304ff7edaa41920c5926b0a46eb3413"
+    },
+    {
+      "url": "https://www.transn.ch/voyageurs/voyager/services-de-mobilite/navettes-pour-manifestations",
+      "reachable": true,
+      "sha256": "5c4824da4ffd8d6adb4d96692aacbef7a257d55b7425a62cd526cfd79bfb7391",
+      "title": "Navettes pour manifestations: transN - Notre force, votre réseau. Transports publics neuchâtelois SA, Neuchâtel, La Chaux-de-Fonds, Le Locle, Suisse"
+    },
+    {
+      "url": "https://case-a-chocs.ch/acces/",
+      "reachable": true,
+      "sha256": "bbfb3ce9d460f39a696fb64f1bc39192ba10dab5f5e333e9db3e40c960f89aeb",
+      "title": "» Accès"
+    },
+    {
+      "url": "https://dvzo.ch/rundfahrten/",
+      "reachable": true,
+      "sha256": "d39458a39b83b92c020d26ceffbfc88e1472aac1c40fb7a2ee288baac0b38359",
+      "title": "Rundfahrten mit Oldtimer-Postautos im Zürcher Oberland erleben - DVZO"
+    },
+    {
+      "url": "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/entdecken-und-erleben/dampfbahnfahrt-bauma-baeretswil-hinwil.html",
+      "reachable": true,
+      "sha256": "cec6acc1dd5fc34aeb0eab8ccd1e69abc42d9bc4a0847fb0d662176828b8211f",
+      "title": "Dampfbahn und Oldtimer-Postauto: Zeitreise im Zürcher Oberland | ZVV"
+    },
+    {
+      "url": "https://www.ilef.ch/aktuellesinformationen/2651351",
+      "reachable": false,
+      "observed_error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.effi-taxi.ch/",
+      "reachable": true,
+      "sha256": "5c56780fc674d82e9dcae71ef22701d9cdb640f45c9cc065a7adcc5f2374bad8",
+      "title": "Taxi, Flughafentransfer und Kurierservice| Effretikon | Effi Taxi GmbH"
+    },
+    {
+      "url": "https://www.tmrsa.ch/horaires/",
+      "reachable": true,
+      "sha256": "5e0a89ec4239f5d2a55ee562711f43614e1dc69e2ec918f2ddf883a82e7ee930",
+      "title": "Horaires des trains et bus | TMR SA"
+    },
+    {
+      "url": "https://tmr-infra.ch/category/travaux-mont-blanc-express/",
+      "reachable": true,
+      "sha256": "7977977585de21bb57db4195194aec86cd29ea333df79eff71b504accf8a8760",
+      "title": "Archives des Travaux Mont-Blanc Express - TMR INFRA"
+    },
+    {
+      "url": "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf",
+      "reachable": true,
+      "sha256": "28cd29acac0832353b79accb06899f0118806350fbab5298e8d4d40c827278f9"
+    },
+    {
+      "url": "https://www.rhb.ch/de/streckennetz/",
+      "reachable": true,
+      "sha256": "4487ce5a0b8c376f3bf4191293cbe30eb5199186210eb36600eaaf4fa381d31a",
+      "title": "Streckennetz der Rhätischen Bahn | Rhätische Bahn"
+    },
+    {
+      "url": "https://engadin-skimarathon.ch/",
+      "reachable": true,
+      "sha256": "b297dbfb764e942d0a16f222c1939f73c2d77025bcd1bcbc9e98496a4fcdf3fb",
+      "title": "Engadin Skimarathon | grösste Breitensportveranstaltung der Schweiz"
+    },
+    {
+      "url": "https://www.ennetbuergen.ch/aktuellesinformationen",
+      "reachable": true,
+      "sha256": "55ff1363523a0fb86d7a13a090eb5b82dc924a79537e387ba296419b734c87b8",
+      "title": "EnnetbÃ¼rgen - Neuigkeiten"
+    },
+    {
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html",
+      "reachable": true,
+      "sha256": "5b1466bd80c6c3992ba1df04ef8442c142562f18f134ac43c4b8cc9ab315c323",
+      "title": "Halte­stellen­-Fahr­pläne | ZVV"
+    },
+    {
+      "url": "https://www.mels.ch/neuigkeiten/2477074",
+      "reachable": false,
+      "observed_error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://www.bsw-bus.ch/reisen/liniennetzplaene",
+      "reachable": true,
+      "sha256": "ae0d7fcdfa9d858991980a6540dccd5089c035027ab523131f1fd9a7b245dfb4",
+      "title": "Liniennetzpläne"
+    },
+    {
+      "url": "https://www.ostwind.ch/fahrplan/linien-zonenplaene/",
+      "reachable": true,
+      "sha256": "500a36753a112f257d67e3d2a5cb3a5a982e16074da05d1bbbd0d1624ef4d3f4",
+      "title": "Ostwind | Shop"
+    },
+    {
+      "url": "https://oldiepost.ch/",
+      "reachable": true,
+      "sha256": "b6d2ff06d7b51a281cce36291b666948b25944f4974c7370a5a1282cc4c51cf5",
+      "title": "Historische Postautolinie Emmental"
+    },
+    {
+      "url": "https://www.transn.ch/plans",
+      "reachable": true,
+      "sha256": "385009ca25e766a25362876a5d047c27c26d8e9384e87fe263f7565abf12596d",
+      "title": "Plans: transN - Notre force, votre réseau. Transports publics neuchâtelois SA, Neuchâtel, La Chaux-de-Fonds, Le Locle, Suisse"
+    },
+    {
+      "url": "https://www.transn.ch/connexions-de-nuit/",
+      "reachable": true,
+      "sha256": "ca277566ea68aac9f0373a7e5877b66c3b5d24d61d790bb74649c2e9ae1e9184",
+      "title": "Connexions de nuit: transN - Notre force, votre réseau. Transports publics neuchâtelois SA, Neuchâtel, La Chaux-de-Fonds, Le Locle, Suisse"
+    },
+    {
+      "url": "https://www.aags.ch/fahrplan-3",
+      "reachable": true,
+      "sha256": "cad158082b3fe8aad986abbf97b100c8c9038fb809df50c8f8698c7b94ab9533",
+      "title": "Fahrplan 26 / 27 | Auto AG Schwyz"
+    },
+    {
+      "url": "https://www.valdebagnes.ch/transport-public",
+      "reachable": false,
+      "observed_error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://blonay-chamby.ch/riviera-belle-epoque/",
+      "reachable": true,
+      "sha256": "99480943a8a998f7aa8837f593da35ddec3af3d3399273d23fbb71094bdedc68",
+      "title": "Riviera Belle-Epoque | Chemin de fer-musée Blonay-Chamby"
+    },
+    {
+      "url": "https://vd.ch/mobilite-et-infrastructures/transports-publics",
+      "reachable": false,
+      "observed_error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.dfb.ch/de/unsere-fahrten/fahrplan/",
+      "reachable": false,
+      "observed_error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://leukerbad.ch/anreise",
+      "reachable": true,
+      "sha256": "7c084d31575b5c008c1a3deb2e035f41526cf30d2d06f9152810efd1f807b744",
+      "title": "Anreise - Leukerbad"
+    },
+    {
+      "url": "https://www.leukerbad.org/",
+      "reachable": true,
+      "sha256": "7880591a8b41fc7310fdc245bd09bde3c36203ed4deb3fd7f5372a365421a6a2",
+      "title": "Leukerbad"
+    },
+    {
+      "url": "https://www.oberems.ch/images/pdf/Fahrplan_LTUO_2027.pdf",
+      "reachable": true,
+      "sha256": "e383bb0be08d770cca4c4d13890713fd157c0d42fec9bdfdf0502540b561794a"
+    },
+    {
+      "url": "https://www.oberems.ch/images/pdf/Bussfahrplan_bei_Einstellung_2027.pdf",
+      "reachable": true,
+      "sha256": "4e5e0c66f8b41ebe6c5fb2f585b30f18adc5102f7ca317b2c969693a5cbe36c6"
+    },
+    {
+      "url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+      "reachable": true,
+      "sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210"
+    },
+    {
+      "url": "https://oldiepost.ch/wp-content/uploads/2025/06/Sponsoringkonzept_2025_2026.pdf",
+      "reachable": true,
+      "sha256": "f546cd478673269a509e9d5b1747792a23ca3cdcfee7e5e63c8ad405f17bf43e"
+    },
+    {
+      "url": "https://oldiepost.ch/wp-content/uploads/2026/11/30.272.pdf",
+      "reachable": true,
+      "sha256": "0caaa8d115ead7185899192ca5d0ffc86a840b722c517c4ca892f550da994df9"
+    },
+    {
+      "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.272.pdf",
+      "reachable": true,
+      "sha256": "918cc57df7cee66f3e1eed26f0a057c1505ae00e04f4184684f9aa81fdc7bb9b"
+    },
+    {
+      "url": "https://kallnach.ch/assets/uploads/Dokumente/Haltestellen-mit-Tafeln.pdf",
+      "reachable": true,
+      "sha256": "77b9b9f3241b8e9dd76398440799f6a4217e892db77bf9988b9994f0df64a1c4"
+    },
+    {
+      "url": "https://pizol.com/wp-content/uploads/2023/11/lage-anfahrt-pizolbahnen.pdf",
+      "reachable": true,
+      "sha256": "4a8c550f570986d2a66f2e20a9b271c0ea228cfcf737b038e4595222a3e4b08f"
+    },
+    {
+      "url": "https://engadin-skimarathon.ch/marathonwoche",
+      "reachable": true,
+      "sha256": "0f8a9ff26c0e930dbd07995ed302988ca6eca2c3fc29db23c9ec95af8cd88f0e",
+      "title": "Engadin Skimarathon | Marathonwoche im Zeichen des Langlaufs"
+    },
+    {
+      "url": "https://engadin-skimarathon.ch/files/plaene/plan-ziel-s-chanf-2026-1768906420.pdf",
+      "reachable": true,
+      "sha256": "379ba53f7e3b1bb7330b15686375599bcc7280f7bb230d5a16d8186c116c5af2"
+    },
+    {
+      "url": "https://engadin-skimarathon.ch/files/reglemente/260804_reglement-engadin-skimarathon_de.pdf",
+      "reachable": true,
+      "sha256": "72259ceb0be1fbdf8f10a5dcefd41cef61fb4b999029a6ee1cb325fb2dc7ffe9"
+    },
+    {
+      "url": "https://www.parc-ela.ch/sites/parc_ela/files/2026-04/260423_E%26E_WEB.pdf",
+      "reachable": true,
+      "sha256": "bcfdb21b641f48d73918096b855dbc7f702e4d5cb8bab34389d9038bb51b88df"
+    },
+    {
+      "url": "https://www.parc-ela.ch/sites/parc_ela/files/2024-10/2024_flyer_%C3%BCbersicht%20mehrsprachig_web.pdf",
+      "reachable": true,
+      "sha256": "b80e46dd7682d72c8d6a49f75f6df294ca2a2021e2a8277fe28350be01bfcba9"
+    },
+    {
+      "url": "https://www.parc-ela.ch/sites/parc_ela/files/2026-04/2026_Bus%20alpin%20im%20Parc%20Ela_WEB.pdf",
+      "reachable": true,
+      "sha256": "277cb6ed6fcf44d791b8bca7d07331c2b541571c2ca18e5b85e23d4701c63acc"
+    },
+    {
+      "url": "https://busalpin.ch/medien/2026",
+      "reachable": true,
+      "sha256": "5dd51a03af442e553f87d5a388e8c50b5e249211907f784da82478d8b6f7ef53",
+      "title": "2026 | Bus alpin"
+    },
+    {
+      "url": "https://busalpin.ch/aktuell/artikel/bereit-fuer-die-wintersaison-2026-2027",
+      "reachable": true,
+      "sha256": "a9eff5d14c2e8fef863b6dbb1267d776c71cba537a03a04fcd5601d107e24498",
+      "title": "Bereit für die Wintersaison 2026/2027 | Bus alpin"
+    },
+    {
+      "url": "https://www.chloesterli.ch/jubilaeum/",
+      "reachable": true,
+      "sha256": "39aeb0ce44685d31e9d20e6d106a8cad5a9017871ee03a50727d9bdb5cf5978b",
+      "title": "Jubiläum 2027 | Chlösterli"
+    },
+    {
+      "url": "https://www.schule-ennetbuergen.ch/_doc/474139",
+      "reachable": true,
+      "sha256": "0664a480bc1a0783fa802c1fbf6c8293a88004a89d41c26399726595605f26f8"
+    },
+    {
+      "url": "https://www.esgo.ch/de/informationen/dienste/?dienst_id=958",
+      "reachable": true,
+      "sha256": "0baefba162d319be804ec35443562a39862da1d1fc758e2ec3d1c52509c054fd",
+      "title": "Eschenbach Schulen - Ortsbus St. Gallenkappel"
+    },
+    {
+      "url": "https://www.dfb.ch/de/stories/fahrplan",
+      "reachable": true,
+      "sha256": "bc8d1b1108e1e9c743f57094b197cfb3d6de0b82da6c227efa7ab24f5859d5d4",
+      "title": "Fahrplan"
+    },
+    {
+      "url": "https://dam.destination.one/3713442/4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66/fahrplan_aletsch_express_sommer_2026.pdf",
+      "reachable": true,
+      "sha256": "4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66"
+    },
+    {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/S_montagnes-vdt_2027.pdf",
+      "reachable": true,
+      "sha256": "c4f811a65458d690e0254a1c5a191ec3e777e940b41864ee39616b1121742ac8"
+    },
+    {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Les_Forges_2027.pdf",
+      "reachable": true,
+      "sha256": "d35006f9dd57b09eb85330fe384e55c2f07a47a7f76f6bb703a9567cf09d700e"
+    },
+    {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/onde_verte/OV_Plandezones_2027_LEGENDES.pdf",
+      "reachable": true,
+      "sha256": "f7987961543379958010cb57c124a7ea3e8e3c3d7d68ecf585674d05e9cb47d0"
+    },
+    {
+      "url": "https://www.valdebagnes.ch/mobilite/48620",
+      "reachable": true,
+      "sha256": "f21b5d30362d5a9aa1b47e4b3b08e3fd9ba6af73febd004de03c410e416cd47d",
+      "title": "Transports publics  - Val de Bagnes"
+    },
+    {
+      "url": "https://www.valdebagnes.ch/mobilite/48704",
+      "reachable": true,
+      "sha256": "85fbb92f3c81d195ff99bca531ce5f4d1fca844115c03c4c069f533a2809b8b4",
+      "title": "Transports publics offerts - Val de Bagnes"
+    },
+    {
+      "url": "https://www.valdebagnes.ch/_docn/6588107/Servicescomm_2026-WEB.pdf",
+      "reachable": true,
+      "sha256": "c3b6fe3e694ab4c32583ef7906b936aa5775e3d7766ad6b8ef3c958d8bc12582"
+    },
+    {
+      "url": "https://www.ennetbuergen.ch/_doc/6006712",
+      "reachable": true,
+      "sha256": "0664a480bc1a0783fa802c1fbf6c8293a88004a89d41c26399726595605f26f8"
+    },
+    {
+      "url": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+      "reachable": true,
+      "sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52"
+    },
+    {
+      "url": "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf",
+      "reachable": true,
+      "sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86"
+    },
+    {
+      "url": "https://dvzo.ch/oeffentliche-fahrten/",
+      "reachable": true,
+      "sha256": "722f4df5f3b4557e639f5b35a72793168021e7c69ade5f0668036aec0467d426",
+      "title": "Öffentliche Fahrten mit Dampfzügen von Frühling bis Herbst - DVZO"
+    },
+    {
+      "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Berguen-Albulapass/MM_Berguen_Albulapass_260617.pdf",
+      "reachable": true,
+      "sha256": "a5351c3b05d8e2b58a7ae4fe7961d7725b0dcc11e4142e730917ce375d2bc219"
+    },
+    {
+      "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/MM_Alp_Flix_260519.pdf",
+      "reachable": true,
+      "sha256": "f8fd4ec428516c4b33e966f6706639d4e8ab22e0f67e986fccf31ad689ad6446"
+    },
+    {
+      "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Luetholdsmatt/MM_Luetholdsmatt_260519.pdf",
+      "reachable": true,
+      "sha256": "c52de5c7d2c26bb53d741d24c57b231e7734d632883ea4a4ce64704df6b25fe9"
+    },
+    {
+      "url": "https://engadin-skimarathon.ch/rennen/engadin-skimarathon",
+      "reachable": true,
+      "sha256": "bf00eb3f8cb029c09d7aeb7c46854d74eb7eea0e5f1462d042a94c5659dabf81",
+      "title": "Engadin Skimarathon | 42 Kilometer von Maloja nach S-chanf"
+    },
+    {
+      "url": "https://kallnach.ch/assets/uploads/Dokumente/Fyler_Buergerbus_nach-Beschluss-Gemeindeversammlung.pdf",
+      "reachable": true,
+      "sha256": "08b752e65480c0a33c6169d21f619f400d6e3977e64512926a2dc204ce03bf3c"
+    },
+    {
+      "url": "https://www.mob.ch/fr/pages/le-chemin-de-fer-musee-blonay-chamby",
+      "reachable": false,
+      "observed_error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ilef.ch/_rte/information/2651351",
+      "reachable": true,
+      "sha256": "b0f8f7b366a2dc2d936044d8ed6b03db600572b3f893503f3bc53188e685a1ea",
+      "title": "Stadt Illnau-Effretikon - Ruftaxibetrieb Oberkempttal wird eingestellt"
+    },
+    {
+      "url": "https://www.vbg.ch/liniennetz-und-haltestellen/aktuelle-betriebslage/",
+      "reachable": false,
+      "observed_error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://tmr-infra.ch/?s=Mont-Blanc+Express+2027",
+      "reachable": true,
+      "sha256": "fc8b545020d55a3e2cc57594e255dd75e6c56882a7f8a5d3b87abaa9d6715953",
+      "title": "Vous avez cherché Mont-Blanc Express 2027 - TMR INFRA"
+    },
+    {
+      "url": "https://www.arbon.ch/",
+      "reachable": false,
+      "observed_error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://tga.ch/artour/",
+      "reachable": true,
+      "sha256": "d6448d29ec6f6a7a77c862a0432a27466242b62b9cc617eec4c97ae5fcf18762",
+      "title": "ARTOUR - TGA"
+    },
+    {
+      "url": "https://www.frauenfeld.ch/aktuelles.html/15",
+      "reachable": false,
+      "observed_error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://data.opentransportdata.swiss/de/dataset/timetable-2027-gtfs2020",
+      "reachable": true,
+      "sha256": "fd0a2b3ab24e78acd489b835e30bee3605b1178f2b7eae6865ff8266909f4402",
+      "title": "Fahrplan 2027 (GTFS2020) - Datensatz - opentransportdata.swiss - CKAN data catalog"
+    },
+    {
+      "url": "https://www.valdebagnes.ch/_docn/7441006/Mobility_2026-hiver-WEB.pdf",
+      "reachable": true,
+      "sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326"
+    }
+  ],
+  "currently_listed_latest_swiss_gtfs": "GTFS_FP2027_20261219.zipZIP",
+  "independent_color_roles": {
+    "641-direction-title": {
+      "url": "https://dam.destination.one/3713442/4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66/fahrplan_aletsch_express_sommer_2026.pdf",
+      "status": 200,
+      "sha256": "4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66",
+      "pages": 2,
+      "public_line_label": [],
+      "samples": [
+        {
+          "page": 1,
+          "text": "Riederalp West – Gondelbahn Bettmerhorn",
+          "ink_srgb": "#4261A3",
+          "bbox_pdf_points": [
+            89.97,
+            335.11,
+            384.91,
+            358.02
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 43017,
+            "#4260A2": 9740,
+            "#E6E7E8": 3516,
+            "#FAFAFA": 398
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Gondelbahn Bettmerhorn – Riederalp West",
+          "ink_srgb": "#4261A3",
+          "bbox_pdf_points": [
+            89.97,
+            820.54,
+            384.89,
+            843.45
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 43433,
+            "#4260A2": 9857,
+            "#E6E7E8": 2664,
+            "#E9EAEB": 636
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Riederalp West – Gondelbahn Bettmerhorn",
+          "ink_srgb": "#4261A3",
+          "bbox_pdf_points": [
+            89.97,
+            335.11,
+            384.91,
+            358.02
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 43031,
+            "#4260A2": 9740,
+            "#E6E7E8": 3520,
+            "#FAFAFA": 415
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Gondelbahn Bettmerhorn – Riederalp West",
+          "ink_srgb": "#4261A3",
+          "bbox_pdf_points": [
+            89.97,
+            820.54,
+            384.89,
+            843.45
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 43433,
+            "#4260A2": 9857,
+            "#E6E7E8": 2659,
+            "#E9EAEB": 655
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "272-printed-original": {
+      "url": "https://oldiepost.ch/wp-content/uploads/2025/06/Sponsoringkonzept_2025_2026.pdf",
+      "status": 200,
+      "sha256": "f546cd478673269a509e9d5b1747792a23ca3cdcfee7e5e63c8ad405f17bf43e",
+      "pages": 8,
+      "public_line_label": [
+        {
+          "page": 2,
+          "text": "30.272  Historische Postautolinie",
+          "bbox": [
+            344.64,
+            218.46,
+            522.65,
+            231.85
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "page": 2,
+          "text": "30.272  Historische Postautolinie",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            343.14,
+            216.96,
+            524.15,
+            233.35
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 22259,
+            "#000000": 2599,
+            "#E0E0E0": 85,
+            "#737373": 85
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "272-community-printed-field": {
+      "url": "https://oldiepost.ch/wp-content/uploads/2026/11/30.272.pdf",
+      "status": 200,
+      "sha256": "0caaa8d115ead7185899192ca5d0ffc86a840b722c517c4ca892f550da994df9",
+      "pages": 1,
+      "public_line_label": [
+        {
+          "page": 1,
+          "text": "30.272",
+          "bbox": [
+            42.52,
+            41.06,
+            72.0,
+            54.06
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "page": 1,
+          "text": "30.272",
+          "ink_srgb": "#231F20",
+          "bbox_pdf_points": [
+            41.02,
+            39.56,
+            73.5,
+            55.56
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 4052,
+            "#231F20": 265,
+            "#ECECEC": 21,
+            "#302C2D": 15
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "16-montagnes-and-val-de-travers": {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/S_montagnes-vdt_2027.pdf",
+      "status": 200,
+      "sha256": "c4f811a65458d690e0254a1c5a191ec3e777e940b41864ee39616b1121742ac8",
+      "pages": 1,
+      "public_line_label": [],
+      "samples": [
+        {
+          "page": 1,
+          "text": "Morgarten",
+          "ink_srgb": "#231F20",
+          "bbox_pdf_points": [
+            727.93,
+            277.92,
+            750.19,
+            300.19
+          ],
+          "render_top_pixel_colors": {
+            "#F7F7F7": 3474,
+            "#221F1F": 151,
+            "#F39FA2": 49,
+            "#ED1C24": 46
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Matile 16",
+          "ink_srgb": "#231F20",
+          "bbox_pdf_points": [
+            907.64,
+            731.73,
+            928.32,
+            752.41
+          ],
+          "render_top_pixel_colors": {
+            "#D9DADC": 3969
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "16-les-forges": {
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Les_Forges_2027.pdf",
+      "status": 200,
+      "sha256": "d35006f9dd57b09eb85330fe384e55c2f07a47a7f76f6bb703a9567cf09d700e",
+      "pages": 1,
+      "public_line_label": [],
+      "samples": [
+        {
+          "page": 1,
+          "text": "Morgarten",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            168.75,
+            342.87,
+            231.4,
+            361.74
+          ],
+          "render_top_pixel_colors": {
+            "#9B9A9A": 8522,
+            "#FFFFFF": 1424,
+            "#A1A0A0": 44,
+            "#9F9F9E": 41
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Morgarten",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            464.26,
+            357.51,
+            526.91,
+            376.38
+          ],
+          "render_top_pixel_colors": {
+            "#9B9A9A": 8527,
+            "#FFFFFF": 1423,
+            "#D5D5D4": 59,
+            "#F7F7F7": 43
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "256-verbier-winter-2026": {
+      "url": "https://www.valdebagnes.ch/_docn/7441006/Mobility_2026-hiver-WEB.pdf",
+      "status": 200,
+      "sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326",
+      "pages": 2,
+      "public_line_label": [
+        {
+          "page": 1,
+          "text": "Brunet",
+          "bbox": [
+            414.89,
+            243.5,
+            435.68,
+            253.17
+          ]
+        },
+        {
+          "page": 1,
+          "text": "Brunet",
+          "bbox": [
+            1173.17,
+            104.78,
+            1199.17,
+            125.01
+          ]
+        },
+        {
+          "page": 1,
+          "text": "Brunet",
+          "bbox": [
+            886.59,
+            175.79,
+            912.58,
+            196.02
+          ]
+        },
+        {
+          "page": 1,
+          "text": "Brunet",
+          "bbox": [
+            1208.33,
+            33.32,
+            1234.33,
+            53.55
+          ]
+        },
+        {
+          "page": 1,
+          "text": "Brunet",
+          "bbox": [
+            1215.91,
+            391.54,
+            1241.91,
+            411.77
+          ]
+        },
+        {
+          "page": 1,
+          "text": "Brunet",
+          "bbox": [
+            881.62,
+            251.73,
+            907.62,
+            271.96
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "page": 2,
+          "text": "Lourtier, Les Épeneys",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            677.03,
+            413.85,
+            767.46,
+            430.5
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 11399,
+            "#1C1C1B": 917,
+            "#6D6D6C": 65,
+            "#D1D1D1": 61
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Lourtier d’En-Haut",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            677.03,
+            442.66,
+            753.91,
+            459.31
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 9788,
+            "#1C1C1B": 766,
+            "#343433": 52,
+            "#D1D1D1": 48
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Lourtier, Le Mayen-du-Revers",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            677.03,
+            472.56,
+            799.01,
+            489.22
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 15468,
+            "#1C1C1B": 1234,
+            "#6D6D6C": 86,
+            "#A3A3A3": 80
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Fionnay",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            677.03,
+            487.26,
+            712.32,
+            503.92
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 4458,
+            "#1C1C1B": 364,
+            "#2A2A29": 26,
+            "#9C9C9C": 26
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Lourtier, La Barmasse",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            677.03,
+            457.87,
+            769.82,
+            474.52
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 11780,
+            "#1C1C1B": 940,
+            "#D1D1D1": 78,
+            "#313130": 56
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Lourtier, village",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            677.03,
+            427.96,
+            744.68,
+            444.62
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 8044,
+            "#1C1C1B": 1280,
+            "#DFDFDF": 66,
+            "#4A4A49": 59
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "DESSERTE FIONNAY ET BARMASSE",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            562.59,
+            525.16,
+            782.08,
+            546.07
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 34271,
+            "#1C1C1B": 4320,
+            "#4A4A49": 244,
+            "#DCDCDC": 220
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Le Châble – Fionnay",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            562.59,
+            584.71,
+            646.27,
+            598.99
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 8535,
+            "#1C1C1B": 1125,
+            "#9C9C9C": 56,
+            "#E3E3E3": 36
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Fionnay – Le Châble",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            562.59,
+            594.91,
+            646.26,
+            609.19
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 8517,
+            "#1C1C1B": 1281,
+            "#9C9C9C": 58,
+            "#E3E3E3": 43
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Le Châble – Fionnay",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            562.59,
+            620.37,
+            646.27,
+            634.65
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 8407,
+            "#1C1C1B": 1175,
+            "#9C9C9C": 56,
+            "#E3E3E3": 36
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Fionnay – Le Châble",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            562.59,
+            630.57,
+            646.27,
+            644.85
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 8495,
+            "#1C1C1B": 1302,
+            "#9C9C9C": 66,
+            "#D5D5D5": 52
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 2,
+          "text": "Lourtier",
+          "ink_srgb": "#1D1D1B",
+          "bbox_pdf_points": [
+            840.4,
+            630.31,
+            875.77,
+            644.59
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 3852,
+            "#1C1C1B": 288,
+            "#C7C7C6": 30,
+            "#F5F5F5": 20
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "318-primary-to-municipal": {
+      "url": "https://www.ennetbuergen.ch/_doc/6006712",
+      "status": 200,
+      "sha256": "0664a480bc1a0783fa802c1fbf6c8293a88004a89d41c26399726595605f26f8",
+      "pages": 1,
+      "public_line_label": [],
+      "samples": [
+        {
+          "page": 1,
+          "text": "K1",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            178.16,
+            229.18,
+            193.9,
+            243.28
+          ],
+          "render_top_pixel_colors": {
+            "#2E75B5": 1386,
+            "#FFFFFF": 408,
+            "#ACC8E2": 48,
+            "#F2F6FB": 47
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "07:15",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            155.12,
+            242.16,
+            193.28,
+            260.82
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 5092,
+            "#000000": 571,
+            "#2E75B5": 230,
+            "#F2F6FB": 115
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "PP Honegg",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            19.5,
+            311.78,
+            97.18,
+            330.44
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 9731,
+            "#000000": 2437,
+            "#323232": 63,
+            "#4A4A4A": 37
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "K2",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            178.16,
+            350.28,
+            193.9,
+            364.38
+          ],
+          "render_top_pixel_colors": {
+            "#2E75B5": 1296,
+            "#FFFFFF": 502,
+            "#E4EDF6": 48,
+            "#BAD1E7": 47
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "PP Honegg",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            19.5,
+            363.26,
+            97.18,
+            381.92
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 9029,
+            "#000000": 2437,
+            "#2E75B5": 468,
+            "#BAD1E7": 234
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "435-operator-network": {
+      "url": "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf",
+      "status": 200,
+      "sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86",
+      "pages": 1,
+      "public_line_label": [],
+      "samples": [
+        {
+          "page": 1,
+          "text": "Heiligkreuz (Mels), Untergasse",
+          "ink_srgb": "#1A1A18",
+          "bbox_pdf_points": [
+            365.89,
+            751.79,
+            451.28,
+            762.94
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 6882,
+            "#1A1918": 550,
+            "#222120": 55,
+            "#BEBEBE": 44
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Heiligkreuz (Mels), Untergasse",
+          "ink_srgb": "#1A1A18",
+          "bbox_pdf_points": [
+            365.89,
+            751.79,
+            451.28,
+            762.94
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 6882,
+            "#1A1918": 550,
+            "#222120": 55,
+            "#BEBEBE": 44
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "433",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            366.87,
+            774.62,
+            380.19,
+            787.94
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 660,
+            "#E07313": 351,
+            "#A6A7A7": 214,
+            "#FFFFFF": 59
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "433",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            305.98,
+            713.73,
+            319.3,
+            727.05
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 690,
+            "#E07313": 309,
+            "#A6A7A7": 203,
+            "#FFFFFF": 70
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "432",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            63.42,
+            1122.2,
+            76.74,
+            1135.52
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 958,
+            "#0084C6": 363,
+            "#FFFFFF": 51,
+            "#1A90CA": 13
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "432",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            223.04,
+            962.59,
+            236.35,
+            975.91
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 958,
+            "#0084C6": 308,
+            "#FFFFFF": 79,
+            "#1A1918": 12
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "432",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            294.44,
+            906.78,
+            307.75,
+            920.09
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 946,
+            "#0084C6": 352,
+            "#FFFFFF": 53,
+            "#F0F1F1": 14
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "433",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            461.19,
+            935.82,
+            474.52,
+            949.14
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 508,
+            "#E07313": 366,
+            "#FFFFFF": 126,
+            "#D5534D": 108
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "433",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            484.25,
+            962.06,
+            495.17,
+            971.74
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 453,
+            "#E07313": 226,
+            "#FFFFFF": 62,
+            "#E7AE7A": 30
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "433",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            321.43,
+            885.16,
+            334.75,
+            898.48
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 497,
+            "#E07313": 303,
+            "#FFFFFF": 145,
+            "#0084C6": 144
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "432",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            413.31,
+            868.87,
+            426.63,
+            882.18
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 868,
+            "#0084C6": 360,
+            "#FFFFFF": 56,
+            "#1A1918": 50
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "432",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            324.91,
+            881.69,
+            338.22,
+            895.01
+          ],
+          "render_top_pixel_colors": {
+            "#0084C6": 306,
+            "#FFFFFF": 195,
+            "#F1F2F2": 159,
+            "#E07313": 136
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "432",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            480.59,
+            936.11,
+            493.9,
+            949.43
+          ],
+          "render_top_pixel_colors": {
+            "#F1F2F2": 824,
+            "#0084C6": 221,
+            "#D5534D": 120,
+            "#FFFFFF": 60
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "433",
+          "ink_srgb": "#FFFFFF",
+          "bbox_pdf_points": [
+            518.96,
+            948.38,
+            532.28,
+            961.7
+          ],
+          "render_top_pixel_colors": {
+            "#4D5A87": 389,
+            "#E07313": 326,
+            "#F1F2F2": 142,
+            "#6E9252": 91
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Gültig ab 13. Dezember 2026",
+          "ink_srgb": "#1A1A18",
+          "bbox_pdf_points": [
+            371.6,
+            282.63,
+            454.51,
+            292.51
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 6162,
+            "#1A1918": 247,
+            "#C6C6C6": 32,
+            "#4C4B4A": 26
+          },
+          "render_scale": 3
+        }
+      ]
+    },
+    "T1-dfb-2027": {
+      "url": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+      "status": 200,
+      "sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52",
+      "pages": 1,
+      "public_line_label": [],
+      "samples": [
+        {
+          "page": 1,
+          "text": "REALP–FURKA–GLETSCH–OBERWALD",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            24.07,
+            111.29,
+            213.44,
+            128.19
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 23101,
+            "#000000": 3949,
+            "#7A7A7A": 281,
+            "#FCFCFC": 180
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Gratistransport von Fahrrädern im Selbstverlad von/nach Realp, Gletsch und Oberwald",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            33.29,
+            524.5,
+            267.46,
+            536.76
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 21243,
+            "#000000": 1348,
+            "#FCFCFC": 252,
+            "#7A7A7A": 180
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "17. Juni – 26. September 2027",
+          "ink_srgb": "#BC9C90",
+          "bbox_pdf_points": [
+            24.01,
+            55.89,
+            189.39,
+            74.17
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 22945,
+            "#BB9C90": 2489,
+            "#BA9B8F": 62,
+            "#F9F6F5": 50
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Realp–Oberwald",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            619.3,
+            114.45,
+            668.86,
+            127.29
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 4643,
+            "#000000": 350,
+            "#949494": 44,
+            "#121212": 43
+          },
+          "render_scale": 3
+        },
+        {
+          "page": 1,
+          "text": "Reise im Salonabteil mit Verpflegung. Realp–Oberwald (oder",
+          "ink_srgb": "#000000",
+          "bbox_pdf_points": [
+            619.29,
+            408.63,
+            852.19,
+            422.51
+          ],
+          "render_top_pixel_colors": {
+            "#FFFFFF": 24777,
+            "#000000": 1371,
+            "#3A3A3A": 56,
+            "#5A5A5A": 56
+          },
+          "render_scale": 3
+        }
+      ]
+    }
+  },
+  "brunet_stop_context": [
+    {
+      "page": 1,
+      "context": "ut SONALON PATIER Planalui La Tinte MÉDRAN Montaney LES COLONNES MÉDIÈRES Verbier Fromagerie CARREFOUR Ermitage Catogne Brunet La Velle Bergerie Plans Pras Périn Périn Mondzeu Pra Michaud Centre Sportif Médières Haut 1 5 6 6 2 5 4 3 7 4 1 7 3 2 Crêta-Cô No 17 Ransou"
+    },
+    {
+      "page": 1,
+      "context": "7:34 07:37 07:40 2 MÉDRAN La Tinte Ransou Les Creux La Camargue Les Esserts Le Hameau Les Esserts La Camargue Les Creux Brunet Montaney Ermitage Médran Brunet 3 MÉDRAN Médran La Tinte Ransou Les Creux Mondzeu Pra Michaud Centre Sportif Crêta-Cô Périn Patier Crêta-Cô"
+    },
+    {
+      "page": 1,
+      "context": "te Ransou Les Creux La Camargue Les Esserts Le Hameau Les Esserts La Camargue Les Creux Brunet Montaney Ermitage Médran Brunet 3 MÉDRAN Médran La Tinte Ransou Les Creux Mondzeu Pra Michaud Centre Sportif Crêta-Cô Périn Patier Crêta-Cô Centre Sportif Pra Michaud Mont"
+    },
+    {
+      "page": 1,
+      "context": "eux Nifortsié La Pleyeuse No 17 La Marlénaz Savoleyres Savoleyres Carrefour La Marlénaz La Pleyeuse Nifortsié Les Creux Brunet Montaney Ermitage Médran 6 Carrefour Les Creux Ransou La Tinte MÉDRAN Les Creux Brunet Montaney Ermitage Médran Nifortsié Planalui Alani La"
+    }
+  ],
+  "all_routes": {
+    "92-481-j27-1": {
+      "line": "481",
+      "operator": "Auto Leuk-Leukerbad",
+      "group": "Walliser Orts- und Saisonbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+        "https://leukerbad.ch/anreise",
+        "https://www.leukerbad.org/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "next_source_review": {
+        "reason": "need_current_local_ringjet_line_badge",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Eine aktuelle Anzeige oder einen aktuellen Originalaushang des Ring-Jet für Obere Maressen prüfen."
+    },
+    "92-540-A-j27-1": {
+      "line": "540",
+      "operator": "Ernst Marti AG",
+      "group": "Schul-, Bürger- und Ortsbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://kallnach.ch/aktuelles/projektstart-buergerbus",
+        "https://kallnach.ch/assets/uploads/Dokumente/Botschaft-GV-28.11.2026.pdf"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Den regulären nummerierten Bürgerbus-Aushang mit dem blau gestalteten Angebotstitel und dem roten Streckenstrich der Netzgrafik vergleichen."
+    },
+    "92-584-A-j27-1": {
+      "line": "584",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-04-24"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "92-585-A-j27-1": {
+      "line": "585",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-04-24"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "92-586-A-j27-1": {
+      "line": "586",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-01"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "92-588-A-j27-1": {
+      "line": "588",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-31"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "92-624-j27-1": {
+      "line": "624",
+      "operator": "Gemeinde St. Gallenkappel",
+      "group": "Schul-, Bürger- und Ortsbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.eschenbach.ch/dienstleistungen/117061",
+        "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+        "https://waespi-reisen.ch/index.php/carreisen/flotte",
+        "https://www.ostwind.ch/fahrplan/linien-zonenplaene/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30",
+        "follow_up": "Am tatsächlichen Linienkurs oder in einem nummerierten Aushang der Gemeinde eine eigenständige Darstellung von 624 bestätigen."
+      },
+      "next_evidence": "Den Ortsbus 624 des Schulverbunds anhand des Originalaushangs und der für Waespi in Betzikon belegten Bedienung prüfen."
+    },
+    "92-318-j27-1": {
+      "line": "318",
+      "operator": "Auto AG Rothenburg",
+      "group": "Schul-, Bürger- und Ortsbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.schule-ennetbuergen.ch/schulortsbus",
+        "https://www.ennetbuergen.ch/dienstleistungen/65249",
+        "https://www.ennetbuergen.ch/aktuellesinformationen"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Ein Zeichen für den offenen Ortsbus am konkreten Honegg-Kurs mit den farbigen Kursköpfen vergleichen.",
+      "additional_evidence": {
+        "finding": "Der Gemeindeaushang für dieselben Halte bestätigt K1 und K2 mit #2E75B5 und weisser Schrift; das ist der Kopf der Kursnummern. Die öffentliche Nummer 318 steht im separaten Fahrgastfahrplan.",
+        "source": "https://www.ennetbuergen.ch/_doc/6006712",
+        "source_sha256": "0664a480bc1a0783fa802c1fbf6c8293a88004a89d41c26399726595605f26f8"
+      }
+    },
+    "92-619-j27-1": {
+      "line": "619",
+      "operator": "Zugerland Verkehrsbetriebe",
+      "group": "Schul-, Bürger- und Ortsbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.chloesterli.ch/informationen/kontakt/",
+        "https://www.zvb.ch/fahrplan/fahrplan-zvb-2027/",
+        "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplan-abfragen/fahrplanabfrage-streckenfahrplan-und-abfahrtsplakate?tab=tab-2"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-27-zvb-619-concurrent-morning-departures-and-app-colors.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30",
+        "follow_up": "Das eigene Linienzeichen für den Ortsverkehr prüfen. Bei einer eigenständigen Darstellung der Rückfahrt zuerst Chlösterli und Klinik über die tatsächliche Fahrtzuordnung unterscheiden."
+      },
+      "next_evidence": "Die Angebotsvarianten Chlösterli und Klinik Adelheid getrennt anhand eines aktuellen ZVB-Linienzeichens prüfen. Die grüne Chlösterli-Schrift wird für dessen eindeutiges Fahrziel und den eindeutigen Abfahrtshalt als Schätzung verwendet."
+    },
+    "92-41-E-j27-1": {
+      "line": "41",
+      "operator": "Auto AG Schwyz",
+      "group": "Schul-, Bürger- und Ortsbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+        "https://www.aags.ch/fahrplan-3"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Eine amtliche Darstellung für die konkreten Schulkurse Lauerz–Steinen suchen. Die überlappende 501 dient als Vergleich."
+    },
+    "91-3-S-j27-1": {
+      "line": "EC3",
+      "operator": "Schweizerische Bundesbahnen SBB",
+      "group": "SBB EuroCity",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.sbb.ch/de?stops=Z%C3%BCrich+HB_I8503000~Basel+SBB_I8500010&day=2027-01-03&time=19_56&moment=dep"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "next_source_review": {
+        "reason": "need_passenger_symbol_or_untested_course_and_variant",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Die Fahrgastanzeige des tatsächlichen Sonderkurses EC 3 mit dem allgemeinen EuroCity-Symbol vergleichen."
+    },
+    "92-435-A-j27-1": {
+      "line": "435",
+      "operator": "Bus Ostschweiz",
+      "group": "Winter-, Fest- und Stadtverkehr",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.bsw-bus.ch/",
+        "https://pizol.com/planen-buchen/anreise/",
+        "https://www.sarganserland-werdenberg.ch/medien/skibus-mels-wangs-pizolbahn-faehrt-ab-13-dezember-2026",
+        "https://www.mels.ch/neuigkeiten/2477074",
+        "https://www.bsw-bus.ch/reisen/liniennetzplaene",
+        "https://www.ostwind.ch/fahrplan/linien-zonenplaene/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Den eigenen Winternetzplan oder eine eindeutig nummerierte Originaldarstellung nach einem Betriebstag erneut prüfen.",
+      "additional_evidence": {
+        "finding": "Der offizielle aktuelle Buchs–Sargans-Plan erfasst die Untergasse und enthält eigenständige Zeichen für reguläre Linien wie 432 und 433. Der spezifische Skibus 435 bleibt im Betreiberplan ohne eigenen Treffer.",
+        "source": "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf",
+        "source_sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86"
+      }
+    },
+    "92-517-A-j27-1": {
+      "line": "517",
+      "operator": "Stalden-Gspon",
+      "group": "Walliser Orts- und Saisonbusse",
+      "status": "default",
+      "sources_checked": [
+        "https://www.sbb.ch/de?stops=Staldenried%2C+Z%27Furrersch+H%C3%BCs_I8571035~Staldenried%2C+R%C3%A4bwier_I8571142&day=2026-12-26&time=06_49&moment=dep"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-staldenried-rufbus-official-fields-and-cableway-replacement-controls.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Eine veröffentlichte, nummerierte Plakette des LSG-Rufbusses am Einstieg Z’Furrersch Hüs suchen. Die amtlichen Felder 2017 bis 2027 und der Anschluss in Räbwier sind bereits abgeglichen."
+    },
+    "92-641-j27-1": {
+      "line": "641",
+      "operator": "Aletsch-Express Riederalp-Bettmeralp",
+      "group": "Walliser Orts- und Saisonbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.aletscharena.ch/planen-buchen/angebote-erlebnisse/aletsch-express"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-15"
+      },
+      "next_evidence": "Den Sommerfahrplan Aletsch Express 2027 und die Originalvorlage des Fahrgastzeichens suchen.",
+      "additional_evidence": {
+        "finding": "Im offiziellen Sommerfahrplan stehen die beiden Richtungstitel in Blau auf Weiss. Die native Schrift ist #4261A3. Der Farbwert betrifft den Richtungsnamen und ergänzt die getrennte pflaumenfarbene Schätzung aus dem Frontschild.",
+        "source": "https://dam.destination.one/3713442/4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66/fahrplan_aletsch_express_sommer_2026.pdf",
+        "source_sha256": "4b0c947a318b07e29358c3dd4d41aef9ba1e78a443796ff26a108c963a862e66"
+      }
+    },
+    "92-391-A-j27-1": {
+      "line": "391",
+      "operator": "Verein Bus alpin",
+      "group": "Parc Ela und Bus alpin",
+      "status": "estimated",
+      "sources_checked": [
+        "https://busalpin.ch/regionen/luetholdsmatt/sommer"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-risicar-and-kallnach-physical-stop-sources.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-01"
+      },
+      "next_evidence": "Den neuen Alpnacher Sommerflyer zum Rufbus mit dem heutigen Buchungseintrag vergleichen."
+    },
+    "92-593-A-j27-1": {
+      "line": "593",
+      "operator": "La Punt Ferien",
+      "group": "Parc Ela und Bus alpin",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.parc-ela.ch/de/downloads",
+        "https://www.parc-ela.ch/de/bus-alpin",
+        "https://busalpin.ch/regionen/berguen-albulapass/sommer"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-29"
+      },
+      "next_evidence": "Die neue Parc-Ela-Broschüre und das zugehörige Angebot prüfen. Linienstrich und Abfahrtsmarkierung getrennt erfassen."
+    },
+    "91-T2-j27-1": {
+      "line": "T2",
+      "operator": "Société coopérative du Chemin de fer - Musée Blonay-Chamby",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "default",
+      "sources_checked": [
+        "https://blonay-chamby.ch/horaires-tarifs/",
+        "https://vd.ch/mobilite-et-infrastructures/transports-publics"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+      "next_source_review": {
+        "reason": "need_passenger_symbol_or_untested_course_and_variant",
+        "not_before": "2027-04-10"
+      },
+      "next_evidence": "Den offiziellen Betriebs- und Festfahrplan der Museumsbahn nach eigener T2- bzw. T3-Darstellung durchsuchen."
+    },
+    "91-T3-A-j27-1": {
+      "line": "T3",
+      "operator": "Société coopérative du Chemin de fer - Musée Blonay-Chamby",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "default",
+      "sources_checked": [
+        "https://blonay-chamby.ch/horaires-tarifs/",
+        "https://blonay-chamby.ch/riviera-belle-epoque/",
+        "https://vd.ch/mobilite-et-infrastructures/transports-publics"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+      "next_source_review": {
+        "reason": "need_passenger_symbol_or_untested_course_and_variant",
+        "not_before": "2027-05-09"
+      },
+      "next_evidence": "Den offiziellen Betriebs- und Festfahrplan der Museumsbahn nach eigener T2- bzw. T3-Darstellung durchsuchen."
+    },
+    "91-619-j27-1": {
+      "line": "619",
+      "operator": "Alpintrans GmbH",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "estimated",
+      "sources_checked": [
+        "https://alpintrans.ch/",
+        "https://reservation.alpintrans.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-29"
+      },
+      "next_evidence": "Eine klar definierte Hintergrundfarbe für die belegte rote Wortmarke im nächsten Betreiberfahrplan suchen."
+    },
+    "92-587-A-j27-1": {
+      "line": "587",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-04-24"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "92-589-A-j27-1": {
+      "line": "589",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-31"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "92-599-A-j27-1": {
+      "line": "599",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "group": "Val Surses, Wanderbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "https://busalpin.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-01"
+      },
+      "next_evidence": "Im Fahrplan 2027 zuerst die von der Gemeinde geplante Überführung zu Bus alpin je Ausflugsziel und Linie prüfen. Tigignas–Radons ist als Abschnitt ausdrücklich genannt. Danach die publizierten Linienfarben vergleichen."
+    },
+    "91-580-j27-1": {
+      "line": "580",
+      "operator": "Riffelalp Resort AG Zermatt",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.riffelalp.com/de/entdecken/die-riffelalp-tram/",
+        "https://www.gornergrat.ch/de/stories/geschichte-riffelalp-hoechstgelegene-trambahn-europas"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-30"
+      },
+      "next_evidence": "Das offizielle Riffelalp-Linienzeichen separat vom hölzernen Seiten- und Frontschild abgleichen."
+    },
+    "92-188-A-j27-1": {
+      "line": "188",
+      "operator": "Gemeinde Surses - Cumegn Surses",
+      "group": "Parc Ela und Bus alpin",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.parc-ela.ch/de/downloads",
+        "https://www.parc-ela.ch/de/bus-alpin",
+        "https://busalpin.ch/regionen/berguen-albulapass/sommer"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-01"
+      },
+      "next_evidence": "Die neue Parc-Ela-Broschüre und das zugehörige Angebot prüfen. Linienstrich und Abfahrtsmarkierung getrennt erfassen."
+    },
+    "92-224-6-j27-1": {
+      "line": "2246",
+      "operator": "Busbetrieb Oberems-Gruben",
+      "group": "Walliser Orts- und Saisonbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.oberems.ch/tourismus/anreise-fahrplaene",
+        "https://alplift.ch/horaire-fahrplan"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-22"
+      },
+      "next_evidence": "Die für den Sommer 2027 publizierte Oberems–Gruben-Darstellung auf ein eigenes Zeichen prüfen."
+    },
+    "92-592-j27-1": {
+      "line": "592",
+      "operator": "Busbetrieb Gemeinde Bergün",
+      "group": "Parc Ela und Bus alpin",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.parc-ela.ch/de/downloads",
+        "https://www.parc-ela.ch/de/bus-alpin",
+        "https://busalpin.ch/regionen/berguen-albulapass/sommer"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-29"
+      },
+      "next_evidence": "Die neue Parc-Ela-Broschüre und das zugehörige Angebot prüfen. Linienstrich und Abfahrtsmarkierung getrennt erfassen."
+    },
+    "92-272-B-j27-1": {
+      "line": "272",
+      "operator": "Trägerverein Historische Postautos",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "estimated",
+      "sources_checked": [
+        "https://oldiepost.ch/fahrplan/",
+        "https://oldiepost.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-16"
+      },
+      "next_evidence": "Den eigenständigen historischen Kurs anhand des Sommerprogramms und der Fahrgastdarstellung am Fahrzeug prüfen.",
+      "additional_evidence": {
+        "finding": "Die Trägerbroschüre setzt den gesamten Namen «30.272 Historische Postautolinie» schwarz auf weiss. Der separate Linienstrich im Berner Geodatensatz ist orange. Die gelbe Fahrzeugdarstellung bleibt ein eigener Befund.",
+        "source": "https://oldiepost.ch/wp-content/uploads/2025/06/Sponsoringkonzept_2025_2026.pdf",
+        "source_sha256": "f546cd478673269a509e9d5b1747792a23ca3cdcfee7e5e63c8ad405f17bf43e"
+      }
+    },
+    "92-820-j27-1": {
+      "line": "820",
+      "operator": "Stadtbus Frauenfeld",
+      "group": "Winter-, Fest- und Stadtverkehr",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus/fahrplan.html/680",
+        "https://www.buergergemeinde-frauenfeld.ch/aktuell/veranstaltungen/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
+      "next_source_review": {
+        "reason": "need_current_frauenfeld_numbered_special_service_plaque",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Den Sonderfahrplan Bechtelisnacht 2027 oder die Fahrgastanzeige für Kurs 53900 mit dem archivierten Streckenvergleich abgleichen."
+    },
+    "92-256-j27-1": {
+      "line": "256",
+      "operator": "Service d'automobiles TMR",
+      "group": "Walliser Orts- und Saisonbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.valdebagnes.ch/",
+        "https://www.tmrsa.ch/info-live/",
+        "https://www.valdebagnes.ch/transport-public"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-05-22"
+      },
+      "next_evidence": "Den TMR-Sommerfahrplan 2027 und die ersten Kurse 25651 und 25652 auf eine eigene Nummernplakette prüfen. Das authentische Original 2026 stützt die aktuelle Schätzung.",
+      "additional_evidence": {
+        "finding": "Das aktuelle Winteroriginal der Gemeinde nennt «Brunet» im Ortsnetz zwischen Les Creux und Montaney. Der Lauf der Sommernavette 256 zur Cabane Brunet über Bonatchiesse ist davon getrennt.",
+        "source": "https://www.valdebagnes.ch/_docn/7441006/Mobility_2026-hiver-WEB.pdf",
+        "source_sha256": "2f192a59ff11cbcd2b7f7de39db2ae6bdd6d294b49bc323da2e5787f342da326"
+      }
+    },
+    "92-945-j27-1": {
+      "line": "945",
+      "operator": "Regionalbus Lenzburg",
+      "group": "Winter-, Fest- und Stadtverkehr",
+      "status": "estimated",
+      "sources_checked": [
+        "https://tga.ch/artour/Fahrplan",
+        "https://www.ostwind.ch/fahrplan/linien-zonenplaene/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Den offiziellen ARTOUR-Fahrplan auf ein separates Linienzeichen neben dem indigofarbenen Tabellenkopf prüfen.",
+      "additional_evidence": {
+        "finding": "Das Betreiberportal bezeichnet ARTOUR aktuell als im Normalbetrieb. Der spezifische Altstadtkurs ist im Fahrplan getrennt erfasst. Es gibt weiterhin keinen neuen numerischen 945-Farbbeleg.",
+        "source": "https://tga.ch/artour/",
+        "source_sha256": "d6448d29ec6f6a7a77c862a0432a27466242b62b9cc617eec4c97ae5fcf18762"
+      }
+    },
+    "91-19-j27-1": {
+      "line": "19",
+      "operator": "Rhätische Bahn",
+      "group": "RhB und Engadin Skimarathon",
+      "status": "estimated",
+      "sources_checked": [
+        "https://engadin-skimarathon.ch/service/anreise",
+        "https://www.rhb.ch/de/streckennetz/",
+        "https://engadin-skimarathon.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "next_evidence": "Die publizierte Spezialausgabe für den Engadin Skimarathon 2027 prüfen und jede Fahrt mit Kurs und Zeit zuordnen."
+    },
+    "91-38-C-j27-1": {
+      "line": "38",
+      "operator": "Rhätische Bahn",
+      "group": "RhB und Engadin Skimarathon",
+      "status": "estimated",
+      "sources_checked": [
+        "https://engadin-skimarathon.ch/service/anreise",
+        "https://www.gemeinde-stmoritz.ch/aktuelles/news/detail/massnahmen-zur-entlastung-der-berninalinie-und-der-strassen",
+        "https://www.rhb.ch/de/streckennetz/",
+        "https://engadin-skimarathon.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json",
+      "next_source_review": {
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2026-12-25"
+        },
+        "holiday_observation": {
+          "date": "2026-12-26",
+          "courses": [
+            "2141",
+            "2150"
+          ],
+          "check": "Die geplante Anschlusssituation und Fahrgastdarstellung bei den konkreten Festtagsabfahrten prüfen."
+        }
+      },
+      "next_evidence": "Das Zeichen der vier Marathon-Kurse am 14. März separat prüfen. Die kurzfristigen Festtagsfahrten haben eine eigene datierte Neutralregel."
+    },
+    "91-4-B-j27-1": {
+      "line": "4",
+      "operator": "Rhätische Bahn",
+      "group": "RhB und Engadin Skimarathon",
+      "status": "estimated",
+      "sources_checked": [
+        "https://engadin-skimarathon.ch/service/anreise",
+        "https://www.rhb.ch/de/streckennetz/",
+        "https://engadin-skimarathon.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "next_evidence": "Die publizierte Spezialausgabe für den Engadin Skimarathon 2027 prüfen und jede Fahrt mit Kurs und Zeit zuordnen."
+    },
+    "93-T7-j27-1": {
+      "line": "T7",
+      "operator": "Brienz Rothorn Bahn AG",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "estimated",
+      "sources_checked": [
+        "https://brienz-rothorn-bahn.ch/fahrplan-preise/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "need_passenger_symbol_or_untested_course_and_variant",
+        "not_before": "2027-04-17"
+      },
+      "next_evidence": "Den veröffentlichten Saisonstart der Fahrten bis Planalp auf dem aktuellen Betreiberzeichen prüfen."
+    },
+    "93-T1-j27-1": {
+      "line": "T1",
+      "operator": "Dampfbahn Furka-Bergstrecke",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.dfb.ch/de/",
+        "https://www.dfb.ch/de/unsere-fahrten/fahrplan/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "need_passenger_symbol_or_untested_course_and_variant",
+        "not_before": "2027-05-27"
+      },
+      "next_evidence": "Die eigene Bezeichnung T1 auf Fahrgastblättern für die Fahrt über die Furka suchen.",
+      "additional_evidence": {
+        "finding": "Die Furka-Dampfbahn führt den exakten Korridor Realp–Furka–Gletsch–Oberwald im Originalfahrplan 2027 schwarz auf weiss. Die Farbe der Datumszeile ist ein eigener Gestaltungsbestandteil; ein nummeriertes T1-Zeichen steht dort nicht.",
+        "source": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+        "source_sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52"
+      }
+    },
+    "92-43-j27-1": {
+      "line": "43",
+      "operator": "Sesselbahn Fatschel - Triemel",
+      "group": "Winter-, Fest- und Stadtverkehr",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.hochwang.ch/shuttlebus",
+        "https://static.wixstatic.com/media/4bf2a0_3bf3564f72154ad4b8031436253b8909~mv2.png"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Eine Nummernplakette des Skibusses am aktiven Talstationskurs suchen. Das derzeitige Schwarz auf Weiss ist aus der offiziellen Shuttle-Grafik abgeleitet."
+    },
+    "92-16-H-j27-1": {
+      "line": "16",
+      "operator": "Transports Publics Neuchâtelois SA (tc)",
+      "group": "Winter-, Fest- und Stadtverkehr",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.transn.ch/voyageurs/voyager/services-de-mobilite/navettes-pour-manifestations",
+        "https://case-a-chocs.ch/acces/",
+        "https://www.transn.ch/plans",
+        "https://www.transn.ch/connexions-de-nuit/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-transn-line16-dated-original-signs.json",
+      "next_source_review": {
+        "reason": "need_dedicated_line_16_passenger_plaque_or_palette",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Ein etwaiges separates transN-Silvestermerkblatt auf eine eigene Nummernplakette für Linie 16 prüfen. Die vier amtlichen Kurse und die grün-weisse Darstellung im Betreiberplaner sind bereits belegt.",
+      "additional_evidence": {
+        "finding": "Der aktuelle Sektorplan enthält «Matile 16» als Halt und «Morgarten» als Haltenamen. Auch der Les-Forges-Plan führt Morgarten als Haltenamen. Diese Elemente liefern keine Farbplakette für die Silvesterlinie 16.",
+        "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/S_montagnes-vdt_2027.pdf",
+        "source_sha256": "c4f811a65458d690e0254a1c5a191ec3e777e940b41864ee39616b1121742ac8"
+      }
+    },
+    "92-93-Y-j27-1": {
+      "line": "B",
+      "operator": "Dampfbahn-Verein Zürcher Oberland",
+      "group": "Historische und touristische Einzelangebote",
+      "status": "estimated",
+      "sources_checked": [
+        "https://dvzo.ch/rundfahrten/",
+        "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/entdecken-und-erleben/dampfbahnfahrt-bauma-baeretswil-hinwil.html",
+        "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-04-11"
+      },
+      "next_evidence": "Die aktuelle Saisonpublikation des Oldtimerbusses Bauma–Hulftegg mit dem roten historischen Zeichen vergleichen."
+    },
+    "91-15-F-j27-1": {
+      "line": "15",
+      "operator": "Rhätische Bahn",
+      "group": "RhB und Engadin Skimarathon",
+      "status": "estimated",
+      "sources_checked": [
+        "https://engadin-skimarathon.ch/service/anreise",
+        "https://www.rhb.ch/de/streckennetz/",
+        "https://engadin-skimarathon.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "next_evidence": "Die publizierte Spezialausgabe für den Engadin Skimarathon 2027 prüfen und jede Fahrt mit Kurs und Zeit zuordnen."
+    },
+    "91-2-D-j27-1": {
+      "line": "2",
+      "operator": "Rhätische Bahn",
+      "group": "RhB und Engadin Skimarathon",
+      "status": "estimated",
+      "sources_checked": [
+        "https://engadin-skimarathon.ch/service/anreise",
+        "https://www.rhb.ch/de/streckennetz/",
+        "https://engadin-skimarathon.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "next_evidence": "Die publizierte Spezialausgabe für den Engadin Skimarathon 2027 prüfen und jede Fahrt mit Kurs und Zeit zuordnen."
+    },
+    "91-3-V-j27-1": {
+      "line": "3",
+      "operator": "Rhätische Bahn",
+      "group": "RhB und Engadin Skimarathon",
+      "status": "estimated",
+      "sources_checked": [
+        "https://engadin-skimarathon.ch/service/anreise",
+        "https://www.rhb.ch/de/streckennetz/",
+        "https://engadin-skimarathon.ch/"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "next_source_review": {
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "next_evidence": "Die publizierte Spezialausgabe für den Engadin Skimarathon 2027 prüfen und jede Fahrt mit Kurs und Zeit zuordnen."
+    },
+    "92-E-C-j27-1": {
+      "line": "E",
+      "operator": "Verkehrsbetriebe Glattal",
+      "group": "Schul-, Bürger- und Ortsbusse",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.ilef.ch/aktuellesinformationen/2651351",
+        "https://www.effi-taxi.ch/",
+        "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-vbg-e-zvv-registered-station-cross-check.json",
+      "next_source_review": {
+        "reason": "resolve_scheduled_renewal_after_confirmed_interruption",
+        "not_before": "2026-12-28"
+      },
+      "next_evidence": "Am vorgesehenen Betriebstag 28. Dezember eine aktuelle Fahrt oder Betriebsmeldung abgleichen. Die SBB zeigt zwei Soll-Fahrten. Die ZVV-Suche kann Oberkempttal nicht auflösen."
+    },
+    "92-EV3-V-j27-1": {
+      "line": "EV3",
+      "operator": "Transports de Martigny et Régions Ersatzverkehr",
+      "group": "TMR Mont-Blanc Express, Bauphase Herbst 2027",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.tmrsa.ch/horaires/#info",
+        "https://tmr-infra.ch/category/travaux-mont-blanc-express/",
+        "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-09-13"
+      },
+      "next_evidence": "Die eigenen EV3- und EV4-Zeichen für die Oktoberphase suchen. EV1 und EV2 sind durch das frühere TMR-Original und die aktuellen Strecken belegt."
+    },
+    "92-A0C-D-j27-1": {
+      "line": "EV4",
+      "operator": "Transports de Martigny et Régions Ersatzverkehr",
+      "group": "TMR Mont-Blanc Express, Bauphase Herbst 2027",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.tmrsa.ch/horaires/#info",
+        "https://tmr-infra.ch/category/travaux-mont-blanc-express/",
+        "https://www.tmrsa.ch/wp-content/uploads/2026/11/AFFICHE-TRAVAUX_PROD.pdf"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-09-13"
+      },
+      "next_evidence": "Die eigenen EV3- und EV4-Zeichen für die Oktoberphase suchen. EV1 und EV2 sind durch das frühere TMR-Original und die aktuellen Strecken belegt."
+    },
+    "92-E-G-j27-1": {
+      "line": "E",
+      "operator": "Auto AG Schwyz",
+      "group": "Fasnachtsfahrten der Auto AG Schwyz",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+        "https://www.aags.ch/fahrplan-3"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-01-14"
+      },
+      "next_evidence": "Für beide unterschiedlichen Strecken den neuen Schwyzer Fasnachtsfahrplan mit dem jeweiligen Kurs und Anlass abgleichen."
+    },
+    "92-E-H-j27-1": {
+      "line": "E",
+      "operator": "Auto AG Schwyz",
+      "group": "Fasnachtsfahrten der Auto AG Schwyz",
+      "status": "estimated",
+      "sources_checked": [
+        "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+        "https://www.aags.ch/fahrplan-3"
+      ],
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-01-14"
+      },
+      "next_evidence": "Für beide unterschiedlichen Strecken den neuen Schwyzer Fasnachtsfahrplan mit dem jeweiligen Kurs und Anlass abgleichen."
+    }
+  },
+  "historical_estimate_backtest": {
+    "reference_commit": "929f6b945f0659d944f2247bbdfe7e67fead9d9b",
+    "initial_catalogue_commit": "619ee59d29dc41b86a15107ee61a11936345a09f",
+    "catalogue_revisions": 69,
+    "compared_route_records": 170,
+    "excluded_route_records_by_reason": {
+      "still_uncertain": 97,
+      "fixed_policy": 140,
+      "nonuniform_or_missing_palette": 1,
+      "confirmation_source_or_operator_not_documented": 1
+    },
+    "first_estimates": {
+      "cases": 150,
+      "both_exact": 65,
+      "background_exact": 69,
+      "foreground_exact": 127,
+      "both_within_delta_e76": {
+        "5": 106,
+        "10": 110,
+        "15": 113,
+        "20": 115
+      }
+    },
+    "last_estimates": {
+      "cases": 150,
+      "both_exact": 65,
+      "background_exact": 69,
+      "foreground_exact": 127,
+      "both_within_delta_e76": {
+        "5": 106,
+        "10": 110,
+        "15": 113,
+        "20": 115
+      }
+    },
+    "last_estimates_created_after_initial_catalogue": {
+      "cases": 46,
+      "both_exact": 19,
+      "background_exact": 23,
+      "foreground_exact": 30,
+      "both_within_delta_e76": {
+        "5": 25,
+        "10": 25,
+        "15": 27,
+        "20": 27
+      }
+    },
+    "last_estimates_with_same_source": {
+      "cases": 11,
+      "both_exact": 6,
+      "background_exact": 6,
+      "foreground_exact": 8,
+      "both_within_delta_e76": {
+        "5": 8,
+        "10": 8,
+        "15": 8,
+        "20": 8
+      }
+    },
+    "last_estimates_with_different_documented_urls": {
+      "cases": 32,
+      "both_exact": 10,
+      "background_exact": 14,
+      "foreground_exact": 19,
+      "both_within_delta_e76": {
+        "5": 14,
+        "10": 14,
+        "15": 16,
+        "20": 16
+      }
+    },
+    "last_estimates_outside_the_two_source_comparison_groups": 107
+  },
+  "historical_backtest_per_route_table": "docs/line-color-audits/2026-12-27-estimate-backtest-cases.csv",
+  "procedure": {
+    "rerun": "python tools/audit_line_color_estimates.py 929f6b945f0659d944f2247bbdfe7e67fead9d9b",
+    "units": "Fahrplanjahr, Betreiber, Verkehrsartengruppe, öffentliche Linie und nur bei unterschiedlichen belegten Farbpaaren eine zusätzliche Variante. Alle erfassten Streckenvarianten des Falls müssen den Schwellenwert einhalten.",
+    "reference": "Spätere nachgewiesene Farben mit URL und gültigem, einheitlichem Farbpaar im Referenzkatalog. Festregeln, weiterhin offene Fälle sowie Strecken mit zeit- oder zielabhängiger Darstellung werden ausgelassen.",
+    "color_metric": "Exakte sRGB-Hintergrund- und Schriftpaare sowie ΔE76 der beiden Farben. Schwelle für die in der Zusammenfassung verwendete Annäherung ist ≤15 je Farbe; die Schwellen 5, 10 und 20 stehen im Resultat.",
+    "interpretation": "Die gemessenen Häufigkeiten beschreiben die später eindeutig belegten Fälle. Mehrere Linien nutzen dieselben Originale. Fälle ohne späteren Beleg und aktuelle Sonderdienste können eine andere Trefferquote haben.",
+    "sources": "Gleiche Original-URL oder identische dokumentierte Prüfsumme getrennt von Fällen mit je einer unterschiedlichen belegten Haupt-URL zählen. Unterschiedliche URLs können dennoch dieselbe Vorlage oder Darstellung wiedergeben."
+  },
+  "primary_bundle_efficiency": {
+    "case_source_references": 121,
+    "direct_primary_url_reads": 70,
+    "duplicate_per_case_reads_avoided": 51,
+    "denominator_rule": "Zählt nur den ersten Bündeldurchgang mit Original-Lande-, Fahrplan- und Betreiberseiten. Spätere PDF-Detailprüfungen und HTTP-Wiederholungen für uneinheitlich erreichbare Quellen sind separat."
+  }
+}

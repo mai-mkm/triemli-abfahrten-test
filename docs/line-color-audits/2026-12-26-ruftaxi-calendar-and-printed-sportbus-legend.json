@@ -1,0 +1,649 @@
+{
+  "checked_at": "2026-12-26T05:24:06+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 24668,
+  "active_review_time_seconds": null,
+  "review_baseline": "f8ca8a2150e60939090dd03ee6ccf0f0706d9911",
+  "previous_review": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Verkehrstage, gerichtete Haltefolgen und genaue Fahrplanzeiten in zwei amtlichen Exporten des Ruftaxis Effretikon–Oberkempttal abgeglichen.",
+    "Den aktuellen und früheren Pistenplan der Sportbahnen Hochwang bei der Legende zum Gratis Sportbus überprüft."
+  ],
+  "summary": {
+    "initial_cases": 53,
+    "initial_variants": 54,
+    "variants_with_new_operator_evidence": 2,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 53,
+    "open_variants": 54,
+    "active_fallback_counts": {
+      "estimated": 41,
+      "default": 13
+    },
+    "weekly_confirmed": 294,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.hochwang.ch/_files/ugd/4bf2a0_3f71a7fabb8e4124a74ecb0029d03808.pdf",
+            "sha256": "b6e8ead2e33618c01956037283089be8944b66c495d649cae6e0dc7df6d2bf4e"
+          },
+          "historical_map": {
+            "url": "https://da80abdd-ba8e-457a-a310-70345b05368f.filesusr.com/ugd/d70145_d97ce6ec92e04cfb82f53ec875652b7c.pdf",
+            "sha256": "3ea0c2bdf170c1804b99f98d64bfc45c3052b5ec82c288161a8e472078686527"
+          },
+          "page": 1,
+          "exact_legend": "Gratis Sportbus",
+          "caption_position": [
+            666.7086791992188,
+            510.0754699707031,
+            718.7293090820312,
+            518.3704833984375
+          ],
+          "finding": "Beide vom Betreiber veröffentlichten Fassungen des Pistenplans zeigen denselben schwarzen Buspiktogrammrahmen bei «Gratis Sportbus». Der graue Untergrund gehört zur gesamten Legendentafel. Das stützt die neutrale Schätzung aus der separaten Shuttle-Grafik. Der Plan weist keine nummerierte Plakette für die 43 aus."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+            "archive_release_header": "2026-12-02T16:17:45Z",
+            "route": "33-435-P-j27-1",
+            "member_crcs": {
+              "routes.txt": "02ae4d56",
+              "trips.txt": "49c332ed",
+              "calendar.txt": "5bea4894",
+              "calendar_dates.txt": "167b574b"
+            }
+          },
+          "national_comparison": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+            "route": "92-E-C-j27-1",
+            "member_crcs": {
+              "routes.txt": "da830e14",
+              "trips.txt": "7549596e",
+              "calendar.txt": "a7280eed",
+              "calendar_dates.txt": "8243d777"
+            }
+          },
+          "comparison": {
+            "first_shared_service_date": "2026-12-14",
+            "last_shared_service_date": "2027-12-10",
+            "same_active_service_days": 254,
+            "same_scheduled_trip_patterns": 30,
+            "same_pattern_multiplicities": true,
+            "boarding_fields_compared_after_defaulting_empty_GTFS_values": true,
+            "paired_example": [
+              [
+                "75918",
+                "06:23:00",
+                "06:23:00"
+              ],
+              [
+                "95082",
+                "06:28:00",
+                "06:28:00"
+              ]
+            ],
+            "published_background": "",
+            "published_text_color": ""
+          },
+          "finding": "Der Zürcher Export vom 2. Dezember und der nationale Export vom 19. Dezember führen exakt dieselben 30 Fahrtenmuster und 254 Verkehrstage der Ruftaxiverbindung. Die Fahrt um 06.23 Uhr von Effretikon Bahnhof ist ein Beispiel. Die beiden Datenstände belegen die Wiederaufnahme im Fahrplan.",
+          "conclusion": "Die Zürcher Farbspalten sind leer. Bislang liegt keine aktuelle Bestätigung des tatsächlichen Betriebs vor, die den früheren Stadtratsentscheid zur Einstellung des Ruftaxis nach dem 30. Juni 2026 erklärt. Die veröffentlichte Buchungsinformation nennt weiterhin Effi-Taxi."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  }
+}

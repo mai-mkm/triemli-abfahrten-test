@@ -1,0 +1,690 @@
+{
+  "checked_at": "2026-12-27T08:30:10+01:00",
+  "source_archive": "https://geofiles.be.ch/geoportal/pub/download/OEVTP/oevtp.zip",
+  "official_stac_product": {
+    "source": "https://geofiles.be.ch/geoportal/pub/stac/de/OEVTP/collection.json?.language=de-CH",
+    "method": "GET",
+    "http": 200,
+    "size": "2803",
+    "date": "Fri, 25 Dec 2026 20:52:09 GMT",
+    "data": {
+      "id": "OEVTP",
+      "title": "Öffentlicher Verkehr",
+      "description": "Das Geoprodukt beinhaltet die Linien, Haltestellen und Einzugsgebiete des öffentlichen Verkehrs im Kanton Bern für das aktuelle Fahrplanjahr. Die Angaben beziehen sich dabei getrennt auf die sechs verschiedenen Kategorien von Verkehrsmitteln (Bahn, Bus, Tram, Nachtlinien, Seilbahn, Schiff). Im Weiteren steht die ÖV-Erschliessungsgüte ­gestützt auf das Massnahmenblatt B_01 des kantonalen Richtplans - differenziert nach sechs verschiedenen Güteklassen (A, B, C, D, E und F) - als Flächendatensatz zur Verfügung. Die Tarifzonen des Tarifverbundes 'Libero' sind ebenfalls Bestandteil dieses Geoprodukts.",
+      "extent": {
+        "spatial": {
+          "bbox": [
+            [
+              6.782194,
+              46.139592,
+              8.618214,
+              47.430793
+            ]
+          ]
+        },
+        "temporal": {
+          "interval": [
+            [
+              "2026-09-01T00:00:00Z",
+              null
+            ]
+          ]
+        }
+      },
+      "links": [
+        {
+          "rel": "root",
+          "href": "https://geofiles.be.ch/geoportal/pub/stac/de/catalog.json",
+          "type": "application/json",
+          "title": "Geoportal des Kantons Bern"
+        },
+        {
+          "rel": "license",
+          "href": "https://geofiles.be.ch/internet/geo/geodaten/agi-dv-nutzungsbedingungen-de.pdf",
+          "title": "Nutzungsbedingungen kantonaler Geodaten"
+        },
+        {
+          "rel": "item",
+          "href": "https://geofiles.be.ch/geoportal/pub/stac/de/OEVTP/OEVTP_aktuell/OEVTP_aktuell.json",
+          "type": "application/json"
+        },
+        {
+          "rel": "parent",
+          "href": "https://geofiles.be.ch/geoportal/pub/stac/de/catalog.json",
+          "type": "application/json",
+          "title": "Geoportal des Kantons Bern"
+        },
+        {
+          "rel": "self",
+          "href": "https://geofiles.be.ch/geoportal/pub/stac/de/OEVTP/collection.json",
+          "type": "application/json"
+        }
+      ],
+      "assets": {
+        "OEVTP_metadata": {
+          "href": "https://www.metawarehouse.apps.be.ch/geoportal_geoproduct?code=eq.OEVTP",
+          "type": "application/json",
+          "title": "Metadaten",
+          "roles": [
+            "metadata"
+          ]
+        },
+        "OEVTP_thumbnail": {
+          "href": "https://geofiles.be.ch/geoportal/pub/geoproduktbild/geo_geoprodukt_oevtp.gif",
+          "type": "image/gif",
+          "title": "Thumbnail",
+          "roles": [
+            "thumbnail"
+          ]
+        }
+      }
+    }
+  },
+  "gather_method": "Die benötigten Shapefile-, Dokumentations- und Symboldateien per Bytebereich aus dem Originalarchiv gelesen und mit den CRC-Prüfsummen abgeglichen. Den DBF-Datensatz über Feldnummer und Betreiber identifiziert. Amtliche Haltestellenkoordinaten mit GDAL in EPSG:2056 umgerechnet und geometrische Abstände zur passenden Polylinie ermittelt.",
+  "dataset_record_count": 518,
+  "archive_file_checksums": {
+    "OEVTP/data/OEVTP_LINIE.dbf": {
+      "sha256": "344ab1cc7922741695d70d6ffdc52677477128b98861e2c5dcf40683e9a2da98",
+      "crc32": "aca9ee34"
+    },
+    "OEVTP/data/OEVTP_LINIE.shp.xml": {
+      "sha256": "7eafe307bca76ff80134fe2e9c4399bdd2c31cafc476008c58ceab3150ee9914",
+      "crc32": "fbcd5bf5"
+    },
+    "OEVTP/metadata/layer/1_OEVTP_LINIE_aktuell_DE.pdf": {
+      "sha256": "4f2eb1ab40f74257a4274b895a85901b9013216acfde52e070ddea15b9459a4e",
+      "crc32": "70dd505d"
+    },
+    "OEVTP/symbol/OEVTP_LINIE_KMGDM1_de.lyrx": {
+      "sha256": "718f947214473081f028e90a8a8dfb2f0a061fc83767642e0c0b64d9b402e799",
+      "crc32": "f85fad3f"
+    },
+    "OEVTP/symbol/OEVTP_LINIE_KMGDM2_de.lyrx": {
+      "sha256": "d2e040172c36f752a50c74b9cd3519c9d88032da6211924c753e9802431c9a5c",
+      "crc32": "2a998f91"
+    },
+    "OEVTP/symbol/OEVTP_LINIE_KMGDM3_de.lyrx": {
+      "sha256": "5b8f7871c2bc601a0a51602904af885db5c4cd12bfbaebdd18a04c5ecc0764f7",
+      "crc32": "cf79e14d"
+    },
+    "OEVTP/symbol/OEVTP_LINIE_KMGDM4_de.lyrx": {
+      "sha256": "04d0c85a662413b8d1db8b006d8a8c54b2bda20b63bd4c33bb47f896f78ff567",
+      "crc32": "b5a6c5ad"
+    }
+  },
+  "dataset_line_notes": [
+    {
+      "page": 1,
+      "selected_passages": [
+        "22.10.2026"
+      ]
+    },
+    {
+      "page": 2,
+      "selected_passages": [
+        "22.10.2026",
+        "01.09.2026",
+        "22.10.2026"
+      ]
+    },
+    {
+      "page": 3,
+      "selected_passages": [
+        "22.10.2026",
+        "Grundlegende Informationen zum Datenbestand"
+      ]
+    },
+    {
+      "page": 4,
+      "selected_passages": [
+        "22.10.2026"
+      ]
+    },
+    {
+      "page": 5,
+      "selected_passages": [
+        "22.10.2026"
+      ]
+    },
+    {
+      "page": 6,
+      "selected_passages": [
+        "22.10.2026",
+        "Linienbezeichnung",
+        "Liniennummer",
+        "Kursbuchfeld-Nummer, Liniennummer, Linienbezeichnung"
+      ]
+    },
+    {
+      "page": 7,
+      "selected_passages": [
+        "22.10.2026",
+        "STANDARD",
+        "Auswahl für Standard-Darstellung"
+      ]
+    },
+    {
+      "page": 8,
+      "selected_passages": [
+        "22.10.2026",
+        "Zugehöriges Geoprodukt - Nachführungsdatum",
+        "OEVTP: Öﬀentlicher Verkehr - 01.09.2026",
+        "AEDSTO_FK: Standorte der automatisierten externen Deﬁbrillatoren (AED)",
+        "Die Geodaten eines archivierten Zeitstandes können über das Bestellformular Geodaten kostenpﬂichtig bezogen werden."
+      ]
+    },
+    {
+      "page": 9,
+      "selected_passages": [
+        "22.10.2026",
+        "Beschreibung der archivierten Zeitstände (Nachführungsdatum)",
+        "01.01.2026",
+        "LINIE-2026.PDF",
+        "01.09.2026",
+        "LINIE-2026.PDF"
+      ]
+    }
+  ],
+  "line_ids_and_comparison_records": [
+    {
+      "record_index": 10,
+      "matching_fields": [
+        "LINIENBEZ",
+        "SUCHNAME"
+      ],
+      "attributes": {
+        "VKMTYP": "2",
+        "VERKMITT_B": "Bus",
+        "VERKMITT_1": "Bus",
+        "LINIENCODE": "30_541",
+        "LINIENBEZ": "Kerzers - Golaten - Wileroltigen - Gurbrü - Kerzers",
+        "LINIENNR": "541",
+        "SUCHNAME": "30.541   541   Kerzers - Golaten - Wileroltigen - Gurbrü - Kerzers",
+        "TUCODE": "PostAuto",
+        "TUNAME": "Postauto Region Bern, 3001 Bern",
+        "TUURL": "https://postauto.ch",
+        "KUBUNR": "30.541",
+        "KUBUURL": "https://widgets.oev-info.ch/publikation/jahresfpl/30.541.pdf",
+        "STANDARD": "1",
+        "LIBERO": "1",
+        "LIBEROT_LI": "ja",
+        "LIBEROT__1": "oui",
+        "LINIENLAEN": "14990",
+        "Shape_Leng": "1.49877073206e+04"
+      }
+    },
+    {
+      "record_index": 12,
+      "matching_fields": [
+        "LINIENCODE",
+        "LINIENBEZ",
+        "LINIENNR",
+        "SUCHNAME",
+        "KUBUNR",
+        "KUBUURL"
+      ],
+      "attributes": {
+        "VKMTYP": "2",
+        "VERKMITT_B": "Bus",
+        "VERKMITT_1": "Bus",
+        "LINIENCODE": "30_272",
+        "LINIENBEZ": "Biglen - Moosegg  Emmenmatt (Historische Postautos)",
+        "LINIENNR": "272",
+        "SUCHNAME": "30.272   272   Biglen - Moosegg  Emmenmatt (Historische Postautos)",
+        "TUCODE": "THP",
+        "TUNAME": "Trägerverein historische Postautolinie, 3507 Biglen",
+        "TUURL": "https://oldiepost.ch",
+        "KUBUNR": "30.272",
+        "KUBUURL": "https://widgets.oev-info.ch/publikation/jahresfpl/30.272.pdf",
+        "STANDARD": "1",
+        "LIBERO": "1",
+        "LIBEROT_LI": "ja",
+        "LIBEROT__1": "oui",
+        "LINIENLAEN": "13210",
+        "Shape_Leng": "1.32092279064e+04"
+      }
+    },
+    {
+      "record_index": 425,
+      "matching_fields": [
+        "LINIENBEZ",
+        "SUCHNAME"
+      ],
+      "attributes": {
+        "VKMTYP": "2",
+        "VERKMITT_B": "Bus",
+        "VERKMITT_1": "Bus",
+        "LINIENCODE": "30_472",
+        "LINIENBEZ": "Lützelflüh/Moosegg Hotel - Arni - Biglen",
+        "LINIENNR": "472",
+        "SUCHNAME": "30.472   472   Lützelflüh/Moosegg Hotel - Arni - Biglen",
+        "TUCODE": "PostAuto",
+        "TUNAME": "Postauto Region Bern, 3001 Bern",
+        "TUURL": "https://postauto.ch",
+        "KUBUNR": "30.472",
+        "KUBUURL": "https://widgets.oev-info.ch/publikation/jahresfpl/30.472.pdf",
+        "STANDARD": "1",
+        "LIBERO": "1",
+        "LIBEROT_LI": "ja",
+        "LIBEROT__1": "oui",
+        "LINIENLAEN": "20730",
+        "Shape_Leng": "2.07343900017e+04"
+      }
+    }
+  ],
+  "actual_symbol_control": {
+    "name": "ÖV-Linien",
+    "attribute": [
+      "VKMTYP"
+    ],
+    "colors": [
+      {
+        "label": "Bahn",
+        "values": [
+          {
+            "type": "CIMUniqueValue",
+            "fieldValues": [
+              "1"
+            ]
+          }
+        ],
+        "colors": [
+          {
+            "path": "symbol.symbolLayers.0.color",
+            "rgba_percent": [
+              255,
+              0,
+              0,
+              100
+            ],
+            "hex": "#FF0000"
+          }
+        ]
+      },
+      {
+        "label": "Tram",
+        "values": [
+          {
+            "type": "CIMUniqueValue",
+            "fieldValues": [
+              "4"
+            ]
+          }
+        ],
+        "colors": [
+          {
+            "path": "symbol.symbolLayers.0.color",
+            "rgba_percent": [
+              100,
+              160,
+              0,
+              100
+            ],
+            "hex": "#64A000"
+          }
+        ]
+      },
+      {
+        "label": "Bus",
+        "values": [
+          {
+            "type": "CIMUniqueValue",
+            "fieldValues": [
+              "2"
+            ]
+          }
+        ],
+        "colors": [
+          {
+            "path": "symbol.symbolLayers.0.color",
+            "rgba_percent": [
+              255,
+              135,
+              0,
+              100
+            ],
+            "hex": "#FF8700"
+          }
+        ]
+      },
+      {
+        "label": "Seilbahn",
+        "values": [
+          {
+            "type": "CIMUniqueValue",
+            "fieldValues": [
+              "5"
+            ]
+          }
+        ],
+        "colors": [
+          {
+            "path": "symbol.symbolLayers.0.color",
+            "rgba_percent": [
+              41,
+              159,
+              214,
+              100
+            ],
+            "hex": "#299FD6"
+          }
+        ]
+      },
+      {
+        "label": "Schiff",
+        "values": [
+          {
+            "type": "CIMUniqueValue",
+            "fieldValues": [
+              "6"
+            ]
+          }
+        ],
+        "colors": [
+          {
+            "path": "symbol.symbolLayers.0.color",
+            "rgba_percent": [
+              0,
+              21,
+              214,
+              100
+            ],
+            "hex": "#0015D6"
+          }
+        ]
+      },
+      {
+        "label": "Nachtlinie",
+        "values": [
+          {
+            "type": "CIMUniqueValue",
+            "fieldValues": [
+              "3"
+            ]
+          }
+        ],
+        "colors": [
+          {
+            "path": "symbol.symbolLayers.0.color",
+            "rgba_percent": [
+              230,
+              0,
+              201,
+              100
+            ],
+            "hex": "#E600C9"
+          }
+        ]
+      }
+    ]
+  },
+  "current_gtfs_match_and_distance_assessment": {
+    "source": "https://geofiles.be.ch/geoportal/pub/download/OEVTP/oevtp.zip",
+    "id": "92-272-B-j27-1",
+    "checked_at": "2026-12-27T07:28:50.937119+00:00",
+    "checksums": {
+      "OEVTP/data/OEVTP_LINIE.shp": {
+        "crc32": "678eb903",
+        "sha256": "435f58f65cbee14a39289f43a62420e1508af88c90e20e57806cbcd0eb58b69b"
+      },
+      "OEVTP/data/OEVTP_LINIE.prj": {
+        "crc32": "630e268a",
+        "sha256": "533b4abc8e751ef5831d87f2d8257e4cc3ec40da24e732b20d2721980afe3a4f"
+      }
+    },
+    "projection": "PROJCS[\"CH1903+_LV95\",GEOGCS[\"GCS_CH1903+\",DATUM[\"D_CH1903+\",SPHEROID[\"Bessel_1841\",6377397.155,299.1528128]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Hotine_Oblique_Mercator_Azimuth_Center\"],PARAMETER[\"False_Easting\",2600000.0],PARAMETER[\"False_Northing\",1200000.0],PARAMETER[\"Scale_Factor\",1.0],PARAMETER[\"Azimuth\",90.0],PARAMETER[\"Longitude_Of_Center\",7.439583333333333],PARAMETER[\"Latitude_Of_Center\",46.95240555555556],UNIT[\"Meter\",1.0]]",
+    "shapefile_record_number": 13,
+    "parts": 1,
+    "points": 460,
+    "native_bbox": [
+      2614304.1389999986,
+      1197084.4279999994,
+      2623555.7913999986,
+      1199951.4048999993
+    ],
+    "timetable_stop_distance_from_mapped_polyline": [
+      {
+        "stop": "Langnau i.E., Bahnhof",
+        "didok": "8576664",
+        "metres": 3057.9,
+        "epsg2056": [
+          2626373.31387992,
+          1198698.32432255
+        ]
+      },
+      {
+        "stop": "Emmenmatt, Bahnhof",
+        "didok": "8595991",
+        "metres": 6.0,
+        "epsg2056": [
+          2623499.07871394,
+          1199747.93185735
+        ]
+      },
+      {
+        "stop": "Emmenmatt, Moosbad",
+        "didok": "8595990",
+        "metres": 2.2,
+        "epsg2056": [
+          2621248.12083871,
+          1199826.10295682
+        ]
+      },
+      {
+        "stop": "Moosegg, Hotel",
+        "didok": "8508774",
+        "metres": 3.7,
+        "epsg2056": [
+          2620796.14383968,
+          1199412.73231601
+        ]
+      },
+      {
+        "stop": "Waldhäusern BE, Kurhaus",
+        "didok": "8508879",
+        "metres": 0.7,
+        "epsg2056": [
+          2620623.1313294,
+          1199009.18500868
+        ]
+      },
+      {
+        "stop": "Landiswil, Hinteregg",
+        "didok": "8571752",
+        "metres": 0.4,
+        "epsg2056": [
+          2619618.35339638,
+          1199016.03824115
+        ]
+      },
+      {
+        "stop": "Arni BE, Dorf",
+        "didok": "8508750",
+        "metres": 8.1,
+        "epsg2056": [
+          2617228.08524589,
+          1198229.30957497
+        ]
+      },
+      {
+        "stop": "Arnisäge BE, Post",
+        "didok": "8508751",
+        "metres": 5.3,
+        "epsg2056": [
+          2616118.84266893,
+          1198117.11768464
+        ]
+      },
+      {
+        "stop": "Biglen, Bären",
+        "didok": "8571749",
+        "metres": 3.4,
+        "epsg2056": [
+          2614559.26679376,
+          1197508.91032719
+        ]
+      },
+      {
+        "stop": "Biglen, Dorf",
+        "didok": "8571747",
+        "metres": 320.8,
+        "epsg2056": [
+          2614065.1201305,
+          1197301.08349599
+        ]
+      },
+      {
+        "stop": "Biglen, Bahnhof",
+        "didok": "8571748",
+        "metres": 1.7,
+        "epsg2056": [
+          2614363.25126703,
+          1197084.22095473
+        ]
+      }
+    ],
+    "timetable_stop_patterns": [
+      {
+        "termini": [
+          "Langnau i.E., Bahnhof",
+          "Biglen, Bahnhof"
+        ],
+        "stop_sequence_didok": [
+          "8576664",
+          "8595991",
+          "8595990",
+          "8508774",
+          "8508879",
+          "8571752",
+          "8508750",
+          "8508751",
+          "8571749",
+          "8571747",
+          "8571748"
+        ],
+        "next": {
+          "actual_departure_timestamp": "2027-06-06T10:15:00+02:00",
+          "timetable_service_day": "2027-06-06",
+          "trip_id": ".ojp-92-272-B.1.TA.3.j27",
+          "course": "27212",
+          "display_destination": "Biglen, Bahnhof"
+        }
+      },
+      {
+        "termini": [
+          "Biglen, Bahnhof",
+          "Langnau i.E., Bahnhof"
+        ],
+        "stop_sequence_didok": [
+          "8571748",
+          "8571749",
+          "8508751",
+          "8508750",
+          "8571752",
+          "8508879",
+          "8508774",
+          "8595990",
+          "8595991",
+          "8576664"
+        ],
+        "next": {
+          "actual_departure_timestamp": "2027-06-06T11:25:00+02:00",
+          "timetable_service_day": "2027-06-06",
+          "trip_id": ".ojp-92-272-B.1.TA.6.j27",
+          "course": "27213",
+          "display_destination": "Langnau i.E., Bahnhof"
+        }
+      },
+      {
+        "termini": [
+          "Langnau i.E., Bahnhof",
+          "Waldhäusern BE, Kurhaus"
+        ],
+        "stop_sequence_didok": [
+          "8576664",
+          "8595991",
+          "8595990",
+          "8508774",
+          "8508879"
+        ],
+        "next": {
+          "actual_departure_timestamp": "2027-06-06T12:15:00+02:00",
+          "timetable_service_day": "2027-06-06",
+          "trip_id": ".ojp-92-272-B.1.TA.1.j27",
+          "course": "27216",
+          "display_destination": "Waldhäusern BE, Kurhaus"
+        }
+      },
+      {
+        "termini": [
+          "Waldhäusern BE, Kurhaus",
+          "Langnau i.E., Bahnhof"
+        ],
+        "stop_sequence_didok": [
+          "8508879",
+          "8508774",
+          "8595990",
+          "8595991",
+          "8576664"
+        ],
+        "next": {
+          "actual_departure_timestamp": "2027-06-06T14:40:00+02:00",
+          "timetable_service_day": "2027-06-06",
+          "trip_id": ".ojp-92-272-B.1.TA.4.j27",
+          "course": "27217",
+          "display_destination": "Langnau i.E., Bahnhof"
+        }
+      }
+    ]
+  },
+  "confirmed_map_geometry_272": {
+    "status": "confirmed",
+    "scope": "cantonal_general_bus_geometry_for_272_matching_biglen_to_emmenmatt_only",
+    "color": "#FF8700",
+    "geometry_role": "Ordinary bus class stroke in cantonal line layer",
+    "drawn_section": "Biglen, Bahnhof – Arni – Moosegg – Emmenmatt, Bahnhof",
+    "source_review_record": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json",
+    "url": "https://geofiles.be.ch/geoportal/pub/download/OEVTP/oevtp.zip",
+    "geometry_member": "OEVTP/data/OEVTP_LINIE.shp",
+    "geometry_member_sha256": "435f58f65cbee14a39289f43a62420e1508af88c90e20e57806cbcd0eb58b69b",
+    "map_symbology_member": "OEVTP/symbol/OEVTP_LINIE_KMGDM1_de.lyrx",
+    "symbol_member_sha256": "718f947214473081f028e90a8a8dfb2f0a061fc83767642e0c0b64d9b402e799",
+    "field_number": "30.272",
+    "historical_geometry_record_number": 13,
+    "published_source_edition_date": "2026-10-22",
+    "first_documented_at": "2026-12-27T08:30:10+01:00",
+    "matched_stops": [
+      "Emmenmatt, Bahnhof",
+      "Emmenmatt, Moosbad",
+      "Moosegg, Hotel",
+      "Waldhäusern BE, Kurhaus",
+      "Landiswil, Hinteregg",
+      "Arni BE, Dorf",
+      "Arnisäge BE, Post",
+      "Biglen, Bären",
+      "Biglen, Bahnhof"
+    ],
+    "matched_stop_ids": [
+      "8595991",
+      "8595990",
+      "8508774",
+      "8508879",
+      "8571752",
+      "8508750",
+      "8508751",
+      "8571749",
+      "8571748"
+    ],
+    "stops_outside_mapped_scope": [
+      "Langnau i.E., Bahnhof",
+      "Biglen, Dorf"
+    ]
+  },
+  "catalogue_palette_272": [
+    "#FCB81C",
+    "#000000"
+  ],
+  "conclusion_272": "Der Berner Geodatensatz führt 30.272 mit der Betreiberkennung THP. Der Strich ist gemäss offizieller Darstellungsdatei #FF8700 für die allgemeine Buskategorie. Neun heutige Halte zwischen Biglen Bahnhof und Emmenmatt liegen bis zu 8,1 m vom erfassten Strich entfernt. Langnau und Biglen Dorf liegen ausserhalb dieses Kartenausschnitts der Linie. Die Gelb-Schwarz-Schätzung für die App bleibt durch den Nachweis der historischen Postautos begründet.",
+  "conclusion_540": "Der Kartendatenstand vom 22. Oktober führt 541 von PostAuto durch Golaten. Der spätere Bürgerbus 540 ist dort noch ohne Datensatz. Die vorliegenden amtlichen Fahrtdaten und der Publikumsflyer von Kallnach ordnen 540 Ernst Marti und dem Korridor Kallnach–Golaten–Kerzers zu. Die Abbildung der älteren 541 liefert keinen Farbwert für 540.",
+  "newly_confirmed_number_badges": 0
+}

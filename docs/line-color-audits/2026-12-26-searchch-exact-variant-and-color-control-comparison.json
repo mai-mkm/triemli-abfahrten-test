@@ -1,0 +1,2253 @@
+{
+  "checked_at": "2026-12-26T20:05:57.240097+01:00",
+  "scope": "Drittquellenvergleich der öffentlichen Fahrplanauskunft für alle derzeit offenen Varianten.",
+  "api_documentation": "https://search.ch/timetable/api/help",
+  "method": "GTFS-Kursnummer (*Z ohne führende Nullen) und exakte Jahresfahrplanzeit am numerischen Haltestellencode. Farbe als Drittquellen-Indiz, Referenzplaketten separat.",
+  "scanned_routes": 46,
+  "courses_verified": 45,
+  "returned_color_fields_per_exact_course": {
+    "~~": 36,
+    "f00~fff~": 7,
+    "039~fff~": 2
+  },
+  "independently_confirmed_new_line_palettes": 0,
+  "remaining_variants": 46,
+  "controls_from_known_catalogue": [
+    {
+      "control": "VBZ Tram 14",
+      "gtfs_id": "849",
+      "line": "14",
+      "stop": "Zürich, Triemliplatz",
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8503610&date=2026-12-27&time=09%3A15&limit=32",
+      "response_sha256": "c12aaa5c0642af45c329ec8c4c2eeae50d05c47b724dfa9874db3e542ce57f3b",
+      "catalogue_colors": [
+        "#008DC5",
+        "#FFFFFF"
+      ],
+      "observed_color_field_and_count": {
+        "008dc5~fff~": 5
+      },
+      "matching_board_rows": [
+        {
+          "line": "14",
+          "operator": "VBZ",
+          "color": "008dc5~fff~",
+          "time": "2026-12-27 09:28:00",
+          "*Z": "009944"
+        },
+        {
+          "line": "14",
+          "operator": "VBZ",
+          "color": "008dc5~fff~",
+          "time": "2026-12-27 09:43:00",
+          "*Z": "010575"
+        }
+      ]
+    },
+    {
+      "control": "VBZ Tram 9",
+      "gtfs_id": "849",
+      "line": "9",
+      "stop": "Zürich, Stauffacher",
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8591381&date=2026-12-27&time=09%3A15&limit=32",
+      "response_sha256": "7359307d5c3bb8d6c83cbc9e8bfe76d64822c7c7048d063680cddbce91869d37",
+      "catalogue_colors": [
+        "#11296F",
+        "#FFFFFF"
+      ],
+      "observed_color_field_and_count": {
+        "11296f~fff~": 5
+      },
+      "matching_board_rows": [
+        {
+          "line": "9",
+          "operator": "VBZ",
+          "color": "11296f~fff~",
+          "time": "2026-12-27 09:16:00",
+          "*Z": "009191"
+        },
+        {
+          "line": "9",
+          "operator": "VBZ",
+          "color": "11296f~fff~",
+          "time": "2026-12-27 09:25:00",
+          "*Z": "008519"
+        }
+      ]
+    },
+    {
+      "control": "SBB IC 3",
+      "gtfs_id": "11",
+      "line": "IC3",
+      "stop": "Zürich HB",
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8503000&date=2026-12-27&time=09%3A15&limit=32",
+      "response_sha256": "1db5292af253de50f7fea9547584546bd2b438e1ed8ab548c28bb1cb1cd3e875",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "observed_color_field_and_count": {
+        "f00~fff~": 1
+      },
+      "matching_board_rows": [
+        {
+          "line": "IC 3",
+          "operator": "SBB",
+          "color": "f00~fff~",
+          "time": "2026-12-27 09:38:00",
+          "*Z": "000563"
+        }
+      ]
+    },
+    {
+      "control": "ZVB Bus 601",
+      "gtfs_id": "839",
+      "line": "601",
+      "stop": "Zug, Bahnhofplatz",
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8502280&date=2026-12-27&time=09%3A15&limit=32",
+      "response_sha256": "24f13aec2cc045aa20b1696a0db1c94f47ccc0d6ed887e7fc90ee980b204d6f0",
+      "catalogue_colors": [
+        "#D10910",
+        "#FFFFFF"
+      ],
+      "observed_color_field_and_count": {
+        "~~": 12
+      },
+      "matching_board_rows": [
+        {
+          "line": "601",
+          "operator": "ZVB",
+          "color": "~~",
+          "time": "2026-12-27 09:19:00",
+          "*Z": "001714"
+        },
+        {
+          "line": "601",
+          "operator": "ZVB",
+          "color": "~~",
+          "time": "2026-12-27 09:34:00",
+          "*Z": "001716"
+        }
+      ]
+    },
+    {
+      "control": "LLB Bus 471",
+      "gtfs_id": "855",
+      "line": "471",
+      "stop": "Leukerbad, Busterminal",
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8501656&date=2026-12-27&time=09%3A15&limit=32",
+      "response_sha256": "45b98644a73c11d5e7eb41d78c52aa5d9f145961efdce7fd1d147c2df85a2a6b",
+      "catalogue_colors": [
+        "#FCC212",
+        "#221E1F"
+      ],
+      "observed_color_field_and_count": {
+        "~~": 9
+      },
+      "matching_board_rows": [
+        {
+          "line": "471",
+          "operator": "LLB",
+          "color": "~~",
+          "time": "2026-12-27 09:20:00",
+          "*Z": "000113"
+        },
+        {
+          "line": "471",
+          "operator": "LLB",
+          "color": "~~",
+          "time": "2026-12-27 09:43:00",
+          "*Z": "000115"
+        }
+      ]
+    }
+  ],
+  "additional_sbb_s12_category_control": {
+    "route": "91-12-j27-1",
+    "operator": "11",
+    "line": "S12",
+    "origin_id": "8503000",
+    "origin": "Zürich HB",
+    "date": "2026-12-27T09:00:00+01:00",
+    "course": null,
+    "limit": 40,
+    "control": true,
+    "catalogue_colors": [
+      "#FFFFFF",
+      "#000000"
+    ],
+    "source": "https://search.ch/timetable/api/stationboard.json?stop=8503000&date=2026-12-27&time=09%3A00&limit=40",
+    "response_sha256": "be2a5bdd28fcd8ff34dcc364c51036dd926b623dd01912eb46c65112acd97524",
+    "station_name": "Zürich HB",
+    "match_exact_course_or_control_line": [
+      {
+        "time": "2026-12-27 09:14:00",
+        "line": "S12",
+        "operator": "SBB",
+        "type": "strain",
+        "*G": "S",
+        "*L": "12",
+        "*Z": "019232",
+        "color": "039~fff~",
+        "destination": "Brugg AG"
+      },
+      {
+        "time": "2026-12-27 09:16:00",
+        "line": "S12",
+        "operator": "SBB",
+        "type": "strain",
+        "*G": "S",
+        "*L": "12",
+        "*Z": "019233",
+        "color": "039~fff~",
+        "destination": "Schaffhausen"
+      }
+    ],
+    "other_same_time_and_line": [],
+    "sample_count": 40,
+    "messages": null
+  },
+  "effretikon_additional_public_queries": [
+    {
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8575918&date=2026-12-28&time=06%3A19&limit=15",
+      "status": 200,
+      "sha256": "f34190dc96895e56b0c6eeacfc9fc6a3e10c72fb1e15f853265b513fc9750308",
+      "didok": "8575918",
+      "course": "616",
+      "station": "Effretikon, Bahnhof",
+      "match": [],
+      "messages": null,
+      "nearby_lines": [
+        "650",
+        "652",
+        "654",
+        "655",
+        "657",
+        "658",
+        "662",
+        "720",
+        "722"
+      ]
+    },
+    {
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8595082&date=2026-12-28&time=06%3A26&limit=15",
+      "status": 200,
+      "sha256": "e8a95d0f1c7c531fdc3bfa0fb146704fb007d761b0a94f8112f544663da0808b",
+      "didok": "8595082",
+      "course": "676",
+      "station": null,
+      "match": [],
+      "messages": [
+        "Haltestelle 8595082 nicht gefunden."
+      ],
+      "nearby_lines": []
+    }
+  ],
+  "findings": {
+    "regional_buses_and_other_unstyled_departures": "Bei 36 der exakt gefundenen Fahrten ist das Feld leer codiert. Die Kontrolllinien LLB 471 und ZVB 601 haben dort ebenfalls keinen Farbwert, obwohl ihre offiziellen Plaketten unabhängig nachgewiesen sind.",
+    "vbz_control": "Die Anbieterfarben der Kontrollplaketten für die Zürcher Trams 14 und 9 stimmen mit den Daten im Katalog überein.",
+    "museum_t2_t3": "Die Feldnummern T2 und T3 bleiben im strukturierten Datensatz erhalten. Der Anzeigename lautet R. Beide Fahrten teilen die Kennzeichnung #003399/#FFFFFF mit der Zuggattung S der SBB-Kontrolllinie S12. Die SBB zeigt T2 und T3 als eigenständige öffentliche Nummern. Die genaue Plakette bleibt offen.",
+    "sbb_ec3_and_rhb_ext": "Search.ch zeigt für den konkreten EC 3 sowie für sechs RhB-Extrazüge #FF0000/#FFFFFF zur Gattung EC beziehungsweise EXT. Die Kontrolllinie IC 3 erhält dasselbe Paar. Der offizielle SBB-Farbwert für IC 3 beträgt #EB0000/#FFFFFF. Diese Angabe stützt Rot und Weiss als Kategorienfarben, ohne den jeweiligen exakten Plakettenwert zu belegen.",
+    "vbg_effretikon": "Die SBB führt die beiden Soll-Fahrten. Die ZVV-Fahrplansuche liefert für den Zielhalt SVC_LOC. Search.ch findet den Kurs 616 in Effretikon nicht und meldet für den Rückkurs den Haltestellencode Oberkempttal als unbekannt. Die tatsächliche Bedienung bleibt offen."
+  },
+  "case_examples": [
+    {
+      "route": "92-481-j27-1",
+      "operator": "855",
+      "line": "481",
+      "date": "2026-12-26T16:00:00+01:00",
+      "origin_id": "8594506",
+      "origin": "Leukerbad, Obere Maressen",
+      "headsign": "Leukerbad, Busterminal",
+      "course": "48134",
+      "trip_id": ".ojp-92-481.1.TA.439.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#161A1B",
+        "#79954E"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8594506&date=2026-12-26&time=15%3A58&limit=10",
+      "response_sha256": "b45638f7127edaa91aabe9a892f3ddd6107fa281d037b6f2a1af701b9796680d",
+      "station_name": "Leukerbad, Obere Maressen",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-26 16:00:00",
+          "line": "481",
+          "operator": "LLB",
+          "type": "bus",
+          "*G": "B",
+          "*L": "481",
+          "*Z": "048134",
+          "color": "~~",
+          "destination": "Leukerbad, Busterminal"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-26 16:00:00",
+          "line": "481",
+          "operator": "LLB",
+          "type": "bus",
+          "*G": "B",
+          "*L": "481",
+          "*Z": "048134",
+          "color": "~~",
+          "destination": "Leukerbad, Busterminal"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-540-A-j27-1",
+      "operator": "636",
+      "line": "540",
+      "date": "2026-12-28T06:20:00+01:00",
+      "origin_id": "8580935",
+      "origin": "Kallnach, Bahnhof",
+      "headsign": "Kerzers, Bahnhof",
+      "course": "52301",
+      "trip_id": ".ojp-92-540-A.1.TA.10.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EAF1F8",
+        "#001F5F"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8580935&date=2026-12-28&time=06%3A18&limit=10",
+      "response_sha256": "1a7a7c2aae841744996d2e447ca0804cea859a1a39a333d339eaff032e82baf6",
+      "station_name": "Kallnach, Bahnhof",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-28 06:20:00",
+          "line": "540",
+          "operator": "ERMA",
+          "type": "bus",
+          "*G": "B",
+          "*L": "540",
+          "*Z": "052301",
+          "color": "~~",
+          "destination": "Kerzers, Bahnhof"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-28 06:20:00",
+          "line": "540",
+          "operator": "ERMA",
+          "type": "bus",
+          "*G": "B",
+          "*L": "540",
+          "*Z": "052301",
+          "color": "~~",
+          "destination": "Kerzers, Bahnhof"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-584-A-j27-1",
+      "operator": "637",
+      "line": "584",
+      "date": "2027-05-15T14:24:00+02:00",
+      "origin_id": "8509874",
+      "origin": "Savognin, posta",
+      "headsign": "Salouf, Cre digl Lai",
+      "course": "1",
+      "trip_id": ".ojp-92-584-A.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509874&date=2027-05-15&time=14%3A22&limit=10",
+      "response_sha256": "d5c3e8de9429cb6d06665f76f584d4f65e20cf0580057d34877bf403caba4988",
+      "station_name": "Savognin, posta",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-15 14:24:00",
+          "line": "584",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "584",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Salouf, Cre digl Lai"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-15 14:24:00",
+          "line": "584",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "584",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Salouf, Cre digl Lai"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-585-A-j27-1",
+      "operator": "637",
+      "line": "585",
+      "date": "2027-05-15T08:00:00+02:00",
+      "origin_id": "8583649",
+      "origin": "Savognin, pendicularas/Bahnen",
+      "headsign": "Parsonz, Radons",
+      "course": "1",
+      "trip_id": ".ojp-92-585-A.1.TA.4.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8583649&date=2027-05-15&time=07%3A58&limit=10",
+      "response_sha256": "37c29a52605873367cd28e69a3452b56729a8356d5ea27853b72cfb904417df8",
+      "station_name": "Savognin, pendicularas/Bahnen",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-15 08:00:00",
+          "line": "585",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "585",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Parsonz, Radons"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-15 08:00:00",
+          "line": "585",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "585",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Parsonz, Radons"
+        }
+      ],
+      "sample_count": 3,
+      "messages": null
+    },
+    {
+      "route": "92-586-A-j27-1",
+      "operator": "637",
+      "line": "586",
+      "date": "2027-05-22T09:00:00+02:00",
+      "origin_id": "8509797",
+      "origin": "Mulegns, vischnanca",
+      "headsign": "Mulegns, Tga Val Faller",
+      "course": "1",
+      "trip_id": ".ojp-92-586-A.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509797&date=2027-05-22&time=08%3A58&limit=10",
+      "response_sha256": "ccea75dc38f81120873da17ccba81a4ee7a204b541d07e651d4ef590e955fd8a",
+      "station_name": "Mulegns, vischnanca",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-22 09:00:00",
+          "line": "586",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "586",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Mulegns, Tga Val Faller"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-22 09:00:00",
+          "line": "586",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "586",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Mulegns, Tga Val Faller"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-588-A-j27-1",
+      "operator": "637",
+      "line": "588",
+      "date": "2027-06-21T09:08:00+02:00",
+      "origin_id": "8509874",
+      "origin": "Savognin, posta",
+      "headsign": "Tinizong, Pensa",
+      "course": "1",
+      "trip_id": ".ojp-92-588-A.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509874&date=2027-06-21&time=09%3A06&limit=10",
+      "response_sha256": "79423b04f999c762aa73a25d4b71a1a5292b6d908e1522997b7dee1a879593e2",
+      "station_name": "Savognin, posta",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-21 09:08:00",
+          "line": "588",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "588",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Tinizong, Pensa"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-21 09:08:00",
+          "line": "588",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "588",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Tinizong, Pensa"
+        }
+      ],
+      "sample_count": 11,
+      "messages": null
+    },
+    {
+      "route": "92-624-j27-1",
+      "operator": "7017",
+      "line": "624",
+      "date": "2026-12-28T06:30:00+01:00",
+      "origin_id": "8594375",
+      "origin": "St. Gallenkappel, Holz",
+      "headsign": "Walde SG, Oberricken",
+      "course": "62401",
+      "trip_id": ".ojp-92-624.1.TA.2.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#202220",
+        "#98A24D"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8594375&date=2026-12-28&time=06%3A28&limit=10",
+      "response_sha256": "3f3750f32ed63aadbd2f271cd5c5e3922e5bbe5d7f3430e665b270fa52e63f8b",
+      "station_name": "St. Gallenkappel, Holz",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-28 06:30:00",
+          "line": "624",
+          "operator": "BBO",
+          "type": "bus",
+          "*G": "B",
+          "*L": "624",
+          "*Z": "062401",
+          "color": "~~",
+          "destination": "Walde SG, Oberricken"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-28 06:30:00",
+          "line": "624",
+          "operator": "BBO",
+          "type": "bus",
+          "*G": "B",
+          "*L": "624",
+          "*Z": "062401",
+          "color": "~~",
+          "destination": "Walde SG, Oberricken"
+        }
+      ],
+      "sample_count": 6,
+      "messages": null
+    },
+    {
+      "route": "92-318-j27-1",
+      "operator": "812",
+      "line": "318",
+      "date": "2027-01-04T07:15:00+01:00",
+      "origin_id": "8509030",
+      "origin": "Ennetbürgen, Schule/MZA",
+      "headsign": "Ennetbürgen, Parkplatz Honegg",
+      "course": "3181",
+      "trip_id": ".ojp-92-318.1.TA.6.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#2F75B5",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509030&date=2027-01-04&time=07%3A13&limit=10",
+      "response_sha256": "16710cbbde530efd80a3e1eb304ef15d69e7474d83b0523ab0b5c1384cc1017f",
+      "station_name": "Ennetbürgen, Schule/MZA",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-01-04 07:15:00",
+          "line": "318",
+          "operator": "AAGR",
+          "type": "bus",
+          "*G": "B",
+          "*L": "318",
+          "*Z": "003181",
+          "color": "~~",
+          "destination": "Ennetbürgen, Parkplatz Honegg"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-01-04 07:15:00",
+          "line": "318",
+          "operator": "AAGR",
+          "type": "bus",
+          "*G": "B",
+          "*L": "318",
+          "*Z": "003181",
+          "color": "~~",
+          "destination": "Ennetbürgen, Parkplatz Honegg"
+        }
+      ],
+      "sample_count": 9,
+      "messages": null
+    },
+    {
+      "route": "92-619-j27-1",
+      "operator": "839",
+      "line": "619",
+      "date": "2026-12-27T06:18:00+01:00",
+      "origin_id": "8595726",
+      "origin": "Unterägeri, Klinik Adelheid",
+      "headsign": "Unterägeri, Zentrum",
+      "course": "19700",
+      "trip_id": ".ojp-92-619.1.TA.25.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8595726&date=2026-12-27&time=06%3A16&limit=10",
+      "response_sha256": "d75120b95af7942d2cd8bfc22925359cf916647bb4e796c8c9a226091433f263",
+      "station_name": "Unterägeri, Klinik Adelheid",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-27 06:18:00",
+          "line": "619",
+          "operator": "ZVB",
+          "type": "bus",
+          "*G": "B",
+          "*L": "619",
+          "*Z": "019700",
+          "color": "~~",
+          "destination": "Unterägeri, Zentrum"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-27 06:18:00",
+          "line": "619",
+          "operator": "ZVB",
+          "type": "bus",
+          "*G": "B",
+          "*L": "619",
+          "*Z": "019700",
+          "color": "~~",
+          "destination": "Unterägeri, Zentrum"
+        }
+      ],
+      "sample_count": 8,
+      "messages": null
+    },
+    {
+      "route": "92-41-E-j27-1",
+      "operator": "841",
+      "line": "41",
+      "date": "2027-01-11T07:13:00+01:00",
+      "origin_id": "8505087",
+      "origin": "Lauerz, Dorf",
+      "headsign": "Steinen, Rest. Löwen",
+      "course": "41001",
+      "trip_id": ".ojp-92-41-E.1.TA.54.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#E31A23"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8505087&date=2027-01-11&time=07%3A11&limit=10",
+      "response_sha256": "d7302e7b38222fccf48dcdb24e9a8ce506904207eec1641b5224c879309350d0",
+      "station_name": "Lauerz, Dorf",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-01-11 07:13:00",
+          "line": "41",
+          "operator": "AAGS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "41",
+          "*Z": "041001",
+          "color": "~~",
+          "destination": "Steinen, Rest. Löwen"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-01-11 07:13:00",
+          "line": "41",
+          "operator": "AAGS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "41",
+          "*Z": "041001",
+          "color": "~~",
+          "destination": "Steinen, Rest. Löwen"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-3-S-j27-1",
+      "operator": "11",
+      "line": "EC3",
+      "date": "2027-01-03T19:59:00+01:00",
+      "origin_id": "8503000",
+      "origin": "Zürich HB",
+      "headsign": "Basel SBB",
+      "course": "30459",
+      "trip_id": ".ojp-91-3-S.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8503000&date=2027-01-03&time=19%3A57&limit=10",
+      "response_sha256": "c7d78dd4c092af0a3e671b5ec23d3f21a97fa875342bfc490dc4e12b898bbfbb",
+      "station_name": "Zürich HB",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-01-03 19:59:00",
+          "line": "EC",
+          "operator": "SBB",
+          "type": "express_train",
+          "*G": "EC",
+          "*L": "3",
+          "*Z": "030459",
+          "color": "f00~fff~",
+          "destination": "Basel SBB"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-435-A-j27-1",
+      "operator": "138",
+      "line": "435",
+      "date": "2026-12-27T07:44:00+01:00",
+      "origin_id": "8579880",
+      "origin": "Heiligkreuz (Mels), Untergasse",
+      "headsign": "Wangs, Talstation Pizolbahn",
+      "course": "51435",
+      "trip_id": ".ojp-92-435-A.1.TA.11.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#42404B",
+        "#E3B16A"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8579880&date=2026-12-27&time=07%3A42&limit=10",
+      "response_sha256": "467284fc1e167122c97a8d8e7bf32210249fc6fa690a884166738091479a9751",
+      "station_name": "Heiligkreuz (Mels), Untergasse",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-27 07:44:00",
+          "line": "435",
+          "operator": "BOS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "435",
+          "*Z": "051435",
+          "color": "~~",
+          "destination": "Wangs, Talstation Pizolbahn"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-27 07:44:00",
+          "line": "435",
+          "operator": "BOS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "435",
+          "*Z": "051435",
+          "color": "~~",
+          "destination": "Wangs, Talstation Pizolbahn"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-517-A-j27-1",
+      "operator": "280",
+      "line": "517",
+      "date": "2026-12-27T06:52:00+01:00",
+      "origin_id": "8571035",
+      "origin": "Staldenried, Z'Furrersch Hüs",
+      "headsign": "Staldenried, Räbwier",
+      "course": "101",
+      "trip_id": ".ojp-92-517-A.1.TA.1.j27",
+      "catalogue_status": "default",
+      "catalogue_colors": null,
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8571035&date=2026-12-27&time=06%3A50&limit=10",
+      "response_sha256": "01fd8cf6adf18c157740f06a6e830046029bf9300876cec90ff66a0a238d3d29",
+      "station_name": "Staldenried, Z'Furrersch Hüs",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-27 06:52:00",
+          "line": "517",
+          "operator": "LSG",
+          "type": "bus",
+          "*G": "B",
+          "*L": "517",
+          "*Z": "000101",
+          "color": "~~",
+          "destination": "Staldenried, Räbwier"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-27 06:52:00",
+          "line": "517",
+          "operator": "LSG",
+          "type": "bus",
+          "*G": "B",
+          "*L": "517",
+          "*Z": "000101",
+          "color": "~~",
+          "destination": "Staldenried, Räbwier"
+        }
+      ],
+      "sample_count": 1,
+      "messages": null
+    },
+    {
+      "route": "92-641-j27-1",
+      "operator": "3002",
+      "line": "641",
+      "date": "2027-06-05T08:45:00+02:00",
+      "origin_id": "8530688",
+      "origin": "Riederalp West",
+      "headsign": "Bettmeralp",
+      "course": "64103",
+      "trip_id": ".ojp-92-641.1.TA.25.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#705C6A",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8530688&date=2027-06-05&time=08%3A43&limit=10",
+      "response_sha256": "8a0050bb205bccb56888b98c7a23765514f70f0c409f3469292b964be76629d5",
+      "station_name": "Riederalp West",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-05 08:45:00",
+          "line": "641",
+          "operator": "ALEX",
+          "type": "bus",
+          "*G": "B",
+          "*L": "641",
+          "*Z": "064103",
+          "color": "~~",
+          "destination": "Bettmeralp"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-05 08:45:00",
+          "line": "641",
+          "operator": "ALEX",
+          "type": "bus",
+          "*G": "B",
+          "*L": "641",
+          "*Z": "064103",
+          "color": "~~",
+          "destination": "Bettmeralp"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-391-A-j27-1",
+      "operator": "3205",
+      "line": "391",
+      "date": "2027-05-22T08:05:00+02:00",
+      "origin_id": "8572909",
+      "origin": "Alpnach Dorf, Bahnhof",
+      "headsign": "Alp Lütholdsmatt",
+      "course": "1",
+      "trip_id": ".ojp-92-391-A.1.TA.3.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FEE59D",
+        "#07929B"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8572909&date=2027-05-22&time=08%3A03&limit=10",
+      "response_sha256": "2d123b316cf2ecd9d400229ac1a3059fd025072517f1ec2894183a56af54c414",
+      "station_name": "Alpnach Dorf, Bahnhof",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-22 08:05:00",
+          "line": "391",
+          "operator": "VBA",
+          "type": "bus",
+          "*G": "B",
+          "*L": "391",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Alp Lütholdsmatt"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-22 08:05:00",
+          "line": "391",
+          "operator": "VBA",
+          "type": "bus",
+          "*G": "B",
+          "*L": "391",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Alp Lütholdsmatt"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-593-A-j27-1",
+      "operator": "3257",
+      "line": "593",
+      "date": "2027-06-19T08:35:00+02:00",
+      "origin_id": "8587885",
+      "origin": "Chamues-ch, plaz",
+      "headsign": "Preda, Hotel Kulm/Bahnhof",
+      "course": "302",
+      "trip_id": ".ojp-92-593-A.1.TA.4.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#0062AD",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8587885&date=2027-06-19&time=08%3A33&limit=10",
+      "response_sha256": "26a7a959ac5107c18aabb0de1d96d364c31e9979538f40b27ec7218f96ddf30c",
+      "station_name": "Chamues-ch, plaz",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-19 08:35:00",
+          "line": "593",
+          "operator": "LPF",
+          "type": "bus",
+          "*G": "RUB",
+          "*L": "593",
+          "*Z": "000302",
+          "color": "~~",
+          "destination": "Preda, Hotel Kulm/Bahnhof"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-19 08:35:00",
+          "line": "593",
+          "operator": "LPF",
+          "type": "bus",
+          "*G": "RUB",
+          "*L": "593",
+          "*Z": "000302",
+          "color": "~~",
+          "destination": "Preda, Hotel Kulm/Bahnhof"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-T2-j27-1",
+      "operator": "371",
+      "line": "T2",
+      "date": "2027-05-01T10:10:00+02:00",
+      "origin_id": "8501281",
+      "origin": "Blonay",
+      "headsign": "Chamby-Musée",
+      "course": "9",
+      "trip_id": ".ojp-91-T2.1.TA.4.j27",
+      "catalogue_status": "default",
+      "catalogue_colors": null,
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8501281&date=2027-05-01&time=10%3A08&limit=10",
+      "response_sha256": "d7ad576d4f0f644580abf2218758527ac7a9a0aa74f30e275fd6177c500bfb14",
+      "station_name": "Blonay",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-01 10:10:00",
+          "line": "R",
+          "operator": "BC-cmBC",
+          "type": "train",
+          "*G": "R",
+          "*L": "T2",
+          "*Z": "000009",
+          "color": "039~fff~",
+          "destination": "Chamby-Musée"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-T3-A-j27-1",
+      "operator": "371",
+      "line": "T3",
+      "date": "2027-05-30T09:28:00+02:00",
+      "origin_id": "8501281",
+      "origin": "Blonay",
+      "headsign": "Vevey",
+      "course": "1716",
+      "trip_id": ".ojp-91-T3-A.1.TA.1.j27",
+      "catalogue_status": "default",
+      "catalogue_colors": null,
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8501281&date=2027-05-30&time=09%3A26&limit=10",
+      "response_sha256": "12644a66df7deae8fbd4773fd99ed7ef0b6e5da033f4bc95b320cf82bd8d744b",
+      "station_name": "Blonay",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-30 09:28:00",
+          "line": "R",
+          "operator": "BC-cmBC",
+          "type": "train",
+          "*G": "R",
+          "*L": "T3",
+          "*Z": "001716",
+          "color": "039~fff~",
+          "destination": "Vevey"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-619-j27-1",
+      "operator": "617",
+      "line": "619",
+      "date": "2027-06-19T08:20:00+02:00",
+      "origin_id": "8587889",
+      "origin": "Zuoz, staziun",
+      "headsign": "S-chanf, Varusch",
+      "course": "1",
+      "trip_id": ".ojp-91-619.1.TA.7.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#C4181F"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8587889&date=2027-06-19&time=08%3A18&limit=10",
+      "response_sha256": "dd61fce7b0bab99287608a1bb18391b6d7241fecde2b38828d38e4e237db00f9",
+      "station_name": "Zuoz, staziun",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-19 08:20:00",
+          "line": "619",
+          "operator": "ALTRA",
+          "type": "tram",
+          "*G": "T",
+          "*L": "619",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "S-chanf, Varusch"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-19 08:20:00",
+          "line": "619",
+          "operator": "ALTRA",
+          "type": "tram",
+          "*G": "T",
+          "*L": "619",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "S-chanf, Varusch"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-587-A-j27-1",
+      "operator": "637",
+      "line": "587",
+      "date": "2027-05-15T08:00:00+02:00",
+      "origin_id": "8583649",
+      "origin": "Savognin, pendicularas/Bahnen",
+      "headsign": "Salouf, Munter",
+      "course": "3",
+      "trip_id": ".ojp-92-587-A.1.TA.4.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8583649&date=2027-05-15&time=07%3A58&limit=10",
+      "response_sha256": "37c29a52605873367cd28e69a3452b56729a8356d5ea27853b72cfb904417df8",
+      "station_name": "Savognin, pendicularas/Bahnen",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-15 08:00:00",
+          "line": "587",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "587",
+          "*Z": "000003",
+          "color": "~~",
+          "destination": "Salouf, Munter"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-15 08:00:00",
+          "line": "587",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "587",
+          "*Z": "000003",
+          "color": "~~",
+          "destination": "Salouf, Munter"
+        }
+      ],
+      "sample_count": 3,
+      "messages": null
+    },
+    {
+      "route": "92-589-A-j27-1",
+      "operator": "637",
+      "line": "589",
+      "date": "2027-06-21T08:00:00+02:00",
+      "origin_id": "8583649",
+      "origin": "Savognin, pendicularas/Bahnen",
+      "headsign": "Savognin, Plang la Curvanera",
+      "course": "1",
+      "trip_id": ".ojp-92-589-A.1.TA.2.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8583649&date=2027-06-21&time=07%3A58&limit=10",
+      "response_sha256": "d27ec2770fe7629dc0b8c4cc502a7ce54e6dcd87959f2841949c6b0765505ac9",
+      "station_name": "Savognin, pendicularas/Bahnen",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-21 08:00:00",
+          "line": "589",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "589",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Savognin, Plang la Curvanera"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-21 08:00:00",
+          "line": "589",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "589",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Savognin, Plang la Curvanera"
+        }
+      ],
+      "sample_count": 3,
+      "messages": null,
+      "other_departure_with_same_course_number_and_time": [
+        {
+          "time": "2027-06-21 08:00:00",
+          "line": "585",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "585",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Parsonz, Radons"
+        }
+      ]
+    },
+    {
+      "route": "92-599-A-j27-1",
+      "operator": "637",
+      "line": "599",
+      "date": "2027-05-22T08:05:00+02:00",
+      "origin_id": "8509755",
+      "origin": "Bivio, posta",
+      "headsign": "Bivio, La Foppa Septimer",
+      "course": "1",
+      "trip_id": ".ojp-92-599-A.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FBEA68",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509755&date=2027-05-22&time=08%3A03&limit=10",
+      "response_sha256": "780bbf825bad69c5cfb257572c1fb54f1c5634e668dec38a61d26c15fd39ea69",
+      "station_name": "Bivio, posta",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-22 08:05:00",
+          "line": "599",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "599",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Bivio, La Foppa Septimer"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-22 08:05:00",
+          "line": "599",
+          "operator": "TVS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "599",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Bivio, La Foppa Septimer"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-580-j27-1",
+      "operator": "7005",
+      "line": "580",
+      "date": "2027-06-20T11:20:00+02:00",
+      "origin_id": "8594342",
+      "origin": "Riffelalp, Hotel",
+      "headsign": "Riffelalp, Station",
+      "course": "58001",
+      "trip_id": ".ojp-91-580.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#F3E3C2",
+        "#433B32"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8594342&date=2027-06-20&time=11%3A18&limit=10",
+      "response_sha256": "8db90fccaa3d19e6db0a0b4a9491e85e45e84c5d4447817b409d27164fbd3350",
+      "station_name": "Riffelalp, Hotel",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-20 11:20:00",
+          "line": "580",
+          "operator": "RiT",
+          "type": "tram",
+          "*G": "T",
+          "*L": "580",
+          "*Z": "058001",
+          "color": "~~",
+          "destination": "Riffelalp, Station"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-20 11:20:00",
+          "line": "580",
+          "operator": "RiT",
+          "type": "tram",
+          "*G": "T",
+          "*L": "580",
+          "*Z": "058001",
+          "color": "~~",
+          "destination": "Riffelalp, Station"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-188-A-j27-1",
+      "operator": "7052",
+      "line": "188",
+      "date": "2027-05-22T09:50:00+02:00",
+      "origin_id": "8509889",
+      "origin": "Sur, plazza dalla posta",
+      "headsign": "Sur GR Alp Flix, Tigias Hotel",
+      "course": "1",
+      "trip_id": ".ojp-92-188-A.1.TA.2.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#CEE7F8",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509889&date=2027-05-22&time=09%3A48&limit=10",
+      "response_sha256": "222f3a3131dd2d1721173e4d4d014136de68799237339dc42fd725de28470c1a",
+      "station_name": "Sur, plazza dalla posta",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-22 09:50:00",
+          "line": "188",
+          "operator": "GSUR",
+          "type": "bus",
+          "*G": "B",
+          "*L": "188",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Sur GR Alp Flix, Tigias Hotel"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-05-22 09:50:00",
+          "line": "188",
+          "operator": "GSUR",
+          "type": "bus",
+          "*G": "B",
+          "*L": "188",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Sur GR Alp Flix, Tigias Hotel"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-224-6-j27-1",
+      "operator": "7067",
+      "line": "2246",
+      "date": "2027-06-12T08:10:00+02:00",
+      "origin_id": "8587454",
+      "origin": "Oberems, Seilbahn",
+      "headsign": "Gruben VS",
+      "course": "1001",
+      "trip_id": ".ojp-92-224-6.1.TA.4.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8587454&date=2027-06-12&time=08%3A08&limit=10",
+      "response_sha256": "38467464cec92d5560f2d0b456a0d542e7386a0ff99830e2d6e1529491f170fb",
+      "station_name": "Oberems, Seilbahn",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-12 08:10:00",
+          "line": "2246",
+          "operator": "BOG",
+          "type": "bus",
+          "*G": "B",
+          "*L": "2246",
+          "*Z": "001001",
+          "color": "~~",
+          "destination": "Gruben VS"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-12 08:10:00",
+          "line": "2246",
+          "operator": "BOG",
+          "type": "bus",
+          "*G": "B",
+          "*L": "2246",
+          "*Z": "001001",
+          "color": "~~",
+          "destination": "Gruben VS"
+        }
+      ],
+      "sample_count": 4,
+      "messages": null
+    },
+    {
+      "route": "92-592-j27-1",
+      "operator": "7078",
+      "line": "592",
+      "date": "2027-06-19T09:16:00+02:00",
+      "origin_id": "8574652",
+      "origin": "Bergün/Bravuogn, staziun",
+      "headsign": "Bergün/Bravuogn, Tuors Chants",
+      "course": "102",
+      "trip_id": ".ojp-92-592.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#F69E00",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8574652&date=2027-06-19&time=09%3A14&limit=10",
+      "response_sha256": "bcac27d0d998f6ea2169bbeca497bd0b4d127ce2e0be94fa2083610f08b0f617",
+      "station_name": "Bergün/Bravuogn, staziun",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-19 09:16:00",
+          "line": "592",
+          "operator": "BGB",
+          "type": "bus",
+          "*G": "RUB",
+          "*L": "592",
+          "*Z": "000102",
+          "color": "~~",
+          "destination": "Bergün/Bravuogn, Tuors Chants"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-19 09:16:00",
+          "line": "592",
+          "operator": "BGB",
+          "type": "bus",
+          "*G": "RUB",
+          "*L": "592",
+          "*Z": "000102",
+          "color": "~~",
+          "destination": "Bergün/Bravuogn, Tuors Chants"
+        }
+      ],
+      "sample_count": 7,
+      "messages": null
+    },
+    {
+      "route": "92-272-B-j27-1",
+      "operator": "7088",
+      "line": "272",
+      "date": "2027-06-06T10:15:00+02:00",
+      "origin_id": "8576664",
+      "origin": "Langnau i.E., Bahnhof",
+      "headsign": "Biglen, Bahnhof",
+      "course": "27212",
+      "trip_id": ".ojp-92-272-B.1.TA.3.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FCB81C",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8576664&date=2027-06-06&time=10%3A13&limit=10",
+      "response_sha256": "c618ac79c6d0acb707c7eb831f7fc5a5459ae41bfa7cfaee60b91ad3e02882bf",
+      "station_name": "Langnau i.E., Bahnhof",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-06 10:15:00",
+          "line": "272",
+          "operator": "THP",
+          "type": "bus",
+          "*G": "B",
+          "*L": "272",
+          "*Z": "027212",
+          "color": "~~",
+          "destination": "Biglen, Bahnhof"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-06 10:15:00",
+          "line": "272",
+          "operator": "THP",
+          "type": "bus",
+          "*G": "B",
+          "*L": "272",
+          "*Z": "027212",
+          "color": "~~",
+          "destination": "Biglen, Bahnhof"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-820-j27-1",
+      "operator": "797",
+      "line": "820",
+      "date": "2027-01-18T22:25:00+01:00",
+      "origin_id": "8573375",
+      "origin": "Frauenfeld, Bahnhof",
+      "headsign": "Frauenfeld, Bahnhof",
+      "course": "53900",
+      "trip_id": ".ojp-92-820.1.TA.2.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#231F20"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8573375&date=2027-01-18&time=22%3A23&limit=10",
+      "response_sha256": "b41e3a690f2790cc0ec39b76a80d309742d206ed0fe5ee746b71b8b22b5d7b71",
+      "station_name": "Frauenfeld, Bahnhof",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-01-18 22:25:00",
+          "line": "820",
+          "operator": "SBF",
+          "type": "bus",
+          "*G": "B",
+          "*L": "820",
+          "*Z": "053900",
+          "color": "~~",
+          "destination": "Frauenfeld, Bahnhof"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-01-18 22:25:00",
+          "line": "820",
+          "operator": "SBF",
+          "type": "bus",
+          "*G": "B",
+          "*L": "820",
+          "*Z": "053900",
+          "color": "~~",
+          "destination": "Frauenfeld, Bahnhof"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-256-j27-1",
+      "operator": "835",
+      "line": "256",
+      "date": "2027-06-12T08:10:00+02:00",
+      "origin_id": "8500945",
+      "origin": "Bonatchiesse",
+      "headsign": "Lourtier, Cabane Brunet",
+      "course": "25651",
+      "trip_id": ".ojp-92-256.1.TA.21.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#ED2C28",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8500945&date=2027-06-12&time=08%3A08&limit=10",
+      "response_sha256": "4dea90706c0de5612aba2df5b61b93ba429a4ea7223d04f45538074443cc2c54",
+      "station_name": "Bonatchiesse",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-12 08:10:00",
+          "line": "256",
+          "operator": "TMR Auto",
+          "type": "bus",
+          "*G": "B",
+          "*L": "256",
+          "*Z": "025651",
+          "color": "~~",
+          "destination": "Lourtier, Cabane Brunet"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-06-12 08:10:00",
+          "line": "256",
+          "operator": "TMR Auto",
+          "type": "bus",
+          "*G": "B",
+          "*L": "256",
+          "*Z": "025651",
+          "color": "~~",
+          "destination": "Lourtier, Cabane Brunet"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-945-j27-1",
+      "operator": "873",
+      "line": "945",
+      "date": "2026-12-26T16:06:00+01:00",
+      "origin_id": "8507329",
+      "origin": "Arbon, Bahnhof Ost",
+      "headsign": "Arbon, Bahnhof Ost",
+      "course": "94526",
+      "trip_id": ".ojp-92-945.1.TA.17.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#2A2170",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8507329&date=2026-12-26&time=16%3A04&limit=10",
+      "response_sha256": "f2385c7ad9b61876f1fc3c8d46f7be92f4e9877d7d3b635423f7fc7c4c963696",
+      "station_name": "Arbon, Bahnhof Ost",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-26 16:06:00",
+          "line": "945",
+          "operator": "RBL",
+          "type": "bus",
+          "*G": "B",
+          "*L": "945",
+          "*Z": "094526",
+          "color": "~~",
+          "destination": "Arbon, Bahnhof Ost"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-26 16:06:00",
+          "line": "945",
+          "operator": "RBL",
+          "type": "bus",
+          "*G": "B",
+          "*L": "945",
+          "*Z": "094526",
+          "color": "~~",
+          "destination": "Arbon, Bahnhof Ost"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-19-j27-1",
+      "operator": "72",
+      "line": "19",
+      "date": "2027-03-14T06:28:00+01:00",
+      "origin_id": "8509255",
+      "origin": "Pontresina",
+      "headsign": "St. Moritz",
+      "course": "2618",
+      "trip_id": ".ojp-91-19.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509255&date=2027-03-14&time=06%3A26&limit=10",
+      "response_sha256": "95e251c27175b05dbe13f7f5c75a06e6083bdc75403d6b644552a44fe881cff8",
+      "station_name": "Pontresina",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-03-14 06:28:00",
+          "line": "EXT",
+          "operator": "RhB",
+          "type": "express_train",
+          "*G": "EXT",
+          "*L": "19",
+          "*Z": "002618",
+          "color": "f00~fff~",
+          "destination": "St. Moritz"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-38-C-j27-1",
+      "operator": "72",
+      "line": "38",
+      "date": "2026-12-26T16:17:00+01:00",
+      "origin_id": "8509251",
+      "origin": "Samedan",
+      "headsign": "St. Moritz",
+      "course": "2149",
+      "trip_id": ".ojp-91-38-C.1.TA.2.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509251&date=2026-12-26&time=16%3A15&limit=10",
+      "response_sha256": "8b5a5ae777b1278fb2d402869cd259735bbb6437ce2b4ffd729879ea24fc1cb4",
+      "station_name": "Samedan",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-26 16:17:00",
+          "line": "EXT",
+          "operator": "RhB",
+          "type": "express_train",
+          "*G": "EXT",
+          "*L": "38",
+          "*Z": "002149",
+          "color": "f00~fff~",
+          "destination": "St. Moritz"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-4-B-j27-1",
+      "operator": "72",
+      "line": "4",
+      "date": "2027-03-14T05:26:00+01:00",
+      "origin_id": "8509268",
+      "origin": "Scuol-Tarasp",
+      "headsign": "St. Moritz",
+      "course": "2907",
+      "trip_id": ".ojp-91-4-B.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509268&date=2027-03-14&time=05%3A24&limit=10",
+      "response_sha256": "dbcf697957c265c5e702d4aad1010b4149b837f114c7a1a04f475d402458b0e9",
+      "station_name": "Scuol-Tarasp",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-03-14 05:26:00",
+          "line": "EXT",
+          "operator": "RhB",
+          "type": "express_train",
+          "*G": "EXT",
+          "*L": "4",
+          "*Z": "002907",
+          "color": "f00~fff~",
+          "destination": "St. Moritz"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "93-T7-j27-1",
+      "operator": "104",
+      "line": "T7",
+      "date": "2027-05-08T09:45:00+02:00",
+      "origin_id": "8508350",
+      "origin": "Brienz BRB",
+      "headsign": "Planalp",
+      "course": "71",
+      "trip_id": ".ojp-93-T7.1.TA.3.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#C72219",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8508350&date=2027-05-08&time=09%3A43&limit=10",
+      "response_sha256": "64f4fafe15995a7dba07a3c26ebfe1ed05c804d0c8e46af00df3b58d82a652f8",
+      "station_name": "Brienz BRB",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-08 09:45:00",
+          "line": null,
+          "operator": "BRB",
+          "type": "funicular",
+          "*G": "CC",
+          "*L": "T7",
+          "*Z": "000071",
+          "color": "~~",
+          "destination": "Planalp"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 4,
+      "messages": null
+    },
+    {
+      "route": "93-T1-j27-1",
+      "operator": "160",
+      "line": "T1",
+      "date": "2027-06-17T09:15:00+02:00",
+      "origin_id": "8530612",
+      "origin": "Realp DFB",
+      "headsign": "Oberwald",
+      "course": "325",
+      "trip_id": ".ojp-93-T1.1.TA.5.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#143A84"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8530612&date=2027-06-17&time=09%3A13&limit=10",
+      "response_sha256": "9165fdcea9c9696283a77b5ac8e21235f7840018d8836beae29987fad6198de8",
+      "station_name": "Realp DFB",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-06-17 09:15:00",
+          "line": null,
+          "operator": "DFB",
+          "type": "funicular",
+          "*G": "CC",
+          "*L": "T1",
+          "*Z": "000325",
+          "color": "~~",
+          "destination": "Oberwald"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 3,
+      "messages": null
+    },
+    {
+      "route": "92-43-j27-1",
+      "operator": "3042",
+      "line": "43",
+      "date": "2026-12-26T16:00:00+01:00",
+      "origin_id": "8509565",
+      "origin": "St. Peter Fatschel, Hochwang",
+      "headsign": "Peist, Schulhaus",
+      "course": "4308",
+      "trip_id": ".ojp-92-43.1.TA.101.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509565&date=2026-12-26&time=15%3A58&limit=10",
+      "response_sha256": "a68d42ca673d9628a664f21975ee0466b38376e2cb6afabd77cd5c33961a5ea7",
+      "station_name": "St. Peter Fatschel, Hochwang",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2026-12-26 16:00:00",
+          "line": "43",
+          "operator": "SFT",
+          "type": "bus",
+          "*G": "B",
+          "*L": "43",
+          "*Z": "004308",
+          "color": "~~",
+          "destination": "Peist, Schulhaus"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2026-12-26 16:00:00",
+          "line": "43",
+          "operator": "SFT",
+          "type": "bus",
+          "*G": "B",
+          "*L": "43",
+          "*Z": "004308",
+          "color": "~~",
+          "destination": "Peist, Schulhaus"
+        }
+      ],
+      "sample_count": 7,
+      "messages": null
+    },
+    {
+      "route": "92-16-H-j27-1",
+      "operator": "792",
+      "line": "16",
+      "date": "2027-01-01T01:00:00+01:00",
+      "origin_id": "8579720",
+      "origin": "La Chaux-de-Fonds, Morgarten",
+      "headsign": "Neuchâtel, Place Pury",
+      "course": "1",
+      "trip_id": ".ojp-92-16-H.1.TA.3.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#7BB600",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8579720&date=2027-01-01&time=00%3A58&limit=10",
+      "response_sha256": "4395471be17528bdf97992448ec042f67ca88d5141114d16a4ca2f05d228a353",
+      "station_name": "La Chaux-de-Fonds, Morgarten",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-01-01 01:00:00",
+          "line": "16",
+          "operator": "TRN/tc",
+          "type": "bus",
+          "*G": "B",
+          "*L": "16",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Neuchâtel, Place Pury"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-01-01 01:00:00",
+          "line": "16",
+          "operator": "TRN/tc",
+          "type": "bus",
+          "*G": "B",
+          "*L": "16",
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Neuchâtel, Place Pury"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-93-Y-j27-1",
+      "operator": "908",
+      "line": "B",
+      "date": "2027-05-02T09:30:00+02:00",
+      "origin_id": "8573278",
+      "origin": "Bauma, Bahnhof",
+      "headsign": "Mühlrüti, Hulftegg",
+      "course": "1",
+      "trip_id": ".ojp-92-93-Y.1.TA.9.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EC174A",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8573278&date=2027-05-02&time=09%3A28&limit=10",
+      "response_sha256": "94495534b3f8c6647c6584c7f56e8fa65208c3b6631ed1a00d8b121311d137d6",
+      "station_name": "Bauma, Bahnhof",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-05-02 09:30:00",
+          "line": "Bus",
+          "operator": "DVZO",
+          "type": "bus",
+          "*G": "B",
+          "*L": null,
+          "*Z": "000001",
+          "color": "~~",
+          "destination": "Mühlrüti, Hulftegg"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-15-F-j27-1",
+      "operator": "72",
+      "line": "15",
+      "date": "2027-03-14T16:18:00+01:00",
+      "origin_id": "8509251",
+      "origin": "Samedan",
+      "headsign": "Pontresina",
+      "course": "2981",
+      "trip_id": ".ojp-91-15-F.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509251&date=2027-03-14&time=16%3A16&limit=10",
+      "response_sha256": "f926a8c6deec5034e7a6b159cf0fe56d93dd04204af9b6558d075136b7b44fac",
+      "station_name": "Samedan",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-03-14 16:18:00",
+          "line": "EXT",
+          "operator": "RhB",
+          "type": "express_train",
+          "*G": "EXT",
+          "*L": "15",
+          "*Z": "002981",
+          "color": "f00~fff~",
+          "destination": "Pontresina"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-2-D-j27-1",
+      "operator": "72",
+      "line": "2",
+      "date": "2027-03-14T05:04:00+01:00",
+      "origin_id": "8509072",
+      "origin": "Davos Dorf",
+      "headsign": "St. Moritz",
+      "course": "2101",
+      "trip_id": ".ojp-91-2-D.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509072&date=2027-03-14&time=05%3A02&limit=10",
+      "response_sha256": "d810977e644a8c586739944dec805098f90308c8f55f129b61206157ea0804f1",
+      "station_name": "Davos Dorf",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-03-14 05:04:00",
+          "line": "EXT",
+          "operator": "RhB",
+          "type": "express_train",
+          "*G": "EXT",
+          "*L": "2",
+          "*Z": "002101",
+          "color": "f00~fff~",
+          "destination": "St. Moritz"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "91-3-V-j27-1",
+      "operator": "72",
+      "line": "3",
+      "date": "2027-03-14T04:11:00+01:00",
+      "origin_id": "8509002",
+      "origin": "Landquart",
+      "headsign": "St. Moritz",
+      "course": "2307",
+      "trip_id": ".ojp-91-3-V.1.TA.20.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#EB0000",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8509002&date=2027-03-14&time=04%3A09&limit=10",
+      "response_sha256": "424b5b3e1265eba8fd3a56735b0cbd4339fd2cfa8b44d38a71c500260d05b5d8",
+      "station_name": "Landquart",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-03-14 04:11:00",
+          "line": "EXT",
+          "operator": "RhB",
+          "type": "express_train",
+          "*G": "EXT",
+          "*L": "3",
+          "*Z": "002307",
+          "color": "f00~fff~",
+          "destination": "St. Moritz"
+        }
+      ],
+      "other_same_time_and_line": [],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-E-C-j27-1",
+      "operator": "773",
+      "line": "E",
+      "date": "2026-12-28T06:23:00+01:00",
+      "origin_id": "8575918",
+      "origin": "Effretikon, Bahnhof",
+      "headsign": "Effretikon, Oberkempttal",
+      "course": "616",
+      "trip_id": ".ojp-92-E-C.1.TA.21.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#FFFFFF",
+        "#231F20"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8575918&date=2026-12-28&time=06%3A21&limit=10",
+      "response_sha256": "e60ec485a40edcfa80907864be591f026191a91e240067eb4f5c7b72f2218ae9",
+      "station_name": "Effretikon, Bahnhof",
+      "match_exact_course_or_control_line": [],
+      "other_same_time_and_line": [],
+      "sample_count": 12,
+      "messages": null
+    },
+    {
+      "route": "92-EV3-V-j27-1",
+      "operator": "7257",
+      "line": "EV3",
+      "date": "2027-10-04T05:21:00+02:00",
+      "origin_id": "8595435",
+      "origin": "Le Trétien, entrée du village",
+      "headsign": "Les Marécottes, gare",
+      "course": "326201",
+      "trip_id": ".ojp-92-EV3-V.1.TA.119.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#F36E2B",
+        "#231F20"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8595435&date=2027-10-04&time=05%3A19&limit=10",
+      "response_sha256": "fb10ad981edcfc3d3c7f24359eddd57890e4bf21330c4e7861156dc4cfd44787",
+      "station_name": "Le Trétien, entrée du village",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-10-04 05:21:00",
+          "line": "EV3",
+          "operator": "TMR-EV",
+          "type": "bus",
+          "*G": "B",
+          "*L": "EV3",
+          "*Z": "326201",
+          "color": "~~",
+          "destination": "Les Marécottes, gare"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-10-04 05:21:00",
+          "line": "EV3",
+          "operator": "TMR-EV",
+          "type": "bus",
+          "*G": "B",
+          "*L": "EV3",
+          "*Z": "326201",
+          "color": "~~",
+          "destination": "Les Marécottes, gare"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-A0C-D-j27-1",
+      "operator": "7257",
+      "line": "EV4",
+      "date": "2027-10-04T05:12:00+02:00",
+      "origin_id": "8579568",
+      "origin": "Finhaut, gare",
+      "headsign": "Martigny, gare",
+      "course": "426201",
+      "trip_id": ".ojp-92-A0C-D.1.TA.103.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#F36E2B",
+        "#231F20"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8579568&date=2027-10-04&time=05%3A10&limit=10",
+      "response_sha256": "e57b5b2768752305c887a6f34243ec20143b62f4103525c3ac96546791c23f4c",
+      "station_name": "Finhaut, gare",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-10-04 05:12:00",
+          "line": "EV4",
+          "operator": "TMR-EV",
+          "type": "bus",
+          "*G": "B",
+          "*L": "EV4",
+          "*Z": "426201",
+          "color": "~~",
+          "destination": "Martigny, gare"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-10-04 05:12:00",
+          "line": "EV4",
+          "operator": "TMR-EV",
+          "type": "bus",
+          "*G": "B",
+          "*L": "EV4",
+          "*Z": "426201",
+          "color": "~~",
+          "destination": "Martigny, gare"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-E-G-j27-1",
+      "operator": "841",
+      "line": "E",
+      "date": "2027-02-05T00:30:00+01:00",
+      "origin_id": "8505099",
+      "origin": "Brunnen, See/Schiffstation",
+      "headsign": "Steinen, Bahnhof",
+      "course": "90001",
+      "trip_id": ".ojp-92-E-G.1.TA.4.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#0068B3",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8505099&date=2027-02-05&time=00%3A28&limit=10",
+      "response_sha256": "bb4ad4a1b1fbf87d5eceb5de0c39804a3a4abdba35fecd302a0565dfd01077d2",
+      "station_name": "Brunnen, See/Schiffstation",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-02-05 00:30:00",
+          "line": "E",
+          "operator": "AAGS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "E",
+          "*Z": "090001",
+          "color": "~~",
+          "destination": "Steinen, Bahnhof"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-02-05 00:30:00",
+          "line": "E",
+          "operator": "AAGS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "E",
+          "*Z": "090001",
+          "color": "~~",
+          "destination": "Steinen, Bahnhof"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    },
+    {
+      "route": "92-E-H-j27-1",
+      "operator": "841",
+      "line": "E",
+      "date": "2027-02-04T03:35:00+01:00",
+      "origin_id": "8505669",
+      "origin": "Greppen, Oberhaus",
+      "headsign": "Weggis, Schiffstation",
+      "course": "900",
+      "trip_id": ".ojp-92-E-H.1.TA.1.j27",
+      "catalogue_status": "estimated",
+      "catalogue_colors": [
+        "#0068B3",
+        "#FFFFFF"
+      ],
+      "source": "https://search.ch/timetable/api/stationboard.json?stop=8505669&date=2027-02-04&time=03%3A33&limit=10",
+      "response_sha256": "a98fcfd292259dfa6fc075625d7c1935736663e7cfb12035369488600ba75c30",
+      "station_name": "Greppen, Oberhaus",
+      "match_exact_course_or_control_line": [
+        {
+          "time": "2027-02-04 03:35:00",
+          "line": "E",
+          "operator": "AAGS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "E",
+          "*Z": "000900",
+          "color": "~~",
+          "destination": "Weggis, Schiffstation"
+        }
+      ],
+      "other_same_time_and_line": [
+        {
+          "time": "2027-02-04 03:35:00",
+          "line": "E",
+          "operator": "AAGS",
+          "type": "bus",
+          "*G": "B",
+          "*L": "E",
+          "*Z": "000900",
+          "color": "~~",
+          "destination": "Weggis, Schiffstation"
+        }
+      ],
+      "sample_count": 10,
+      "messages": null
+    }
+  ]
+}

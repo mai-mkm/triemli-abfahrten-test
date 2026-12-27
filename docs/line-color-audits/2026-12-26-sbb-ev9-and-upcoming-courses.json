@@ -1,0 +1,1659 @@
+{
+  "checked_at": "2026-12-26T03:14:13+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 16875,
+  "active_review_time_seconds": null,
+  "review_baseline": "0cd994154c304b3d9e33d22e6b0e20dc0f6c79fb",
+  "previous_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 56,
+    "initial_variants": 57,
+    "variants_with_new_operator_evidence": 29,
+    "new_confirmed_color_cases": 1,
+    "closed_queue_records": 1,
+    "new_estimates": 0,
+    "open_cases": 55,
+    "open_variants": 56,
+    "active_fallback_counts": {
+      "estimated": 43,
+      "default": 13
+    },
+    "weekly_confirmed": 292,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "routes": [
+        "92-EV9-B-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "before": {
+        "line": "EV9",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV9",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#E84E10",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-9.svg",
+        "document_sha256": "518152a0003fd7e07cf0e9f3e5356620c42abceaa866d3e9e0dfb82584e53f98",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 2,
+        "published_label": "EV9",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-01",
+        "last_service_date": "2027-10-31",
+        "scheduled_service_days": 88,
+        "destinations": [
+          "Bülach, Bahnhof",
+          "Pfungen, Bahnhof",
+          "Schaffhausen, Bahnhof Nord",
+          "Winterthur Wülflingen, Bahnhof",
+          "Winterthur, Hauptbahnhof"
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_digital_badge_from_same_operator",
+        "url": "https://icons.app.sbb.ch/icons/ev-9.svg",
+        "document_sha256": "518152a0003fd7e07cf0e9f3e5356620c42abceaa866d3e9e0dfb82584e53f98",
+        "reference_url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+        "matched_operator": "7231",
+        "supporting_catalog_route_count": 2,
+        "published_label": "EV9",
+        "method": "Das offizielle SBB-Standardzeichen zeigt dasselbe Farbpaar wie alle bereits geprüften gleich bezeichneten Routen desselben Betreibers. Die Verwendung auf dieser konkreten Strecke bleibt geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-02-01",
+        "last_service_date": "2027-10-31",
+        "scheduled_service_days": 88,
+        "destinations": [
+          "Bülach, Bahnhof",
+          "Pfungen, Bahnhof",
+          "Schaffhausen, Bahnhof Nord",
+          "Winterthur Wülflingen, Bahnhof",
+          "Winterthur, Hauptbahnhof"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_digital_badge_observed_for_exact_service",
+        "url": "https://icons.app.sbb.ch/icons/ev-9.svg",
+        "document_sha256": "518152a0003fd7e07cf0e9f3e5356620c42abceaa866d3e9e0dfb82584e53f98",
+        "operator": "7231",
+        "mode": "700",
+        "line": "EV9",
+        "route_id": "92-EV9-B-j27-1",
+        "placement": {
+          "sbb_row": "Bus EV EV9 68801 Richtung Pfungen, Bahnhof",
+          "origin": "Winterthur, Hauptbahnhof",
+          "destination": "Pfungen, Bahnhof",
+          "departure": "2027-02-01T22:48:00+01:00",
+          "arrival": "2027-02-01T23:12:00+01:00",
+          "boarding_location": "Kante J",
+          "service_advisory": "Unterbruch Winterthur – Pfungen",
+          "icon_name": "ev-9",
+          "icon_width_css_px": 59,
+          "icon_height_css_px": 20,
+          "svg_fills": [
+            "#E84E10",
+            "#000000"
+          ],
+          "operator_expected": "SBB Infrastruktur AG Ersatzverkehr",
+          "separate_spatial_control": "B 674 nach Pfungen um 22.46 Uhr hat eine eigenständige Darstellung und Bezeichnung.",
+          "same_labeled_following_departure": "Kurs 68803 um 23.18 Uhr"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.sbb.ch/de?stops=Winterthur%2C+Hauptbahnhof_I8506899~Pfungen%2C+Bahnhof_I8576147&day=2027-02-01&time=22_45&moment=dep",
+            "role": "Öffentliche SBB-Fahrplanauskunft mit sichtbarer oranger EV9-Plakette beim Kurs 68801."
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Winterthur%2C+Hauptbahnhof&datetime=2027-02-01+22%3A45&limit=36",
+            "sha256": "c93bb394f500e23b9f20b1f0df00acc69c0b5356e1c883bf989a41b46914e4f6",
+            "role": "Unabhängige öffentliche Abfahrtstafel bestätigt derselben Fahrt Kategorie EV, Nummer 9, Betreiber SBB-EV und das Ziel Pfungen."
+          }
+        ],
+        "method": "Die SBB-Web-Auskunft zeigt für den geplanten Kurs 68801 am 1. Februar 2027 um 22.48 Uhr ab Winterthur nach Pfungen das sichtbare orange Linienzeichen EV9 mit schwarzer Schrift. Der Name und die Farbwerte des gerenderten SVG stimmen mit der veröffentlichten Originaldatei überein. Fahrtdaten bestätigen die Ersatzverbindung und ihre 88 planmässigen Betriebstage.",
+        "service_days": {
+          "first": "20270201",
+          "last": "20271031",
+          "active_days": 88
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-EV9-B.1.TA.55.j27",
+            "course": "68801",
+            "departure": "2027-02-01T22:48:00+01:00",
+            "station": "Winterthur, Hauptbahnhof",
+            "destination": "Pfungen, Bahnhof",
+            "stops": [
+              "Winterthur, Hauptbahnhof",
+              "Winterthur, Gaswerk",
+              "Winterthur Wülflingen, Bahnhof",
+              "Pfungen, Bahnhof"
+            ]
+          },
+          {
+            "trip": ".ojp-92-EV9-B.1.TA.238.j27",
+            "course": "68802",
+            "departure": "2027-02-01T23:16:00+01:00",
+            "station": "Pfungen, Bahnhof",
+            "destination": "Winterthur, Hauptbahnhof",
+            "stops": [
+              "Pfungen, Bahnhof",
+              "Winterthur Wülflingen, Bahnhof",
+              "Winterthur, Gaswerk",
+              "Winterthur, Hauptbahnhof"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-26+08%3A17&limit=36",
+            "sha256": "d8fd55dc98aa2205ccf9eb48dd9806f2113590a907d2dc49fe68bb4310fbf8d9"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-481-j27-1",
+            "query_time": "2026-12-26T08:20:00+01:00",
+            "station": "Leukerbad, Busterminal",
+            "course": "48101",
+            "trip": ".ojp-92-481.1.TA.144.j27",
+            "destination": "Leukerbad, Obere Maressen",
+            "label": "481",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-26+08%3A17&limit=36",
+            "sha256": "d8fd55dc98aa2205ccf9eb48dd9806f2113590a907d2dc49fe68bb4310fbf8d9",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "048101",
+                "category": "B",
+                "number": "481",
+                "operator": "LLB",
+                "to": "Leukerbad, Obere Maressen",
+                "departure": "2026-12-26T08:20:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Kallnach%2C+Bahnhof&datetime=2026-12-28+06%3A17&limit=36",
+            "sha256": "b3bbe4c23463915e7c444713fe4d9f237d0db63e3d3bf903fc3b1e9c8497a3a8"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-540-A-j27-1",
+            "query_time": "2026-12-28T06:20:00+01:00",
+            "station": "Kallnach, Bahnhof",
+            "course": "52301",
+            "trip": ".ojp-92-540-A.1.TA.10.j27",
+            "destination": "Kerzers, Bahnhof",
+            "label": "540",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Kallnach%2C+Bahnhof&datetime=2026-12-28+06%3A17&limit=36",
+            "sha256": "b3bbe4c23463915e7c444713fe4d9f237d0db63e3d3bf903fc3b1e9c8497a3a8",
+            "board_rows": 13,
+            "matches": [
+              {
+                "name": "052301",
+                "category": "B",
+                "number": "540",
+                "operator": "Ernst Marti AG",
+                "to": "Kerzers, Bahnhof",
+                "departure": "2026-12-28T06:20:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Gallenkappel%2C+Holz&datetime=2026-12-28+06%3A27&limit=36",
+            "sha256": "4c117e2c3114f78fbefdef62ae82dde09131ef74d5b6c5850d74bc9914cb2b03"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-624-j27-1",
+            "query_time": "2026-12-28T06:30:00+01:00",
+            "station": "St. Gallenkappel, Holz",
+            "course": "62401",
+            "trip": ".ojp-92-624.1.TA.2.j27",
+            "destination": "Walde SG, Oberricken",
+            "label": "624",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=St.+Gallenkappel%2C+Holz&datetime=2026-12-28+06%3A27&limit=36",
+            "sha256": "4c117e2c3114f78fbefdef62ae82dde09131ef74d5b6c5850d74bc9914cb2b03",
+            "board_rows": 6,
+            "matches": [
+              {
+                "name": "062401",
+                "category": "B",
+                "number": "624",
+                "operator": "BBO",
+                "to": "Walde SG, Oberricken",
+                "departure": "2026-12-28T06:30:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Berg%C3%BCn%2FBravuogn%2C+posta&datetime=2026-12-28+07%3A09&limit=36",
+            "sha256": "2a86dcb9a8b0e1de3a893bc390f0f652928a58dfb12a002798b9a444847c2fe0"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-591-A-j27-1",
+            "query_time": "2026-12-28T07:12:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "course": "59103",
+            "trip": ".ojp-92-591-A.1.TA.5.j27",
+            "destination": "Stugl/Stuls, Dorf",
+            "label": "591",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Berg%C3%BCn%2FBravuogn%2C+posta&datetime=2026-12-28+07%3A09&limit=36",
+            "sha256": "2a86dcb9a8b0e1de3a893bc390f0f652928a58dfb12a002798b9a444847c2fe0",
+            "board_rows": 5,
+            "matches": [
+              {
+                "name": "059103",
+                "category": "B",
+                "number": "591",
+                "operator": "BGB",
+                "to": "Stugl/Stuls, Dorf",
+                "departure": "2026-12-28T07:12:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Berg%C3%BCn%2FBravuogn%2C+posta&datetime=2026-12-28+06%3A28&limit=36",
+            "sha256": "4263cd92ada337954cddd19fcfb925edd58ad1196da394db65f3547f8586af91"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-591-B-j27-1",
+            "query_time": "2026-12-28T06:31:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "course": "59101",
+            "trip": ".ojp-92-591-B.1.TA.9.j27",
+            "destination": "Stugl/Stuls, Dorf",
+            "label": "591",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Berg%C3%BCn%2FBravuogn%2C+posta&datetime=2026-12-28+06%3A28&limit=36",
+            "sha256": "4263cd92ada337954cddd19fcfb925edd58ad1196da394db65f3547f8586af91",
+            "board_rows": 5,
+            "matches": [
+              {
+                "name": "059101",
+                "category": "RUB",
+                "number": "591",
+                "operator": "BGB",
+                "to": "Stugl/Stuls, Dorf",
+                "departure": "2026-12-28T06:31:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Ennetb%C3%BCrgen%2C+Schule%2FMZA&datetime=2027-01-04+07%3A12&limit=36",
+            "sha256": "db10a69cb29fe3afd3e83b51e38fb63503ff811ee62cbf8f8a856d91630f8e84"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-318-j27-1",
+            "query_time": "2027-01-04T07:15:00+01:00",
+            "station": "Ennetbürgen, Schule/MZA",
+            "course": "3181",
+            "trip": ".ojp-92-318.1.TA.6.j27",
+            "destination": "Ennetbürgen, Parkplatz Honegg",
+            "label": "318",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Ennetb%C3%BCrgen%2C+Schule%2FMZA&datetime=2027-01-04+07%3A12&limit=36",
+            "sha256": "db10a69cb29fe3afd3e83b51e38fb63503ff811ee62cbf8f8a856d91630f8e84",
+            "board_rows": 9,
+            "matches": [
+              {
+                "name": "003181",
+                "category": "B",
+                "number": "318",
+                "operator": "AAGR",
+                "to": "Ennetbürgen, Parkplatz Honegg",
+                "departure": "2027-01-04T07:15:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        },
+        {
+          "source": {
+            "url": "https://www.ennetbuergen.ch/_doc/6006712",
+            "sha256": "0664a480bc1a0783fa802c1fbf6c8293a88004a89d41c26399726595605f26f8"
+          },
+          "finding": "Gemeinde und Schule veröffentlichen einen bytegleichen Aushang. Die blauen Streifen tragen weisse Kursbezeichnungen und kennzeichnen die Kopfzeilen der beiden Tabellen. Die öffentliche Auskunft bestätigt dazu Kurs 3181 um 07.15 Uhr mit Ziel Parkplatz Honegg."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Klinik+Adelheid&datetime=2026-12-26+06%3A15&limit=36",
+            "sha256": "b9907481d525245836433b2b4685ef99fb926d8b5c4f1b76d341c5ae3d9e4746"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-619-j27-1",
+            "query_time": "2026-12-26T06:18:00+01:00",
+            "station": "Unterägeri, Klinik Adelheid",
+            "course": "19700",
+            "trip": ".ojp-92-619.1.TA.25.j27",
+            "destination": "Unterägeri, Zentrum",
+            "label": "619",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Klinik+Adelheid&datetime=2026-12-26+06%3A15&limit=36",
+            "sha256": "b9907481d525245836433b2b4685ef99fb926d8b5c4f1b76d341c5ae3d9e4746",
+            "board_rows": 8,
+            "matches": [
+              {
+                "name": "019700",
+                "category": "B",
+                "number": "619",
+                "operator": "ZVB",
+                "to": "Unterägeri, Zentrum",
+                "departure": "2026-12-26T06:18:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lauerz%2C+Dorf&datetime=2027-01-11+07%3A10&limit=36",
+            "sha256": "6dee2d4d34d0c321aa2a67277f7c5ca76b5dea0a1619db2f36c3938caf9eeccd"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-41-E-j27-1",
+            "query_time": "2027-01-11T07:13:00+01:00",
+            "station": "Lauerz, Dorf",
+            "course": "41001",
+            "trip": ".ojp-92-41-E.1.TA.54.j27",
+            "destination": "Steinen, Rest. Löwen",
+            "label": "41",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Lauerz%2C+Dorf&datetime=2027-01-11+07%3A10&limit=36",
+            "sha256": "6dee2d4d34d0c321aa2a67277f7c5ca76b5dea0a1619db2f36c3938caf9eeccd",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "041001",
+                "category": "B",
+                "number": "41",
+                "operator": "AAGS",
+                "to": "Steinen, Rest. Löwen",
+                "departure": "2027-01-11T07:13:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-01-03+19%3A56&limit=36",
+            "sha256": "9fff3be3c0700033d218f698f5d28461d3bd55abb63dd15b85c4f3b1cd9c1f18"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-3-S-j27-1",
+            "query_time": "2027-01-03T19:59:00+01:00",
+            "station": "Zürich HB",
+            "course": "30459",
+            "trip": ".ojp-91-3-S.1.TA.1.j27",
+            "destination": "Basel SBB",
+            "label": "EC3",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-01-03+19%3A56&limit=36",
+            "sha256": "9fff3be3c0700033d218f698f5d28461d3bd55abb63dd15b85c4f3b1cd9c1f18",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "030459",
+                "category": "EC",
+                "number": "3",
+                "operator": "SBB",
+                "to": "Basel SBB",
+                "departure": "2027-01-03T19:59:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Heiligkreuz+%28Mels%29%2C+Untergasse&datetime=2026-12-26+07%3A41&limit=36",
+            "sha256": "efa552fb5bcb48d44e4346c9dffeb020e178b8ed3607592f7a3ef08213db2bfa"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-435-A-j27-1",
+            "query_time": "2026-12-26T07:44:00+01:00",
+            "station": "Heiligkreuz (Mels), Untergasse",
+            "course": "51435",
+            "trip": ".ojp-92-435-A.1.TA.38.j27",
+            "destination": "Wangs, Talstation Pizolbahn",
+            "label": "435",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Heiligkreuz+%28Mels%29%2C+Untergasse&datetime=2026-12-26+07%3A41&limit=36",
+            "sha256": "efa552fb5bcb48d44e4346c9dffeb020e178b8ed3607592f7a3ef08213db2bfa",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "051435",
+                "category": "B",
+                "number": "435",
+                "operator": "BOS",
+                "to": "Wangs, Talstation Pizolbahn",
+                "departure": "2026-12-26T07:44:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Staldenried%2C+Z%27Furrersch+H%C3%BCs&datetime=2026-12-26+06%3A49&limit=36",
+            "sha256": "dc5910c5d0a0ddac8d2ee85415993ac862cff6a853e09fc3675f1be47ee30c2d"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-517-A-j27-1",
+            "query_time": "2026-12-26T06:52:00+01:00",
+            "station": "Staldenried, Z'Furrersch Hüs",
+            "course": "101",
+            "trip": ".ojp-92-517-A.1.TA.1.j27",
+            "destination": "Staldenried, Räbwier",
+            "label": "517",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Staldenried%2C+Z%27Furrersch+H%C3%BCs&datetime=2026-12-26+06%3A49&limit=36",
+            "sha256": "dc5910c5d0a0ddac8d2ee85415993ac862cff6a853e09fc3675f1be47ee30c2d",
+            "board_rows": 1,
+            "matches": [
+              {
+                "name": "000101",
+                "category": "B",
+                "number": "517",
+                "operator": "LSG",
+                "to": "Staldenried, Räbwier",
+                "departure": "2026-12-26T06:52:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Frauenfeld%2C+Bahnhof&datetime=2027-01-18+22%3A22&limit=36",
+            "sha256": "c99d4873d0d9a8c0185ebc2cc3cfe977f04794a4ab1a39095be46e2927115851"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-820-j27-1",
+            "query_time": "2027-01-18T22:25:00+01:00",
+            "station": "Frauenfeld, Bahnhof",
+            "course": "53900",
+            "trip": ".ojp-92-820.1.TA.2.j27",
+            "destination": "Frauenfeld, Bahnhof",
+            "label": "820",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Frauenfeld%2C+Bahnhof&datetime=2027-01-18+22%3A22&limit=36",
+            "sha256": "c99d4873d0d9a8c0185ebc2cc3cfe977f04794a4ab1a39095be46e2927115851",
+            "board_rows": 37,
+            "matches": [
+              {
+                "name": "053900",
+                "category": "B",
+                "number": "820",
+                "operator": "SBF",
+                "to": "Frauenfeld, Bahnhof",
+                "departure": "2027-01-18T22:25:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-03-25+15%3A37&limit=36",
+            "sha256": "9247c55bb74aa03d2cd8f4c4f59de828dedaa910a524ab83e0b5a656c8b144fb"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-42-F-j27-1",
+            "query_time": "2027-03-25T15:40:00+01:00",
+            "station": "Zürich HB",
+            "course": "30050",
+            "trip": ".ojp-91-42-F.1.TA.1.j27",
+            "destination": "Locarno",
+            "label": "S42",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Z%C3%BCrich+HB&datetime=2027-03-25+15%3A37&limit=36",
+            "sha256": "9247c55bb74aa03d2cd8f4c4f59de828dedaa910a524ab83e0b5a656c8b144fb",
+            "board_rows": 0,
+            "matches": []
+          },
+          "finding": "Für dieses Datum ergab die öffentliche Abfahrtstafel keinen passenden Kurs. Der nationale Fahrplaneintrag bleibt die bestätigte Planung."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Arbon%2C+Bahnhof+Ost&datetime=2026-12-26+08%3A33&limit=36",
+            "sha256": "a6877cfc83bfe57f0c89fcf353564f8acab25dc1a5c37e54102f10b569baf1d1"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-945-j27-1",
+            "query_time": "2026-12-26T08:36:00+01:00",
+            "station": "Arbon, Bahnhof Ost",
+            "course": "94502",
+            "trip": ".ojp-92-945.1.TA.21.j27",
+            "destination": "Arbon, Bahnhof Ost",
+            "label": "945",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Arbon%2C+Bahnhof+Ost&datetime=2026-12-26+08%3A33&limit=36",
+            "sha256": "a6877cfc83bfe57f0c89fcf353564f8acab25dc1a5c37e54102f10b569baf1d1",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "094502",
+                "category": "B",
+                "number": "945",
+                "operator": "RBL",
+                "to": "Arbon, Bahnhof Ost",
+                "departure": "2026-12-26T08:36:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Pontresina&datetime=2027-03-14+06%3A25&limit=36",
+            "sha256": "cc626834435f8e1218ff61837a5e857e788d4899b98a037380c796311bad9379"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-19-j27-1",
+            "query_time": "2027-03-14T06:28:00+01:00",
+            "station": "Pontresina",
+            "course": "2618",
+            "trip": ".ojp-91-19.1.TA.1.j27",
+            "destination": "St. Moritz",
+            "label": "19",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Pontresina&datetime=2027-03-14+06%3A25&limit=36",
+            "sha256": "cc626834435f8e1218ff61837a5e857e788d4899b98a037380c796311bad9379",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "002618",
+                "category": "EXT",
+                "number": "19",
+                "operator": "RhB",
+                "to": "St. Moritz",
+                "departure": "2027-03-14T06:28:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-26+14%3A14&limit=36",
+            "sha256": "208101c78aab48ad0fa65209b3fe6a3db0480070da222d123aded4a373a81c62"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-38-C-j27-1",
+            "query_time": "2026-12-26T14:17:00+01:00",
+            "station": "Samedan",
+            "course": "2141",
+            "trip": ".ojp-91-38-C.1.TA.1.j27",
+            "destination": "St. Moritz",
+            "label": "38",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2026-12-26+14%3A14&limit=36",
+            "sha256": "208101c78aab48ad0fa65209b3fe6a3db0480070da222d123aded4a373a81c62",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "002141",
+                "category": "EXT",
+                "number": "38",
+                "operator": "RhB",
+                "to": "St. Moritz",
+                "departure": "2026-12-26T14:17:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Scuol-Tarasp&datetime=2027-03-14+05%3A23&limit=36",
+            "sha256": "bbf12dfaed69f1e9b32d0fec52f0462a40c742dda4479cf1c2d1e1b0c2de2110"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-4-B-j27-1",
+            "query_time": "2027-03-14T05:26:00+01:00",
+            "station": "Scuol-Tarasp",
+            "course": "2907",
+            "trip": ".ojp-91-4-B.1.TA.1.j27",
+            "destination": "St. Moritz",
+            "label": "4",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Scuol-Tarasp&datetime=2027-03-14+05%3A23&limit=36",
+            "sha256": "bbf12dfaed69f1e9b32d0fec52f0462a40c742dda4479cf1c2d1e1b0c2de2110",
+            "board_rows": 33,
+            "matches": [
+              {
+                "name": "002907",
+                "category": "EXT",
+                "number": "4",
+                "operator": "RhB",
+                "to": "St. Moritz",
+                "departure": "2027-03-14T05:26:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Molinis%2C+Dorf&datetime=2026-12-26+08%3A27&limit=36",
+            "sha256": "0760229123491969db6efa9ad4969da9506673c92980f4d4aeef66a5886f8dae"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-43-j27-1",
+            "query_time": "2026-12-26T08:30:00+01:00",
+            "station": "Molinis, Dorf",
+            "course": "4303",
+            "trip": ".ojp-92-43.1.TA.46.j27",
+            "destination": "St. Peter Fatschel, Hochwang",
+            "label": "43",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Molinis%2C+Dorf&datetime=2026-12-26+08%3A27&limit=36",
+            "sha256": "0760229123491969db6efa9ad4969da9506673c92980f4d4aeef66a5886f8dae",
+            "board_rows": 3,
+            "matches": [
+              {
+                "name": "004303",
+                "category": "B",
+                "number": "43",
+                "operator": "SFT",
+                "to": "St. Peter Fatschel, Hochwang",
+                "departure": "2026-12-26T08:30:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Chaux-de-Fonds%2C+Morgarten&datetime=2027-01-01+00%3A57&limit=36",
+            "sha256": "7f17a94b3cfbdafdb0fb70e92266e5c3b5506587cf962c08d60147079eefbf32"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-16-H-j27-1",
+            "query_time": "2027-01-01T01:00:00+01:00",
+            "station": "La Chaux-de-Fonds, Morgarten",
+            "course": "1",
+            "trip": ".ojp-92-16-H.1.TA.3.j27",
+            "destination": "Neuchâtel, Place Pury",
+            "label": "16",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=La+Chaux-de-Fonds%2C+Morgarten&datetime=2027-01-01+00%3A57&limit=36",
+            "sha256": "7f17a94b3cfbdafdb0fb70e92266e5c3b5506587cf962c08d60147079eefbf32",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "000001",
+                "category": "B",
+                "number": "16",
+                "operator": "TRN/tc",
+                "to": "Neuchâtel, Place Pury",
+                "departure": "2027-01-01T01:00:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2027-03-14+16%3A15&limit=36",
+            "sha256": "88b21e42fcaa85efbed7af8bbf384d53a901d845a1325a84461f81986583e08c"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-15-F-j27-1",
+            "query_time": "2027-03-14T16:18:00+01:00",
+            "station": "Samedan",
+            "course": "2981",
+            "trip": ".ojp-91-15-F.1.TA.1.j27",
+            "destination": "Pontresina",
+            "label": "15",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Samedan&datetime=2027-03-14+16%3A15&limit=36",
+            "sha256": "88b21e42fcaa85efbed7af8bbf384d53a901d845a1325a84461f81986583e08c",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "002981",
+                "category": "EXT",
+                "number": "15",
+                "operator": "RhB",
+                "to": "Pontresina",
+                "departure": "2027-03-14T16:18:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Davos+Dorf&datetime=2027-03-14+05%3A01&limit=36",
+            "sha256": "4871a2308702f58a99f0312e3a288279889190fac304d979ece0fbe217b6d885"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-2-D-j27-1",
+            "query_time": "2027-03-14T05:04:00+01:00",
+            "station": "Davos Dorf",
+            "course": "2101",
+            "trip": ".ojp-91-2-D.1.TA.1.j27",
+            "destination": "St. Moritz",
+            "label": "2",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Davos+Dorf&datetime=2027-03-14+05%3A01&limit=36",
+            "sha256": "4871a2308702f58a99f0312e3a288279889190fac304d979ece0fbe217b6d885",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "002101",
+                "category": "EXT",
+                "number": "2",
+                "operator": "RhB",
+                "to": "St. Moritz",
+                "departure": "2027-03-14T05:04:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Landquart&datetime=2027-03-14+04%3A08&limit=36",
+            "sha256": "2483f192566a9bd9d053d32df80476afa494726ddd3993799dcd7dd6ea3a0904"
+          },
+          "planned_public_departure": {
+            "tested_route": "91-3-V-j27-1",
+            "query_time": "2027-03-14T04:11:00+01:00",
+            "station": "Landquart",
+            "course": "2307",
+            "trip": ".ojp-91-3-V.1.TA.20.j27",
+            "destination": "St. Moritz",
+            "label": "3",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Landquart&datetime=2027-03-14+04%3A08&limit=36",
+            "sha256": "2483f192566a9bd9d053d32df80476afa494726ddd3993799dcd7dd6ea3a0904",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "002307",
+                "category": "EXT",
+                "number": "3",
+                "operator": "RhB",
+                "to": "St. Moritz",
+                "departure": "2027-03-14T04:11:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Effretikon%2C+Bahnhof&datetime=2026-12-28+06%3A20&limit=36",
+            "sha256": "d6b98660d6df91f0f9591cffa15410b27c518e65c87575edac33330bf02125ae"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-E-C-j27-1",
+            "query_time": "2026-12-28T06:23:00+01:00",
+            "station": "Effretikon, Bahnhof",
+            "course": "616",
+            "trip": ".ojp-92-E-C.1.TA.21.j27",
+            "destination": "Effretikon, Oberkempttal",
+            "label": "E",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Effretikon%2C+Bahnhof&datetime=2026-12-28+06%3A20&limit=36",
+            "sha256": "d6b98660d6df91f0f9591cffa15410b27c518e65c87575edac33330bf02125ae",
+            "board_rows": 39,
+            "matches": [
+              {
+                "name": "000616",
+                "category": "B",
+                "number": "E",
+                "operator": "VBG",
+                "to": "Effretikon, Oberkempttal",
+                "departure": "2026-12-28T06:23:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Del%C3%A9mont%2C+gare_I8571965~Zwingen%2C+Bahnhof_I8572180&day=2027-04-16&time=21_48&moment=dep"
+          },
+          "finding": "Die konkrete Abfahrt am 16. April 2027 um 21.51 Uhr nach Zwingen erscheint als B EV2 im Standard-Buslayout. Das sichtbare, blau-weisse Buspiktogramm ist typbezogen. Die Eigendarstellung der Linie bleibt für diese Richtung offen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hirzel%2C+Spitzen&datetime=2027-01-04+06%3A54&limit=36",
+            "sha256": "e7672e354003aaec38d88066ecd0ae4c8c5b7189d7566745e7a600dba53926de"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-E-K-j27-1",
+            "query_time": "2027-01-04T06:57:00+01:00",
+            "station": "Hirzel, Spitzen",
+            "course": "38001",
+            "trip": ".ojp-92-E-K.1.TA.6.j27",
+            "destination": "Horgen, Bahnhof",
+            "label": "E",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Hirzel%2C+Spitzen&datetime=2027-01-04+06%3A54&limit=36",
+            "sha256": "e7672e354003aaec38d88066ecd0ae4c8c5b7189d7566745e7a600dba53926de",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "038001",
+                "category": "B",
+                "number": "E",
+                "operator": "SZU Auto",
+                "to": "Horgen, Bahnhof",
+                "departure": "2027-01-04T06:57:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lustenau%2C+Bahnhof&datetime=2027-02-28+23%3A58&limit=36",
+            "sha256": "1499113f7be4c6a7fb37c4ceb8ebba98e06cd59b8a3e14dd9dff9427d3ff2eac"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-EV-N-j27-1",
+            "query_time": "2027-03-01T00:01:00+01:00",
+            "station": "Lustenau, Bahnhof",
+            "course": "4022",
+            "trip": ".ojp-92-EV-N.1.TA.1.j27",
+            "destination": "St. Margrethen SG, Bahnhof",
+            "label": "EV",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Lustenau%2C+Bahnhof&datetime=2027-02-28+23%3A58&limit=36",
+            "sha256": "1499113f7be4c6a7fb37c4ceb8ebba98e06cd59b8a3e14dd9dff9427d3ff2eac",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "004022",
+                "category": "EV",
+                "number": "004022",
+                "operator": "Extrabus",
+                "to": "St. Margrethen SG, Bahnhof",
+                "departure": "2027-03-01T00:01:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Winterthur%2C+Hauptbahnhof&datetime=2027-02-01+22%3A45&limit=36",
+            "sha256": "c93bb394f500e23b9f20b1f0df00acc69c0b5356e1c883bf989a41b46914e4f6"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-EV9-B-j27-1",
+            "query_time": "2027-02-01T22:48:00+01:00",
+            "station": "Winterthur, Hauptbahnhof",
+            "course": "68801",
+            "trip": ".ojp-92-EV9-B.1.TA.55.j27",
+            "destination": "Pfungen, Bahnhof",
+            "label": "EV9",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Winterthur%2C+Hauptbahnhof&datetime=2027-02-01+22%3A45&limit=36",
+            "sha256": "c93bb394f500e23b9f20b1f0df00acc69c0b5356e1c883bf989a41b46914e4f6",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "068801",
+                "category": "EV",
+                "number": "9",
+                "operator": "SBB-EV",
+                "to": "Pfungen, Bahnhof",
+                "departure": "2027-02-01T22:48:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "official_badge",
+      "finding": "Die SBB-Web-Auskunft zeigt für den geplanten Kurs 68801 am 1. Februar 2027 um 22.48 Uhr ab Winterthur nach Pfungen das sichtbare orange Linienzeichen EV9 mit schwarzer Schrift. Der Name und die Farbwerte des gerenderten SVG stimmen mit der veröffentlichten Originaldatei überein. Fahrtdaten bestätigen die Ersatzverbindung und ihre 88 planmässigen Betriebstage."
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Brunnen%2C+See%2FSchiffstation&datetime=2027-02-05+00%3A27&limit=36",
+            "sha256": "ae9932ed13b82c6cd567ba865f96f0aec2fe61d439e5490129e54552a005996a"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-E-G-j27-1",
+            "query_time": "2027-02-05T00:30:00+01:00",
+            "station": "Brunnen, See/Schiffstation",
+            "course": "90001",
+            "trip": ".ojp-92-E-G.1.TA.4.j27",
+            "destination": "Steinen, Bahnhof",
+            "label": "E",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Brunnen%2C+See%2FSchiffstation&datetime=2027-02-05+00%3A27&limit=36",
+            "sha256": "ae9932ed13b82c6cd567ba865f96f0aec2fe61d439e5490129e54552a005996a",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "090001",
+                "category": "B",
+                "number": "E",
+                "operator": "AAGS",
+                "to": "Steinen, Bahnhof",
+                "departure": "2027-02-05T00:30:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Greppen%2C+Oberhaus&datetime=2027-02-04+03%3A32&limit=36",
+            "sha256": "d788f9e919852f711713ca7cc4ff724fae69f3941e0334e4dbb4816465adb737"
+          },
+          "planned_public_departure": {
+            "tested_route": "92-E-H-j27-1",
+            "query_time": "2027-02-04T03:35:00+01:00",
+            "station": "Greppen, Oberhaus",
+            "course": "900",
+            "trip": ".ojp-92-E-H.1.TA.1.j27",
+            "destination": "Weggis, Schiffstation",
+            "label": "E",
+            "source": "https://transport.opendata.ch/v1/stationboard?station=Greppen%2C+Oberhaus&datetime=2027-02-04+03%3A32&limit=36",
+            "sha256": "d788f9e919852f711713ca7cc4ff724fae69f3941e0334e4dbb4816465adb737",
+            "board_rows": 36,
+            "matches": [
+              {
+                "name": "000900",
+                "category": "B",
+                "number": "E",
+                "operator": "AAGS",
+                "to": "Weggis, Schiffstation",
+                "departure": "2027-02-04T03:35:00+0100",
+                "destination_spelling_matches": true
+              }
+            ]
+          },
+          "finding": "Kurs, öffentliche Linienbezeichnung, Betreiberangabe und Ziel stimmen mit den geplanten Abfahrten im amtlichen Datenarchiv überein."
+        }
+      ],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "captured_public_schedule_records": 28,
+    "exact_destination_and_course": 27,
+    "note": "Die Fahrplanabfragen erlauben eine Prüfung der publizierten Fahrtzuordnung. Für die Farbprüfung wurde die offizielle Darstellung separat inspiziert."
+  },
+  "coverage_scope": "Die lokale Abfahrtszeit, konkrete Kursnummer und Zielrichtung wurden gegen die öffentliche Fahrtauskunft geprüft. Die offizielle EV9-Plakette wurde direkt in der dargestellten Fahrt verifiziert.",
+  "following_pass": [
+    "Die Echtzeitabfragen im Tagesverlauf auswerten.",
+    "Die direkt dargestellten Linienzeichen weiterer Ersatzkurse bei verfügbarer Auskunft prüfen."
+  ],
+  "verification": {
+    "catalog_and_evidence_mirrors_identical": true,
+    "catalog_policy_integrity_and_rollback": "passed",
+    "unit_tests_passed": 50,
+    "syntax_checks": "passed",
+    "route_lookups_per_app": 4734,
+    "lookup_mismatches": 0,
+    "whitespace_check": "passed"
+  }
+}

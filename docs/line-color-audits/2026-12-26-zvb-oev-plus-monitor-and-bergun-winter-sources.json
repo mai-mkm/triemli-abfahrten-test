@@ -1,0 +1,706 @@
+{
+  "checked_at": "2026-12-26T05:39:09+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 25571,
+  "active_review_time_seconds": null,
+  "review_baseline": "3ce865e89be01f2184149dab0712222f3ca559eb",
+  "previous_review": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Drei Abfahrten der ZVB-Linie 619 in der verlinkten öV-Plus-Anwendung mit den zugerischen Referenzlinien 601 und 634 verglichen.",
+    "Das Winterangebot von Bergün und die englische Fassung mit der älteren 591-Tabelle und einem aktuellen Aushang für den separaten Skibus verglichen."
+  ],
+  "summary": {
+    "initial_cases": 53,
+    "initial_variants": 54,
+    "variants_with_new_operator_evidence": 3,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 53,
+    "open_variants": 54,
+    "active_fallback_counts": {
+      "estimated": 41,
+      "default": 13
+    },
+    "weekly_confirmed": 294,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          "english_publication": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          "winter_service_link": "https://www.berguen-filisur.graubuenden.ch/de/winterangebot/bus-berguen-latsch-stuls",
+          "latest_linked_printed_591": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "title_sample": "#F2A800",
+            "printed_validity": [
+              "2025-12-14",
+              "2026-12-12"
+            ]
+          },
+          "seasonal_operator_comparison": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-11/Fahrplan%20Skibus%2026_27.pdf",
+            "sha256": "48e310bf1f831e5b11773d00fccf01323dee770b2bf027c65b5895334138f05f",
+            "offer": "Reka Feriendorf–Talstation Darlux",
+            "title_sample": "#4E769C",
+            "line_published_since": "2026-12-19",
+            "line_published_until": "2027-03-14"
+          },
+          "finding": "Der Winterlink des ausführenden Unternehmens führt auf das offizielle Angebot der 591. Der deutsche und englische Einstieg verlinken noch den zuletzt orange gestalteten Aushang mit Ablauf 12. Dezember. Die parallel publizierte aktuelle blaue Skibus-Tabelle gehört zur eigenständigen Verbindung Reka Feriendorf–Darlux.",
+          "conclusion": "Die Auswahl des bisherigen orange-weissen Aushangs als Schätzung bleibt für beide Varianten bestehen. Für die 591 fehlt die aktuelle Ausgabe."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          "english_publication": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          "winter_service_link": "https://www.berguen-filisur.graubuenden.ch/de/winterangebot/bus-berguen-latsch-stuls",
+          "latest_linked_printed_591": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "title_sample": "#F2A800",
+            "printed_validity": [
+              "2025-12-14",
+              "2026-12-12"
+            ]
+          },
+          "seasonal_operator_comparison": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-11/Fahrplan%20Skibus%2026_27.pdf",
+            "sha256": "48e310bf1f831e5b11773d00fccf01323dee770b2bf027c65b5895334138f05f",
+            "offer": "Reka Feriendorf–Talstation Darlux",
+            "title_sample": "#4E769C",
+            "line_published_since": "2026-12-19",
+            "line_published_until": "2027-03-14"
+          },
+          "finding": "Der Winterlink des ausführenden Unternehmens führt auf das offizielle Angebot der 591. Der deutsche und englische Einstieg verlinken noch den zuletzt orange gestalteten Aushang mit Ablauf 12. Dezember. Die parallel publizierte aktuelle blaue Skibus-Tabelle gehört zur eigenständigen Verbindung Reka Feriendorf–Darlux.",
+          "conclusion": "Die Auswahl des bisherigen orange-weissen Aushangs als Schätzung bleibt für beide Varianten bestehen. Für die 591 fehlt die aktuelle Ausgabe."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://freemonitor.oevplus.ch/monitor?showPlatform=false&stations=%5B%7B%22stationId%22%3A%228595726%22%7D%2C%7B%22stationId%22%3A%228502286%22%7D%5D"
+          },
+          "source_entrypoint": {
+            "zvb_mobile_product": "https://www.zvb.ch/fahrplan/oev-plus-app/",
+            "web_monitor": "https://www.oevplus.ch/departures/"
+          },
+          "observed_local_time": "2026-12-26T05:38:00+01:00",
+          "sampled_courses": [
+            {
+              "origin": "Unterägeri, Klinik Adelheid",
+              "course": "19700",
+              "label": "619",
+              "time": "06:18",
+              "destination": "Unterägeri, Zentrum"
+            },
+            {
+              "origin": "Unterägeri, Zentrum",
+              "course": "19702",
+              "label": "619",
+              "time": "06:33",
+              "destination": "Unterägeri, Chlösterli"
+            },
+            {
+              "origin": "Unterägeri, Zentrum",
+              "label": "619",
+              "time": "06:33",
+              "destination": "Unterägeri, Klinik Adelheid"
+            }
+          ],
+          "monitor_renderer": {
+            "background": "#FFFFFF",
+            "foreground": "#1D4050",
+            "text_class": "text-tertiary",
+            "rendered_equal_labels": [
+              "601",
+              "619",
+              "634"
+            ]
+          },
+          "known_operator_originals": {
+            "source_url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/ZVB/2027/Liniennetzplan.pdf",
+            "601": [
+              "#D10910",
+              "#FFFFFF"
+            ],
+            "634": [
+              "#005F26",
+              "#FFFFFF"
+            ]
+          },
+          "older_timetable_field": {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.619.pdf",
+            "sha256": "1a9c1c20743044a500ffcdb20f0856960580578f55983cce96b60fa50a3f175e",
+            "title": "60.619 Unterägeri Klinik Adelheid – Zentrum – Chlösterli",
+            "title_foreground": "#231F20",
+            "finding": "Der aus dem früheren Fahrplanjahr archivierte Aushang bestätigt beide Strecken und zeigt die Nummer als gewöhnlichen dunklen Drucktext."
+          },
+          "finding": "Die über ZVB verlinkte öV-Plus-Anwendung zeigt die 619 in allen drei beobachteten Abfahrten. Die auf ihr dargestellten Vergleichslinien 601 und 634 tragen dieselbe weisse Nummernfläche und dieselbe Farbe aus dem Monitor-Theme, obwohl sie im ZVB-Original andere Farben haben.",
+          "conclusion": "Die Nummerndarstellung im Monitor bestätigt den Fahrtbezug. Eine eigene Farbe für die Linie 619 ist damit weiterhin nicht belegt. Für die App gilt der weisse Rückfallwert mit schwarzer Schrift."
+        }
+      ],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-ruftaxi-calendar-and-printed-sportbus-legend.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  }
+}

@@ -1,0 +1,1195 @@
+{
+  "checked_at": "2026-12-26T04:04:58+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 19920,
+  "active_review_time_seconds": null,
+  "review_baseline": "257c5a9565f4f4f4d6b919a35c2683efd928b7e3",
+  "previous_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 53,
+    "initial_variants": 54,
+    "variants_with_new_operator_evidence": 14,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 53,
+    "open_variants": 54,
+    "active_fallback_counts": {
+      "estimated": 41,
+      "default": 13
+    },
+    "weekly_confirmed": 294,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-bielersee-27.pdf?vs=5",
+            "sha256": "2c4d358f540b55e40b7fd56fe0707329eb1ad0e22f7a01b778533d1f9ac529cc"
+          },
+          "confirming_map": {
+            "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-frienisberg-27.pdf?vs=6",
+            "sha256": "de0db82acf09b9bfbb6e0c4124240c43af7ed9216f3186c9ea2a27688cceaac2"
+          },
+          "finding": "Beide aktuellen Netzpläne beschriften Kallnach und Kerzers. Im räumlich passenden Bereich ist die Bahn eingetragen, die Verbindung des neuen Bürgerbusses und ihre Nummer 540 fehlen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://mountain-tours.ch/",
+            "sha256": "68dfd2c351516e7f4509508f5b25802f95f32bb7886c3c174f59992eacb3b92d"
+          },
+          "linked_operator_timetable": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          "advertised_service": "Postbus Bergün–Latsch–Stugls",
+          "direct_service_statement": "Privater Betrieb durch Mountain Tour Bergün GmbH im Auftrag der genannten PostAuto-Region.",
+          "finding": "Das ausführende Unternehmen bestätigt diese konkrete Strecke und verlinkt die Tourismusausgabe. Die amtliche Betreiberkennung 7078 gehört zum eigenständig geführten Busbetrieb Gemeinde Bergün. Die Aussage über einen Auftrag belegt weder dessen heutige Vertragsform noch eine PostAuto-Betriebseinheit oder eine generelle gelbe Darstellung der Linie 591."
+        },
+        {
+          "source": {
+            "url": "https://web.archive.org/web/20230531150805id_/https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2023-01/Fahrplan%20Bus%20Latsch%20Stuls%202023.pdf",
+            "sha256": "f91c8422ed9089d2873371fb7e138b1767ee45195b41cd8d2d51d0c0c321ead1"
+          },
+          "visual_observation": {
+            "page": 1,
+            "route_label": "Bus Latsch – Stuls",
+            "field": "90.591",
+            "appearance": "weisse Schrift auf blauem Titelfeld",
+            "printed_validity": "12.12.2022–11.12.2023"
+          },
+          "finding": "Die archivierte Originalausgabe zeigt den Liniennamen und das Feld 90.591 mit einem blauen Titel. Die früher geprüfte Ausgabe 2025/26 verwendet ebenfalls Blau. Die derzeit auf der Angebotsseite verlinkte spätere Ausgabe 2026 zeigt für denselben Namen Orange. Das spricht für einen Wechsel der Broschürengestaltung und lässt die aktuelle Nummernplakette offen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://mountain-tours.ch/",
+            "sha256": "68dfd2c351516e7f4509508f5b25802f95f32bb7886c3c174f59992eacb3b92d"
+          },
+          "linked_operator_timetable": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          "advertised_service": "Postbus Bergün–Latsch–Stugls",
+          "direct_service_statement": "Privater Betrieb durch Mountain Tour Bergün GmbH im Auftrag der genannten PostAuto-Region.",
+          "finding": "Das ausführende Unternehmen bestätigt diese konkrete Strecke und verlinkt die Tourismusausgabe. Die amtliche Betreiberkennung 7078 gehört zum eigenständig geführten Busbetrieb Gemeinde Bergün. Die Aussage über einen Auftrag belegt weder dessen heutige Vertragsform noch eine PostAuto-Betriebseinheit oder eine generelle gelbe Darstellung der Linie 591."
+        },
+        {
+          "source": {
+            "url": "https://web.archive.org/web/20230531150805id_/https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2023-01/Fahrplan%20Bus%20Latsch%20Stuls%202023.pdf",
+            "sha256": "f91c8422ed9089d2873371fb7e138b1767ee45195b41cd8d2d51d0c0c321ead1"
+          },
+          "visual_observation": {
+            "page": 1,
+            "route_label": "Bus Latsch – Stuls",
+            "field": "90.591",
+            "appearance": "weisse Schrift auf blauem Titelfeld",
+            "printed_validity": "12.12.2022–11.12.2023"
+          },
+          "finding": "Die archivierte Originalausgabe zeigt den Liniennamen und das Feld 90.591 mit einem blauen Titel. Die früher geprüfte Ausgabe 2025/26 verwendet ebenfalls Blau. Die derzeit auf der Angebotsseite verlinkte spätere Ausgabe 2026 zeigt für denselben Namen Orange. Das spricht für einen Wechsel der Broschürengestaltung und lässt die aktuelle Nummernplakette offen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Heiligkreuz+%28Mels%29%2C+Untergasse_I8579880~Wangs%2C+Talstation+Pizolbahn_I8513064&day=2026-12-26&time=07_41&moment=dep"
+          },
+          "observed_timetable": {
+            "date": "2026-12-26",
+            "public_label": "B 435",
+            "departure": "07:44",
+            "arrival": "07:59"
+          },
+          "visible_symbols": [
+            {
+              "name": "picto:bus-right",
+              "width_css_px": 20,
+              "fills": [
+                "#2D327D",
+                "#FFFFFF"
+              ]
+            }
+          ],
+          "finding": "Der exakte Winterkurs 51435 erscheint ab Heiligkreuz Untergasse nach Wangs Pizolbahn als übliche Busnummer. Die amtliche Grafik des regionalen Projekts mit gelben Ziffern auf dunklem Grund bleibt die bessere Grundlage für die Farbannahme."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aletsch-halbmarathon.ch/de/fuer-zuschauer/mobil-sein?action=get_file&id=54&resource_link_id=2a8",
+            "sha256": "391f9b5eda97e9f781782bb17ffe89f7841b3c4d6f5a16416062c80b368eb51c"
+          },
+          "publication_role": "Offizieller Veranstaltungsfahrplan 17./18. Juni 2023 für Extrafahrten",
+          "colours_and_scope": {
+            "Bus 1": "#0070C0",
+            "Bus 2": "#990000",
+            "headline": "#C00000"
+          },
+          "historical_photo": {
+            "url": "https://www.bahn-bus-ch.de/bahnen/alex/alex.jpg",
+            "sha256": "e118f511e8e0433f7dfd8d4619a9781581a44539ce3c06ec4ab84b0544f2665f"
+          },
+          "finding": "Der Veranstaltungsfahrplan färbt die Fahrzeiten zweier einzeln eingesetzter Fahrzeuge rot beziehungsweise blau und weist diese Zuordnung in der Legende aus. Das Foto von 2004 zeigt eine wesentlich ältere Beschriftung. Beides ist von der heute aufgenommenen pflaumenfarbenen Anzeige zu unterscheiden."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/tarifverbund-mobilis-2026-27.pdf?vs=7",
+            "sha256": "924bce35e3919d234abe010c4aac7ae747c8b01fc773900ce67f8cc160af4873"
+          },
+          "finding": "Der Zonenplan zeigt die Bahninfrastruktur um Blonay und Chamby. Schwarz bezeichnet gemäss Legende Eisenbahn allgemein. Der Museumszug T2 hat in diesem Netzplan kein eigenes Linienzeichen."
+        }
+      ],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/waadt/tarifverbund-mobilis-2026-27.pdf?vs=7",
+            "sha256": "924bce35e3919d234abe010c4aac7ae747c8b01fc773900ce67f8cc160af4873"
+          },
+          "finding": "Der Zonenplan zeichnet Vevey, Blonay und Chamby mit allgemeinen Bahnlinien. Er liefert keine spezifische Plakette T3 für den Museumszug."
+        }
+      ],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.gornergrat.ch/de/stories/geschichte-riffelalp-hoechstgelegene-trambahn-europas",
+            "sha256": "0f7623b510f98a02abd27a277486e7ff11126aad63e839758988b561815da077"
+          },
+          "sign_photo": {
+            "url": "https://images.contenthub.dev/xshiytapvw9a/168fed659625b17bcffd2c3186ce6604/Riffelalp-Ressort-Tram-nah.jpg?fm=jpg&fl=progressive&f=top&fit=fill&q=80&h=638",
+            "sha256": "eec306084f297cf88d8ad200c1490a91bdc036c3c41792a051cf6180c3d2a313"
+          },
+          "finding": "Die Gornergrat Bahn veröffentlicht ein scharfes Bild des aktuellen Riffelalp-Trams mit dunkler Seitenaufschrift auf natürlichem Holz. Das stützt die Trennung von der roten Wagenlackierung. Das Foto stellt kein nummeriertes Linienzeichen 580 oder einen definierten RGB-Wert dar."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://mountain-tours.ch/",
+            "sha256": "68dfd2c351516e7f4509508f5b25802f95f32bb7886c3c174f59992eacb3b92d"
+          },
+          "independent_destination": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-alpine",
+            "sha256": "5a0a8502f9267acc96c404fe87c3db6469767b397071e331a81cc60fd431fbf9"
+          },
+          "finding": "Das ausführende Unternehmen nennt den Verein Bus alpin und die Linie Bergün–Val Tuors (Chants) ausdrücklich. Dies bestätigt das von der regionalen Karte abgedeckte Angebot. Eine eigenständige Farbplakette für 592 ist in diesen Quellen nicht vorhanden."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.postauto.ch/-/media/postauto/fahrplan-und-netz/liniennetz/dokumente/bern/liniennetz-libero-worb-27.pdf?vs=6",
+            "sha256": "0e3fc445ef0e237d6d6437d549c381a99b98ec097d60cdf90bd5735f74340fe5"
+          },
+          "adjacent_label": "472",
+          "finding": "Der aktuelle Netzplan zeigt Moosegg, Arnisäge und Biglen mit der regulären Linie 472. Die unter eigenständiger Konzession betriebene historische Linie 272 erscheint nicht als eigene Plakette. Das Oliv der 472 wird nicht übertragen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Frauenfeld%2C+Bahnhof_I8573375~Frauenfeld%2C+Swiss+Champion_I8513101&day=2027-01-18&time=22_22&moment=dep"
+          },
+          "observed_timetable": {
+            "date": "2027-01-18",
+            "public_label": "B 820",
+            "departure": "22:25",
+            "arrival": "22:26"
+          },
+          "visible_symbols": [
+            {
+              "name": "picto:bus-right",
+              "width_css_px": 20,
+              "fills": [
+                "#2D327D",
+                "#FFFFFF"
+              ]
+            }
+          ],
+          "finding": "Die Fahrt 53900 erscheint ab Kante C mit Richtung Frauenfeld Bahnhof und bedient unterwegs Swiss Champion. Die Auskunft zeigt die Standard-Busnummer B 820 ohne besondere Plakette und ohne Anlassbezeichnung."
+        },
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/locations?query=Frauenfeld%2C+Swiss+Champion&type=station",
+            "sha256": "4e996478db6a3ffe1c70498c478d81bdf695cbba953b65ae377f275c9372d08d",
+            "routes": [
+              {
+                "name": "Frauenfeld, Swiss Champion",
+                "id": "8513101"
+              },
+              {
+                "name": "Frauenfeld",
+                "id": "8506100"
+              },
+              {
+                "name": "Frauenfeld, Auenfeld",
+                "id": "8506900"
+              },
+              {
+                "name": "Frauenfeld, Bühl",
+                "id": "8506856"
+              },
+              {
+                "name": "Frauenfeld, Juch",
+                "id": "8583340"
+              }
+            ]
+          },
+          "archived_january_checks": [
+            {
+              "url": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/2b55287c-74e9-4ec1-8c85-7b1dc949fd46/download/gtfs_fp2026_20260117.zip",
+              "snapshot": "20260117",
+              "routes_crc32": "6d74c1d0",
+              "agency": "797",
+              "advertised_line_codes": [
+                "801",
+                "802",
+                "803",
+                "804",
+                "805",
+                "811",
+                "812",
+                "813",
+                "814",
+                "815",
+                "NT"
+              ],
+              "820": []
+            },
+            {
+              "url": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/97687ed6-4d97-45df-b729-34eab53df87f/download/gtfs_fp2026_20260121.zip",
+              "snapshot": "20260121",
+              "routes_crc32": "680cfe4b",
+              "agency": "797",
+              "advertised_line_codes": [
+                "801",
+                "802",
+                "803",
+                "804",
+                "805",
+                "811",
+                "812",
+                "813",
+                "814",
+                "815",
+                "NT"
+              ],
+              "820": []
+            }
+          ],
+          "finding": "Für denselben Stadtbusbetrieb ist die Nummer 820 in den geprüften nationalen Ausgaben vom 17. und 21. Januar 2026 nicht verzeichnet. Eine regelmässige Wiederkehr desselben Angebots zum Jahresanlass lässt sich damit nicht bestätigen."
+        }
+      ],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://unterwegs.sob.ch/de/stories/fahrplan-trenogottardo",
+            "sha256": "1b0711b5387dd96edd3a1d1677584d2d5581c593002dffbe82668638956ec7c4"
+          },
+          "parallel_official_change_announcement": {
+            "url": "https://news.sbb.ch/de/01a18d12-662c-7ede-9038-01740abe96d4/sbb-fahrplan-2027-die-wichtigsten-aenderungen",
+            "sha256": "82bc0028766720529ff14b81396e175b62b7d0f3d4a3fb483cf6c31b2ab7e507"
+          },
+          "finding": "Die aktuell veröffentlichten offiziellen Seiten machen Angaben zur regulären Treno-Gottardo-Verbindung beziehungsweise zu Fahrplanänderungen. Eine Zuordnung der beiden S42-Sonderkurse vom 25. März zu diesem Angebot und der Nachweis ihres Linienzeichens bleiben offen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.ilef.ch/_docn/6372446/20251120_SRB_Sparpaket_2026_-_Kuendigung_Ruftaxi_Oberkempttal_Einstellung_des_Betriebs_per_30._Juni_2026.pdf",
+            "sha256": "9fe92f072b7209ac0b2fa53ca000ce975cc43e19d8498a04fe66c80b0d6b0b23"
+          },
+          "official_archived_feed_calendar_evidence": [
+            {
+              "source": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/c0873e88-53c5-4174-8105-deac1a535f56/download/gtfs_fp2026_20260627.zip",
+              "inventory_date": "20260627",
+              "member_crcs": {
+                "agency.txt": "f90a2dde",
+                "routes.txt": "8eca5705",
+                "trips.txt": "7a5399c8",
+                "calendar.txt": "82d0426d",
+                "calendar_dates.txt": "e972d285"
+              },
+              "relevant_routes": [
+                {
+                  "record": {
+                    "route_id": "92-E-C-j26-1",
+                    "agency_id": "773",
+                    "route_short_name": "E",
+                    "route_long_name": "",
+                    "route_desc": "B",
+                    "route_type": "700"
+                  },
+                  "trip_count": 30,
+                  "course_samples": [
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "11734",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.1.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "2693",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.10.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "10076",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.11.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "17571",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.12.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "10908",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.13.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "21269",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.14.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "18477",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.15.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Oberkempttal",
+                      "trip_short_name": "4173",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.16.j26"
+                    }
+                  ],
+                  "service_days": 122,
+                  "first_service_day": "20260105",
+                  "last_service_day": "20260630",
+                  "days_after_council_end_date": 0
+                }
+              ]
+            },
+            {
+              "source": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/ad42fa88-4f3b-4aab-b5fe-58a525b0cf99/download/gtfs_fp2026_20260711.zip",
+              "inventory_date": "20260711",
+              "member_crcs": {
+                "agency.txt": "cf34b84a",
+                "routes.txt": "91d3b651",
+                "trips.txt": "c9ab5507",
+                "calendar.txt": "d739beb1",
+                "calendar_dates.txt": "2faa0b11"
+              },
+              "relevant_routes": [
+                {
+                  "record": {
+                    "route_id": "92-E-C-j26-1",
+                    "agency_id": "773",
+                    "route_short_name": "E",
+                    "route_long_name": "",
+                    "route_desc": "B",
+                    "route_type": "700"
+                  },
+                  "trip_count": 30,
+                  "course_samples": [
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "1905",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.1.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "2697",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.10.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "19456",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.11.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "9269",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.12.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "21307",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.13.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "10933",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.14.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "18517",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.15.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Oberkempttal",
+                      "trip_short_name": "18331",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.16.j26"
+                    }
+                  ],
+                  "service_days": 122,
+                  "first_service_day": "20260105",
+                  "last_service_day": "20260630",
+                  "days_after_council_end_date": 0
+                }
+              ]
+            },
+            {
+              "source": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/68e2c930-3d2f-44ae-b600-55b009588d52/download/gtfs_fp2026_20261210.zip",
+              "inventory_date": "20261210",
+              "member_crcs": {
+                "agency.txt": "8fc5f02f",
+                "routes.txt": "1348b96d",
+                "trips.txt": "c2c6b4fc",
+                "calendar.txt": "7edaeec5",
+                "calendar_dates.txt": "2ffde6ff"
+              },
+              "relevant_routes": [
+                {
+                  "record": {
+                    "route_id": "92-E-C-j26-1",
+                    "agency_id": "773",
+                    "route_short_name": "E",
+                    "route_long_name": "",
+                    "route_desc": "B",
+                    "route_type": "700"
+                  },
+                  "trip_count": 30,
+                  "course_samples": [
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "12225",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.1.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "5778",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.10.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "16566",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.11.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "15481",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.12.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "13311",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.13.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "3574",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.14.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "2510",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.15.j26"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Oberkempttal",
+                      "trip_short_name": "24111",
+                      "service_id": "TA+bcc10",
+                      "trip_id": ".ojp-92-E-C.1.TA.16.j26"
+                    }
+                  ],
+                  "service_days": 122,
+                  "first_service_day": "20260105",
+                  "last_service_day": "20260630",
+                  "days_after_council_end_date": 0
+                },
+                {
+                  "record": {
+                    "route_id": "92-E-C-j27-1",
+                    "agency_id": "773",
+                    "route_short_name": "E",
+                    "route_long_name": "",
+                    "route_desc": "B",
+                    "route_type": "700"
+                  },
+                  "trip_count": 30,
+                  "course_samples": [
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "6609",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.1.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "670",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.10.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "5748",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.11.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "9211",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.12.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "10161",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.13.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "2339",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.14.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Bahnhof",
+                      "trip_short_name": "4883",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.15.j27"
+                    },
+                    {
+                      "trip_headsign": "Effretikon, Oberkempttal",
+                      "trip_short_name": "1389",
+                      "service_id": "TA+a1#1",
+                      "trip_id": ".ojp-92-E-C.1.TA.16.j27"
+                    }
+                  ],
+                  "service_days": 4,
+                  "first_service_day": "20261214",
+                  "last_service_day": "20261217",
+                  "days_after_council_end_date": 4
+                }
+              ]
+            }
+          ],
+          "finding": "Das frühere E-Angebot hat in den amtlichen Ausgaben vom 27. Juni, 11. Juli und 10. Dezember 2026 jeweils 122 geplante Betriebstage vom 5. Januar bis zum 30. Juni. Danach ist in der alten Kennung kein Betriebstag geplant. Die neue Route E-C des Fahrplanjahrs 2027 taucht ab 14. Dezember mit identischer Strecke und demselben Reservierungshinweis auf. Die Quellen zeigen eine Unterbrechung in der Planung. Die Grundlage und tatsächliche Bedienung der wieder aufgeführten Verbindung bleiben zu klären."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.sbb.ch/de?stops=Sargans%2C+Bahnhof_I8574614~Chur%2C+G%C3%BCrtelstrasse%2FBahnhof_I8572111&day=2027-06-21&time=01_25&moment=dep"
+          },
+          "observed_timetable": {
+            "date": "2027-06-21",
+            "public_label": "B EV1",
+            "departure": "01:28",
+            "arrival": "02:12"
+          },
+          "visible_symbols": [
+            {
+              "name": "picto:bus-right",
+              "width_css_px": 20,
+              "fills": [
+                "#2D327D",
+                "#FFFFFF"
+              ]
+            }
+          ],
+          "finding": "Die SBB zeigt die richtige Fahrt bis Chur Gürtelstrasse ab Kante K ausdrücklich als B EV1. Gleichzeitig wird eine Bahnverbindung IR35 2395 angezeigt. Die generische Busnummer dieser Auskunft bestätigt die separat belegte orange EV1-Plakette der Parallelkennung nicht."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "additional_public_regional_maps_checked": 41,
+    "new_exact_badge_already_recorded": "92-616-j27-1",
+    "austrian_s3_provider_annual_context": {
+      "url": "https://www.oebb.at/de/neuigkeiten/fahrplan-2027/vorarlberg",
+      "sha256": "9831ff068d6859a4d27863196ffa4901f61a736ce9638dc185c70d3f23954440"
+    },
+    "foreign_carrier_case_open": "92-EV-N-j27-1",
+    "foreign_carrier_finding": "Die ÖBB-Unterlage belegt den Regelverkehr der S3. Der Fahrplanwechseltext bezeichnet den Betreiber der konkreten im Schweizer Fahrplan geführten Extrabus-Fahrten im Rheintal nicht."
+  },
+  "following_pass": {
+    "documented_obstacles_by_route": {
+      "92-E-C-j27-1": "Die alte amtliche E-Variante endet nachweislich am 30. Juni 2026, entsprechend dem Stadtratsbeschluss. Der Jahresfahrplan 2027 führt ab 14. Dezember erneut genau dasselbe Ruftaxi-Angebot über Effi-Taxi. Der tatsächliche Betrieb und die aktuelle Darstellung bleiben zu klären. Die reguläre 654 fährt zur Vogelbuckstrasse.",
+      "92-820-j27-1": "Der aktuelle Schweizer GTFS und die Haltestellentafel enthalten acht Sonderfahrten vom 18. Januar 2027. Die SBB-Auskunft bestätigt Kurs 53900 über Swiss Champion und zeigt B 820 in der Standardbusdarstellung. Die beiden Ausgaben rund um den entsprechenden Januartermin 2026 führen diese Nummer nicht.",
+      "92-591-A-j27-1": "Die aktuelle Angebotsseite verlinkt die orange 90.591-Ausgabe 2026. In den älteren offiziellen Ausgaben war der Titel blau. Die ausführende Firma Mountain Tour Bergün nennt die Strecke ausdrücklich. Orange mit Weiss bleibt die Schätzung nach dem jüngsten sichtbaren Original, bis eine eindeutige aktuelle Linienplakette vorliegt.",
+      "92-591-B-j27-1": "Die aktuelle Angebotsseite verlinkt die orange 90.591-Ausgabe 2026. In den älteren offiziellen Ausgaben war der Titel blau. Die ausführende Firma Mountain Tour Bergün nennt die Strecke ausdrücklich. Orange mit Weiss bleibt die Schätzung nach dem jüngsten sichtbaren Original, bis eine eindeutige aktuelle Linienplakette vorliegt."
+    }
+  }
+}

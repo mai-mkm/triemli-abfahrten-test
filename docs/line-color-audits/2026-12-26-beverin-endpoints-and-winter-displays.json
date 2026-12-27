@@ -1,0 +1,1871 @@
+{
+  "checked_at": "2026-12-26T01:47:54+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 11696,
+  "active_review_time_seconds": null,
+  "review_baseline": "1788e76f7d3365643cda13e56798cb3950f2c65b",
+  "previous_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Die Kartenplaketten an den Endpunkten beider Beveriner Verbindungen über zwei Ausgaben verglichen.",
+    "Die offiziell publizierte neue Skibusnummer in Mels und die historische Ortsbusaufschrift in Leukerbad geprüft."
+  ],
+  "summary": {
+    "initial_cases": 70,
+    "initial_variants": 71,
+    "variants_with_new_operator_evidence": 7,
+    "new_confirmed_color_cases": 2,
+    "new_estimates": 2,
+    "open_cases": 68,
+    "open_variants": 69,
+    "active_fallback_counts": {
+      "estimated": 45,
+      "default": 24
+    },
+    "weekly_confirmed": 280,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "routes": [
+        "92-553-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "routes": [
+        "92-557-A-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "before": {
+        "line": "481",
+        "status": "default"
+      },
+      "after": {
+        "line": "481",
+        "status": "estimated",
+        "colors": [
+          "#161A1B",
+          "#79954E"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_historic_named_route_vehicle_sign",
+        "url": "https://www.bus-bild.de/1024/llb-citaro-i-ringjet-leukerbad-beim-136092.jpg",
+        "document_sha256": "a062c1b171f0d90f0c4234e25a2f1fb9876e9fc0072861b8ad447347942c6be3",
+        "operator": "855",
+        "mode": "700",
+        "line": "481",
+        "route_id": "92-481-j27-1",
+        "placement": {
+          "vehicle_text": "Ortsbus Ring-Jet",
+          "caption": "LLB Citaro I RingJet Leukerbad beim Busbahnhof, 13.04.2016.",
+          "route_display_samples": [
+            {
+              "size": [
+                201,
+                90
+              ],
+              "glyph_samples": 2056,
+              "background_samples": 4820,
+              "median_glyph": "#637D3F",
+              "median_background": "#161A1B"
+            },
+            {
+              "size": [
+                210,
+                52
+              ],
+              "glyph_samples": 1494,
+              "background_samples": 1193,
+              "median_glyph": "#5F7347",
+              "median_background": "#191C20"
+            }
+          ],
+          "chosen_ink_bright_core_sample_count": 516,
+          "vehicle_coating_separate": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.bus-bild.de/1024/llb-citaro-i-ringjet-leukerbad-beim-160229.jpg",
+            "sha256": "ec7ca199ea6d1b4cb289f4a8b2abbe683a1b6ad948c2b38bffc6dff9a74c48a8",
+            "caption": "LLB Citaro I RingJet Leukerbad beim Burgerbad, 02.03.2018."
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2019/pdf/12.481.pdf",
+            "sha256": "6c857178db198ec94badedaa1a4685faaea30f449f6ace3bf321081b9f55b12e"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2021/pdf/12.481.pdf",
+            "sha256": "b9352de2d52f9d336aabd7364188ef534a4691e47b290dbffe806f24069516d1"
+          },
+          {
+            "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+            "role": "Aktueller amtlicher Fahrplan bestätigt 12.481 sowie die fortgeführte öffentliche Bezeichnung Ortsbus Ring-Jet."
+          }
+        ],
+        "method": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-481.1.TA.144.j27",
+            "course": "48101",
+            "departure": "2026-12-26T08:20:00+01:00",
+            "station": "Leukerbad, Busterminal",
+            "destination": "Leukerbad, Obere Maressen",
+            "stops": [
+              "Leukerbad, Busterminal",
+              "Leukerbad, City",
+              "Leukerbad, Schulen",
+              "Leukerbad, Gemmi-Bahnen",
+              "Leukerbad, La Bohème",
+              "Leukerbad, Diana",
+              "Leukerbad, Obere Maressen"
+            ]
+          },
+          {
+            "trip": ".ojp-92-481.1.TA.470.j27",
+            "course": "48102",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Leukerbad, Obere Maressen",
+            "destination": "Leukerbad, Busterminal",
+            "stops": [
+              "Leukerbad, Obere Maressen",
+              "Leukerbad, Lärchenwald",
+              "Leukerbad, Torrent-Bahnen",
+              "Leukerbad, Bristol",
+              "Leukerbad, Busterminal"
+            ]
+          }
+        ]
+      }
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "before": {
+        "line": "435",
+        "status": "default"
+      },
+      "after": {
+        "line": "435",
+        "status": "estimated",
+        "colors": [
+          "#091216",
+          "#CCBB34"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_official_numbered_passenger_display_photo",
+        "url": "https://www.sarganserland-werdenberg.ch/application/files/4217/9631/1296/Neuer_Skibus_Mels_Pizolbahn.pdf",
+        "document_sha256": "1645cd24d72c7b4962585eab086c1a93851cdb01dbeb307427afb162757bad56",
+        "operator": "138",
+        "mode": "700",
+        "line": "435",
+        "route_id": "92-435-A-j27-1",
+        "placement": {
+          "page": 1,
+          "bbox_points": [
+            200.24,
+            609.9,
+            320.83,
+            638.24
+          ],
+          "caption": "435 Wangs, Pizolbahn",
+          "representative_rendered_colors": {
+            "size": [
+              484,
+              115
+            ],
+            "glyph_samples": 4975,
+            "background_samples": 32740,
+            "median_glyph": "#CCBB34",
+            "median_background": "#091216"
+          },
+          "bus_livery_separate": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.sarganserland-werdenberg.ch/medien/skibus-mels-wangs-pizolbahn-faehrt-ab-13-dezember-2026",
+            "sha256": "6b9eb9c3764d2df78ef51bd6d48a0f2271e59fdef30bf99720d16ae0ec2d82e3"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Heiligkreuz%20%28Mels%29%2C%20Untergasse",
+            "role": "Kurs und Richtung für die öffentlichen Fahrplandaten geprüft."
+          }
+        ],
+        "method": "Die Melser Mitteilung benennt die neue Winterlinie 435 von Heiligkreuz nach Wangs, Talstation Pizolbahn. Die Illustration in der Originalmitteilung zeigt die Nummer 435 gelb auf dunklem Grund. Die RGB-Werte sind aus der Illustration geschätzt. Die blau-weisse Wagenlackierung ist getrennt.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 63
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-435-A.1.TA.38.j27",
+            "course": "51435",
+            "departure": "2026-12-26T07:44:00+01:00",
+            "station": "Heiligkreuz (Mels), Untergasse",
+            "destination": "Wangs, Talstation Pizolbahn",
+            "stops": [
+              "Heiligkreuz (Mels), Untergasse",
+              "Plons (Mels), Kaserne",
+              "Mels, Bahnhof",
+              "Mels, Bahnhofstrasse",
+              "Mels, Verrucano",
+              "Mels, Huob",
+              "Wangs, Talstation Pizolbahn"
+            ]
+          },
+          {
+            "trip": ".ojp-92-435-A.1.TA.231.j27",
+            "course": "51436",
+            "departure": "2026-12-26T08:02:00+01:00",
+            "station": "Wangs, Talstation Pizolbahn",
+            "destination": "Heiligkreuz (Mels), Untergasse",
+            "stops": [
+              "Wangs, Talstation Pizolbahn",
+              "Heiligkreuz (Mels), Staatsstr.",
+              "Heiligkreuz (Mels), Untergasse"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-13",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "before": {
+        "line": "553",
+        "status": "estimated",
+        "colors": [
+          "#00A3DC",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "553",
+        "status": "official_badge",
+        "colors": [
+          "#25ACDF",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#00A3DC",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "historical_service_map_symbol",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "operator_index": {
+          "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "requested": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "sha256": "6a0539d1271b1292aa9181a2b2ea03079eea1ab39b4f23056ea4a2860faf1b52",
+          "status": 200
+        },
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "route_id": "92-553-A-j27-1",
+        "operator": "7081",
+        "mode": "700",
+        "line": "553",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 46
+        },
+        "method": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Wergenstein–Dumagns–Tguma mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert.",
+        "placement": {
+          "type": "historical_service_map_symbol",
+          "legend_crop": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              55.72,
+              605.05,
+              66.47
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 3785,
+              "#000000": 1540,
+              "#006C92": 88,
+              "#004057": 80,
+              "#002633": 60,
+              "#071F27": 49,
+              "#F9FCF6": 48
+            }
+          },
+          "section_crop": {
+            "page": 1,
+            "bbox_points": [
+              790.77,
+              353.84,
+              803.47,
+              365.57
+            ],
+            "rendered_palette_pixels": {
+              "#25ACDF": 884,
+              "#000000": 231,
+              "#FFFFFF": 137,
+              "#1E8EB8": 57,
+              "#C1C4CD": 32,
+              "#CAD8D9": 32,
+              "#D4DCDE": 32
+            }
+          },
+          "line_geometry": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              71.35,
+              607.0,
+              77.22
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 1738,
+              "#FFFFFF": 948,
+              "#F8F9F2": 95,
+              "#F9FCF5": 90,
+              "#F8F8F1": 88,
+              "#F8F9F1": 82,
+              "#43BBE5": 79
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "55303",
+            "departure": "2027-06-26T08:27:00+02:00",
+            "station": "Wergenstein, Dorf",
+            "destination": "Wergenstein, Tguma",
+            "stops": [
+              "Wergenstein, Dorf",
+              "Wergenstein, Lavanos",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Tguma"
+            ],
+            "trip": ".ojp-92-553-A.1.TA.3.j27"
+          },
+          {
+            "course": "55302",
+            "departure": "2027-06-26T08:56:00+02:00",
+            "station": "Wergenstein, Tguma",
+            "destination": "Wergenstein, Dorf",
+            "stops": [
+              "Wergenstein, Tguma",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Dorf"
+            ],
+            "trip": ".ojp-92-553-A.1.TA.9.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "before_estimate": {
+        "type": "historical_service_map_symbol",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "operator_index": {
+          "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "requested": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "sha256": "6a0539d1271b1292aa9181a2b2ea03079eea1ab39b4f23056ea4a2860faf1b52",
+          "status": 200
+        },
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "route_id": "92-553-A-j27-1",
+        "operator": "7081",
+        "mode": "700",
+        "line": "553",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 46
+        },
+        "method": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Wergenstein–Dumagns–Tguma mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert.",
+        "placement": {
+          "type": "historical_service_map_symbol",
+          "legend_crop": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              55.72,
+              605.05,
+              66.47
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 3785,
+              "#000000": 1540,
+              "#006C92": 88,
+              "#004057": 80,
+              "#002633": 60,
+              "#071F27": 49,
+              "#F9FCF6": 48
+            }
+          },
+          "section_crop": {
+            "page": 1,
+            "bbox_points": [
+              790.77,
+              353.84,
+              803.47,
+              365.57
+            ],
+            "rendered_palette_pixels": {
+              "#25ACDF": 884,
+              "#000000": 231,
+              "#FFFFFF": 137,
+              "#1E8EB8": 57,
+              "#C1C4CD": 32,
+              "#CAD8D9": 32,
+              "#D4DCDE": 32
+            }
+          },
+          "line_geometry": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              71.35,
+              607.0,
+              77.22
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 1738,
+              "#FFFFFF": 948,
+              "#F8F9F2": 95,
+              "#F9FCF5": 90,
+              "#F8F8F1": 88,
+              "#F8F9F1": 82,
+              "#43BBE5": 79
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "55303",
+            "departure": "2027-06-26T08:27:00+02:00",
+            "station": "Wergenstein, Dorf",
+            "destination": "Wergenstein, Tguma",
+            "stops": [
+              "Wergenstein, Dorf",
+              "Wergenstein, Lavanos",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Tguma"
+            ],
+            "trip": ".ojp-92-553-A.1.TA.3.j27"
+          },
+          {
+            "course": "55302",
+            "departure": "2027-06-26T08:56:00+02:00",
+            "station": "Wergenstein, Tguma",
+            "destination": "Wergenstein, Dorf",
+            "stops": [
+              "Wergenstein, Tguma",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Dorf"
+            ],
+            "trip": ".ojp-92-553-A.1.TA.9.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "after_evidence": {
+        "type": "official_route_map_stop_marker_verified_across_editions",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "operator": "7081",
+        "mode": "700",
+        "line": "553",
+        "route_id": "92-553-A-j27-1",
+        "placement": {
+          "role": "Kartenplakette an zugeordneten Routenhalten",
+          "markers": {
+            "historic": {
+              "Tguma": {
+                "page": 3,
+                "bbox_points": [
+                  40.55,
+                  198.6,
+                  47.95,
+                  206.4
+                ],
+                "colors": {
+                  "#25ACDF": 3816,
+                  "#000000": 1363,
+                  "#020A0D": 64,
+                  "#0D4053": 35,
+                  "#0E4357": 32,
+                  "#0D3D50": 30
+                }
+              },
+              "Wergenstein": {
+                "page": 3,
+                "bbox_points": [
+                  124.89999999999999,
+                  199.6,
+                  132.29999999999998,
+                  207.4
+                ],
+                "colors": {
+                  "#25ACDF": 3740,
+                  "#000000": 1372,
+                  "#020A0D": 125,
+                  "#0D4053": 35,
+                  "#0E4357": 32,
+                  "#0D3D50": 30
+                }
+              }
+            },
+            "current": {
+              "Tguma": {
+                "page": 1,
+                "bbox_points": [
+                  890.8,
+                  198.6,
+                  898.2,
+                  206.4
+                ],
+                "colors": {
+                  "#25ACDF": 3673,
+                  "#000000": 1366,
+                  "#020A0D": 64,
+                  "#0A2F3D": 62,
+                  "#0D4053": 35,
+                  "#0E4357": 32
+                }
+              },
+              "Wergenstein": {
+                "page": 1,
+                "bbox_points": [
+                  974.3,
+                  199.6,
+                  981.7,
+                  207.4
+                ],
+                "colors": {
+                  "#25ACDF": 3423,
+                  "#000000": 1490,
+                  "#020A0D": 63,
+                  "#0A2F3D": 62,
+                  "#0D4053": 35,
+                  "#0E4357": 32
+                }
+              }
+            }
+          },
+          "legend_display": {
+            "page": 1,
+            "bbox_points": [
+              596.3,
+              57.6,
+              603.7,
+              65.4
+            ],
+            "colors": {
+              "#00A3DC": 3317,
+              "#000000": 1949,
+              "#0099CF": 60,
+              "#006C92": 43,
+              "#0082B0": 39,
+              "#0077A1": 37
+            }
+          },
+          "route_geometry_same_as_background_claimed": false
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Beverin/Wanderbus-Angebot_Flyer_2023_web_Seiten.pdf",
+            "sha256": "ce54b87afb15c7a9e2f53dcd57bbeb7b34ffc4022df38739409e3b6efb0145ad"
+          },
+          {
+            "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+            "role": "Offizielle Übersicht der zugehörigen Wanderbusverbindungen."
+          }
+        ],
+        "method": "Die Karte verwendet an den Endpunkten einen schwarzen Bus auf einer hellblauen Plakette. Die Fahrpläne 2023 und 2026 verbinden Wergenstein über Dumagns mit Tguma. Dieselbe Haltefolge ist im GTFS-Fahrplan 2027 enthalten. Verwendet wird die Plakette an den tatsächlichen Linienhalten. Der allgemeine Legendenfarbton weicht leicht davon ab.",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 46
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-553-A.1.TA.3.j27",
+            "course": "55303",
+            "departure": "2027-06-26T08:27:00+02:00",
+            "station": "Wergenstein, Dorf",
+            "destination": "Wergenstein, Tguma",
+            "stops": [
+              "Wergenstein, Dorf",
+              "Wergenstein, Lavanos",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Tguma"
+            ]
+          },
+          {
+            "trip": ".ojp-92-553-A.1.TA.9.j27",
+            "course": "55302",
+            "departure": "2027-06-26T08:56:00+02:00",
+            "station": "Wergenstein, Tguma",
+            "destination": "Wergenstein, Dorf",
+            "stops": [
+              "Wergenstein, Tguma",
+              "Wergenstein, Dumagns",
+              "Wergenstein, Dorf"
+            ]
+          }
+        ]
+      }
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "before": {
+        "line": "557",
+        "status": "estimated",
+        "colors": [
+          "#00A3DC",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "557",
+        "status": "official_badge",
+        "colors": [
+          "#25ACDF",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#00A3DC",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "historical_service_map_symbol",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "operator_index": {
+          "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "requested": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "sha256": "6a0539d1271b1292aa9181a2b2ea03079eea1ab39b4f23056ea4a2860faf1b52",
+          "status": 200
+        },
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "route_id": "92-557-A-j27-1",
+        "operator": "7081",
+        "mode": "700",
+        "line": "557",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 57
+        },
+        "method": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Rofflaschlucht–Crestawald–Sufers–Lai da Vons mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert.",
+        "placement": {
+          "type": "historical_service_map_symbol",
+          "legend_crop": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              55.72,
+              605.05,
+              66.47
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 3785,
+              "#000000": 1540,
+              "#006C92": 88,
+              "#004057": 80,
+              "#002633": 60,
+              "#071F27": 49,
+              "#F9FCF6": 48
+            }
+          },
+          "section_crop": {
+            "page": 1,
+            "bbox_points": [
+              621.67,
+              408.58,
+              631.44,
+              418.35
+            ],
+            "rendered_palette_pixels": {
+              "#25ACDF": 1193,
+              "#FFFFFF": 822,
+              "#C0CDD5": 32,
+              "#C2CCD8": 28,
+              "#C5E8F6": 27,
+              "#D3EEF8": 26,
+              "#C2CEDA": 24
+            }
+          },
+          "line_geometry": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              71.35,
+              607.0,
+              77.22
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 1738,
+              "#FFFFFF": 948,
+              "#F8F9F2": 95,
+              "#F9FCF5": 90,
+              "#F8F8F1": 88,
+              "#F8F9F1": 82,
+              "#43BBE5": 79
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "departure": "2027-06-26T10:01:00+02:00",
+            "station": "Andeer, Rofflaschlucht",
+            "destination": "Sufers, Lai da Vons",
+            "stops": [
+              "Andeer, Rofflaschlucht",
+              "Sufers, Festung Crestawald",
+              "Sufers, Underem Dorf",
+              "Sufers, Dorf",
+              "Sufers, Lai da Vons"
+            ],
+            "trip": ".ojp-92-557-A.1.TA.2.j27"
+          },
+          {
+            "course": "2",
+            "departure": "2027-06-26T10:31:00+02:00",
+            "station": "Sufers, Lai da Vons",
+            "destination": "Andeer, Rofflaschlucht",
+            "stops": [
+              "Sufers, Lai da Vons",
+              "Sufers, Dorf",
+              "Sufers, Underem Dorf",
+              "Sufers, Festung Crestawald",
+              "Andeer, Rofflaschlucht"
+            ],
+            "trip": ".ojp-92-557-A.1.TA.4.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "before_estimate": {
+        "type": "historical_service_map_symbol",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "operator_index": {
+          "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "requested": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+          "sha256": "6a0539d1271b1292aa9181a2b2ea03079eea1ab39b4f23056ea4a2860faf1b52",
+          "status": 200
+        },
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "route_id": "92-557-A-j27-1",
+        "operator": "7081",
+        "mode": "700",
+        "line": "557",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 57
+        },
+        "method": "Auf dem weiterhin vom Naturpark verlinkten Flyer ist Rofflaschlucht–Crestawald–Sufers–Lai da Vons mit Kursen und demselben Linienverlauf identifizierbar. Der blaue Wanderbusmarker mit schwarzem Buszeichen und der zugehörige blaue Streckenstrich geben einen begründeten App-Schätzwert.",
+        "placement": {
+          "type": "historical_service_map_symbol",
+          "legend_crop": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              55.72,
+              605.05,
+              66.47
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 3785,
+              "#000000": 1540,
+              "#006C92": 88,
+              "#004057": 80,
+              "#002633": 60,
+              "#071F27": 49,
+              "#F9FCF6": 48
+            }
+          },
+          "section_crop": {
+            "page": 1,
+            "bbox_points": [
+              621.67,
+              408.58,
+              631.44,
+              418.35
+            ],
+            "rendered_palette_pixels": {
+              "#25ACDF": 1193,
+              "#FFFFFF": 822,
+              "#C0CDD5": 32,
+              "#C2CCD8": 28,
+              "#C5E8F6": 27,
+              "#D3EEF8": 26,
+              "#C2CEDA": 24
+            }
+          },
+          "line_geometry": {
+            "page": 1,
+            "bbox_points": [
+              595.27,
+              71.35,
+              607.0,
+              77.22
+            ],
+            "rendered_palette_pixels": {
+              "#00A3DC": 1738,
+              "#FFFFFF": 948,
+              "#F8F9F2": 95,
+              "#F9FCF5": 90,
+              "#F8F8F1": 88,
+              "#F8F9F1": 82,
+              "#43BBE5": 79
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "departure": "2027-06-26T10:01:00+02:00",
+            "station": "Andeer, Rofflaschlucht",
+            "destination": "Sufers, Lai da Vons",
+            "stops": [
+              "Andeer, Rofflaschlucht",
+              "Sufers, Festung Crestawald",
+              "Sufers, Underem Dorf",
+              "Sufers, Dorf",
+              "Sufers, Lai da Vons"
+            ],
+            "trip": ".ojp-92-557-A.1.TA.2.j27"
+          },
+          {
+            "course": "2",
+            "departure": "2027-06-26T10:31:00+02:00",
+            "station": "Sufers, Lai da Vons",
+            "destination": "Andeer, Rofflaschlucht",
+            "stops": [
+              "Sufers, Lai da Vons",
+              "Sufers, Dorf",
+              "Sufers, Underem Dorf",
+              "Sufers, Festung Crestawald",
+              "Andeer, Rofflaschlucht"
+            ],
+            "trip": ".ojp-92-557-A.1.TA.4.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "after_evidence": {
+        "type": "official_route_map_stop_marker_verified_across_editions",
+        "url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+        "document_sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+        "operator": "7081",
+        "mode": "700",
+        "line": "557",
+        "route_id": "92-557-A-j27-1",
+        "placement": {
+          "role": "Kartenplakette an zugeordneten Routenhalten",
+          "markers": {
+            "historic": {
+              "Sufers": {
+                "page": 3,
+                "bbox_points": [
+                  46.8,
+                  342.6,
+                  54.2,
+                  350.4
+                ],
+                "colors": {
+                  "#25ACDF": 3754,
+                  "#000000": 1420,
+                  "#0A303E": 60,
+                  "#0D4053": 35,
+                  "#0E4357": 32,
+                  "#0D3D50": 30
+                }
+              },
+              "Lai da Vons": {
+                "page": 3,
+                "bbox_points": [
+                  84.89999999999999,
+                  306.70000000000005,
+                  92.3,
+                  314.5
+                ],
+                "colors": {
+                  "#25ACDF": 3956,
+                  "#000000": 1296,
+                  "#020A0D": 64,
+                  "#0D4053": 35,
+                  "#0E4357": 32,
+                  "#0D3D50": 30
+                }
+              }
+            },
+            "current": {
+              "Sufers": {
+                "page": 1,
+                "bbox_points": [
+                  909.8,
+                  342.1,
+                  917.2,
+                  349.9
+                ],
+                "colors": {
+                  "#25ACDF": 3497,
+                  "#000000": 1492,
+                  "#020A0D": 63,
+                  "#0A2F3D": 62,
+                  "#FFFFFF": 46,
+                  "#0D4053": 35
+                }
+              },
+              "Lai da Vons": {
+                "page": 1,
+                "bbox_points": [
+                  934.3,
+                  306.6,
+                  941.7,
+                  314.4
+                ],
+                "colors": {
+                  "#25ACDF": 3299,
+                  "#000000": 1490,
+                  "#FFFFFF": 136,
+                  "#0A2F3D": 62,
+                  "#020A0D": 61,
+                  "#0D4053": 35
+                }
+              }
+            }
+          },
+          "legend_display": {
+            "page": 1,
+            "bbox_points": [
+              596.3,
+              57.6,
+              603.7,
+              65.4
+            ],
+            "colors": {
+              "#00A3DC": 3317,
+              "#000000": 1949,
+              "#0099CF": 60,
+              "#006C92": 43,
+              "#0082B0": 39,
+              "#0077A1": 37
+            }
+          },
+          "route_geometry_same_as_background_claimed": false
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Beverin/Wanderbus-Angebot_Flyer_2023_web_Seiten.pdf",
+            "sha256": "ce54b87afb15c7a9e2f53dcd57bbeb7b34ffc4022df38739409e3b6efb0145ad"
+          },
+          {
+            "url": "https://www.naturpark-beverin.ch/de/projekte/energie-mobilitaet/wanderbus-angebote",
+            "role": "Offizielle Übersicht der zugehörigen Wanderbusverbindungen."
+          }
+        ],
+        "method": "Die Karte verwendet an den Endpunkten einen schwarzen Bus auf einer hellblauen Plakette. Die Ausgabe 2023 zeigt die beiden Teilstrecken ab Rofflaschlucht und zum Lai da Vons. Die Ausgabe 2026 verbindet sie ausdrücklich in einem Fahrplan, passend zur durchgehenden GTFS-Linie 557 für 2027. Verwendet wird die Plakette an den tatsächlichen Linienhalten. Der allgemeine Legendenfarbton weicht leicht davon ab.",
+        "service_days": {
+          "first": "20270626",
+          "last": "20271017",
+          "active_days": 57
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-557-A.1.TA.2.j27",
+            "course": "1",
+            "departure": "2027-06-26T10:01:00+02:00",
+            "station": "Andeer, Rofflaschlucht",
+            "destination": "Sufers, Lai da Vons",
+            "stops": [
+              "Andeer, Rofflaschlucht",
+              "Sufers, Festung Crestawald",
+              "Sufers, Underem Dorf",
+              "Sufers, Dorf",
+              "Sufers, Lai da Vons"
+            ]
+          },
+          {
+            "trip": ".ojp-92-557-A.1.TA.4.j27",
+            "course": "2",
+            "departure": "2027-06-26T10:31:00+02:00",
+            "station": "Sufers, Lai da Vons",
+            "destination": "Andeer, Rofflaschlucht",
+            "stops": [
+              "Sufers, Lai da Vons",
+              "Sufers, Dorf",
+              "Sufers, Underem Dorf",
+              "Sufers, Festung Crestawald",
+              "Andeer, Rofflaschlucht"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung."
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.valdebagnes.ch/mobilite/48620",
+          "sha256": "3d39cd418c3b1926b0b0372c89b3922ac48c136b62f49be53ab7e35ed9730956",
+          "verified_public_departure_examples": [
+            {
+              "route_id": "92-258-A-j27-1",
+              "course": "25801",
+              "scheduled_departure": "2026-12-26T00:45:00+01:00",
+              "source": "https://transport.opendata.ch/v1/stationboard?station=Verbier%2C+station+poste&datetime=2026-12-26+00%3A42&limit=32",
+              "checked_at": "2026-12-26T00:38:00+01:00",
+              "sha256": "140026f7db6c49249ae38dc5245c7cb613f1c3586899b8f529c910e0c23bf2b0",
+              "matching_course": [
+                {
+                  "course_name": "025801",
+                  "number": "258",
+                  "category": "B",
+                  "operator": "TMR Auto",
+                  "destination": "Lourtier, village",
+                  "departure": "2026-12-26T00:45:00+0100",
+                  "real_time_departure": null
+                }
+              ]
+            },
+            {
+              "route_id": "92-258-A-j27-1",
+              "course": "25802",
+              "scheduled_departure": "2026-12-26T01:45:00+01:00",
+              "source": "https://transport.opendata.ch/v1/stationboard?station=Le+Ch%C3%A2ble+VS%2C+gare&datetime=2026-12-26+01%3A42&limit=32",
+              "checked_at": "2026-12-26T01:38:00+01:00",
+              "sha256": "d2bc076c7a6a7e336b0ee24165ce0ab465f7618a31a298e07d10a26328494a35",
+              "matching_course": [
+                {
+                  "course_name": "025802",
+                  "number": "258",
+                  "category": "B",
+                  "operator": "TMR Auto",
+                  "destination": "Verbier, station poste",
+                  "departure": "2026-12-26T01:45:00+0100",
+                  "real_time_departure": null
+                }
+              ]
+            }
+          ],
+          "finding": "Die Gemeinde veröffentlicht Mobilitätsunterlagen mit eigenständiger Bezeichnung Lunabus. Beide heutigen Fahrtbeispiele von Linie 258 stimmen mit den amtlichen Kursen überein. Die bestehenden geschätzten Farben stammen aus dem beschrifteten Angebot im Winterflyer."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Melser Mitteilung benennt die neue Winterlinie 435 von Heiligkreuz nach Wangs, Talstation Pizolbahn. Die Illustration in der Originalmitteilung zeigt die Nummer 435 gelb auf dunklem Grund. Die RGB-Werte sind aus der Illustration geschätzt. Die blau-weisse Wagenlackierung ist getrennt."
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.616.pdf",
+          "sha256": "c8717e0067d836822db700f2aca895ddf0931d7829a29c39d1e2d0851fd19166",
+          "fare_leaf": {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Gantrisch/Tarife_2026_Natur-___Sportbus_Gantrisch.pdf",
+            "sha256": "156c1654a77489b000b1b278a62466cac3d8d1709eebb86aa6c9059e9bda6586"
+          },
+          "owner_article": {
+            "url": "https://www.gantrisch.ch/naturpark-blog/natur-sportbus/",
+            "sha256": "d0ee64db3a413613752492b53e46768423b8aa1d984f9d43625ea5670c6cf5c5"
+          },
+          "finding": "Das Feld 30.616 ordnet das Angebot dem Förderverein Region Gantrisch zu. Abfahrt und Rückfahrt 09:13/10:00 passen. Die gelben Busbilder der Partnerkommunikation zeigen den Naturpark-Poschi, aber keine nachweisliche Fahrt der 616. Die 323 ist separat als PostAuto geführt. Die für das Gruppenangebot angegebene PostAuto-Reservation belegt für sich allein die ausführende Betriebsgesellschaft von 616 nicht."
+        }
+      ],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+          "sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210",
+          "publication_index": {
+            "url": "https://www.oberems.ch/tourismus/anreise-fahrplaene",
+            "sha256": "9d27e42bbca557a77202ca966e7f45e541b0c708882e3ec371c8580ad57a3c8a"
+          },
+          "finding": "Die Gemeinde verlinkt den Fahrplan zum Bus Oberems–Gruben für 2027. Die Zeilen 08:10 und 08:35 passen zu den aktuellen Fahrten. Die schwarze Linienbezeichnung steht auf Weiss. Das rote LTUO-Logo gilt für das Unternehmen. Das separate Blatt zur Einstellung der Luftseilbahn behandelt einen anderen Verkehr."
+        }
+      ],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die Karte verwendet an den Endpunkten einen schwarzen Bus auf einer hellblauen Plakette. Die Fahrpläne 2023 und 2026 verbinden Wergenstein über Dumagns mit Tguma. Dieselbe Haltefolge ist im GTFS-Fahrplan 2027 enthalten. Verwendet wird die Plakette an den tatsächlichen Linienhalten. Der allgemeine Legendenfarbton weicht leicht davon ab."
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die Karte verwendet an den Endpunkten einen schwarzen Bus auf einer hellblauen Plakette. Die Ausgabe 2023 zeigt die beiden Teilstrecken ab Rofflaschlucht und zum Lai da Vons. Die Ausgabe 2026 verbindet sie ausdrücklich in einem Fahrplan, passend zur durchgehenden GTFS-Linie 557 für 2027. Verwendet wird die Plakette an den tatsächlichen Linienhalten. Der allgemeine Legendenfarbton weicht leicht davon ab."
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": "Offizielle Kartensymbole direkt an den belegten Linienhalten, historische Belege sowie Nummern- und Ortsbusanzeigen an Fahrzeugen.",
+  "following_pass": [
+    "Gültige Winterdarstellungen vor Fahrtbeginn mit den konkreten Abfahrten abgleichen.",
+    "Offizielle aktualisierte Saison- und Sonderfahrpläne für die verbleibenden Lücken prüfen."
+  ],
+  "validation": {
+    "npm_test": "8/8",
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "catalog_and_evidence_match_byte_for_byte": true
+  }
+}

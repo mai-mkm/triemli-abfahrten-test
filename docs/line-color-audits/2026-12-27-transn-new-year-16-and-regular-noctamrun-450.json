@@ -1,0 +1,496 @@
+{
+  "checked_at": "2026-12-27T08:29:17+01:00",
+  "scope": "Öffentliche Silvester-Unterlagen und aktuelle offizielle Netz- und Haltestellenpläne abgeglichen.",
+  "target_route": "92-16-H-j27-1",
+  "target_operator_id": "792",
+  "target_line": "16",
+  "current_exact_dated_itinerary_reference": "docs/line-color-audits/2026-12-26-transn-line16-dated-original-signs.json",
+  "event_timing_sources": {
+    "venue": {
+      "source": "https://case-a-chocs.ch/event/nouvel+an+20262027+2026-12-31/",
+      "status": 200,
+      "sha256": "10e7cf723c1af003748f18f4755f46b76df4217bbcc7a23b933d87d7927ee15c",
+      "title": ""
+    },
+    "city_event": {
+      "source": "https://www.neuchatelville.ch/sortir-et-decouvrir/agenda/detail/nouvel-an-2026-2027-55048/41001",
+      "status": 200,
+      "sha256": "a3972903ac64b12305a2f0753999be1cb20013e311920571efd333c4f46ff027",
+      "title": "Ville de Neuchâtel: Détail"
+    },
+    "city_night_transport": {
+      "source": "https://www.neuchatelville.ch/sortir-et-decouvrir/transport-et-deplacement/noctambus",
+      "status": 200,
+      "sha256": "3cf2285be7d76b8867d6944cf91130d41995749f2dfac2aeebc4d81c66f88906",
+      "title": "Ville de Neuchâtel: Noctambus"
+    }
+  },
+  "official_plan_index": {
+    "source": "https://www.transn.ch/plans",
+    "resolved_source": "https://www.transn.ch/plans",
+    "sha256": "ae64b9fd7d44c3fc3c512cbf8faabc393569ff3842d1cb4f7d437c34a87db62a",
+    "checked_at": "2026-12-27T07:25:16.020336+00:00"
+  },
+  "native_network_plan_sources": [
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Gare-CDF_2027.pdf",
+      "status": 200,
+      "sha256": "ef24411e142018119ffa0fa70d61e969e625c47d28b2e73f7c438475606cdc5e",
+      "bytes": 2063250,
+      "exact_number_16_native_occurrences": 0,
+      "exact_number_450_native_occurrences": 2
+    },
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Gare_centre_ville_LL_2026.pdf",
+      "status": 200,
+      "sha256": "5e65064d708d8ccd0a08b42a1ca533dff0e013e434a659ca7885087f0966757c",
+      "bytes": 1185142,
+      "exact_number_16_native_occurrences": 0,
+      "exact_number_450_native_occurrences": 2
+    },
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Place-Pury_2027.pdf",
+      "status": 200,
+      "sha256": "56799b24341a0bd5be88feb59b0d06539c034c1bd6871b53bd0602e2059408a0",
+      "bytes": 2333349,
+      "exact_number_16_native_occurrences": 0,
+      "exact_number_450_native_occurrences": 1
+    },
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/connexions_nuit_2027.pdf",
+      "status": 200,
+      "sha256": "fb20f3e39c778fdf88d1b294767a0a43f5ff725c35e09926a0f443c9eb810ed4",
+      "bytes": 731161,
+      "exact_number_16_native_occurrences": 0,
+      "exact_number_450_native_occurrences": 4
+    },
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/plan_reseau_2027.pdf",
+      "status": 200,
+      "sha256": "a5f80b4120088e8a233f231ec087ed6158200bfec3002675da9392d6eac2eabd",
+      "bytes": 181055,
+      "exact_number_16_native_occurrences": 0,
+      "exact_number_450_native_occurrences": 0
+    }
+  ],
+  "rendered_450_comparison": [
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Gare-CDF_2027.pdf",
+      "sha256": "ef24411e142018119ffa0fa70d61e969e625c47d28b2e73f7c438475606cdc5e",
+      "samples": [
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            827.02,
+            400.42,
+            847.31,
+            416.06
+          ],
+          "neighboring_labels_if_number": [
+            "450",
+            "Le",
+            "Locle,",
+            "Technicum"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#4A96D2": 1647,
+            "#FFFFFF": 889,
+            "#84AFDE": 31,
+            "#5E9ED6": 24,
+            "#9EBEE5": 11,
+            "#9BBCE4": 11,
+            "#B1CAEB": 10,
+            "#7BABDC": 10
+          }
+        },
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            827.02,
+            424.68,
+            847.31,
+            440.32
+          ],
+          "neighboring_labels_if_number": [
+            "450",
+            "Neuchâtel,",
+            "gare",
+            "sud"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#4A96D2": 1588,
+            "#FFFFFF": 889,
+            "#84AFDE": 31,
+            "#5E9ED6": 24,
+            "#9EBEE5": 11,
+            "#9BBCE4": 11,
+            "#B1CAEB": 10,
+            "#7BABDC": 10
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/Plan-de-connexion_Place-Pury_2027.pdf",
+      "sha256": "56799b24341a0bd5be88feb59b0d06539c034c1bd6871b53bd0602e2059408a0",
+      "samples": [
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            812.33,
+            730.29,
+            832.63,
+            745.93
+          ],
+          "neighboring_labels_if_number": [
+            "450",
+            "NoctamRUN",
+            "La",
+            "Ch.-de-Fonds,"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#4A96D2": 1685,
+            "#FFFFFF": 893,
+            "#84AFDE": 31,
+            "#5E9ED6": 24,
+            "#9EBEE5": 11,
+            "#9BBCE4": 11,
+            "#B1CAEB": 10,
+            "#7BABDC": 10
+          }
+        }
+      ]
+    },
+    {
+      "source": "https://www.transn.ch/fileadmin/transn/pdf/Plans/connexions_nuit_2027.pdf",
+      "sha256": "fb20f3e39c778fdf88d1b294767a0a43f5ff725c35e09926a0f443c9eb810ed4",
+      "samples": [
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            421.42,
+            271.22,
+            434.49,
+            281.81
+          ],
+          "neighboring_labels_if_number": [
+            "450"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#25A9E1": 833,
+            "#FFFFFF": 191,
+            "#7DCBED": 18,
+            "#99D7F1": 11,
+            "#EBF7FC": 9,
+            "#B8E3F5": 9,
+            "#A3DBF2": 6,
+            "#D6EFF9": 5
+          }
+        },
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            699.91,
+            738.31,
+            712.99,
+            748.9
+          ],
+          "neighboring_labels_if_number": [
+            "151",
+            "152",
+            "153",
+            "154",
+            "155",
+            "450"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#25A9E1": 840,
+            "#FFFFFF": 192,
+            "#EBF7FC": 26,
+            "#2BABE1": 12,
+            "#F9FCFE": 8,
+            "#B8E3F5": 8,
+            "#A3DBF2": 6,
+            "#D6EFF9": 6
+          }
+        },
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            621.21,
+            151.74,
+            634.29,
+            162.33
+          ],
+          "neighboring_labels_if_number": [
+            "N22",
+            "156",
+            "450"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#25A9E1": 808,
+            "#FFFFFF": 189,
+            "#EBF7FC": 27,
+            "#2BABE1": 12,
+            "#B8E3F5": 10,
+            "#F9FCFE": 7,
+            "#A3DBF2": 6,
+            "#D6EFF9": 6
+          }
+        },
+        {
+          "text": "450",
+          "foreground": "#FFFFFF",
+          "rect_points": [
+            232.13,
+            779.66,
+            245.21,
+            790.25
+          ],
+          "neighboring_labels_if_number": [
+            "450",
+            "151",
+            "152",
+            "153",
+            "154",
+            "155"
+          ],
+          "page": 1,
+          "raster_colors_3x": {
+            "#25A9E1": 838,
+            "#FFFFFF": 189,
+            "#EBF7FC": 25,
+            "#2BABE1": 11,
+            "#B8E3F5": 10,
+            "#A3DBF2": 6,
+            "#D6EFF9": 6,
+            "#F9FCFE": 5
+          }
+        }
+      ]
+    }
+  ],
+  "timetable_control_sources": [
+    {
+      "name": "16-direct",
+      "source": "https://www.transn.ch/16/",
+      "error": "HTTP Error 404: Not Found",
+      "selected_service_statements": []
+    },
+    {
+      "name": "450-overview",
+      "source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-450-complet.pdf?1795621957",
+      "effective_source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-450-complet.pdf?1795621957",
+      "status": 200,
+      "sha256": "37e4a1f714685bb06f0fde90a3071e5092a0bd3e31e51ef943ee8d40dcc64f7c",
+      "selected_service_statements": [
+        "Nuits Vendredi et Samedi",
+        "Lors du week-end des Promotions du Locle, les 02-03.07, la ligne 450 circulera qu’entre"
+      ]
+    },
+    {
+      "name": "450-pury",
+      "source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-Neuchatel__Place_Pury-450-4261-1.pdf?1795621957",
+      "effective_source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-Neuchatel__Place_Pury-450-4261-1.pdf?1795621957",
+      "status": 200,
+      "sha256": "6876464bf20d95b5e144af02ba6a67bd5ff16ece1b1325871ea84f82e8d65d61",
+      "selected_service_statements": [
+        "Nuits Vendredi et Samedi",
+        "Lors du week-end des Promotions du Locle, les 02-03.07, la ligne 450 circulera qu’entre"
+      ]
+    },
+    {
+      "name": "450-case-à-chocs",
+      "source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-Neuchatel__Case_a_Chocs-450-99972-1.pdf?1795621957",
+      "effective_source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-Neuchatel__Case_a_Chocs-450-99972-1.pdf?1795621957",
+      "status": 200,
+      "sha256": "d6ccd8203ffe7131acdb537ed4408b8bdd4abd440433b8b619a78b742f8b7165",
+      "selected_service_statements": [
+        "Nuits Vendredi et Samedi",
+        "Lors du week-end des Promotions du Locle, les 02-03.07, la ligne 450 circulera qu’entre"
+      ]
+    },
+    {
+      "name": "450-morgarten",
+      "source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-La_Chaux-de-Fonds__Morgarten-450-23-2.pdf?1795621956",
+      "effective_source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-La_Chaux-de-Fonds__Morgarten-450-23-2.pdf?1795621956",
+      "status": 200,
+      "sha256": "8a3aaa061f801ffc5d9dd4f9c898b36e4d67fa3ff78776a62e5ad93f40734aa7",
+      "selected_service_statements": [
+        "Nuits Vendredi et Samedi",
+        "Lors du week-end des Promotions du Locle, les 02-03.07, la ligne 450 circulera qu’entre"
+      ]
+    }
+  ],
+  "printed_minute_value_16_control": {
+    "source": "https://www.transn.ch/fileadmin/transn/horaire_2027/450/transN-VDR-450-complet.pdf?1795621957",
+    "sha256": "37e4a1f714685bb06f0fde90a3071e5092a0bd3e31e51ef943ee8d40dcc64f7c",
+    "checked_at": "2026-12-27T07:23:09.737610+00:00",
+    "measurements": [
+      {
+        "page": 1,
+        "text": "450",
+        "foreground": "#231F20",
+        "size_pt": 45.0,
+        "bounds_pt": [
+          86.4,
+          43.24,
+          161.46,
+          96.34
+        ],
+        "horizontal_row_same_page": [
+          "450"
+        ],
+        "rendered_RGB": {
+          "#FFFFFF": 11210,
+          "#221F1F": 4050,
+          "#7A7878": 61,
+          "#494747": 54,
+          "#979696": 40,
+          "#2A2727": 38
+        }
+      },
+      {
+        "page": 1,
+        "text": "16",
+        "foreground": "#231F20",
+        "size_pt": 8.0,
+        "bounds_pt": [
+          218.38,
+          225.66,
+          227.27,
+          235.1
+        ],
+        "horizontal_row_same_page": [
+          "4",
+          "6",
+          "16",
+          "28",
+          "32",
+          "36",
+          "38",
+          "40",
+          "44",
+          "46",
+          "49",
+          "50",
+          "52",
+          "57",
+          "min"
+        ],
+        "rendered_RGB": {
+          "#FFFFFF": 255,
+          "#221F1F": 37,
+          "#C5C4C4": 11,
+          "#232020": 8,
+          "#FEFEFE": 3,
+          "#D9D9D9": 2
+        }
+      },
+      {
+        "page": 4,
+        "text": "450",
+        "foreground": "#231F20",
+        "size_pt": 45.0,
+        "bounds_pt": [
+          86.4,
+          43.24,
+          161.46,
+          96.34
+        ],
+        "horizontal_row_same_page": [
+          "450"
+        ],
+        "rendered_RGB": {
+          "#FFFFFF": 11210,
+          "#221F1F": 4050,
+          "#7A7878": 61,
+          "#494747": 54,
+          "#979696": 40,
+          "#2A2727": 38
+        }
+      },
+      {
+        "page": 4,
+        "text": "16",
+        "foreground": "#231F20",
+        "size_pt": 8.0,
+        "bounds_pt": [
+          309.58,
+          225.66,
+          318.47,
+          235.1
+        ],
+        "horizontal_row_same_page": [
+          "12",
+          "16",
+          "20",
+          "22",
+          "24",
+          "28",
+          "30",
+          "33",
+          "34",
+          "36",
+          "41",
+          "min"
+        ],
+        "rendered_RGB": {
+          "#FFFFFF": 231,
+          "#221F1F": 35,
+          "#545151": 11,
+          "#949393": 8,
+          "#D7D6D6": 3,
+          "#FEFEFE": 3
+        }
+      }
+    ]
+  },
+  "official_sitemap_comparison": {
+    "checked_at": "2026-12-27T07:24:17.465390+00:00",
+    "sources": {
+      "pages": {
+        "source": "https://www.transn.ch/?sitemap=pages&type=1533906435&cHash=d90d1b7efcca109f1622f74f4980547a",
+        "sha256": "c36b847c52e9aa95eda9ecf2b4a6abd3705947624a912a6a4c244d7f51de014d",
+        "index_rows": 295,
+        "relevant": [],
+        "latest_two": [
+          {
+            "source": "https://www.transn.ch/plans",
+            "lastmod": "2026-12-16T16:52:24+01:00"
+          },
+          {
+            "source": "https://www.transn.ch/voyageurs/contact/canaux-de-vente",
+            "lastmod": "2026-12-12T21:13:17+01:00"
+          }
+        ]
+      },
+      "news": {
+        "source": "https://www.transn.ch/?sitemap=news&type=1533906435&cHash=f479394c9c1abb1fb57eb9e72a6de5d7",
+        "sha256": "abd23b97d78c0382ebef5b57ffe54ba94663a8ad8a2aefb7dff60de567918c64",
+        "index_rows": 0,
+        "relevant": [],
+        "latest_two": []
+      }
+    }
+  },
+  "finding": "Der Nachtlinienplan 2027 zeigt beim NoctamRUN 450 eine blaue Plakette mit weisser Schrift. Der Place-Pury-Aushang zeigt ebenfalls 450 in Blau und Weiss. Im regulären 450-Fahrplan bezeichnet die kleine 16 eine Laufzeit in Minuten. Die dokumentierten 450-Kurse sind für Freitagnacht und Samstagnacht angesetzt. Der Silvester-Sonderfahrplan 16 für die Nacht Donnerstag auf Freitag bleibt ein eigener Belegfall. Das Veranstaltungsprogramm bestätigt den Anlass an einem bedienten Ort. Eigene Farben oder eine eigene Nummernplakette 16 sind dort nicht publiziert.",
+  "retained_estimated_palette": [
+    "#7BB600",
+    "#FFFFFF"
+  ],
+  "next_evidence": "Kurz vor der Silvesternacht einen neuen Betreiberhinweis oder einen Sonderaushang mit Nummer 16 prüfen.",
+  "new_confirmed_palettes": 0
+}

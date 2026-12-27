@@ -1,0 +1,137 @@
+{
+  "checked_at": "2026-12-26T18:42:41.143Z",
+  "baseline_review_commit": "974c1a53bc8323bad74dadd637dc603f29831578",
+  "scope": "Drei Fahrgastangebote im Sommerfahrplan 2027 und historische Beschreibung der Erschliessung von La Foppa.",
+  "official_national_dataset": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020",
+  "public_timetable": "https://www.sbb.ch/de",
+  "checked_course_count": 4,
+  "current_timetable_samples": [
+    {
+      "route": "92-584-A-j27-1",
+      "course": "1",
+      "line": "584",
+      "from": "Savognin, posta",
+      "to": "Salouf, Cre digl Lai",
+      "departure": "2027-05-15T14:24:00+02:00",
+      "arrival": "2027-05-15T14:52:00+02:00",
+      "public_fare_information_product": "B 584 1",
+      "source": "https://www.sbb.ch/de?stops=Savognin%2C+posta_I8509874~Salouf%2C+Cre+digl+Lai_I8512688&day=2027-05-15&time=14_21&moment=dep",
+      "transport_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route": "92-586-A-j27-1",
+      "course": "1",
+      "line": "586",
+      "from": "Mulegns, vischnanca",
+      "to": "Mulegns, Tga Val Faller",
+      "departure": "2027-05-22T09:00:00+02:00",
+      "arrival": "2027-05-22T09:15:00+02:00",
+      "public_fare_information_product": "B 586 1",
+      "source": "https://www.sbb.ch/de?stops=Mulegns%2C+vischnanca_I8509797~Mulegns%2C+Tga+Val+Faller_I8512691&day=2027-05-22&time=08_57&moment=dep",
+      "transport_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route": "92-599-A-j27-1",
+      "course": "1",
+      "line": "599",
+      "from": "Bivio, posta",
+      "to": "Bivio, La Foppa Septimer",
+      "departure": "2027-05-22T08:05:00+02:00",
+      "arrival": "2027-05-22T08:20:00+02:00",
+      "public_fare_information_product": "B 599 1",
+      "source": "https://www.sbb.ch/de?stops=Bivio%2C+posta_I8509755~Bivio%2C+La+Foppa+Septimer_I8512692&day=2027-05-22&time=08_02&moment=dep",
+      "transport_icons": [
+        "picto:bus-right"
+      ]
+    },
+    {
+      "route": "92-599-A-j27-1",
+      "course": "2",
+      "line": "599",
+      "from": "Bivio, La Foppa Septimer",
+      "to": "Bivio, posta",
+      "departure": "2027-05-22T08:20:00+02:00",
+      "arrival": "2027-05-22T08:35:00+02:00",
+      "public_fare_information_product": "B 599 2",
+      "source": "https://www.sbb.ch/de?stops=Bivio%2C+La+Foppa+Septimer_I8512692~Bivio%2C+posta_I8509755&day=2027-05-22&time=08_17&moment=dep",
+      "transport_icons": [
+        "picto:bus-right"
+      ]
+    }
+  ],
+  "archived_primary_sources": [
+    {
+      "source": "https://web.archive.org/web/20260906000701id_/https://www.valsurses.ch/de/ausflugsziele/grillstelle-la-foppa",
+      "original": "https://www.valsurses.ch/de/ausflugsziele/grillstelle-la-foppa",
+      "index_digest": "4ZINEXUR2SYAMY3C6FDHT5MCQXBIBSOE",
+      "capture_time": "20260906000701",
+      "http_status": 200,
+      "sha256": "fb721296ce955b5673f5904de50faaeb34ba39a68857e630de96c585ca1f3e62",
+      "verified_archive": true,
+      "title": "Grillstelle La Foppa | Savognin",
+      "native_access_lines": [
+        "Grillstelle La Foppa",
+        "Mit dem PostAuto oder dem Zug von Chur nach Tiefencastel. Von dort mit dem Bus nach Bivio.",
+        "Von der Autobahn die Ausfahrt Thusis Süd nehmen und weiter Richtung St. Moritz bis Bivio fahren.",
+        "7457 Bivio",
+        "Verantwortlich für diesen Inhalt Tourismus Val Surses Savognin Bivio AG."
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20220615023359id_/https://surses.ch/uploads/files/220607_info-veranstaltung_septimerhuette_bivio_def.pdf",
+      "original": "https://surses.ch/uploads/files/220607_info-veranstaltung_septimerhuette_bivio_def.pdf",
+      "index_digest": "3ZLYEVE7PU26X5JIBJCFHAG32BTZ6377",
+      "capture_time": "20220615023359",
+      "http_status": 200,
+      "sha256": "82483be41c3e20c5cfd578e2b2ba5234da40ecab1bfb40bd476fb6d0d07fc784",
+      "verified_archive": true,
+      "pages": 1,
+      "native_access_lines": [
+        {
+          "page": 1,
+          "text": "Septimerhütte"
+        },
+        {
+          "page": 1,
+          "text": "Bivio"
+        },
+        {
+          "page": 1,
+          "text": "Projektstand Septimerhütte"
+        },
+        {
+          "page": 1,
+          "text": "Ela Trek (inkl. Teilprojekt Septimerhütte)"
+        }
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20210510192710id_/https://surses.ch/uploads/files/gemeinde-surses-umnutzung-septimerhuette-bivio-rum.pdf",
+      "original": "https://surses.ch/uploads/files/gemeinde-surses-umnutzung-septimerhuette-bivio-rum.pdf",
+      "index_digest": "RIL4ZH77V5B4FZSVDKWCN7BRWLKC4FZY",
+      "capture_time": "20210510192710",
+      "http_status": 200,
+      "sha256": "2a57777c2d8bc169d20c619585a4adbbc217f54d7f4d6d3aa98975217f44ed62",
+      "verified_archive": true,
+      "pages": 1,
+      "native_access_lines": [
+        {
+          "page": 1,
+          "text": "Pass digl Sett, Bivio"
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "92-599-A-j27-1": "Die SBB bestätigt den Hin- und Rückkurs der 599 am 22. Mai 2027 für Bivio, La Foppa Septimer. Der Tourismus beschreibt La Foppa bereits in der archivierten Sommerfassung als Ausflugsziel in Bivio. Das dort erwähnte PostAuto ist die Anreise nach Bivio. Im nationalen Fahrplan bleibt die lokale 599 dem Tourismus Val Surses Savognin Bivio zugeordnet. Das allgemeine SBB-Bussymbol liefert keine eigene Linienfarbe.",
+    "92-586-A-j27-1": "Die SBB bestätigt B 586 Kurs 1 von Mulegns nach Tga Val Faller im selben Saisonbeginn am 22. Mai 2027. Der Fahrweg bleibt vom separaten Bivio-Shuttle unterscheidbar.",
+    "92-584-A-j27-1": "Die SBB bestätigt B 584 Kurs 1 von Savognin nach Cre digl Lai am 15. Mai 2027. Das Bild des Betreiberangebots bleibt die bisherige Farbgrundlage."
+  },
+  "new_confirmed_palette_cases": 0,
+  "open_case_count": 45,
+  "open_route_count": 46
+}

@@ -1,0 +1,504 @@
+{
+  "checked_at": "2026-12-26T17:57:45+01:00",
+  "review_commit": "09124edc4f846c7caa2c91f055c74b41ee13e780",
+  "route_id": "91-T3-A-j27-1",
+  "public_line": "T3",
+  "operator_id": "371",
+  "current_status": "default",
+  "weekly_delta": 0,
+  "previous_case_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
+  "previous_estimate": null,
+  "official_transport_timetable_field": {
+    "url": "https://widgets.oev-info.ch/publikation/jahresfpl/116.pdf",
+    "status": 200,
+    "sha256": "48639cba36becbbd5d1907f5fe93a901298b6b36214a173719fb52f79fcb5c86",
+    "pages": [
+      {
+        "page": 1,
+        "numbers_found": [
+          "1716",
+          "1718",
+          "1721",
+          "1723"
+        ],
+        "header": [
+          "ANNÉE HORAIRE 2027",
+          "116 Chamby-Musée - Blonay - Vevey (Trains à vapeur) ",
+          "État: 28. Juillet 2026",
+          "30.5., 27.6., 25.7., 29.8., 26.9., 31.10.",
+          "3’",
+          "1716"
+        ],
+        "course_number_text_styles": [
+          {
+            "content": "1716",
+            "sRGB": "#231F20",
+            "bounds": [
+              148.9199981689453,
+              78.23857116699219,
+              164.0399932861328,
+              87.33857727050781
+            ]
+          },
+          {
+            "content": "1718",
+            "sRGB": "#231F20",
+            "bounds": [
+              178.07760620117188,
+              78.23857116699219,
+              193.19760131835938,
+              87.33857727050781
+            ]
+          },
+          {
+            "content": "1721",
+            "sRGB": "#231F20",
+            "bounds": [
+              148.9199981689453,
+              204.2194061279297,
+              164.0399932861328,
+              213.3194122314453
+            ]
+          },
+          {
+            "content": "1723",
+            "sRGB": "#231F20",
+            "bounds": [
+              178.07760620117188,
+              204.2194061279297,
+              193.19760131835938,
+              213.3194122314453
+            ]
+          }
+        ]
+      }
+    ],
+    "all_course_numbers": [
+      "1716",
+      "1718",
+      "1721",
+      "1723"
+    ]
+  },
+  "current_gtfs_scope": {
+    "feed_publication": "20261219",
+    "feed_member_crc32": {
+      "routes.txt": "da830e14",
+      "trips.txt": "7549596e",
+      "calendar.txt": "a7280eed",
+      "calendar_dates.txt": "8243d777"
+    },
+    "route": {
+      "route_id": "91-T3-A-j27-1",
+      "agency_id": "371",
+      "route_short_name": "T3",
+      "route_long_name": "",
+      "route_desc": "R",
+      "route_type": "106"
+    },
+    "service_dates": [
+      "2027-05-30",
+      "2027-06-27",
+      "2027-07-25",
+      "2027-08-29",
+      "2027-09-26",
+      "2027-10-31"
+    ],
+    "unique_trip_records": 4,
+    "dated_trip_instances": 24,
+    "trips": [
+      {
+        "trip": ".ojp-91-T3-A.1.TA.1.j27",
+        "course": "1716",
+        "direction": "0",
+        "date_set": [
+          "2027-05-30",
+          "2027-06-27",
+          "2027-07-25",
+          "2027-08-29",
+          "2027-09-26",
+          "2027-10-31"
+        ],
+        "stops": [
+          {
+            "order": 1,
+            "didok": "8501281",
+            "name": "Blonay",
+            "arrival": "09:28:00",
+            "departure": "09:28:00"
+          },
+          {
+            "order": 2,
+            "didok": "8501200",
+            "name": "Vevey",
+            "arrival": "09:50:00",
+            "departure": "09:50:00"
+          }
+        ]
+      },
+      {
+        "trip": ".ojp-91-T3-A.1.TA.4.j27",
+        "course": "1721",
+        "direction": "1",
+        "date_set": [
+          "2027-05-30",
+          "2027-06-27",
+          "2027-07-25",
+          "2027-08-29",
+          "2027-09-26",
+          "2027-10-31"
+        ],
+        "stops": [
+          {
+            "order": 1,
+            "didok": "8501200",
+            "name": "Vevey",
+            "arrival": "10:40:00",
+            "departure": "10:40:00"
+          },
+          {
+            "order": 2,
+            "didok": "8501281",
+            "name": "Blonay",
+            "arrival": "11:10:00",
+            "departure": "11:10:00"
+          },
+          {
+            "order": 3,
+            "didok": "8501306",
+            "name": "Chamby-Musée",
+            "arrival": "11:30:00",
+            "departure": "11:30:00"
+          }
+        ]
+      },
+      {
+        "trip": ".ojp-91-T3-A.1.TA.2.j27",
+        "course": "1718",
+        "direction": "0",
+        "date_set": [
+          "2027-05-30",
+          "2027-06-27",
+          "2027-07-25",
+          "2027-08-29",
+          "2027-09-26",
+          "2027-10-31"
+        ],
+        "stops": [
+          {
+            "order": 1,
+            "didok": "8501306",
+            "name": "Chamby-Musée",
+            "arrival": "15:05:00",
+            "departure": "15:05:00"
+          },
+          {
+            "order": 2,
+            "didok": "8501281",
+            "name": "Blonay",
+            "arrival": "15:20:00",
+            "departure": "15:20:00"
+          },
+          {
+            "order": 3,
+            "didok": "8501200",
+            "name": "Vevey",
+            "arrival": "15:50:00",
+            "departure": "15:50:00"
+          }
+        ]
+      },
+      {
+        "trip": ".ojp-91-T3-A.1.TA.3.j27",
+        "course": "1723",
+        "direction": "1",
+        "date_set": [
+          "2027-05-30",
+          "2027-06-27",
+          "2027-07-25",
+          "2027-08-29",
+          "2027-09-26",
+          "2027-10-31"
+        ],
+        "stops": [
+          {
+            "order": 1,
+            "didok": "8501200",
+            "name": "Vevey",
+            "arrival": "16:40:00",
+            "departure": "16:40:00"
+          },
+          {
+            "order": 2,
+            "didok": "8501281",
+            "name": "Blonay",
+            "arrival": "17:10:00",
+            "departure": "17:10:00"
+          },
+          {
+            "order": 3,
+            "didok": "8501306",
+            "name": "Chamby-Musée",
+            "arrival": "17:30:00",
+            "departure": "17:30:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rendered_first_party_offer": {
+    "checked_at": "2026-12-26T16:55:19.930Z",
+    "main": "https://blonay-chamby.ch/riviera-belle-epoque/",
+    "control": "https://blonay-chamby.ch/horaires-tarifs/",
+    "status": 200,
+    "html_sha256": "2b050a24217a41ce535abc8dc03fe66a20303d291be34f504931607a940d60e0",
+    "toggle_before": [
+      {
+        "tag": "H5",
+        "className": "et_pb_toggle_title",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 616.796875,
+        "height": 20.0625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_module et_pb_toggle et_pb_toggle_0 et_pb_toggle_item  et_pb_toggle_close",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(174, 9, 23)",
+        "width": 660.796875,
+        "height": 64.0625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_column et_pb_column_4_4 et_pb_column_7  et_pb_css_mix_blend_mode_passthrough et-last-child",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 944,
+        "height": 115.21875
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_row et_pb_row_6",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 944,
+        "height": 174.203125
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_section et_pb_section_3 et_section_regular",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(0, 0, 0)",
+        "width": 1180,
+        "height": 174.203125
+      }
+    ],
+    "timetable_rows": [
+      "\nVevey\n10h40\n\n",
+      "\nBlonay\n11h05\n\n",
+      "\nBlonay\n11h10\n\n",
+      "\nMusée\n11h30\n\n"
+    ],
+    "toggle_after": [
+      {
+        "tag": "H5",
+        "className": "et_pb_toggle_title",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 616.796875,
+        "height": 20.0625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_module et_pb_toggle et_pb_toggle_0 et_pb_toggle_item  et_pb_toggle_close",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(174, 9, 23)",
+        "width": 660.796875,
+        "height": 90.640625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_column et_pb_column_4_4 et_pb_column_7  et_pb_css_mix_blend_mode_passthrough et-last-child",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 944,
+        "height": 141.796875
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_row et_pb_row_6",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 944,
+        "height": 200.78125
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_section et_pb_section_3 et_section_regular",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(0, 0, 0)",
+        "width": 1180,
+        "height": 200.78125
+      }
+    ],
+    "times_style": [
+      {
+        "tag": "TD",
+        "className": null,
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(238, 238, 238) rgb(0, 0, 0) rgb(0, 0, 0)",
+        "width": 205.59375,
+        "height": 37.203125
+      },
+      {
+        "tag": "TR",
+        "className": null,
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(238, 238, 238)",
+        "width": 616.796875,
+        "height": 37.203125
+      },
+      {
+        "tag": "TBODY",
+        "className": null,
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(238, 238, 238)",
+        "width": 616.796875,
+        "height": 37.203125
+      },
+      {
+        "tag": "TABLE",
+        "className": null,
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(238, 238, 238)",
+        "width": 616.796875,
+        "height": 37.203125
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_toggle_content clearfix",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 616.796875,
+        "height": 55.28125
+      }
+    ],
+    "tariff_control": [
+      {
+        "tag": "H5",
+        "className": "et_pb_toggle_title",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 616.796875,
+        "height": 20.0625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_module et_pb_toggle et_pb_toggle_2 et_pb_toggle_item  et_pb_toggle_close",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(174, 9, 23)",
+        "width": 660.796875,
+        "height": 64.0625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_column et_pb_column_4_4 et_pb_column_13  et_pb_css_mix_blend_mode_passthrough et-last-child",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 944,
+        "height": 64.0625
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_row et_pb_row_11",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 944,
+        "height": 111.25
+      },
+      {
+        "tag": "DIV",
+        "className": "et_pb_section et_pb_section_6 et_section_regular",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(0, 0, 0)",
+        "width": 1180,
+        "height": 111.25
+      }
+    ],
+    "date_excerpt": [
+      "Ce train circule les dimanches du 30 mai, 27 juin, 25 juillet, 29 août, 26 septembre et 31 octobre 2027"
+    ],
+    "control_status": 200,
+    "control_html_sha256": "0c86b1d0c2cab51adfef2463223c84b00ac4f1c6d038111e714e0bf0a330342e",
+    "regular_timetable_cell": [
+      {
+        "tag": "TD",
+        "className": "wpdt-cell wpdt-tc-000000 wpdt-valign-middle wpdt-bc-FFFFFF border-separate ",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "border": "rgb(204, 204, 204)",
+        "width": 33.96875,
+        "height": 38
+      },
+      {
+        "tag": "TR",
+        "className": "wpdt-cell-row ",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(238, 238, 238)",
+        "width": 139.9375,
+        "height": 38
+      },
+      {
+        "tag": "TBODY",
+        "className": null,
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(238, 238, 238)",
+        "width": 139.9375,
+        "height": 266
+      },
+      {
+        "tag": "TABLE",
+        "className": "wpdtSimpleTable wpDataTable",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(255, 255, 255, 0)",
+        "border": "rgb(238, 238, 238)",
+        "width": 179.9375,
+        "height": 363
+      },
+      {
+        "tag": "DIV",
+        "className": "wpdt-c row wpDataTableContainerSimpleTable wpDataTables wpDataTablesWrapper\n",
+        "text": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "rgb(0, 0, 0)",
+        "width": 179.9375,
+        "height": 363
+      }
+    ]
+  },
+  "finding": "Die 2027er GTFS-Fahrten und das amtliche Feld 116 nennen dieselben vier Kursnummern. Sechs Verkehrstage ergeben 24 Fahrten. Der Betreiber zeigt den Kurs 1721 ab Vevey 10.40 Uhr im Angebot Riviera Belle Epoque. Die aufgeklappte Fahrplantabelle hat schwarze Schrift und übernimmt den weissen Hintergrund der Seite. Derselbe Stil erscheint auch bei den Tarifen und im allgemeinen Fahrplankalender. Eine eigenständige Nummernplakette für T3 bleibt offen.",
+  "next_evidence": "Das Frühlingsprogramm und die Stationsaushänge der sechs Verkehrssonntage auf eine eigenständige T3-Plakette prüfen."
+}

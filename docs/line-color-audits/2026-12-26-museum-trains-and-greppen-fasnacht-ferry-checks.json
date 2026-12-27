@@ -1,0 +1,282 @@
+{
+  "checked_at": "2026-12-26T07:41:52+01:00",
+  "review_baseline": "32f1b1b8455c4929e68653d917752e1c87df8030",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+  "scope": "Originale Fahrgastanzeigen von vier Museumsbahnfahrten und Anschlussvergleich des AAGS-Kurses E 900.",
+  "summary": {
+    "open_cases": 48,
+    "open_route_variants": 49,
+    "weekly_confirmed": 298,
+    "new_confirmed_color_cases": 0
+  },
+  "native_browser_proof": {
+    "91-T2-j27-1": {
+      "public_label": "R T2",
+      "arrival": "10:30",
+      "lettering_icon": "r",
+      "generic_transport_icon": "picto:train-right",
+      "status": "default",
+      "native_sbb_timetable_url": "https://www.sbb.ch/de?stops=Blonay_I8501281~Chamby-Mus%C3%A9e_I8501306&day=2027-05-01&time=10_07&moment=dep",
+      "departure": "2027-05-01T10:10:00+02:00",
+      "origin": "Blonay",
+      "destination": "Chamby-Musée",
+      "generic_mode_pictogram_rgb": [
+        "#2D327D",
+        "#FFFFFF"
+      ],
+      "white_result_card": "#FFFFFF",
+      "separate_line_number_icon": null,
+      "category_icon_size_px": [
+        59,
+        20
+      ],
+      "category_icon_rgb": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "gtfs_reference_course": "9",
+      "public_course_number": "9"
+    },
+    "91-T3-A-j27-1": {
+      "public_label": "R T3",
+      "arrival": "09:50",
+      "lettering_icon": "r",
+      "generic_transport_icon": "picto:train-right",
+      "status": "default",
+      "native_sbb_timetable_url": "https://www.sbb.ch/de?stops=Blonay_I8501281~Vevey_I8501200&day=2027-05-30&time=09_25&moment=dep",
+      "departure": "2027-05-30T09:28:00+02:00",
+      "origin": "Blonay",
+      "destination": "Vevey",
+      "generic_mode_pictogram_rgb": [
+        "#2D327D",
+        "#FFFFFF"
+      ],
+      "white_result_card": "#FFFFFF",
+      "separate_line_number_icon": null,
+      "category_icon_size_px": [
+        59,
+        20
+      ],
+      "category_icon_rgb": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "gtfs_reference_course": "1716",
+      "public_course_number": "1716"
+    },
+    "93-T7-j27-1": {
+      "public_label": "CC T7",
+      "arrival": "10:15",
+      "lettering_icon": null,
+      "generic_transport_icon": "picto:cog-railway-right",
+      "status": "estimated",
+      "native_sbb_timetable_url": "https://www.sbb.ch/de?stops=Brienz+BRB_I8508350~Planalp_I8508351&day=2027-05-08&time=09_42&moment=dep",
+      "departure": "2027-05-08T09:45:00+02:00",
+      "origin": "Brienz BRB",
+      "destination": "Planalp",
+      "generic_mode_pictogram_rgb": [
+        "#2D327D",
+        "#FFFFFF"
+      ],
+      "white_result_card": "#FFFFFF",
+      "separate_line_number_icon": null,
+      "gtfs_reference_course": "71"
+    },
+    "93-T1-j27-1": {
+      "public_label": "CC T1",
+      "arrival": "10:45",
+      "lettering_icon": null,
+      "generic_transport_icon": "picto:cog-railway-right",
+      "status": "estimated",
+      "native_sbb_timetable_url": "https://www.sbb.ch/de?stops=Realp+DFB_I8530612~Oberwald_I8501661&day=2027-06-17&time=09_12&moment=dep",
+      "departure": "2027-06-17T09:15:00+02:00",
+      "origin": "Realp DFB",
+      "destination": "Oberwald",
+      "generic_mode_pictogram_rgb": [
+        "#2D327D",
+        "#FFFFFF"
+      ],
+      "white_result_card": "#FFFFFF",
+      "separate_line_number_icon": null,
+      "gtfs_reference_course": "325"
+    }
+  },
+  "historic_train_conclusion": "T2 und T3 haben in der SBB-Auskunft die eigene öffentliche Nummer. Die schwarz-weisse R-Plakette gehört zur Zuggattung. T7 und T1 verwenden das allgemeine Zahnradbahn-Symbol. Bei keiner der vier Fahrten erscheint ein farbiges Symbol mit ihrer eigenen Liniennummer.",
+  "greppen_fasnacht": {
+    "gtfs_exact_service_day": "20270204",
+    "national_archive_member_crc32": {
+      "routes.txt": "da830e14",
+      "trips.txt": "7549596e",
+      "calendar.txt": "a7280eed",
+      "calendar_dates.txt": "8243d777"
+    },
+    "stop_times_crc32": "15437ab1",
+    "bus": {
+      "trip_id": ".ojp-92-E-H.1.TA.1.j27",
+      "course": "900",
+      "destination": "Weggis, Schiffstation",
+      "stops": [
+        {
+          "name": "Greppen, Oberhaus",
+          "didok": "8505669",
+          "arrival": "03:35:00",
+          "departure": "03:35:00"
+        },
+        {
+          "name": "Weggis, Langenzihl",
+          "didok": "8577211",
+          "arrival": "03:37:00",
+          "departure": "03:37:00"
+        },
+        {
+          "name": "Weggis, Zopf",
+          "didok": "8577212",
+          "arrival": "03:39:00",
+          "departure": "03:39:00"
+        },
+        {
+          "name": "Weggis, Neubüel",
+          "didok": "8577213",
+          "arrival": "03:40:00",
+          "departure": "03:40:00"
+        },
+        {
+          "name": "Weggis, Paradiesweg",
+          "didok": "8592430",
+          "arrival": "03:41:00",
+          "departure": "03:41:00"
+        },
+        {
+          "name": "Vitznau, Station",
+          "didok": "8577221",
+          "arrival": "03:48:00",
+          "departure": "03:50:00"
+        },
+        {
+          "name": "Vitznau, Park Hotel",
+          "didok": "8577220",
+          "arrival": "03:51:00",
+          "departure": "03:51:00"
+        },
+        {
+          "name": "Vitznau, Unterwilen",
+          "didok": "8577219",
+          "arrival": "03:52:00",
+          "departure": "03:52:00"
+        },
+        {
+          "name": "Weggis, Lützelau",
+          "didok": "8592427",
+          "arrival": "03:53:00",
+          "departure": "03:53:00"
+        },
+        {
+          "name": "Weggis, Riedsort",
+          "didok": "8577217",
+          "arrival": "03:54:00",
+          "departure": "03:54:00"
+        },
+        {
+          "name": "Weggis, Acher",
+          "didok": "8577216",
+          "arrival": "03:54:00",
+          "departure": "03:54:00"
+        },
+        {
+          "name": "Weggis, Felsberg",
+          "didok": "8577215",
+          "arrival": "03:56:00",
+          "departure": "03:56:00"
+        },
+        {
+          "name": "Weggis, Schiffstation",
+          "didok": "8505670",
+          "arrival": "04:00:00",
+          "departure": "04:00:00"
+        }
+      ]
+    },
+    "ferry": {
+      "trip_id": ".ojp-94-360-0.1.TA.16.j27",
+      "course": "616",
+      "destination": "Luzern Bahnhofquai",
+      "stops": [
+        {
+          "name": "Luzern Bahnhofquai",
+          "didok": "8508492",
+          "arrival": "03:25:00",
+          "departure": "03:25:00"
+        },
+        {
+          "name": "Weggis",
+          "didok": "8508463",
+          "arrival": "04:00:00",
+          "departure": "04:10:00"
+        },
+        {
+          "name": "Hertenstein (See)",
+          "didok": "8508462",
+          "arrival": "04:18:00",
+          "departure": "04:18:00"
+        },
+        {
+          "name": "Luzern Bahnhofquai",
+          "didok": "8508492",
+          "arrival": "04:44:00",
+          "departure": "04:44:00"
+        }
+      ]
+    },
+    "public_bus_board_observations": {
+      "vitznau": {
+        "url": "https://transport.opendata.ch/v1/stationboard?station=Vitznau%2C+Schiffstation&datetime=2027-02-04+03%3A40&limit=24",
+        "matching_course": [
+          {
+            "departure": "2027-02-04T03:50:00+0100",
+            "destination": "Weggis, Schiffstation",
+            "operator": "AAGS",
+            "number": "E",
+            "name": "000900",
+            "category": "B"
+          }
+        ]
+      },
+      "greppen": {
+        "url": "https://transport.opendata.ch/v1/stationboard?station=Greppen%2C+Oberhaus&datetime=2027-02-04+03%3A32&limit=24",
+        "matching_course": [
+          {
+            "departure": "2027-02-04T03:35:00+0100",
+            "destination": "Weggis, Schiffstation",
+            "operator": "AAGS",
+            "number": "E",
+            "name": "000900",
+            "category": "B"
+          }
+        ]
+      }
+    },
+    "public_landing_observation": {
+      "url": "https://transport.opendata.ch/v1/stationboard?id=8508463&datetime=2027-02-04+03%3A42&limit=12",
+      "match": {
+        "departure": "2027-02-04T04:10:00+0100",
+        "provider": "SGV",
+        "destination": "Luzern Bahnhofquai",
+        "line": "3600",
+        "category": "BAT"
+      }
+    },
+    "official_event_sources": [
+      {
+        "url": "https://passepartout.ch/abonnemente/fasnachts-abo/",
+        "sha256": "b3e95eca52995ca6c90d48d8c58a75eaac7115cb0e3912fc9ad122ff6e3deef8"
+      },
+      {
+        "url": "https://freizeit.sbb.ch/de/stories/kulinarik-volksfeste-luzerner-fasnacht",
+        "sha256": "ed7292db97bd69609fc117415e3c3c148d791e0a8c4f5b4e6dd5c6556bfc355d"
+      }
+    ],
+    "provisional_assessment": "Die Haltefolge endet am Schmutzigen Donnerstag mit zehn Minuten Übergangszeit zwischen Bus E und Schiff nach Luzern. Das offizielle Fasnachtsangebot bestätigt den Einsatztag für Extrafahrten. Die abgestimmte Reisezeit stützt die Zuordnung als Zubringer. Eine eigene Farbplakette für Kurs 900 ist in den geprüften Quellen offen."
+  },
+  "route_changes": {}
+}

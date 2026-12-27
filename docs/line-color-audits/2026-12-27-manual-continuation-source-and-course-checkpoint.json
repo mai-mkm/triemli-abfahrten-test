@@ -1,0 +1,628 @@
+{
+  "state": "current_source_round_completed",
+  "checked_at": "2026-12-27T08:38:50+01:00",
+  "first_timed_run_artifact_at": "2026-12-27T08:10:27+01:00",
+  "measured_window_through_checkpoint_seconds": 1703,
+  "active_review_time_seconds": null,
+  "timezone": "Europe/Zurich",
+  "resumed_from": "fc7977dce5fc4cc5b0705a792b8f05e8cfca9217",
+  "previous_pause_record": "docs/line-color-audits/2026-12-27-user-cutoff-checkpoint.json",
+  "reviewed_cases": {
+    "92-435-A-j27-1": "docs/line-color-audits/2026-12-27-line-435-timed-course-and-published-app.json",
+    "92-16-H-j27-1": "docs/line-color-audits/2026-12-27-transn-new-year-16-and-regular-noctamrun-450.json",
+    "92-272-B-j27-1": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json",
+    "92-540-A-j27-1": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
+  },
+  "numbers": {
+    "new_confirmed_open_case_palettes": 0,
+    "changed_app_palettes": 0,
+    "new_confirmed_open_case_map_geometries": 1,
+    "open_cases": 45,
+    "open_variants": 46,
+    "variant_statuses": {
+      "estimated": 43,
+      "default": 3
+    },
+    "weekly_target": 200,
+    "confirmed_this_week": 298
+  },
+  "methods": [
+    "Offizielle Linien- oder Kurskennung, Betreiber, Fahrplanjahr und Haltefolge vor jeder Übertragung abgleichen.",
+    "Bei der Kursstichprobe beide öffentlichen Abfahrtsanzeigen in derselben Sekunde abfragen. Die Kursnummer, SOLL-Zeit, den Zielhalt und bei verfügbarer Quelle die Fahrtkennung vergleichen. Fehlende Prognosen machen die Ankunft des Fahrzeugs unbeobachtbar.",
+    "GIS-Darstellung über die Original-Legende oder den Layer-Renderer lesen. Ein allgemeiner Renderer für den Verkehrstyp belegt den Kartenstrich. Die Nummernplakette braucht einen eigenen Nachweis aus einer Fahrgastquelle.",
+    "Quelländerungen anhand der extrahierten relevanten Inhalte sowie CRC-Werten der GTFS-Dateien ermitteln. Aktuelle Betreiberquellen und frühere belegte Zuordnungen als Paar aufbewahren."
+  ],
+  "hochwang_43": {
+    "route": "92-43-j27-1",
+    "agency": "3042",
+    "route_type": "700",
+    "operator_page": "https://www.hochwang.ch/shuttlebus",
+    "operator_timetable": "https://www.hochwang.ch/_files/ugd/d70145_2e43a33844314559a92e427b28dd9f62.pdf",
+    "previous_color_proof": "docs/line-color-audits/2026-12-26-hochwang-official-shuttle-and-queue-coverage.json",
+    "catalogue": {
+      "status": "estimated",
+      "background": "#FFFFFF",
+      "foreground": "#000000"
+    },
+    "samples": [
+      {
+        "source": "Standard",
+        "URL": "https://transport.opendata.ch/v1/stationboard?id=8509555&datetime=2026-12-27+08%3A28&limit=20",
+        "queried_at": "2026-12-27T08:30:56.951+01:00",
+        "scheduled_stop": "Molinis, Dorf",
+        "operator_route": "92-43-j27-1",
+        "course": "4303",
+        "trip_id": ".ojp-92-43.1.TA.46.j27",
+        "expected_time": "08:30",
+        "status": 200,
+        "sha256": "77101faddc55b616020d7cf6169470023f988e511f03869f88dadbfc21ca61a1",
+        "returned_station": "Molinis, Dorf",
+        "exact_match": {
+          "course": "004303",
+          "line": "43",
+          "operator_alias": "SFT",
+          "destination": "St. Peter Fatschel, Hochwang",
+          "scheduled_departure": "2026-12-27T08:30:00+0100",
+          "trip": ".ojp-92-43.1.TA.46.j27",
+          "forecast": {
+            "platform": null,
+            "arrival": null,
+            "departure": null,
+            "capacity1st": null,
+            "capacity2nd": null
+          }
+        }
+      },
+      {
+        "source": "Search.ch",
+        "URL": "https://search.ch/timetable/api/stationboard.json?stop=8509555&date=2026-12-27&time=08%3A28&limit=15&show_delays=1",
+        "queried_at": "2026-12-27T08:30:56.952+01:00",
+        "scheduled_stop": "Molinis, Dorf",
+        "operator_route": "92-43-j27-1",
+        "course": "4303",
+        "trip_id": ".ojp-92-43.1.TA.46.j27",
+        "expected_time": "08:30",
+        "status": 200,
+        "sha256": "ed1637503ef3edd667121af7fc71a791d08e718608a9330e21e4b40e06630301",
+        "returned_station": "Molinis, Dorf",
+        "exact_match": {
+          "course": "004303",
+          "line": "43",
+          "operator_alias": "SFT",
+          "destination": "St. Peter Fatschel, Hochwang",
+          "scheduled_departure": "2026-12-27 08:30:00",
+          "color": "~~",
+          "departure_delay": null
+        }
+      },
+      {
+        "source": "Standard",
+        "URL": "https://transport.opendata.ch/v1/stationboard?id=8574722&datetime=2026-12-27+08%3A28&limit=20",
+        "queried_at": "2026-12-27T08:30:56.953+01:00",
+        "scheduled_stop": "Peist, Schulhaus",
+        "operator_route": "92-43-j27-1",
+        "course": "4301",
+        "trip_id": ".ojp-92-43.1.TA.68.j27",
+        "expected_time": "08:30",
+        "status": 200,
+        "sha256": "2606ffc39cc20a92fda145a6e1a8f3c95805ded7b72a5fa4a98fb960138b0159",
+        "returned_station": "Peist, Schulhaus",
+        "exact_match": {
+          "course": "004301",
+          "line": "43",
+          "operator_alias": "SFT",
+          "destination": "St. Peter Fatschel, Hochwang",
+          "scheduled_departure": "2026-12-27T08:30:00+0100",
+          "trip": ".ojp-92-43.1.TA.68.j27",
+          "forecast": {
+            "platform": null,
+            "arrival": null,
+            "departure": null,
+            "capacity1st": null,
+            "capacity2nd": null
+          }
+        }
+      },
+      {
+        "source": "Search.ch",
+        "URL": "https://search.ch/timetable/api/stationboard.json?stop=8574722&date=2026-12-27&time=08%3A28&limit=15&show_delays=1",
+        "queried_at": "2026-12-27T08:30:56.954+01:00",
+        "scheduled_stop": "Peist, Schulhaus",
+        "operator_route": "92-43-j27-1",
+        "course": "4301",
+        "trip_id": ".ojp-92-43.1.TA.68.j27",
+        "expected_time": "08:30",
+        "status": 200,
+        "sha256": "7d5ff1f95fbe3e3feccb80d3b26d9c9c0251b26c3a17d43bd94f19ca8053a53f",
+        "returned_station": "Peist, Schulhaus",
+        "exact_match": {
+          "course": "004301",
+          "line": "43",
+          "operator_alias": "SFT",
+          "destination": "St. Peter Fatschel, Hochwang",
+          "scheduled_departure": "2026-12-27 08:30:00",
+          "color": "~~",
+          "departure_delay": null
+        }
+      }
+    ],
+    "finding": "Molinis, Dorf und Peist, Schulhaus teilen die Soll-Abfahrt um 08.30 Uhr und das Fahrziel. Die vier Antworten unterscheiden die beiden Kurse 4303 und 4301. Search.ch zeigt in beiden Fällen ein leeres Farbfeld. Die Standard-API liefert Soll-Zeiten ohne Ankunfts- oder Abfahrtsprognose. Schwarz auf Weiss bleibt die Schätzung aus der offiziellen SHUTTLE-Grafik."
+  },
+  "luzern_canton_2027": {
+    "official_layer": "https://public.geo.lu.ch/ogd/rest/services/managed/OEVXXXXX_COL_V5_MP/MapServer/8?f=pjson",
+    "metadata": "https://daten.geo.lu.ch/produkt/oevxxxxx_col_v5",
+    "edition_updated": "2026-12-23",
+    "renderer": {
+      "role": "all_bus_line_geometry",
+      "color": "#004DA8",
+      "rgb": [
+        0,
+        77,
+        168
+      ],
+      "line_width": 2
+    },
+    "operator_codes_relevant_to_match": {
+      "1": "Auto AG Rothenburg",
+      "4": "Zugerland Verkehrsbetriebe",
+      "7": "Auto AG Schwyz",
+      "11": "Verkehrsbetriebe Luzern"
+    },
+    "queries": {
+      "canton_by_exact_corridor": {
+        "url": "https://public.geo.lu.ch/ogd/rest/services/managed/OEVXXXXX_COL_V5_MP/MapServer/8/query?f=json&outFields=BUL_ROUTE%2CFP_JAHR%2CKURSBUCHNR%2CLINIENNR%2CLINIENBEZ%2CFP_URL%2CTU%2CTU_URL&returnGeometry=false&where=UPPER%28LINIENBEZ%29+LIKE+%27%25GREPPEN%25%27+OR+UPPER%28LINIENBEZ%29+LIKE+%27%25VITZNAU%25%27+OR+UPPER%28LINIENBEZ%29+LIKE+%27%25L%C3%9CTHOLDSMATT%25%27+OR+UPPER%28LINIENBEZ%29+LIKE+%27%25HONEGG%25%27",
+        "status": 200,
+        "sha256": "9f97acb8133621fe3b2d804b0d9bf36ef573929d4316ed2d0f81041b5c13fb93",
+        "error": null,
+        "features": [
+          {
+            "BUL_ROUTE": "B933",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.933",
+            "LINIENNR": "N33",
+            "LINIENBEZ": "Küssnacht a.R. - Weggis - Vitznau (- Gersau)",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.933.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B502",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.502",
+            "LINIENNR": "Linie 502",
+            "LINIENBEZ": "Arth - Arth-Goldau - Steinen - Schwyz - Brunnen - Gersau (- Vitznau - Küssnacht a.R. )",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.502.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          }
+        ]
+      },
+      "greppen_vitznau_weggis_rectangle": {
+        "url": "https://public.geo.lu.ch/ogd/rest/services/managed/OEVXXXXX_COL_V5_MP/MapServer/8/query?f=json&outFields=BUL_ROUTE%2CFP_JAHR%2CKURSBUCHNR%2CLINIENNR%2CLINIENBEZ%2CFP_URL%2CTU%2CTU_URL&returnGeometry=false&where=1%3D1&geometry=8.405%2C46.988%2C8.504%2C47.071&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "status": 200,
+        "sha256": "6c253ab4b8edb6304f5b8eddc4542b17c6e9deeb35f45e23c21b3ea178a337b4",
+        "error": null,
+        "features": [
+          {
+            "BUL_ROUTE": "B653",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.653",
+            "LINIENNR": "Linie 653",
+            "LINIENBEZ": "Rotkreuz - Küssnacht am Rigi - Weggis",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.653.pdf",
+            "TU": 4,
+            "TU_URL": 4
+          },
+          {
+            "BUL_ROUTE": "B933",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.933",
+            "LINIENNR": "N33",
+            "LINIENBEZ": "Küssnacht a.R. - Weggis - Vitznau (- Gersau)",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.933.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B509",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.509",
+            "LINIENNR": "Linie 509",
+            "LINIENBEZ": "Weggis Schiffstation - Föhrenrain - Weggis Schiffstation",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.509.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B502",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.502",
+            "LINIENNR": "Linie 502",
+            "LINIENBEZ": "Arth - Arth-Goldau - Steinen - Schwyz - Brunnen - Gersau (- Vitznau - Küssnacht a.R. )",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.502.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B510",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.510",
+            "LINIENNR": "Linie 510",
+            "LINIENBEZ": "Weggis Dorfplatz - Hertenstein (Ortsbus Weggis)",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.510.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B508",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.508",
+            "LINIENNR": "Linie 508",
+            "LINIENBEZ": "Seewen - Schwyz - Brunnen - Gersau - Weggis - Küssnacht",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.508.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B529",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.529",
+            "LINIENNR": "Linie 529",
+            "LINIENBEZ": "Küssnacht a.R. - Udligenswil - Root D4",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.529.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B903",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.903",
+            "LINIENNR": "N3",
+            "LINIENBEZ": "Luzern - Meggen - Küssnacht a.R. - Arth-Goldau",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.903.pdf",
+            "TU": 11,
+            "TU_URL": 11
+          },
+          {
+            "BUL_ROUTE": "B622",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.622",
+            "LINIENNR": "Linie 622",
+            "LINIENBEZ": "Meggen - Küssnacht am Rigi - Immensee",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.622.pdf",
+            "TU": 4,
+            "TU_URL": 4
+          }
+        ]
+      },
+      "brunnen_steinen_control_rectangle": {
+        "url": "https://public.geo.lu.ch/ogd/rest/services/managed/OEVXXXXX_COL_V5_MP/MapServer/8/query?f=json&outFields=BUL_ROUTE%2CFP_JAHR%2CKURSBUCHNR%2CLINIENNR%2CLINIENBEZ%2CFP_URL%2CTU%2CTU_URL&returnGeometry=false&where=1%3D1&geometry=8.598%2C46.979%2C8.635%2C47.052&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "status": 200,
+        "sha256": "d166c690146cc728771fad47e02b3f7a21b10c0f7aed9c656c89f6be3d6966b1",
+        "error": null,
+        "features": [
+          {
+            "BUL_ROUTE": "B502",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.502",
+            "LINIENNR": "Linie 502",
+            "LINIENBEZ": "Arth - Arth-Goldau - Steinen - Schwyz - Brunnen - Gersau (- Vitznau - Küssnacht a.R. )",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.502.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          },
+          {
+            "BUL_ROUTE": "B508",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.508",
+            "LINIENNR": "Linie 508",
+            "LINIENBEZ": "Seewen - Schwyz - Brunnen - Gersau - Weggis - Küssnacht",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.508.pdf",
+            "TU": 7,
+            "TU_URL": 7
+          }
+        ]
+      },
+      "years": {
+        "url": "https://public.geo.lu.ch/ogd/rest/services/managed/OEVXXXXX_COL_V5_MP/MapServer/8/query?f=json&outFields=FP_JAHR&returnGeometry=false&where=1%3D1&returnDistinctValues=true",
+        "status": 200,
+        "sha256": "0f8c07dfe28bdbab19c8ab13f7b94f0eda504ee284cc31ac4bb26d2864ff8b36",
+        "error": null,
+        "features": [
+          {
+            "FP_JAHR": 2027
+          }
+        ]
+      },
+      "all_open_number_spellings": {
+        "url": "https://public.geo.lu.ch/ogd/rest/services/managed/OEVXXXXX_COL_V5_MP/MapServer/8/query?f=json&where=LINIENNR+IN+%28%27E%27%2C%27Linie+E%27%2C%2741%27%2C%27Linie+41%27%2C%27318%27%2C%27Linie+318%27%2C%27391%27%2C%27Linie+391%27%2C%27619%27%2C%27Linie+619%27%29&outFields=BUL_ROUTE%2CFP_JAHR%2CKURSBUCHNR%2CLINIENNR%2CLINIENBEZ%2CFP_URL%2CTU%2CTU_URL&returnGeometry=false",
+        "status": 200,
+        "sha256": "410e80056d6104d4e68711b726fe071761cdbeabdcdc308e6279b12dc8cc1930",
+        "features": [
+          {
+            "BUL_ROUTE": "B041",
+            "FP_JAHR": 2027,
+            "KURSBUCHNR": "60.041",
+            "LINIENNR": "Linie 41",
+            "LINIENBEZ": "Luzern Littau - Emmenbrücke - Emmen - Emmenbrücke Gersag - Schönbühl",
+            "FP_URL": "https://widgets.oev-info.ch/publikation/jahresfpl/60.041.pdf",
+            "TU": 1,
+            "TU_URL": 1
+          }
+        ],
+        "error": null
+      }
+    },
+    "finding": "Die Kartenabfrage zeigt 502, 508 und N33 als reguläre Vergleichslinien um Greppen–Vitznau–Weggis und Brunnen–Steinen. Der Kanton führt die zwei Fasnachtskurse E in diesem Layer ohne eigenen Treffer. Die ebenfalls auffindbare 41 im Fahrplanfeld 60.041 gehört zum Luzerner Korridor mit Auto AG Rothenburg. Für AAGS 41 Lauerz–Steinen sowie AAGS E fehlt hier eine eigene Plakette."
+  },
+  "incremental_source_check": {
+    "checked_at": "2026-12-27T08:31:47+01:00",
+    "comparison_at": "2026-12-27T06:15:16+01:00",
+    "checked_source_count": 19,
+    "changed_relevant_contents": {},
+    "source_urls_and_relevant_link_counts": {
+      "aags-public-deviations": {
+        "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+        "relevant_links": 7
+      },
+      "aletsch-shuttle": {
+        "url": "https://www.aletscharena.ch/planen-buchen/angebote-erlebnisse/aletsch-express",
+        "relevant_links": 3
+      },
+      "alplift-fahrplan": {
+        "url": "https://alplift.ch/horaire-fahrplan",
+        "relevant_links": 0
+      },
+      "atlas-v3-catalogue": {
+        "url": "https://data.opentransportdata.swiss/de/dataset/?q=SLNID",
+        "relevant_links": 6
+      },
+      "busalpin-luetholdsmatt": {
+        "url": "https://busalpin.ch/regionen/luetholdsmatt/sommer",
+        "relevant_links": 5
+      },
+      "frauenfeld-event": {
+        "url": "https://www.buergergemeinde-frauenfeld.ch/aktuell/veranstaltungen/",
+        "relevant_links": 0
+      },
+      "frauenfeld-linien": {
+        "url": "https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus/fahrplan.html/680",
+        "relevant_links": 18
+      },
+      "hochwang-shuttle": {
+        "url": "https://www.hochwang.ch/shuttlebus",
+        "relevant_links": 2
+      },
+      "kallnach-bus": {
+        "url": "https://kallnach.ch/aktuelles/projektstart-buergerbus",
+        "relevant_links": 2
+      },
+      "marathon-anreise": {
+        "url": "https://engadin-skimarathon.ch/service/anreise",
+        "relevant_links": 4
+      },
+      "parc-ela-reisemitteln": {
+        "url": "https://www.parc-ela.ch/de/bus-alpin",
+        "relevant_links": 5
+      },
+      "pizol-anreise": {
+        "url": "https://pizol.com/planen-buchen/anreise/",
+        "relevant_links": 3
+      },
+      "surses-bike-wanderbus": {
+        "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+        "relevant_links": 7
+      },
+      "surses-municipal-project": {
+        "url": "https://surses.ch/DE/aktuelles/projekte/busalpin.html",
+        "relevant_links": 5
+      },
+      "tmr-service-mont-blanc": {
+        "url": "https://www.tmrsa.ch/horaires/#info",
+        "relevant_links": 20
+      },
+      "transn-event-shuttles": {
+        "url": "https://www.transn.ch/voyageurs/voyager/services-de-mobilite/navettes-pour-manifestations",
+        "relevant_links": 18
+      },
+      "transn-nacht": {
+        "url": "https://www.transn.ch/connexions-de-nuit/",
+        "relevant_links": 18
+      },
+      "vbg-effretikon-municipal": {
+        "url": "https://www.ilef.ch/aktuellesinformationen/2651351",
+        "relevant_links": 5
+      },
+      "zvb-chloesterli": {
+        "url": "https://www.chloesterli.ch/informationen/kontakt/",
+        "relevant_links": 2
+      }
+    },
+    "national_gtfs": {
+      "checked_at": "2026-12-27T08:31:47+01:00",
+      "date": "20261219",
+      "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "zip_size": 139507605,
+      "baseline": "20261219",
+      "member_changes": {},
+      "member_count": 10
+    },
+    "ringjet_481": {
+      "primary_public_alternative": "https://leukerbad.ch/anreise",
+      "published_pdf": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ringjet.pdf",
+      "pdf_sha256": "330483e5dcf4d6ef213bda87a6f1db22e868bc19e683af149eb04720d16b5e3c",
+      "finding": "Der touristische Originaldownload entspricht der bereits geprüften Ausgabe 12.481. Die Seite und die Sitemap des Busbetriebs waren mit HTTP 503 vorübergehend nicht erreichbar."
+    },
+    "late_follow_up": {
+      "checked_at": "2026-12-27T08:37:28+01:00",
+      "frauenfeld_city_current": {
+        "url": "https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus/fahrplan.html/680",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "atlas_official_cookbook": {
+        "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+        "status": 200,
+        "sha256": "b84cd3832a280fdb182accac9725d14614fc76b619412ed0d1cea028b734892b",
+        "evidence": [
+          [
+            "https://data.opentransportdata.swiss/dataset/line-v2",
+            "https://data.opentransportdata.swiss/dataset/line-v2"
+          ],
+          [
+            "https://data.opentransportdata.swiss/dataset/subline-v2",
+            "https://data.opentransportdata.swiss/dataset/subline-v2"
+          ],
+          [
+            "https://www.oev-info.ch/sites/default/files/2024-09/linienmodell_v.2.0_1.pdf",
+            "Linienmodell (v2.0)"
+          ]
+        ]
+      }
+    },
+    "atlas_finding": "Die separat erneut geprüfte offizielle Dokumentation und die SLNID-Suche verlinken öffentlich Linien und Teillinien V2. Für den V3-Vergleich wartet der Prüflauf auf einen lesbaren Integrations- oder Produktionsexport."
+  },
+  "next_case_specific_checks": {
+    "92-E-C-j27-1": {
+      "line": "E",
+      "operator": "Verkehrsbetriebe Glattal",
+      "next_source_review": {
+        "reason": "resolve_scheduled_renewal_after_confirmed_interruption",
+        "not_before": "2026-12-28"
+      },
+      "next_evidence": "Am vorgesehenen Betriebstag 28. Dezember eine aktuelle Fahrt oder Betriebsmeldung abgleichen. Die SBB zeigt zwei Soll-Fahrten. Die ZVV-Suche kann Oberkempttal nicht auflösen.",
+      "sources": [
+        "https://www.ilef.ch/aktuellesinformationen/2651351",
+        "https://www.effi-taxi.ch/"
+      ],
+      "first_scheduled_course_at_or_after_cutoff": {
+        "actual_departure_timestamp": "2026-12-28T06:23:00+01:00",
+        "timetable_service_day": "2026-12-28",
+        "trip_id": ".ojp-92-E-C.1.TA.21.j27",
+        "course": "616",
+        "display_destination": "Effretikon, Oberkempttal",
+        "boarding_stop": "Effretikon, Bahnhof",
+        "boarding_didok": "8575918"
+      }
+    },
+    "92-16-H-j27-1": {
+      "line": "16",
+      "operator": "Transports Publics Neuchâtelois SA (tc)",
+      "next_source_review": {
+        "reason": "need_dedicated_line_16_passenger_plaque_or_palette",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Ein etwaiges separates transN-Silvestermerkblatt auf eine eigene Nummernplakette für Linie 16 prüfen. Die vier amtlichen Kurse und die grün-weisse Darstellung im Betreiberplaner sind bereits belegt.",
+      "sources": [
+        "https://www.transn.ch/voyageurs/voyager/services-de-mobilite/navettes-pour-manifestations",
+        "https://case-a-chocs.ch/acces/"
+      ],
+      "first_scheduled_course_at_or_after_cutoff": {
+        "actual_departure_timestamp": "2027-01-01T01:00:00+01:00",
+        "timetable_service_day": "2026-12-31",
+        "trip_id": ".ojp-92-16-H.1.TA.3.j27",
+        "course": "1",
+        "display_destination": "Neuchâtel, Place Pury",
+        "boarding_stop": "La Chaux-de-Fonds, Morgarten",
+        "boarding_didok": "8579720"
+      }
+    },
+    "92-820-j27-1": {
+      "line": "820",
+      "operator": "Stadtbus Frauenfeld",
+      "next_source_review": {
+        "reason": "need_current_frauenfeld_numbered_special_service_plaque",
+        "not_before": "2026-12-30"
+      },
+      "next_evidence": "Den Sonderfahrplan Bechtelisnacht 2027 oder die Fahrgastanzeige für Kurs 53900 mit dem archivierten Streckenvergleich abgleichen.",
+      "sources": [
+        "https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus/fahrplan.html/680",
+        "https://www.buergergemeinde-frauenfeld.ch/aktuell/veranstaltungen/"
+      ],
+      "first_scheduled_course_at_or_after_cutoff": {
+        "actual_departure_timestamp": "2027-01-18T22:25:00+01:00",
+        "timetable_service_day": "2027-01-18",
+        "trip_id": ".ojp-92-820.1.TA.2.j27",
+        "course": "53900",
+        "display_destination": "Frauenfeld, Bahnhof",
+        "boarding_stop": "Frauenfeld, Bahnhof",
+        "boarding_didok": "8573375"
+      }
+    },
+    "92-E-G-j27-1": {
+      "line": "E",
+      "operator": "Auto AG Schwyz",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-01-14"
+      },
+      "next_evidence": "Für beide unterschiedlichen Strecken den neuen Schwyzer Fasnachtsfahrplan mit dem jeweiligen Kurs und Anlass abgleichen.",
+      "sources": [
+        "https://www.aags.ch/service/aktuelle-betriebsmeldungen"
+      ],
+      "first_scheduled_course_at_or_after_cutoff": {
+        "actual_departure_timestamp": "2027-02-05T00:30:00+01:00",
+        "timetable_service_day": "2027-02-04",
+        "trip_id": ".ojp-92-E-G.1.TA.4.j27",
+        "course": "90001",
+        "display_destination": "Steinen, Bahnhof",
+        "boarding_stop": "Brunnen, See/Schiffstation",
+        "boarding_didok": "8505099"
+      }
+    },
+    "92-E-H-j27-1": {
+      "line": "E",
+      "operator": "Auto AG Schwyz",
+      "next_source_review": {
+        "reason": "need_operator_specific_color_source",
+        "not_before": "2027-01-14"
+      },
+      "next_evidence": "Für beide unterschiedlichen Strecken den neuen Schwyzer Fasnachtsfahrplan mit dem jeweiligen Kurs und Anlass abgleichen.",
+      "sources": [
+        "https://www.aags.ch/service/aktuelle-betriebsmeldungen"
+      ],
+      "first_scheduled_course_at_or_after_cutoff": {
+        "actual_departure_timestamp": "2027-02-04T03:35:00+01:00",
+        "timetable_service_day": "2027-02-04",
+        "trip_id": ".ojp-92-E-H.1.TA.1.j27",
+        "course": "900",
+        "display_destination": "Weggis, Schiffstation",
+        "boarding_stop": "Greppen, Oberhaus",
+        "boarding_didok": "8505669"
+      }
+    }
+  },
+  "complete_remaining_queue_and_future_sources": "docs/line-color-audits/2026-12-24-priority-queue.json",
+  "dates_for_all_remaining_cases": {
+    "2026-12-28": 1,
+    "2026-12-30": 13,
+    "2027-01-04": 6,
+    "2027-01-14": 1,
+    "2027-04-10": 1,
+    "2027-04-11": 1,
+    "2027-04-17": 1,
+    "2027-04-24": 3,
+    "2027-05-01": 4,
+    "2027-05-09": 1,
+    "2027-05-15": 1,
+    "2027-05-16": 1,
+    "2027-05-22": 2,
+    "2027-05-27": 1,
+    "2027-05-29": 3,
+    "2027-05-30": 1,
+    "2027-05-31": 2,
+    "2027-09-13": 2
+  },
+  "verification": {
+    "node_tests": 52,
+    "node_test_failures": 0,
+    "syntax_check": "passed",
+    "catalogue_and_evidence_mirrored": true,
+    "ci_for_evidence_content_commit": "https://github.com/mai-mkm/triemli-abfahrten-test/actions/runs/52075382674",
+    "ci_jobs_passed": [
+      "test",
+      "browser",
+      "safari-webkit"
+    ],
+    "published_main_before_checkpoint": "0f30b182bd4c474c553f31742513872c5f25fb85"
+  }
+}

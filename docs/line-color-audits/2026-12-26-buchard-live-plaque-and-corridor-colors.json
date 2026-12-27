@@ -1,0 +1,4044 @@
+{
+  "checked_at": "2026-12-26T02:07:56+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 12898,
+  "active_review_time_seconds": null,
+  "review_baseline": "b85f53f19e6ac0e7bf3e1d794a9efaacdd1a376f",
+  "previous_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Beide Linien der öffentlichen Betreiberkarte in La Tzoumaz mit den amtlichen Liniennummern und sichtbaren Angebotsplaketten abgeglichen.",
+    "Vier übrige Varianten über aktuelle Vergleichsfahrten, Betreiber und Haltefolgen mit einer beleggestützten Schätzung ergänzt."
+  ],
+  "summary": {
+    "initial_cases": 68,
+    "initial_variants": 69,
+    "variants_with_new_operator_evidence": 8,
+    "new_confirmed_color_cases": 2,
+    "new_estimates": 4,
+    "open_cases": 66,
+    "open_variants": 67,
+    "active_fallback_counts": {
+      "estimated": 48,
+      "default": 19
+    },
+    "weekly_confirmed": 282,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "routes": [
+        "92-393-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "routes": [
+        "92-394-A-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "before": {
+        "line": "41",
+        "status": "default"
+      },
+      "after": {
+        "line": "41",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#E31A23"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_same_operator_matching_corridor",
+        "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "document_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+        "operator": "841",
+        "mode": "700",
+        "line": "41",
+        "route_id": "92-41-E-j27-1",
+        "placement": {
+          "top_matching_run": {
+            "year": "2027",
+            "historical_or_parallel_route": "92-501-j27-1",
+            "published_label": "501",
+            "color_pair": [
+              "#FFFFFF",
+              "#E31A23"
+            ],
+            "status": "official_badge",
+            "score": 0.625,
+            "kind": "partial",
+            "open_stops": [
+              "Lauerz, Dorf",
+              "Lauerz, Mühle",
+              "Lauerz, Seegütli",
+              "Lauerz, Schwanau",
+              "Lauerz, Otten",
+              "Steinen, Rest. Löwen"
+            ],
+            "known_stops": [
+              "Schwyz, Bahnhof",
+              "Seewen SZ, Seemattli",
+              "Lauerz, Otten",
+              "Lauerz, Schwanau",
+              "Lauerz, Seegütli",
+              "Lauerz, Mühle",
+              "Lauerz, Dorf"
+            ],
+            "open_examples": [
+              {
+                "course": "41005",
+                "headsign": "Steinen, Rest. Löwen",
+                "departure": "13:10:00"
+              },
+              {
+                "course": "41001",
+                "headsign": "Steinen, Rest. Löwen",
+                "departure": "07:13:00"
+              },
+              {
+                "course": "41003",
+                "headsign": "Steinen, Rest. Löwen",
+                "departure": "07:55:00"
+              },
+              {
+                "course": "41005",
+                "headsign": "Steinen, Rest. Löwen",
+                "departure": "13:10:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "1007",
+                "headsign": "Lauerz, Dorf",
+                "departure": "05:50:00"
+              },
+              {
+                "course": "1007",
+                "headsign": "Lauerz, Dorf",
+                "departure": "05:50:00"
+              },
+              {
+                "course": "1007",
+                "headsign": "Lauerz, Dorf",
+                "departure": "05:50:00"
+              },
+              {
+                "course": "1007",
+                "headsign": "Lauerz, Dorf",
+                "departure": "05:50:00"
+              }
+            ]
+          },
+          "remaining_matches": [
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-501-j27-1",
+              "published_label": "501",
+              "color_pair": [
+                "#FFFFFF",
+                "#E31A23"
+              ],
+              "status": "official_badge",
+              "score": 0.625,
+              "kind": "partial",
+              "open_stops": [
+                "Lauerz, Dorf",
+                "Lauerz, Mühle",
+                "Lauerz, Seegütli",
+                "Lauerz, Schwanau",
+                "Lauerz, Otten",
+                "Steinen, Rest. Löwen"
+              ],
+              "known_stops": [
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Seemattli",
+                "Lauerz, Otten",
+                "Lauerz, Schwanau",
+                "Lauerz, Seegütli",
+                "Lauerz, Mühle",
+                "Lauerz, Dorf"
+              ],
+              "open_examples": [
+                {
+                  "course": "41005",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "13:10:00"
+                },
+                {
+                  "course": "41001",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "07:13:00"
+                },
+                {
+                  "course": "41003",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "07:55:00"
+                },
+                {
+                  "course": "41005",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "13:10:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-501-j27-1",
+              "published_label": "501",
+              "color_pair": [
+                "#FFFFFF",
+                "#E31A23"
+              ],
+              "status": "official_badge",
+              "score": 0.625,
+              "kind": "partial",
+              "open_stops": [
+                "Steinen, Rest. Löwen",
+                "Lauerz, Otten",
+                "Lauerz, Schwanau",
+                "Lauerz, Seegütli",
+                "Lauerz, Mühle",
+                "Lauerz, Dorf"
+              ],
+              "known_stops": [
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Seemattli",
+                "Lauerz, Otten",
+                "Lauerz, Schwanau",
+                "Lauerz, Seegütli",
+                "Lauerz, Mühle",
+                "Lauerz, Dorf"
+              ],
+              "open_examples": [
+                {
+                  "course": "41002",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "11:51:00"
+                },
+                {
+                  "course": "41002",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "11:51:00"
+                },
+                {
+                  "course": "41002",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "11:51:00"
+                },
+                {
+                  "course": "41004",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "16:48:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-501-j26-1",
+              "published_label": "501",
+              "color_pair": [
+                "#FFFFFF",
+                "#CC2D2E"
+              ],
+              "status": "official_badge",
+              "score": 0.625,
+              "kind": "partial",
+              "open_stops": [
+                "Lauerz, Dorf",
+                "Lauerz, Mühle",
+                "Lauerz, Seegütli",
+                "Lauerz, Schwanau",
+                "Lauerz, Otten",
+                "Steinen, Rest. Löwen"
+              ],
+              "known_stops": [
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Seemattli",
+                "Lauerz, Otten",
+                "Lauerz, Schwanau",
+                "Lauerz, Seegütli",
+                "Lauerz, Mühle",
+                "Lauerz, Dorf"
+              ],
+              "open_examples": [
+                {
+                  "course": "41005",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "13:10:00"
+                },
+                {
+                  "course": "41001",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "07:13:00"
+                },
+                {
+                  "course": "41003",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "07:55:00"
+                },
+                {
+                  "course": "41005",
+                  "headsign": "Steinen, Rest. Löwen",
+                  "departure": "13:10:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-501-j26-1",
+              "published_label": "501",
+              "color_pair": [
+                "#FFFFFF",
+                "#CC2D2E"
+              ],
+              "status": "official_badge",
+              "score": 0.625,
+              "kind": "partial",
+              "open_stops": [
+                "Steinen, Rest. Löwen",
+                "Lauerz, Otten",
+                "Lauerz, Schwanau",
+                "Lauerz, Seegütli",
+                "Lauerz, Mühle",
+                "Lauerz, Dorf"
+              ],
+              "known_stops": [
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Seemattli",
+                "Lauerz, Otten",
+                "Lauerz, Schwanau",
+                "Lauerz, Seegütli",
+                "Lauerz, Mühle",
+                "Lauerz, Dorf"
+              ],
+              "open_examples": [
+                {
+                  "course": "41002",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "11:51:00"
+                },
+                {
+                  "course": "41002",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "11:51:00"
+                },
+                {
+                  "course": "41002",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "11:51:00"
+                },
+                {
+                  "course": "41004",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "16:48:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                },
+                {
+                  "course": "1007",
+                  "headsign": "Lauerz, Dorf",
+                  "departure": "05:50:00"
+                }
+              ]
+            }
+          ],
+          "national_gtfs_feed_date": "20261219",
+          "hashed_source_member": "routes.txt",
+          "verified_routes_crc32": "da830e14",
+          "reference_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.aags.ch/fahrplan-3",
+            "role": "Öffentliche Betreiberfahrplanübersicht"
+          },
+          {
+            "repo_path": "data/national-line-colors.json",
+            "app_catalog_reference": "92-501-j27-1",
+            "public_number": "501"
+          }
+        ],
+        "method": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 180
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-41-E.1.TA.54.j27",
+            "course": "41001",
+            "departure": "2027-01-11T07:13:00+01:00",
+            "station": "Lauerz, Dorf",
+            "destination": "Steinen, Rest. Löwen",
+            "stops": [
+              "Lauerz, Dorf",
+              "Lauerz, Mühle",
+              "Lauerz, Seegütli",
+              "Lauerz, Schwanau",
+              "Lauerz, Otten",
+              "Steinen, Rest. Löwen"
+            ]
+          },
+          {
+            "trip": ".ojp-92-41-E.1.TA.91.j27",
+            "course": "41002",
+            "departure": "2027-01-11T11:51:00+01:00",
+            "station": "Steinen, Rest. Löwen",
+            "destination": "Lauerz, Dorf",
+            "stops": [
+              "Steinen, Rest. Löwen",
+              "Lauerz, Otten",
+              "Lauerz, Schwanau",
+              "Lauerz, Seegütli",
+              "Lauerz, Mühle",
+              "Lauerz, Dorf"
+            ]
+          }
+        ]
+      }
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "before": {
+        "line": "393",
+        "status": "estimated",
+        "colors": [
+          "#E3001B",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "393",
+        "status": "official_badge",
+        "colors": [
+          "#ED1C24",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#E3001B",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "L'Eterpey",
+            "Larzine",
+            "Som De Pro",
+            "Télécabine"
+          ],
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.393.pdf",
+          "document_sha256": "04b9de1872ec81fae21341df6a5c7d1834fab8826e3b8bea85f2a52cc51954e5"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, Larzine",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, La Maya",
+          "La Tzoumaz, Les Ravires",
+          "La Tzoumaz, Prés Laurent",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, Som de Proz",
+            "trip": ".ojp-92-393-A.1.TA.30.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Som+de+Proz&datetime=2026-12-24+08%3A07&limit=28",
+            "response_sha256": "036990e1fe2a78a25da8c8f55039627567bbbba433ba640739a73b4bde9dbd9c",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:10:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.27.j27",
+            "course": "22",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A02&limit=28",
+            "response_sha256": "ce3a79c569419a01e9e78d5aec916f5a605ee3bd0b812d92b548d10d4b57101f",
+            "observation": {
+              "name": "000022",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, La Maya",
+              "time": "2026-12-24T10:05:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.2.j27",
+            "course": "28",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A27&limit=28",
+            "response_sha256": "05547796de8b4ecbe1f90724a7621e925f571c48dcef3e5fd176093d044aa51a",
+            "observation": {
+              "name": "000028",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, L'Eterpey",
+              "time": "2026-12-24T10:30:00+0100"
+            }
+          }
+        ]
+      },
+      "before_estimate": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "L'Eterpey",
+            "Larzine",
+            "Som De Pro",
+            "Télécabine"
+          ],
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.393.pdf",
+          "document_sha256": "04b9de1872ec81fae21341df6a5c7d1834fab8826e3b8bea85f2a52cc51954e5"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, Larzine",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, L'Eterpey",
+          "La Tzoumaz, La Maya",
+          "La Tzoumaz, Les Ravires",
+          "La Tzoumaz, Prés Laurent",
+          "La Tzoumaz, Som de Proz",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, Som de Proz",
+            "trip": ".ojp-92-393-A.1.TA.30.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Som+de+Proz&datetime=2026-12-24+08%3A07&limit=28",
+            "response_sha256": "036990e1fe2a78a25da8c8f55039627567bbbba433ba640739a73b4bde9dbd9c",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:10:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.27.j27",
+            "course": "22",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A02&limit=28",
+            "response_sha256": "ce3a79c569419a01e9e78d5aec916f5a605ee3bd0b812d92b548d10d4b57101f",
+            "observation": {
+              "name": "000022",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, La Maya",
+              "time": "2026-12-24T10:05:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-393-A.1.TA.2.j27",
+            "course": "28",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+10%3A27&limit=28",
+            "response_sha256": "05547796de8b4ecbe1f90724a7621e925f571c48dcef3e5fd176093d044aa51a",
+            "observation": {
+              "name": "000028",
+              "category": "B",
+              "number": "393",
+              "operator": "BCR",
+              "to": "La Tzoumaz, L'Eterpey",
+              "time": "2026-12-24T10:30:00+0100"
+            }
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_shared_passenger_service_plaque_with_distinct_verified_routes",
+        "url": "https://latzoumaz.buchard.ch/img/logo.png",
+        "document_sha256": "878d92e104b89aef166a8c4a0ed5eaab3a0a6f2969842eb3e7a4cc9d32aafb32",
+        "operator": "7065",
+        "mode": "700",
+        "line": "393",
+        "route_id": "92-393-A-j27-1",
+        "placement": {
+          "lettering": "LA TZOUMAZ",
+          "purpose": "Gemeinsames Navette-Zeichen im Betreiberfahrplan und in der Live-Karte",
+          "app_name": "Bus navette La Tzoumaz en temps réel",
+          "verified_stop": "Som de Proz",
+          "allowed_route_ids": [
+            "92-393-A-j27-1",
+            "92-394-A-j27-1"
+          ],
+          "embedded_logo_pixel_box": [
+            16,
+            48,
+            304,
+            99
+          ],
+          "logo_palette_pixels": {
+            "#ED1C24": 8414,
+            "#FFFFFF": 3582
+          },
+          "map_layer_stroke": "#E3001B",
+          "directional_timetable_indicators": "Separat",
+          "current_departure_board_examples": [
+            {
+              "route": "92-393-A-j27-1",
+              "station": "La Tzoumaz, Som de Proz",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Som+de+Proz&datetime=2026-12-26+08%3A10&limit=18",
+              "course": "2",
+              "expected_destination": "La Tzoumaz, télécabine",
+              "response_sha256": "1c8277416445d7c17321bb477f80ccc035754afc18580e832a0d053aae24c021",
+              "hits": [
+                {
+                  "name": "000002",
+                  "number": "393",
+                  "category": "B",
+                  "operator": "BCR",
+                  "to": "La Tzoumaz, télécabine",
+                  "trip": {
+                    "id": ".ojp-92-393-A.1.TA.30.j27",
+                    "date": "2026-12-26"
+                  }
+                }
+              ]
+            },
+            {
+              "route": "92-393-A-j27-1",
+              "station": "La Tzoumaz, télécabine",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-26+10%3A05&limit=18",
+              "course": "22",
+              "expected_destination": "La Tzoumaz, La Maya",
+              "response_sha256": "a7ba430ebee5e159a615e2d208270f6625098a233106346da4b46937d56767b1",
+              "hits": [
+                {
+                  "name": "000022",
+                  "number": "393",
+                  "category": "B",
+                  "operator": "BCR",
+                  "to": "La Tzoumaz, La Maya",
+                  "trip": {
+                    "id": ".ojp-92-393-A.1.TA.27.j27",
+                    "date": "2026-12-26"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+            "sha256": "cfaa6c7bb6035ca13cbda6ef982a35cb7c86d3865f0756c28a177e511b3313fb"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/",
+            "sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/img/lignes/2026/som-de-pro.png",
+            "sha256": "0fb1b7b40044ac1fc0a52cdc5a423ce082346919053b089bf63184f10bb97e35"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/img/lignes/2026/telecabine.png",
+            "sha256": "d2ded5cff45bc86fdfe32bf95d9cc7584aa752111040486094e08aed5da326aa"
+          },
+          {
+            "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/",
+            "sha256": "1c2b4a12e2a4319307151a9fc6037c3e3044873d3c239b87d295cae13acc2678"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        ],
+        "method": "Die offizielle Skibusseite verlinkt Buchards Live-Fahrplan. Dessen eigenständiges Navette-Zeichen zeigt «LA TZOUMAZ» weiss auf Rot. Der verlinkte Haltestellenfahrplan für Som de Proz passt zu den aktuellen Fahrten der Linie 393. Die öffentliche Abfahrtsliste bestätigt die Nummer auf zwei Kursen. Die Betreiberkarte nutzt die gleiche Darstellung für beide Skibuszweige. Geometrische Strichfarben und Richtungsfarben wurden gesondert geprüft.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-393-A.1.TA.30.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:10:00+01:00",
+            "station": "La Tzoumaz, Som de Proz",
+            "destination": "La Tzoumaz, télécabine",
+            "stops": [
+              "La Tzoumaz, Som de Proz",
+              "La Tzoumaz, Villy",
+              "La Tzoumaz, Le Belochet",
+              "La Tzoumaz, Pramin",
+              "La Tzoumaz, Larzine",
+              "La Tzoumaz, Les Crus",
+              "La Tzoumaz, La Chapelle",
+              "La Tzoumaz, La Maya"
+            ]
+          },
+          {
+            "trip": ".ojp-92-393-A.1.TA.27.j27",
+            "course": "22",
+            "departure": "2026-12-26T10:05:00+01:00",
+            "station": "La Tzoumaz, télécabine",
+            "destination": "La Tzoumaz, La Maya",
+            "stops": [
+              "La Tzoumaz, télécabine",
+              "La Tzoumaz, L'Eterpey",
+              "La Tzoumaz, Som de Proz",
+              "La Tzoumaz, Villy",
+              "La Tzoumaz, Le Belochet",
+              "La Tzoumaz, Pramin",
+              "La Tzoumaz, Larzine",
+              "La Tzoumaz, Les Crus"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-12",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "before": {
+        "line": "394",
+        "status": "estimated",
+        "colors": [
+          "#E3001B",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "394",
+        "status": "official_badge",
+        "colors": [
+          "#ED1C24",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#E3001B",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "Les Portes",
+            "Vouatère",
+            "Taillay",
+            "Télécabine"
+          ],
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.394.pdf",
+          "document_sha256": "90b1f70b33ed54bf332d8cf0f1820322a2c4c4e00f07ec7a2dd586fbf2a186db"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, Vouatère",
+          "La Tzoumaz, Taillay",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-394-A.1.TA.27.j27",
+            "course": "1",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+08%3A27&limit=28",
+            "response_sha256": "c5a42eacec468d595c77ba458bec4d8d296cd831e3c497d1f82a7ef72a9151f2",
+            "observation": {
+              "name": "000001",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, Les Portes",
+              "time": "2026-12-24T08:30:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, Les Portes",
+            "trip": ".ojp-92-394-A.1.TA.80.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Les+Portes&datetime=2026-12-24+08%3A37&limit=28",
+            "response_sha256": "883ecad3999636f539d239cb24287529163e8b0781e9fa762e84fb072026bc35",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:40:00+0100"
+            }
+          }
+        ]
+      },
+      "before_estimate": {
+        "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+        "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163",
+        "type": "shared_live_skibus_map_palette_estimate",
+        "public_skibus": {
+          "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+          "document_sha256": "daf48fc0668640f3d0a85a8aa386ceb94fa9d8642a53a48941a91092963ca581"
+        },
+        "public_live_map": {
+          "url": "https://latzoumaz.buchard.ch/",
+          "document_sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+        },
+        "geometry": {
+          "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+          "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f",
+          "matched_placemarks": [
+            "Les Portes",
+            "Vouatère",
+            "Taillay",
+            "Télécabine"
+          ],
+          "status": "confirmed",
+          "scope": "shared_service_layer",
+          "color": "#E3001B",
+          "stroke_opacity": 0.8,
+          "style": {
+            "url": "https://latzoumaz.buchard.ch/themes/latzoumaz/js/main.js",
+            "document_sha256": "2baeace519e7cf3f9b5b5831529b7a40b1cf4c5cd01a4fc15f09ea75b01bd163"
+          },
+          "overlay_paths": [
+            "Ligne A",
+            "Ligne B"
+          ],
+          "source": {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "document_sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        },
+        "season_poster": {
+          "url": "https://www.latzoumaz.ch/app/uploads/la-tzoumaz/2026/12/panneaux_horaires_A3_2026_2027-1.pdf",
+          "document_sha256": "209280a723cb09e117fc28e3f3d0ec8258ff39bd63b8439cf3bb2f8506f06853"
+        },
+        "poster_valid_from": "2026-12-12",
+        "poster_valid_until": "2027-04-04",
+        "current_timetable": {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.394.pdf",
+          "document_sha256": "90b1f70b33ed54bf332d8cf0f1820322a2c4c4e00f07ec7a2dd586fbf2a186db"
+        },
+        "method": "Die offizielle Karte färbt den gemeinsamen Layer der Skibusstrecken rot (#E3001B). Die Halte der GTFS-Route passen zu diesem Layer. Die unterschiedlichen Farben auf den Saisonplakaten kennzeichnen Fahrtrichtungen. Rot mit kontrastreicher weisser Schrift ist eine Schätzung für das gemeinsame Angebot. Ein eigenes Zeichen pro Liniennummer bleibt offen.",
+        "first_service_date": "2026-12-13",
+        "last_service_date": "2027-04-04",
+        "scheduled_service_days": 113,
+        "matched_gtfs_stops": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, Vouatère",
+          "La Tzoumaz, Taillay",
+          "La Tzoumaz, télécabine"
+        ],
+        "gtfs_destinations": [
+          "La Tzoumaz, Les Portes",
+          "La Tzoumaz, télécabine"
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "public_line_checks": [
+          {
+            "station": "La Tzoumaz, télécabine",
+            "trip": ".ojp-92-394-A.1.TA.27.j27",
+            "course": "1",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-24+08%3A27&limit=28",
+            "response_sha256": "c5a42eacec468d595c77ba458bec4d8d296cd831e3c497d1f82a7ef72a9151f2",
+            "observation": {
+              "name": "000001",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, Les Portes",
+              "time": "2026-12-24T08:30:00+0100"
+            }
+          },
+          {
+            "station": "La Tzoumaz, Les Portes",
+            "trip": ".ojp-92-394-A.1.TA.80.j27",
+            "course": "2",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Les+Portes&datetime=2026-12-24+08%3A37&limit=28",
+            "response_sha256": "883ecad3999636f539d239cb24287529163e8b0781e9fa762e84fb072026bc35",
+            "observation": {
+              "name": "000002",
+              "category": "B",
+              "number": "394",
+              "operator": "BCR",
+              "to": "La Tzoumaz, télécabine",
+              "time": "2026-12-24T08:40:00+0100"
+            }
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "official_shared_passenger_service_plaque_with_distinct_verified_routes",
+        "url": "https://latzoumaz.buchard.ch/img/logo.png",
+        "document_sha256": "878d92e104b89aef166a8c4a0ed5eaab3a0a6f2969842eb3e7a4cc9d32aafb32",
+        "operator": "7065",
+        "mode": "700",
+        "line": "394",
+        "route_id": "92-394-A-j27-1",
+        "placement": {
+          "lettering": "LA TZOUMAZ",
+          "purpose": "Gemeinsames Navette-Zeichen im Betreiberfahrplan und in der Live-Karte",
+          "app_name": "Bus navette La Tzoumaz en temps réel",
+          "verified_stop": "Les Portes",
+          "allowed_route_ids": [
+            "92-393-A-j27-1",
+            "92-394-A-j27-1"
+          ],
+          "embedded_logo_pixel_box": [
+            16,
+            48,
+            304,
+            99
+          ],
+          "logo_palette_pixels": {
+            "#ED1C24": 8414,
+            "#FFFFFF": 3582
+          },
+          "map_layer_stroke": "#E3001B",
+          "directional_timetable_indicators": "Separat",
+          "current_departure_board_examples": [
+            {
+              "route": "92-394-A-j27-1",
+              "station": "La Tzoumaz, télécabine",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+t%C3%A9l%C3%A9cabine&datetime=2026-12-26+08%3A30&limit=18",
+              "course": "1",
+              "expected_destination": "La Tzoumaz, Les Portes",
+              "response_sha256": "0a33361db4645414324a138f7dada270ce74f1f0bb0cbe2c005669b8932abb2d",
+              "hits": [
+                {
+                  "name": "000001",
+                  "number": "394",
+                  "category": "B",
+                  "operator": "BCR",
+                  "to": "La Tzoumaz, Les Portes",
+                  "trip": {
+                    "id": ".ojp-92-394-A.1.TA.27.j27",
+                    "date": "2026-12-26"
+                  }
+                }
+              ]
+            },
+            {
+              "route": "92-394-A-j27-1",
+              "station": "La Tzoumaz, Les Portes",
+              "url": "https://transport.opendata.ch/v1/stationboard?station=La+Tzoumaz%2C+Les+Portes&datetime=2026-12-26+08%3A40&limit=18",
+              "course": "2",
+              "expected_destination": "La Tzoumaz, télécabine",
+              "response_sha256": "f87e0630656db617b91adb3e134f2d942b42ecde8ea68694f4ec7bbe92f847d8",
+              "hits": [
+                {
+                  "name": "000002",
+                  "number": "394",
+                  "category": "B",
+                  "operator": "BCR",
+                  "to": "La Tzoumaz, télécabine",
+                  "trip": {
+                    "id": ".ojp-92-394-A.1.TA.80.j27",
+                    "date": "2026-12-26"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/skibus-en-station/",
+            "sha256": "cfaa6c7bb6035ca13cbda6ef982a35cb7c86d3865f0756c28a177e511b3313fb"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/",
+            "sha256": "4fce4fa42707de43097e7b832d6f1643ed034295c28f9ec1aac0a7b8a0ab26ec"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/img/lignes/2026/les-portes.png",
+            "sha256": "6a8d233ec12f36782b0e038d0151117fb4e5e3686cfab87981d11652fd14b7a4"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/img/lignes/2026/telecabine.png",
+            "sha256": "d2ded5cff45bc86fdfe32bf95d9cc7584aa752111040486094e08aed5da326aa"
+          },
+          {
+            "url": "https://www.latzoumaz.ch/move-se-deplacer-transport-et-mobilite/",
+            "sha256": "1c2b4a12e2a4319307151a9fc6037c3e3044873d3c239b87d295cae13acc2678"
+          },
+          {
+            "url": "https://latzoumaz.buchard.ch/kmz/latzoumaz.kmz",
+            "sha256": "cf39085eaa172e7c8e8ad878acb0954012395cab12f647320c28678e65e01e0f"
+          }
+        ],
+        "method": "Die offizielle Skibusseite verlinkt Buchards Live-Fahrplan. Dessen eigenständiges Navette-Zeichen zeigt «LA TZOUMAZ» weiss auf Rot. Der verlinkte Haltestellenfahrplan für Les Portes passt zu den aktuellen Fahrten der Linie 394. Die öffentliche Abfahrtsliste bestätigt die Nummer auf zwei Kursen. Die Betreiberkarte nutzt die gleiche Darstellung für beide Skibuszweige. Geometrische Strichfarben und Richtungsfarben wurden gesondert geprüft.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-394-A.1.TA.27.j27",
+            "course": "1",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "La Tzoumaz, télécabine",
+            "destination": "La Tzoumaz, Les Portes",
+            "stops": [
+              "La Tzoumaz, télécabine",
+              "La Tzoumaz, Vouatère Parc",
+              "La Tzoumaz, Vouatère",
+              "La Tzoumaz, Les Esserts",
+              "La Tzoumaz, Taillay",
+              "La Tzoumaz, Les Portes"
+            ]
+          },
+          {
+            "trip": ".ojp-92-394-A.1.TA.80.j27",
+            "course": "2",
+            "departure": "2026-12-26T08:40:00+01:00",
+            "station": "La Tzoumaz, Les Portes",
+            "destination": "La Tzoumaz, télécabine",
+            "stops": [
+              "La Tzoumaz, Les Portes",
+              "La Tzoumaz, Taillay",
+              "La Tzoumaz, Les Esserts",
+              "La Tzoumaz, Vouatère",
+              "La Tzoumaz, Vouatère Parc",
+              "La Tzoumaz, télécabine"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-12",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "before": {
+        "line": "E",
+        "status": "default"
+      },
+      "after": {
+        "line": "E",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_same_operator_matching_corridor",
+        "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "document_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+        "operator": "807",
+        "mode": "700",
+        "line": "E",
+        "route_id": "92-E-K-j27-1",
+        "placement": {
+          "top_matching_run": {
+            "year": "2027",
+            "historical_or_parallel_route": "92-155-B-j27-1",
+            "published_label": "155",
+            "color_pair": [
+              "#FFFFFF",
+              "#000000"
+            ],
+            "status": "zvv_gtfs",
+            "score": 1,
+            "kind": "identical",
+            "open_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "known_stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen",
+              "Horgenberg, Hinterklausen",
+              "Horgenberg, Wührenbach",
+              "Horgenberg, Moorschwand",
+              "Horgen, Fischenrüti",
+              "Horgen, Ebnetstrasse",
+              "Horgen, Bergli",
+              "Horgen, Stocker",
+              "Horgen, Altes Gemeindehaus",
+              "Horgen, Bahnhof"
+            ],
+            "open_examples": [
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              },
+              {
+                "course": "38001",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "06:57:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "55049",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "24:03:00"
+              },
+              {
+                "course": "55045",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "22:33:00"
+              },
+              {
+                "course": "55015",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "10:28:00"
+              },
+              {
+                "course": "55021",
+                "headsign": "Horgen, Bahnhof",
+                "departure": "13:28:00"
+              }
+            ]
+          },
+          "remaining_matches": [
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-155-B-j27-1",
+              "published_label": "155",
+              "color_pair": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "status": "zvv_gtfs",
+              "score": 1,
+              "kind": "identical",
+              "open_stops": [
+                "Hirzel, Spitzen",
+                "Hirzel, Wässeri",
+                "Hirzel, Kirche",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Strickler",
+                "Hirzel, Neuhaus",
+                "Horgenberg, Widenbach",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Moorschwand",
+                "Horgen, Fischenrüti",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Bergli",
+                "Horgen, Stocker",
+                "Horgen, Altes Gemeindehaus",
+                "Horgen, Bahnhof"
+              ],
+              "known_stops": [
+                "Hirzel, Spitzen",
+                "Hirzel, Wässeri",
+                "Hirzel, Kirche",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Strickler",
+                "Hirzel, Neuhaus",
+                "Horgenberg, Widenbach",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Moorschwand",
+                "Horgen, Fischenrüti",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Bergli",
+                "Horgen, Stocker",
+                "Horgen, Altes Gemeindehaus",
+                "Horgen, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "55049",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "24:03:00"
+                },
+                {
+                  "course": "55045",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "22:33:00"
+                },
+                {
+                  "course": "55015",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "10:28:00"
+                },
+                {
+                  "course": "55021",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "13:28:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-150-j26-1",
+              "published_label": "150",
+              "color_pair": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "status": "zvv_gtfs",
+              "score": 1,
+              "kind": "identical",
+              "open_stops": [
+                "Hirzel, Spitzen",
+                "Hirzel, Wässeri",
+                "Hirzel, Kirche",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Strickler",
+                "Hirzel, Neuhaus",
+                "Horgenberg, Widenbach",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Moorschwand",
+                "Horgen, Fischenrüti",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Bergli",
+                "Horgen, Stocker",
+                "Horgen, Altes Gemeindehaus",
+                "Horgen, Bahnhof"
+              ],
+              "known_stops": [
+                "Hirzel, Spitzen",
+                "Hirzel, Wässeri",
+                "Hirzel, Kirche",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Strickler",
+                "Hirzel, Neuhaus",
+                "Horgenberg, Widenbach",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Moorschwand",
+                "Horgen, Fischenrüti",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Bergli",
+                "Horgen, Stocker",
+                "Horgen, Altes Gemeindehaus",
+                "Horgen, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "50041",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "24:03:00"
+                },
+                {
+                  "course": "50043",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "22:03:00"
+                },
+                {
+                  "course": "50039",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "20:03:00"
+                },
+                {
+                  "course": "50045",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "23:03:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-155-B-j27-1",
+              "published_label": "155",
+              "color_pair": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "status": "zvv_gtfs",
+              "score": 0.889,
+              "kind": "partial",
+              "open_stops": [
+                "Hirzel, Spitzen",
+                "Hirzel, Wässeri",
+                "Hirzel, Kirche",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Strickler",
+                "Hirzel, Neuhaus",
+                "Horgenberg, Widenbach",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Moorschwand",
+                "Horgen, Fischenrüti",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Bergli",
+                "Horgen, Stocker",
+                "Horgen, Altes Gemeindehaus",
+                "Horgen, Bahnhof"
+              ],
+              "known_stops": [
+                "Horgen, Bahnhof",
+                "Horgen, Gumelenstrasse",
+                "Horgen, Stocker",
+                "Horgen, Bergli",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Fischenrüti",
+                "Horgenberg, Moorschwand",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Widenbach",
+                "Hirzel, Neuhaus",
+                "Hirzel, Strickler",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Kirche",
+                "Hirzel, Wässeri",
+                "Hirzel, Spitzen"
+              ],
+              "open_examples": [
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "55038",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:09:00"
+                },
+                {
+                  "course": "55050",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:42:00"
+                },
+                {
+                  "course": "55048",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:09:00"
+                },
+                {
+                  "course": "55048",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:09:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-150-j26-1",
+              "published_label": "150",
+              "color_pair": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "status": "zvv_gtfs",
+              "score": 0.889,
+              "kind": "partial",
+              "open_stops": [
+                "Hirzel, Spitzen",
+                "Hirzel, Wässeri",
+                "Hirzel, Kirche",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Strickler",
+                "Hirzel, Neuhaus",
+                "Horgenberg, Widenbach",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Moorschwand",
+                "Horgen, Fischenrüti",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Bergli",
+                "Horgen, Stocker",
+                "Horgen, Altes Gemeindehaus",
+                "Horgen, Bahnhof"
+              ],
+              "known_stops": [
+                "Horgen, Bahnhof",
+                "Horgen, Gumelenstrasse",
+                "Horgen, Stocker",
+                "Horgen, Bergli",
+                "Horgen, Ebnetstrasse",
+                "Horgen, Fischenrüti",
+                "Horgenberg, Moorschwand",
+                "Horgenberg, Wührenbach",
+                "Horgenberg, Hinterklausen",
+                "Horgenberg, Vorderklausen",
+                "Horgenberg, Widenbach",
+                "Hirzel, Neuhaus",
+                "Hirzel, Strickler",
+                "Hirzel, Wolfisbühl",
+                "Hirzel, Kirche",
+                "Hirzel, Wässeri",
+                "Hirzel, Spitzen"
+              ],
+              "open_examples": [
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                },
+                {
+                  "course": "38001",
+                  "headsign": "Horgen, Bahnhof",
+                  "departure": "06:57:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "50050",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:42:00"
+                },
+                {
+                  "course": "50042",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:42:00"
+                },
+                {
+                  "course": "50042",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:42:00"
+                },
+                {
+                  "course": "50050",
+                  "headsign": "Hirzel, Spitzen",
+                  "departure": "24:42:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-134-A-j27-1",
+              "published_label": "134",
+              "color_pair": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "status": "zvv_gtfs",
+              "score": 0.778,
+              "kind": "contained",
+              "open_stops": [
+                "Horgen, Bahnhof",
+                "Horgen, untere Mühle",
+                "Horgen, Wannenthal",
+                "Horgen, Teufenbach",
+                "Horgen, Glärnischhof",
+                "Horgen, Käpfnach",
+                "Horgen, Risi/Dow",
+                "Wädenswil, Neubühl",
+                "Wädenswil, Hintere Rüti Ost"
+              ],
+              "known_stops": [
+                "Horgen, Bahnhof",
+                "Horgen, untere Mühle",
+                "Horgen, Wannenthal",
+                "Horgen, Teufenbach",
+                "Horgen, Glärnischhof",
+                "Horgen, Käpfnach",
+                "Horgen, Risi/Dow"
+              ],
+              "open_examples": [
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                },
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                },
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                },
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "34021",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "12:04:00"
+                },
+                {
+                  "course": "34039",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "15:34:00"
+                },
+                {
+                  "course": "34013",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "08:34:00"
+                },
+                {
+                  "course": "34011",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "08:34:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-134-A-j26-1",
+              "published_label": "134",
+              "color_pair": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "status": "zvv_gtfs",
+              "score": 0.778,
+              "kind": "contained",
+              "open_stops": [
+                "Horgen, Bahnhof",
+                "Horgen, untere Mühle",
+                "Horgen, Wannenthal",
+                "Horgen, Teufenbach",
+                "Horgen, Glärnischhof",
+                "Horgen, Käpfnach",
+                "Horgen, Risi/Dow",
+                "Wädenswil, Neubühl",
+                "Wädenswil, Hintere Rüti Ost"
+              ],
+              "known_stops": [
+                "Horgen, Bahnhof",
+                "Horgen, untere Mühle",
+                "Horgen, Wannenthal",
+                "Horgen, Teufenbach",
+                "Horgen, Glärnischhof",
+                "Horgen, Käpfnach",
+                "Horgen, Risi/Dow"
+              ],
+              "open_examples": [
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                },
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                },
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                },
+                {
+                  "course": "38002",
+                  "headsign": "Wädenswil, Hintere Rüti Ost",
+                  "departure": "07:19:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "34077",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "24:42:00"
+                },
+                {
+                  "course": "34077",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "24:42:00"
+                },
+                {
+                  "course": "34069",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "23:04:00"
+                },
+                {
+                  "course": "34033",
+                  "headsign": "Horgen, Risi/Dow",
+                  "departure": "15:04:00"
+                }
+              ]
+            }
+          ],
+          "national_gtfs_feed_date": "20261219",
+          "hashed_source_member": "routes.txt",
+          "verified_routes_crc32": "da830e14",
+          "reference_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.szu.ch/de/unterwegs/fahrplanwechsel/",
+            "role": "Öffentliche Betreiberfahrplanübersicht"
+          },
+          {
+            "repo_path": "data/national-line-colors.json",
+            "app_catalog_reference": "92-155-B-j27-1",
+            "public_number": "155"
+          }
+        ],
+        "method": "Die vollständige Haltefolge eines aktuellen E-Kurses stimmt mit einem regulären Kurs der Linie 155 überein und im Vorjahr mit der Linie 150. Amtliche Zürcher GTFS-Farbspalten der E-Routen sind leer. Weiss mit Schwarz ist auf dieser zusätzlichen Grundlage die wahrscheinlichste Darstellung.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 192
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-E-K.1.TA.6.j27",
+            "course": "38001",
+            "departure": "2027-01-04T06:57:00+01:00",
+            "station": "Hirzel, Spitzen",
+            "destination": "Horgen, Bahnhof",
+            "stops": [
+              "Hirzel, Spitzen",
+              "Hirzel, Wässeri",
+              "Hirzel, Kirche",
+              "Hirzel, Wolfisbühl",
+              "Hirzel, Strickler",
+              "Hirzel, Neuhaus",
+              "Horgenberg, Widenbach",
+              "Horgenberg, Vorderklausen"
+            ]
+          },
+          {
+            "trip": ".ojp-92-E-K.1.TA.8.j27",
+            "course": "38002",
+            "departure": "2027-01-04T07:19:00+01:00",
+            "station": "Horgen, Bahnhof",
+            "destination": "Wädenswil, Hintere Rüti Ost",
+            "stops": [
+              "Horgen, Bahnhof",
+              "Horgen, untere Mühle",
+              "Horgen, Wannenthal",
+              "Horgen, Teufenbach",
+              "Horgen, Glärnischhof",
+              "Horgen, Käpfnach",
+              "Horgen, Risi/Dow",
+              "Wädenswil, Hintere Rüti Ost"
+            ]
+          }
+        ]
+      }
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "before": {
+        "line": "E",
+        "status": "default"
+      },
+      "after": {
+        "line": "E",
+        "status": "estimated",
+        "colors": [
+          "#0068B3",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20270204",
+          "last": "20270208",
+          "active_days": 2
+        },
+        "source_urls": []
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_same_operator_matching_corridor",
+        "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "document_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+        "operator": "841",
+        "mode": "700",
+        "line": "E",
+        "route_id": "92-E-G-j27-1",
+        "placement": {
+          "top_matching_run": {
+            "year": "2027",
+            "historical_or_parallel_route": "92-508-A-j27-1",
+            "published_label": "508",
+            "color_pair": [
+              "#0068B3",
+              "#FFFFFF"
+            ],
+            "status": "official_badge",
+            "score": 0.625,
+            "kind": "partial",
+            "open_stops": [
+              "Brunnen, See/Schiffstation",
+              "Brunnen, Kantonalbank",
+              "Brunnen, Bahnhof",
+              "Ingenbohl, Klosterstrasse",
+              "Ingenbohl, Gätzli",
+              "Ingenbohl, Fuchsenen",
+              "Ibach, Diesel",
+              "Ibach, Erlen",
+              "Ibach, Kirche",
+              "Ibach, Mythen Center",
+              "Schwyz, Lücken",
+              "Schwyz, Zentrum"
+            ],
+            "known_stops": [
+              "Brunnen, Bahnhof",
+              "Ingenbohl, Klosterstrasse",
+              "Ingenbohl, Gätzli",
+              "Ingenbohl, Fuchsenen",
+              "Ibach, Diesel",
+              "Ibach, Erlen",
+              "Ibach, Kirche",
+              "Ibach, Mythen Center",
+              "Schwyz, Lücken",
+              "Schwyz, Zentrum",
+              "Schwyz, Lützelmatt",
+              "Schwyz, Nietenbach",
+              "Seewen SZ, Stelzli",
+              "Schwyz, Bahnhof"
+            ],
+            "open_examples": [
+              {
+                "course": "90011",
+                "headsign": "Schwyz, Zentrum",
+                "departure": "29:30:00"
+              },
+              {
+                "course": "90011",
+                "headsign": "Schwyz, Zentrum",
+                "departure": "29:30:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "8197",
+                "headsign": "Schwyz, Bahnhof",
+                "departure": "24:45:00"
+              },
+              {
+                "course": "8197",
+                "headsign": "Schwyz, Bahnhof",
+                "departure": "24:45:00"
+              },
+              {
+                "course": "8197",
+                "headsign": "Schwyz, Bahnhof",
+                "departure": "24:45:00"
+              },
+              {
+                "course": "8197",
+                "headsign": "Schwyz, Bahnhof",
+                "departure": "24:45:00"
+              }
+            ]
+          },
+          "remaining_matches": [
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-502-A-j26-1",
+              "published_label": "502",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.7,
+              "kind": "partial",
+              "open_stops": [
+                "Steinen, Bahnhof",
+                "Steinen, Rest. Löwen",
+                "Steinen, Dorfbrücke",
+                "Steinen, Hausmatt",
+                "Steinen, Wyler",
+                "Steinen, Oelberg",
+                "Schwyz, Engiberg",
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Stelzli",
+                "Schwyz, Nietenbach",
+                "Schwyz, Lützelmatt",
+                "Schwyz, Zentrum",
+                "Schwyz, Steisteg",
+                "Ibach, Mythen Center",
+                "Ibach, Kirche",
+                "Ibach, Erlen",
+                "Ibach, Diesel",
+                "Ingenbohl, Fuchsenen",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Klosterstrasse",
+                "Brunnen, Bahnhof",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Heideweg",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, See/Schiffstation"
+              ],
+              "known_stops": [
+                "Steinen, Bahnhof",
+                "Steinen, Bahnhof",
+                "Steinen, Rest. Löwen",
+                "Steinen, Dorfbrücke",
+                "Steinen, Hausmatt",
+                "Steinen, Wyler",
+                "Steinen, Oelberg",
+                "Schwyz, Engiberg",
+                "Seewen SZ, Bienenheimstrasse",
+                "Schwyz, Zentrum",
+                "Schwyz, Steisteg",
+                "Ibach, Mythen Center",
+                "Ibach, Kirche",
+                "Ibach, Erlen",
+                "Ibach, Diesel",
+                "Ingenbohl, Fuchsenen",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Klosterstrasse",
+                "Brunnen, Bahnhof",
+                "Brunnen, Kantonalbank",
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, Heideweg",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Hopfräben",
+                "Brunnen, Seilbahn Urmiberg",
+                "Brunnen, Schiller"
+              ],
+              "open_examples": [
+                {
+                  "course": "90004",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "26:00:00"
+                },
+                {
+                  "course": "90004",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "26:00:00"
+                },
+                {
+                  "course": "90002",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "25:00:00"
+                },
+                {
+                  "course": "90010",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "29:00:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "2106",
+                  "headsign": "Brunnen, Schiller",
+                  "departure": "15:31:00"
+                },
+                {
+                  "course": "2096",
+                  "headsign": "Brunnen, Schiller",
+                  "departure": "14:31:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-502-A-j26-1",
+              "published_label": "502",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.69,
+              "kind": "partial",
+              "open_stops": [
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Kantonalbank",
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum",
+                "Schwyz, Lützelmatt",
+                "Schwyz, Nietenbach",
+                "Seewen SZ, Stelzli",
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Bienenheimstrasse",
+                "Schwyz, Engiberg",
+                "Steinen, Oelberg",
+                "Steinen, Wyler",
+                "Steinen, Hausmatt",
+                "Steinen, Dorfbrücke",
+                "Steinen, Rest. Löwen",
+                "Steinen, Bahnhof"
+              ],
+              "known_stops": [
+                "Brunnen, Schiller",
+                "Brunnen, Seilbahn Urmiberg",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Heideweg",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Kantonalbank",
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum",
+                "Seewen SZ, Bienenheimstrasse",
+                "Schwyz, Engiberg",
+                "Steinen, Oelberg",
+                "Steinen, Wyler",
+                "Steinen, Hausmatt",
+                "Steinen, Dorfbrücke",
+                "Steinen, Rest. Löwen",
+                "Steinen, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "90007",
+                  "headsign": "Steinen, Bahnhof",
+                  "departure": "27:30:00"
+                },
+                {
+                  "course": "90003",
+                  "headsign": "Steinen, Bahnhof",
+                  "departure": "25:30:00"
+                },
+                {
+                  "course": "90009",
+                  "headsign": "Steinen, Bahnhof",
+                  "departure": "28:30:00"
+                },
+                {
+                  "course": "90001",
+                  "headsign": "Steinen, Bahnhof",
+                  "departure": "24:30:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "2103",
+                  "headsign": "Steinen, Bahnhof",
+                  "departure": "14:46:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-502-A-j26-1",
+              "published_label": "502",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.667,
+              "kind": "partial",
+              "open_stops": [
+                "Steinen, Bahnhof",
+                "Steinen, Rest. Löwen",
+                "Steinen, Dorfbrücke",
+                "Steinen, Hausmatt",
+                "Steinen, Wyler",
+                "Steinen, Oelberg",
+                "Schwyz, Engiberg",
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Stelzli",
+                "Schwyz, Nietenbach",
+                "Schwyz, Lützelmatt",
+                "Schwyz, Zentrum",
+                "Schwyz, Steisteg",
+                "Ibach, Mythen Center",
+                "Ibach, Kirche",
+                "Ibach, Erlen",
+                "Ibach, Diesel",
+                "Ingenbohl, Fuchsenen",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Klosterstrasse",
+                "Brunnen, Bahnhof",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Heideweg",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, See/Schiffstation"
+              ],
+              "known_stops": [
+                "Brunnen, Schiller",
+                "Brunnen, Seilbahn Urmiberg",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Heideweg",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Kantonalbank",
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum",
+                "Seewen SZ, Bienenheimstrasse",
+                "Schwyz, Engiberg",
+                "Steinen, Oelberg",
+                "Steinen, Wyler",
+                "Steinen, Hausmatt",
+                "Steinen, Dorfbrücke",
+                "Steinen, Rest. Löwen",
+                "Steinen, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "90004",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "26:00:00"
+                },
+                {
+                  "course": "90004",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "26:00:00"
+                },
+                {
+                  "course": "90002",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "25:00:00"
+                },
+                {
+                  "course": "90010",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "29:00:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "2103",
+                  "headsign": "Steinen, Bahnhof",
+                  "departure": "14:46:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-508-A-j27-1",
+              "published_label": "508",
+              "color_pair": [
+                "#0068B3",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.625,
+              "kind": "partial",
+              "open_stops": [
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Kantonalbank",
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum"
+              ],
+              "known_stops": [
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum",
+                "Schwyz, Lützelmatt",
+                "Schwyz, Nietenbach",
+                "Seewen SZ, Stelzli",
+                "Schwyz, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "90011",
+                  "headsign": "Schwyz, Zentrum",
+                  "departure": "29:30:00"
+                },
+                {
+                  "course": "90011",
+                  "headsign": "Schwyz, Zentrum",
+                  "departure": "29:30:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8197",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "24:45:00"
+                },
+                {
+                  "course": "8197",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "24:45:00"
+                },
+                {
+                  "course": "8197",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "24:45:00"
+                },
+                {
+                  "course": "8197",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "24:45:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-508-A-j26-1",
+              "published_label": "508",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.625,
+              "kind": "partial",
+              "open_stops": [
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Kantonalbank",
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum"
+              ],
+              "known_stops": [
+                "Brunnen, Bahnhof",
+                "Ingenbohl, Klosterstrasse",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Fuchsenen",
+                "Ibach, Diesel",
+                "Ibach, Erlen",
+                "Ibach, Kirche",
+                "Ibach, Mythen Center",
+                "Schwyz, Lücken",
+                "Schwyz, Zentrum",
+                "Schwyz, Lützelmatt",
+                "Schwyz, Nietenbach",
+                "Seewen SZ, Stelzli",
+                "Schwyz, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "90011",
+                  "headsign": "Schwyz, Zentrum",
+                  "departure": "29:30:00"
+                },
+                {
+                  "course": "90011",
+                  "headsign": "Schwyz, Zentrum",
+                  "departure": "29:30:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8177",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "22:46:00"
+                },
+                {
+                  "course": "8177",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "22:46:00"
+                },
+                {
+                  "course": "8177",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "22:46:00"
+                },
+                {
+                  "course": "8177",
+                  "headsign": "Schwyz, Bahnhof",
+                  "departure": "22:46:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-502-A-j27-1",
+              "published_label": "502",
+              "color_pair": [
+                "#0068B3",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.618,
+              "kind": "partial",
+              "open_stops": [
+                "Steinen, Bahnhof",
+                "Steinen, Rest. Löwen",
+                "Steinen, Dorfbrücke",
+                "Steinen, Hausmatt",
+                "Steinen, Wyler",
+                "Steinen, Oelberg",
+                "Schwyz, Engiberg",
+                "Schwyz, Bahnhof",
+                "Seewen SZ, Stelzli",
+                "Schwyz, Nietenbach",
+                "Schwyz, Lützelmatt",
+                "Schwyz, Zentrum",
+                "Schwyz, Steisteg",
+                "Ibach, Mythen Center",
+                "Ibach, Kirche",
+                "Ibach, Erlen",
+                "Ibach, Diesel",
+                "Ingenbohl, Fuchsenen",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Klosterstrasse",
+                "Brunnen, Bahnhof",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Heideweg",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, See/Schiffstation"
+              ],
+              "known_stops": [
+                "Steinen, Bahnhof",
+                "Steinen, Bahnhof",
+                "Steinen, Rest. Löwen",
+                "Steinen, Dorfbrücke",
+                "Steinen, Hausmatt",
+                "Steinen, Wyler",
+                "Steinen, Oelberg",
+                "Schwyz, Engiberg",
+                "Seewen SZ, Bienenheimstrasse",
+                "Seewen SZ, Seewenfeld",
+                "Schwyz, Grossfeld",
+                "Schwyz, Eglismatt",
+                "Schwyz, Herrengasse",
+                "Schwyz, Zentrum",
+                "Schwyz, Steisteg",
+                "Ibach, Mythen Center",
+                "Ibach, Kirche",
+                "Ibach, Erlen",
+                "Ibach, Diesel",
+                "Ingenbohl, Fuchsenen",
+                "Ingenbohl, Gätzli",
+                "Ingenbohl, Klosterstrasse",
+                "Brunnen, Bahnhof",
+                "Brunnen, Kantonalbank",
+                "Brunnen, See/Schiffstation",
+                "Brunnen, Hafenstrasse",
+                "Brunnen, Heideweg",
+                "Brunnen, Sportplatzweg",
+                "Brunnen, Hopfräben",
+                "Brunnen, Seilbahn Urmiberg",
+                "Brunnen, Schiller"
+              ],
+              "open_examples": [
+                {
+                  "course": "90004",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "26:00:00"
+                },
+                {
+                  "course": "90004",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "26:00:00"
+                },
+                {
+                  "course": "90002",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "25:00:00"
+                },
+                {
+                  "course": "90010",
+                  "headsign": "Brunnen, See/Schiffstation",
+                  "departure": "29:00:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "2046",
+                  "headsign": "Brunnen, Schiller",
+                  "departure": "09:29:00"
+                },
+                {
+                  "course": "2056",
+                  "headsign": "Brunnen, Schiller",
+                  "departure": "10:29:00"
+                },
+                {
+                  "course": "2096",
+                  "headsign": "Brunnen, Schiller",
+                  "departure": "14:29:00"
+                },
+                {
+                  "course": "2096",
+                  "headsign": "Brunnen, Schiller",
+                  "departure": "14:29:00"
+                }
+              ]
+            }
+          ],
+          "national_gtfs_feed_date": "20261219",
+          "hashed_source_member": "routes.txt",
+          "verified_routes_crc32": "da830e14",
+          "reference_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.aags.ch/fahrplan-3",
+            "role": "Öffentliche Betreiberfahrplanübersicht"
+          },
+          {
+            "repo_path": "data/national-line-colors.json",
+            "app_catalog_reference": "92-508-A-j27-1",
+            "public_number": "508"
+          }
+        ],
+        "method": "Die Spezialfahrt Brunnen–Steinen nutzt grosse Abschnitte der belegten Schwyzer Linien 502 und 508. Beide gehören derselben blau-weissen Linienfamilie an. Blau mit Weiss ist die Schätzung für diese Strecke, bis ein eigenständiger Anlassfahrplan erscheint.",
+        "service_days": {
+          "first": "20270204",
+          "last": "20270208",
+          "active_days": 2
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-E-G.1.TA.4.j27",
+            "course": "90001",
+            "departure": "2027-02-05T00:30:00+01:00",
+            "station": "Brunnen, See/Schiffstation",
+            "destination": "Steinen, Bahnhof",
+            "stops": [
+              "Brunnen, See/Schiffstation",
+              "Brunnen, Kantonalbank",
+              "Brunnen, Bahnhof",
+              "Ingenbohl, Klosterstrasse",
+              "Ingenbohl, Gätzli",
+              "Ingenbohl, Fuchsenen",
+              "Ibach, Diesel",
+              "Ibach, Erlen"
+            ]
+          },
+          {
+            "trip": ".ojp-92-E-G.1.TA.18.j27",
+            "course": "90002",
+            "departure": "2027-02-05T01:00:00+01:00",
+            "station": "Steinen, Bahnhof",
+            "destination": "Brunnen, See/Schiffstation",
+            "stops": [
+              "Steinen, Bahnhof",
+              "Steinen, Rest. Löwen",
+              "Steinen, Dorfbrücke",
+              "Steinen, Hausmatt",
+              "Steinen, Wyler",
+              "Steinen, Oelberg",
+              "Schwyz, Engiberg",
+              "Schwyz, Bahnhof"
+            ]
+          }
+        ]
+      }
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "before": {
+        "line": "E",
+        "status": "default"
+      },
+      "after": {
+        "line": "E",
+        "status": "estimated",
+        "colors": [
+          "#0068B3",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20270204",
+          "last": "20270204",
+          "active_days": 1
+        },
+        "source_urls": []
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_same_operator_matching_corridor",
+        "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "document_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+        "operator": "841",
+        "mode": "700",
+        "line": "E",
+        "route_id": "92-E-H-j27-1",
+        "placement": {
+          "top_matching_run": {
+            "year": "2027",
+            "historical_or_parallel_route": "92-502-A-j27-1",
+            "published_label": "502",
+            "color_pair": [
+              "#0068B3",
+              "#FFFFFF"
+            ],
+            "status": "official_badge",
+            "score": 0.6,
+            "kind": "partial",
+            "open_stops": [
+              "Greppen, Oberhaus",
+              "Weggis, Langenzihl",
+              "Weggis, Zopf",
+              "Weggis, Neubüel",
+              "Weggis, Paradiesweg",
+              "Vitznau, Station",
+              "Vitznau, Park Hotel",
+              "Vitznau, Unterwilen",
+              "Weggis, Lützelau",
+              "Weggis, Riedsort",
+              "Weggis, Acher",
+              "Weggis, Felsberg",
+              "Weggis, Schiffstation"
+            ],
+            "known_stops": [
+              "Küssnacht am Rigi, Bahnhof",
+              "Küssnacht am Rigi, Räbmatt",
+              "Küssnacht am Rigi, Seilbahn",
+              "Küssnacht am Rigi, Honegg",
+              "Küssnacht am Rigi, Breitfeld",
+              "Küssnacht am Rigi, Eichholtern",
+              "Greppen, Oberhaus",
+              "Weggis, Langenzihl",
+              "Weggis, Zopf",
+              "Weggis, Neubüel",
+              "Weggis, Paradiesweg",
+              "Weggis, Dorfplatz",
+              "Weggis, Felsberg",
+              "Weggis, Acher",
+              "Weggis, Riedsort",
+              "Weggis, Lützelau",
+              "Vitznau, Unterwilen",
+              "Vitznau, Park Hotel",
+              "Vitznau, Station"
+            ],
+            "open_examples": [
+              {
+                "course": "900",
+                "headsign": "Weggis, Schiffstation",
+                "departure": "03:35:00"
+              }
+            ],
+            "known_examples": [
+              {
+                "course": "8207",
+                "headsign": "Vitznau, Station",
+                "departure": "24:32:00"
+              }
+            ]
+          },
+          "remaining_matches": [
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-502-A-j27-1",
+              "published_label": "502",
+              "color_pair": [
+                "#0068B3",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.6,
+              "kind": "partial",
+              "open_stops": [
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Schiffstation"
+              ],
+              "known_stops": [
+                "Küssnacht am Rigi, Bahnhof",
+                "Küssnacht am Rigi, Räbmatt",
+                "Küssnacht am Rigi, Seilbahn",
+                "Küssnacht am Rigi, Honegg",
+                "Küssnacht am Rigi, Breitfeld",
+                "Küssnacht am Rigi, Eichholtern",
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Weggis, Dorfplatz",
+                "Weggis, Felsberg",
+                "Weggis, Acher",
+                "Weggis, Riedsort",
+                "Weggis, Lützelau",
+                "Vitznau, Unterwilen",
+                "Vitznau, Park Hotel",
+                "Vitznau, Station"
+              ],
+              "open_examples": [
+                {
+                  "course": "900",
+                  "headsign": "Weggis, Schiffstation",
+                  "departure": "03:35:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8207",
+                  "headsign": "Vitznau, Station",
+                  "departure": "24:32:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-508-A-j27-1",
+              "published_label": "508",
+              "color_pair": [
+                "#0068B3",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.6,
+              "kind": "partial",
+              "open_stops": [
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Schiffstation"
+              ],
+              "known_stops": [
+                "Küssnacht am Rigi, Bahnhof",
+                "Küssnacht am Rigi, Räbmatt",
+                "Küssnacht am Rigi, Seilbahn",
+                "Küssnacht am Rigi, Honegg",
+                "Küssnacht am Rigi, Breitfeld",
+                "Küssnacht am Rigi, Eichholtern",
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Weggis, Dorfplatz",
+                "Weggis, Felsberg",
+                "Weggis, Acher",
+                "Weggis, Riedsort",
+                "Weggis, Lützelau",
+                "Vitznau, Unterwilen",
+                "Vitznau, Park Hotel",
+                "Vitznau, Station"
+              ],
+              "open_examples": [
+                {
+                  "course": "900",
+                  "headsign": "Weggis, Schiffstation",
+                  "departure": "03:35:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8149",
+                  "headsign": "Vitznau, Station",
+                  "departure": "18:28:00"
+                }
+              ]
+            },
+            {
+              "year": "2027",
+              "historical_or_parallel_route": "92-508-A-j27-1",
+              "published_label": "508",
+              "color_pair": [
+                "#0068B3",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.6,
+              "kind": "partial",
+              "open_stops": [
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Schiffstation"
+              ],
+              "known_stops": [
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Dorfplatz",
+                "Weggis, Paradiesweg",
+                "Weggis, Neubüel",
+                "Weggis, Zopf",
+                "Weggis, Langenzihl",
+                "Greppen, Oberhaus",
+                "Küssnacht am Rigi, Eichholtern",
+                "Küssnacht am Rigi, Breitfeld",
+                "Küssnacht am Rigi, Honegg",
+                "Küssnacht am Rigi, Seilbahn",
+                "Küssnacht am Rigi, Räbmatt",
+                "Küssnacht am Rigi, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "900",
+                  "headsign": "Weggis, Schiffstation",
+                  "departure": "03:35:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8128",
+                  "headsign": "Küssnacht am Rigi, Bahnhof",
+                  "departure": "17:58:00"
+                },
+                {
+                  "course": "8138",
+                  "headsign": "Küssnacht am Rigi, Bahnhof",
+                  "departure": "18:58:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-502-A-j26-1",
+              "published_label": "502",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.6,
+              "kind": "partial",
+              "open_stops": [
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Schiffstation"
+              ],
+              "known_stops": [
+                "Küssnacht am Rigi, Bahnhof",
+                "Küssnacht am Rigi, Räbmatt",
+                "Küssnacht am Rigi, Seilbahn",
+                "Küssnacht am Rigi, Honegg",
+                "Küssnacht am Rigi, Breitfeld",
+                "Küssnacht am Rigi, Eichholtern",
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Weggis, Dorfplatz",
+                "Weggis, Felsberg",
+                "Weggis, Acher",
+                "Weggis, Riedsort",
+                "Weggis, Lützelau",
+                "Vitznau, Unterwilen",
+                "Vitznau, Park Hotel",
+                "Vitznau, Station"
+              ],
+              "open_examples": [
+                {
+                  "course": "900",
+                  "headsign": "Weggis, Schiffstation",
+                  "departure": "03:35:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8207",
+                  "headsign": "Vitznau, Station",
+                  "departure": "24:32:00"
+                },
+                {
+                  "course": "82185",
+                  "headsign": "Vitznau, Station",
+                  "departure": "22:05:00"
+                },
+                {
+                  "course": "8207",
+                  "headsign": "Vitznau, Station",
+                  "departure": "24:32:00"
+                },
+                {
+                  "course": "82187",
+                  "headsign": "Vitznau, Station",
+                  "departure": "22:30:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-508-A-j26-1",
+              "published_label": "508",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.6,
+              "kind": "partial",
+              "open_stops": [
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Schiffstation"
+              ],
+              "known_stops": [
+                "Küssnacht am Rigi, Bahnhof",
+                "Küssnacht am Rigi, Räbmatt",
+                "Küssnacht am Rigi, Seilbahn",
+                "Küssnacht am Rigi, Honegg",
+                "Küssnacht am Rigi, Breitfeld",
+                "Küssnacht am Rigi, Eichholtern",
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Weggis, Dorfplatz",
+                "Weggis, Felsberg",
+                "Weggis, Acher",
+                "Weggis, Riedsort",
+                "Weggis, Lützelau",
+                "Vitznau, Unterwilen",
+                "Vitznau, Park Hotel",
+                "Vitznau, Station"
+              ],
+              "open_examples": [
+                {
+                  "course": "900",
+                  "headsign": "Weggis, Schiffstation",
+                  "departure": "03:35:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "8139",
+                  "headsign": "Vitznau, Station",
+                  "departure": "17:28:00"
+                },
+                {
+                  "course": "8149",
+                  "headsign": "Vitznau, Station",
+                  "departure": "18:28:00"
+                },
+                {
+                  "course": "8149",
+                  "headsign": "Vitznau, Station",
+                  "departure": "18:28:00"
+                }
+              ]
+            },
+            {
+              "year": "2026",
+              "historical_or_parallel_route": "92-508-A-j26-1",
+              "published_label": "508",
+              "color_pair": [
+                "#006DB4",
+                "#FFFFFF"
+              ],
+              "status": "official_badge",
+              "score": 0.6,
+              "kind": "partial",
+              "open_stops": [
+                "Greppen, Oberhaus",
+                "Weggis, Langenzihl",
+                "Weggis, Zopf",
+                "Weggis, Neubüel",
+                "Weggis, Paradiesweg",
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Schiffstation"
+              ],
+              "known_stops": [
+                "Vitznau, Station",
+                "Vitznau, Park Hotel",
+                "Vitznau, Unterwilen",
+                "Weggis, Lützelau",
+                "Weggis, Riedsort",
+                "Weggis, Acher",
+                "Weggis, Felsberg",
+                "Weggis, Dorfplatz",
+                "Weggis, Paradiesweg",
+                "Weggis, Neubüel",
+                "Weggis, Zopf",
+                "Weggis, Langenzihl",
+                "Greppen, Oberhaus",
+                "Küssnacht am Rigi, Eichholtern",
+                "Küssnacht am Rigi, Breitfeld",
+                "Küssnacht am Rigi, Honegg",
+                "Küssnacht am Rigi, Seilbahn",
+                "Küssnacht am Rigi, Räbmatt",
+                "Küssnacht am Rigi, Bahnhof"
+              ],
+              "open_examples": [
+                {
+                  "course": "900",
+                  "headsign": "Weggis, Schiffstation",
+                  "departure": "03:35:00"
+                }
+              ],
+              "known_examples": [
+                {
+                  "course": "88124",
+                  "headsign": "Küssnacht am Rigi, Bahnhof",
+                  "departure": "18:14:00"
+                },
+                {
+                  "course": "88120",
+                  "headsign": "Küssnacht am Rigi, Bahnhof",
+                  "departure": "17:44:00"
+                },
+                {
+                  "course": "88130",
+                  "headsign": "Küssnacht am Rigi, Bahnhof",
+                  "departure": "18:44:00"
+                },
+                {
+                  "course": "88134",
+                  "headsign": "Küssnacht am Rigi, Bahnhof",
+                  "departure": "19:14:00"
+                }
+              ]
+            }
+          ],
+          "national_gtfs_feed_date": "20261219",
+          "hashed_source_member": "routes.txt",
+          "verified_routes_crc32": "da830e14",
+          "reference_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.aags.ch/fahrplan-3",
+            "role": "Öffentliche Betreiberfahrplanübersicht"
+          },
+          {
+            "repo_path": "data/national-line-colors.json",
+            "app_catalog_reference": "92-502-A-j27-1",
+            "public_number": "502"
+          }
+        ],
+        "method": "Die Spezialfahrt Greppen–Vitznau–Weggis bedient grosse Abschnitte der belegten blauen Linien 502 und 508 desselben Betreibers. Blau mit Weiss ist die Schätzung für diese Strecke, bis ein eigenständiger Anlassfahrplan erscheint.",
+        "service_days": {
+          "first": "20270204",
+          "last": "20270204",
+          "active_days": 1
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-E-H.1.TA.1.j27",
+            "course": "900",
+            "departure": "2027-02-04T03:35:00+01:00",
+            "station": "Greppen, Oberhaus",
+            "destination": "Weggis, Schiffstation",
+            "stops": [
+              "Greppen, Oberhaus",
+              "Weggis, Langenzihl",
+              "Weggis, Zopf",
+              "Weggis, Neubüel",
+              "Weggis, Paradiesweg",
+              "Vitznau, Station",
+              "Vitznau, Park Hotel",
+              "Vitznau, Unterwilen"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [
+        {
+          "url": "https://latzoumaz.buchard.ch/kmz/lunabus.kmz",
+          "sha256": "8dc3e0f34ea90c0619996217cdaccab5b85962e9c696a2512cd792058fb86e2f",
+          "finding": "Der gleichnamige Lunabus-Layer in Buchards App umfasst Halte im örtlichen Netz von La Tzoumaz. Die GTFS-Linie 258 des TMR bedient Verbier–Lourtier. Die bestehende Schätzung bleibt am belegten TMR-Angebot ausgerichtet."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert."
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die offizielle Skibusseite verlinkt Buchards Live-Fahrplan. Dessen eigenständiges Navette-Zeichen zeigt «LA TZOUMAZ» weiss auf Rot. Der verlinkte Haltestellenfahrplan für Som de Proz passt zu den aktuellen Fahrten der Linie 393. Die öffentliche Abfahrtsliste bestätigt die Nummer auf zwei Kursen. Die Betreiberkarte nutzt die gleiche Darstellung für beide Skibuszweige. Geometrische Strichfarben und Richtungsfarben wurden gesondert geprüft."
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die offizielle Skibusseite verlinkt Buchards Live-Fahrplan. Dessen eigenständiges Navette-Zeichen zeigt «LA TZOUMAZ» weiss auf Rot. Der verlinkte Haltestellenfahrplan für Les Portes passt zu den aktuellen Fahrten der Linie 394. Die öffentliche Abfahrtsliste bestätigt die Nummer auf zwei Kursen. Die Betreiberkarte nutzt die gleiche Darstellung für beide Skibuszweige. Geometrische Strichfarben und Richtungsfarben wurden gesondert geprüft."
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+          "routes_txt_sha256": "189364c751b5cb066c14be52f51f56ee2f31e2d5e8c73d250960caf522279fbd",
+          "finding": "Der Abgleich mit Farbzuordnungen regulärer Routen desselben Stadtbusbetreibers lieferte für den einzelnen Nachtumlauf der Linie 820 keinen ausreichend ähnlichen belegten Linienweg."
+        }
+      ],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die vollständige Haltefolge eines aktuellen E-Kurses stimmt mit einem regulären Kurs der Linie 155 überein und im Vorjahr mit der Linie 150. Amtliche Zürcher GTFS-Farbspalten der E-Routen sind leer. Weiss mit Schwarz ist auf dieser zusätzlichen Grundlage die wahrscheinlichste Darstellung."
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Spezialfahrt Brunnen–Steinen nutzt grosse Abschnitte der belegten Schwyzer Linien 502 und 508. Beide gehören derselben blau-weissen Linienfamilie an. Blau mit Weiss ist die Schätzung für diese Strecke, bis ein eigenständiger Anlassfahrplan erscheint."
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Spezialfahrt Greppen–Vitznau–Weggis bedient grosse Abschnitte der belegten blauen Linien 502 und 508 desselben Betreibers. Blau mit Weiss ist die Schätzung für diese Strecke, bis ein eigenständiger Anlassfahrplan erscheint."
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "alternate_route_match_cold_seconds": 148.88,
+    "modeled_route_patterns": 15,
+    "alternative_route_match_cached_seconds": 0.71,
+    "repeated_route_match_identical": true,
+    "measured_speedup": 209.69,
+    "speedup_scope": "Vergleich von 15 ausgewählten Fällen mit derselben amtlichen Datenbasis nach Zwischenspeicherung der Haltefolgen."
+  },
+  "coverage_scope": "Öffentliche Betreiberkarte mit Haltestellenfahrplänen und tatsächlichen Liniencodes verbunden. Reguläre Fahrten desselben Betreibers als Indiz abgeglichen.",
+  "validation": {
+    "npm_test": "passed",
+    "test_files": 8,
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "catalog_and_evidence_match_byte_for_byte": true,
+    "public_timetable_examples_for_393_and_394": 4
+  }
+}

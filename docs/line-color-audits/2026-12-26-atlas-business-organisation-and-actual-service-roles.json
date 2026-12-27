@@ -1,0 +1,305 @@
+{
+  "checked_at": "2026-12-26T19:12:32.353482+00:00",
+  "source_catalogue": "https://data.opentransportdata.swiss/en/dataset/business-organisation-v2",
+  "source_exports": {
+    "actual": {
+      "source": "https://data.opentransportdata.swiss/dataset/f0d5278e-4376-4cde-b02c-c5bf9a348673/resource/387e3b09-6040-45b8-9899-035fb835d063/download/actual-date-business-organisation.csv",
+      "sha256": "e087e24ec8b030cc0bb66eb82b4cc398e2190aa58d8ce3cab1d3d9742abbd3b7",
+      "total_rows": 1293
+    },
+    "timetable_years": {
+      "source": "https://data.opentransportdata.swiss/dataset/f0d5278e-4376-4cde-b02c-c5bf9a348673/resource/298c511f-2a77-4533-b50b-82f803eb5235/download/timetable-years-business-organisation.csv",
+      "sha256": "e087e24ec8b030cc0bb66eb82b4cc398e2190aa58d8ce3cab1d3d9742abbd3b7",
+      "total_rows": 1293
+    }
+  },
+  "scope": "Die Geschäftsorganisation des amtlichen Registers mit den Fahrplanangaben und den öffentlich belegten Betriebsrollen abgeglichen. Beide zum Abruf veröffentlichten CSV-Dateien waren bytegleich.",
+  "joining_fields": [
+    "GTFS-Betreiberkennung",
+    "atlas organisationNumber",
+    "öffentliches Fahrplan-Kürzel",
+    "Fahrgastunterlage für das Angebot"
+  ],
+  "number_of_selected_organisations": 17,
+  "selected_organisation_evidence": [
+    {
+      "sboid": "ch:1:sboid:100238",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "280",
+      "status": "VALIDATED",
+      "descriptionDe": "Stalden-Gspon",
+      "abbreviationDe": "LSG",
+      "businessTypesDe": "Eisenbahn",
+      "transportCompanyNumber": "#0583",
+      "transportCompanyAbbreviation": "LSG",
+      "transportCompanyBusinessRegisterName": "Luftseilbahn Stalden - Staldenried - Gspon"
+    },
+    {
+      "sboid": "ch:1:sboid:100327",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "371",
+      "status": "VALIDATED",
+      "descriptionDe": "Société coopérative du Chemin de fer - Musée Blonay-Chamby",
+      "abbreviationDe": "BC-cmBC",
+      "businessTypesDe": "Eisenbahn",
+      "transportCompanyNumber": "#0121",
+      "transportCompanyAbbreviation": "cmBC",
+      "transportCompanyBusinessRegisterName": "Société coopérative du Chemin de fer - Musée Blonay-Chamby"
+    },
+    {
+      "sboid": "ch:1:sboid:100599",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "797",
+      "status": "VALIDATED",
+      "descriptionDe": "Stadtbus Frauenfeld",
+      "abbreviationDe": "SBF",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#0515",
+      "transportCompanyAbbreviation": "SBF",
+      "transportCompanyBusinessRegisterName": "Gemeinde Frauenfeld"
+    },
+    {
+      "sboid": "ch:1:sboid:100611",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "812",
+      "status": "VALIDATED",
+      "descriptionDe": "Auto AG Rothenburg",
+      "abbreviationDe": "AAGR",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#0356",
+      "transportCompanyAbbreviation": "AAGR",
+      "transportCompanyBusinessRegisterName": "Auto AG Rothenburg"
+    },
+    {
+      "sboid": "ch:1:sboid:100638",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "839",
+      "status": "VALIDATED",
+      "descriptionDe": "Zugerland Verkehrsbetriebe",
+      "abbreviationDe": "ZVB",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#0185",
+      "transportCompanyAbbreviation": "ZVB",
+      "transportCompanyBusinessRegisterName": "Zugerland Verkehrsbetriebe AG"
+    },
+    {
+      "sboid": "ch:1:sboid:100640",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "841",
+      "status": "VALIDATED",
+      "descriptionDe": "Auto AG Schwyz",
+      "abbreviationDe": "AAGS",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#0340",
+      "transportCompanyAbbreviation": "AAGS",
+      "transportCompanyBusinessRegisterName": "Auto AG Schwyz"
+    },
+    {
+      "sboid": "ch:1:sboid:100654",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "855",
+      "status": "VALIDATED",
+      "descriptionDe": "Auto Leuk-Leukerbad",
+      "abbreviationDe": "LLB",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#0141",
+      "transportCompanyAbbreviation": "LLB",
+      "transportCompanyBusinessRegisterName": "Société anonyme des transports publics de Loèche-les-Bains et environs (L.L.B.)"
+    },
+    {
+      "sboid": "ch:1:sboid:100672",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "873",
+      "status": "VALIDATED",
+      "descriptionDe": "Regionalbus Lenzburg",
+      "abbreviationDe": "RBL",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#0716",
+      "transportCompanyAbbreviation": "RBL",
+      "transportCompanyBusinessRegisterName": "Regionalbus Lenzburg AG"
+    },
+    {
+      "sboid": "ch:1:sboid:100983",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "3042",
+      "status": "VALIDATED",
+      "descriptionDe": "Sesselbahn Fatschel - Triemel",
+      "abbreviationDe": "SFT",
+      "businessTypesDe": "Bahn ohne Verkehrsabrechnung",
+      "transportCompanyNumber": "#1166",
+      "transportCompanyAbbreviation": "SFT",
+      "transportCompanyBusinessRegisterName": "Sportbahnen Hochwang AG"
+    },
+    {
+      "sboid": "ch:1:sboid:101150",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "7017",
+      "status": "VALIDATED",
+      "descriptionDe": "Gemeinde St. Gallenkappel",
+      "abbreviationDe": "BBO",
+      "businessTypesDe": "Strasse ohne Verkehrsabrechnug",
+      "transportCompanyNumber": "#0757",
+      "transportCompanyAbbreviation": "BBO",
+      "transportCompanyBusinessRegisterName": "Gemeinde Eschenbach (SG)"
+    },
+    {
+      "sboid": "ch:1:sboid:101200",
+      "validFrom": "1900-01-01",
+      "validTo": "9999-12-31",
+      "organisationNumber": "7067",
+      "status": "VALIDATED",
+      "descriptionDe": "Busbetrieb Oberems-Gruben",
+      "abbreviationDe": "BOG",
+      "businessTypesDe": "Strasse ohne Verkehrsabrechnug",
+      "transportCompanyNumber": "#0816",
+      "transportCompanyAbbreviation": "(BOG)",
+      "transportCompanyBusinessRegisterName": "Gemeinde Oberems, Bus"
+    },
+    {
+      "sboid": "ch:1:sboid:101750",
+      "validFrom": "2018-12-11",
+      "validTo": "9999-12-31",
+      "organisationNumber": "291",
+      "status": "VALIDATED",
+      "descriptionDe": "Staldenried-Gspon",
+      "abbreviationDe": "LSG/LSG",
+      "businessTypesDe": "Luft",
+      "transportCompanyNumber": "#0583",
+      "transportCompanyAbbreviation": "LSG",
+      "transportCompanyBusinessRegisterName": "Luftseilbahn Stalden - Staldenried - Gspon"
+    },
+    {
+      "sboid": "ch:1:sboid:101834",
+      "validFrom": "2022-05-30",
+      "validTo": "9999-12-31",
+      "organisationNumber": "617",
+      "status": "VALIDATED",
+      "descriptionDe": "Alpintrans GmbH",
+      "abbreviationDe": "ALTRA",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#1379",
+      "transportCompanyAbbreviation": "ALTRA",
+      "transportCompanyBusinessRegisterName": "Alpintrans GmbH"
+    },
+    {
+      "sboid": "ch:1:sboid:1100072",
+      "validFrom": "2024-12-11",
+      "validTo": "9999-12-31",
+      "organisationNumber": "7257",
+      "status": "VALIDATED",
+      "descriptionDe": "Transports de Martigny et Régions Ersatzverkehr",
+      "abbreviationDe": "TMR-EV",
+      "businessTypesDe": "Ersatzverkehr",
+      "transportCompanyNumber": "#0032",
+      "transportCompanyAbbreviation": "TMR",
+      "transportCompanyBusinessRegisterName": "TMR Transports de Martigny et Régions SA"
+    },
+    {
+      "sboid": "ch:1:sboid:1100084",
+      "validFrom": "2025-03-03",
+      "validTo": "9999-12-31",
+      "organisationNumber": "7280",
+      "status": "VALIDATED",
+      "descriptionDe": "Stalden-Gspon Ersatzverkehr",
+      "abbreviationDe": "LSG-EV",
+      "businessTypesDe": "Ersatzverkehr",
+      "transportCompanyNumber": "#0583",
+      "transportCompanyAbbreviation": "LSG",
+      "transportCompanyBusinessRegisterName": "Luftseilbahn Stalden - Staldenried - Gspon"
+    },
+    {
+      "sboid": "ch:1:sboid:1100148",
+      "validFrom": "2026-09-18",
+      "validTo": "9999-12-31",
+      "organisationNumber": "636",
+      "status": "VALIDATED",
+      "descriptionDe": "Ernst Marti AG",
+      "abbreviationDe": "ERMA",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#2002",
+      "transportCompanyAbbreviation": "ERMA",
+      "transportCompanyBusinessRegisterName": "Ernst Marti AG"
+    },
+    {
+      "sboid": "ch:1:sboid:1100149",
+      "validFrom": "2026-09-22",
+      "validTo": "9999-12-31",
+      "organisationNumber": "637",
+      "status": "VALIDATED",
+      "descriptionDe": "Tourismus Val Surses Savognin Bivio AG",
+      "abbreviationDe": "TVS",
+      "businessTypesDe": "Strasse",
+      "transportCompanyNumber": "#9092",
+      "transportCompanyAbbreviation": "VBA",
+      "transportCompanyBusinessRegisterName": "Verein Bus alpin"
+    }
+  ],
+  "case_findings": {
+    "92-624-j27-1": {
+      "organisation_numbers": [
+        "7017"
+      ],
+      "finding": "BBO ist in atlas die Geschäftsorganisation Gemeinde St. Gallenkappel der Gemeinde Eschenbach (SG). Der konkrete Schulfahrplan nennt separat den ausführenden Transportbetrieb Waespi. Die unterschiedlichen Rollen stützen die bestehende Zuordnung des Fahrzeugfotos.",
+      "route_source": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf"
+    },
+    "92-43-j27-1": {
+      "organisation_numbers": [
+        "3042"
+      ],
+      "finding": "SFT ist die Geschäftsorganisation Sesselbahn Fatschel–Triemel der Sportbahnen Hochwang AG. Das konkrete öffentliche Angebot 43 ist im Fahrplan und in der Betreiberquelle als Bus geführt. Die Registerart des Unternehmens ändert den Verkehrstyp dieser Linie nicht.",
+      "route_source": "https://www.hochwang.ch/shuttlebus"
+    },
+    "92-517-A-j27-1": {
+      "organisation_numbers": [
+        "280",
+        "291",
+        "7280"
+      ],
+      "finding": "Die registrierte Luftseilbahngesellschaft führt mehrere Geschäftsorganisationen. Der aktuelle Rufbus ist der LSG mit Nummer 280 zugeordnet. Der ab 2025 eigens registrierte LSG-EV hat Nummer 7280. Der Rufbusfahrplan 12.517 und die Ersatzpläne für die Seilbahn sind getrennte Angebote.",
+      "route_source": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf"
+    },
+    "92-584-A-j27-1": {
+      "organisation_numbers": [
+        "637"
+      ],
+      "same_source_group": [
+        "92-585-A-j27-1",
+        "92-586-A-j27-1",
+        "92-587-A-j27-1",
+        "92-588-A-j27-1",
+        "92-589-A-j27-1",
+        "92-599-A-j27-1"
+      ],
+      "finding": "TVS trägt seit September 2026 eine eigene Geschäftsorganisation. Das angegebene Transportunternehmen ist der Verein Bus alpin. Die Fahrgastseite der Tourismusorganisation bleibt die Quelle zur Darstellung des konkreten Val-Surses-Angebots.",
+      "route_source": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus"
+    },
+    "92-EV3-V-j27-1": {
+      "organisation_numbers": [
+        "7257"
+      ],
+      "same_source_group": [
+        "92-A0C-D-j27-1"
+      ],
+      "finding": "TMR-EV gehört zu TMR Transports de Martigny et Régions SA. Der generelle Registereintrag Ersatzverkehr belegt keine kurzfristige Einrichtung der einzelnen im Jahresfahrplan vorgesehenen Fahrt.",
+      "route_source": "https://www.tmrsa.ch/horaires/#info"
+    },
+    "92-945-j27-1": {
+      "organisation_numbers": [
+        "873"
+      ],
+      "finding": "Das im öffentlichen Fahrplan ausgegebene RBL bezeichnet die Geschäftsorganisation Regionalbus Lenzburg. Die TGA-Fahrgastinformation dokumentiert den konkreten Rundkurs in Arbon unter dem Namen ARTOUR.",
+      "route_source": "https://www.tga.ch/artour/Fahrplan"
+    }
+  },
+  "new_confirmed_palettes": 0
+}

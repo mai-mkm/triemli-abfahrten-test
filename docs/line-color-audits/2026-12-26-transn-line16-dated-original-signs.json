@@ -1,0 +1,808 @@
+{
+  "checked_at": "2026-12-26T16:57:35+01:00",
+  "review_baseline": "bce4f716ccfb40577aa730bf542a22ac9a847b0a",
+  "manual_run_status": "in_progress",
+  "summary": {
+    "weekly_confirmed": 297,
+    "new_confirmed_color_cases": 0,
+    "improved_estimates": 1,
+    "open_cases": 46,
+    "open_route_variants": 47
+  },
+  "source": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+  "prior_search": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+  "official_GTFS": {
+    "GTFS_archive_release": "20261219",
+    "GTFS_member_checksums": {
+      "routes.txt": "da830e14",
+      "agency.txt": "95702a19",
+      "trips.txt": "7549596e",
+      "calendar.txt": "a7280eed",
+      "calendar_dates.txt": "8243d777"
+    },
+    "route": {
+      "route_id": "92-16-H-j27-1",
+      "agency_id": "792",
+      "route_short_name": "16",
+      "route_long_name": "",
+      "route_desc": "B",
+      "route_type": "700"
+    },
+    "trips": [
+      {
+        "id": ".ojp-92-16-H.1.TA.1.j27",
+        "course": "2",
+        "service_date": "2026-12-31",
+        "direction": "0",
+        "destination": "Le Locle, gare/centre ville",
+        "stops": [
+          {
+            "sequence": 1,
+            "DIDOK": "8504261",
+            "station": "Neuchâtel, Place Pury",
+            "gtfs_arrival": "25:38:00",
+            "gtfs_departure": "25:38:00",
+            "local_arrival": "2027-01-01T01:38:00+01:00",
+            "local_departure": "2027-01-01T01:38:00+01:00"
+          },
+          {
+            "sequence": 2,
+            "DIDOK": "8596102",
+            "station": "Neuchâtel, Case à Chocs",
+            "gtfs_arrival": "25:39:00",
+            "gtfs_departure": "25:40:00",
+            "local_arrival": "2027-01-01T01:39:00+01:00",
+            "local_departure": "2027-01-01T01:40:00+01:00"
+          },
+          {
+            "sequence": 3,
+            "DIDOK": "8504764",
+            "station": "La Chaux-de-Fonds, gare",
+            "gtfs_arrival": "26:06:00",
+            "gtfs_departure": "26:07:00",
+            "local_arrival": "2027-01-01T02:06:00+01:00",
+            "local_departure": "2027-01-01T02:07:00+01:00"
+          },
+          {
+            "sequence": 4,
+            "DIDOK": "8579720",
+            "station": "La Chaux-de-Fonds, Morgarten",
+            "gtfs_arrival": "26:11:00",
+            "gtfs_departure": "26:20:00",
+            "local_arrival": "2027-01-01T02:11:00+01:00",
+            "local_departure": "2027-01-01T02:20:00+01:00"
+          },
+          {
+            "sequence": 5,
+            "DIDOK": "8579002",
+            "station": "Le Crêt-du-Locle,rte cantonale",
+            "gtfs_arrival": "26:24:00",
+            "gtfs_departure": "26:25:00",
+            "local_arrival": "2027-01-01T02:24:00+01:00",
+            "local_departure": "2027-01-01T02:25:00+01:00"
+          },
+          {
+            "sequence": 6,
+            "DIDOK": "8587366",
+            "station": "Le Locle, Croisette",
+            "gtfs_arrival": "26:29:00",
+            "gtfs_departure": "26:30:00",
+            "local_arrival": "2027-01-01T02:29:00+01:00",
+            "local_departure": "2027-01-01T02:30:00+01:00"
+          },
+          {
+            "sequence": 7,
+            "DIDOK": "8596101",
+            "station": "Le Locle, gare/centre ville",
+            "gtfs_arrival": "26:34:00",
+            "gtfs_departure": "26:34:00",
+            "local_arrival": "2027-01-01T02:34:00+01:00",
+            "local_departure": "2027-01-01T02:34:00+01:00"
+          }
+        ]
+      },
+      {
+        "id": ".ojp-92-16-H.1.TA.2.j27",
+        "course": "4",
+        "service_date": "2026-12-31",
+        "direction": "0",
+        "destination": "Le Locle, gare/centre ville",
+        "stops": [
+          {
+            "sequence": 1,
+            "DIDOK": "8504261",
+            "station": "Neuchâtel, Place Pury",
+            "gtfs_arrival": "27:38:00",
+            "gtfs_departure": "27:38:00",
+            "local_arrival": "2027-01-01T03:38:00+01:00",
+            "local_departure": "2027-01-01T03:38:00+01:00"
+          },
+          {
+            "sequence": 2,
+            "DIDOK": "8596102",
+            "station": "Neuchâtel, Case à Chocs",
+            "gtfs_arrival": "27:39:00",
+            "gtfs_departure": "27:40:00",
+            "local_arrival": "2027-01-01T03:39:00+01:00",
+            "local_departure": "2027-01-01T03:40:00+01:00"
+          },
+          {
+            "sequence": 3,
+            "DIDOK": "8504764",
+            "station": "La Chaux-de-Fonds, gare",
+            "gtfs_arrival": "28:06:00",
+            "gtfs_departure": "28:07:00",
+            "local_arrival": "2027-01-01T04:06:00+01:00",
+            "local_departure": "2027-01-01T04:07:00+01:00"
+          },
+          {
+            "sequence": 4,
+            "DIDOK": "8579720",
+            "station": "La Chaux-de-Fonds, Morgarten",
+            "gtfs_arrival": "28:11:00",
+            "gtfs_departure": "28:20:00",
+            "local_arrival": "2027-01-01T04:11:00+01:00",
+            "local_departure": "2027-01-01T04:20:00+01:00"
+          },
+          {
+            "sequence": 5,
+            "DIDOK": "8579002",
+            "station": "Le Crêt-du-Locle,rte cantonale",
+            "gtfs_arrival": "28:24:00",
+            "gtfs_departure": "28:25:00",
+            "local_arrival": "2027-01-01T04:24:00+01:00",
+            "local_departure": "2027-01-01T04:25:00+01:00"
+          },
+          {
+            "sequence": 6,
+            "DIDOK": "8587366",
+            "station": "Le Locle, Croisette",
+            "gtfs_arrival": "28:29:00",
+            "gtfs_departure": "28:30:00",
+            "local_arrival": "2027-01-01T04:29:00+01:00",
+            "local_departure": "2027-01-01T04:30:00+01:00"
+          },
+          {
+            "sequence": 7,
+            "DIDOK": "8596101",
+            "station": "Le Locle, gare/centre ville",
+            "gtfs_arrival": "28:34:00",
+            "gtfs_departure": "28:34:00",
+            "local_arrival": "2027-01-01T04:34:00+01:00",
+            "local_departure": "2027-01-01T04:34:00+01:00"
+          }
+        ]
+      },
+      {
+        "id": ".ojp-92-16-H.1.TA.3.j27",
+        "course": "1",
+        "service_date": "2026-12-31",
+        "direction": "1",
+        "destination": "Neuchâtel, Place Pury",
+        "stops": [
+          {
+            "sequence": 1,
+            "DIDOK": "8579720",
+            "station": "La Chaux-de-Fonds, Morgarten",
+            "gtfs_arrival": "25:00:00",
+            "gtfs_departure": "25:00:00",
+            "local_arrival": "2027-01-01T01:00:00+01:00",
+            "local_departure": "2027-01-01T01:00:00+01:00"
+          },
+          {
+            "sequence": 2,
+            "DIDOK": "8504258",
+            "station": "Boudevilliers, centre",
+            "gtfs_arrival": "25:17:00",
+            "gtfs_departure": "25:18:00",
+            "local_arrival": "2027-01-01T01:17:00+01:00",
+            "local_departure": "2027-01-01T01:18:00+01:00"
+          },
+          {
+            "sequence": 3,
+            "DIDOK": "8571849",
+            "station": "Neuchâtel, gare sud",
+            "gtfs_arrival": "25:30:00",
+            "gtfs_departure": "25:31:00",
+            "local_arrival": "2027-01-01T01:30:00+01:00",
+            "local_departure": "2027-01-01T01:31:00+01:00"
+          },
+          {
+            "sequence": 4,
+            "DIDOK": "8504261",
+            "station": "Neuchâtel, Place Pury",
+            "gtfs_arrival": "25:36:00",
+            "gtfs_departure": "25:36:00",
+            "local_arrival": "2027-01-01T01:36:00+01:00",
+            "local_departure": "2027-01-01T01:36:00+01:00"
+          }
+        ]
+      },
+      {
+        "id": ".ojp-92-16-H.1.TA.4.j27",
+        "course": "3",
+        "service_date": "2026-12-31",
+        "direction": "1",
+        "destination": "Neuchâtel, Place Pury",
+        "stops": [
+          {
+            "sequence": 1,
+            "DIDOK": "8579720",
+            "station": "La Chaux-de-Fonds, Morgarten",
+            "gtfs_arrival": "27:00:00",
+            "gtfs_departure": "27:00:00",
+            "local_arrival": "2027-01-01T03:00:00+01:00",
+            "local_departure": "2027-01-01T03:00:00+01:00"
+          },
+          {
+            "sequence": 2,
+            "DIDOK": "8504258",
+            "station": "Boudevilliers, centre",
+            "gtfs_arrival": "27:17:00",
+            "gtfs_departure": "27:18:00",
+            "local_arrival": "2027-01-01T03:17:00+01:00",
+            "local_departure": "2027-01-01T03:18:00+01:00"
+          },
+          {
+            "sequence": 3,
+            "DIDOK": "8571849",
+            "station": "Neuchâtel, gare sud",
+            "gtfs_arrival": "27:30:00",
+            "gtfs_departure": "27:31:00",
+            "local_arrival": "2027-01-01T03:30:00+01:00",
+            "local_departure": "2027-01-01T03:31:00+01:00"
+          },
+          {
+            "sequence": 4,
+            "DIDOK": "8504261",
+            "station": "Neuchâtel, Place Pury",
+            "gtfs_arrival": "27:36:00",
+            "gtfs_departure": "27:36:00",
+            "local_arrival": "2027-01-01T03:36:00+01:00",
+            "local_departure": "2027-01-01T03:36:00+01:00"
+          }
+        ]
+      }
+    ]
+  },
+  "method": [
+    "Die öffentliche Auskunft wurde mit der Haltestellenauswahl und dem Kalenderbedienelement ausgeführt.",
+    "Die Farbe der tatsächlich sichtbaren Nummernplakette wurde am HTML-Element sowie an gerenderten Pixeln geprüft.",
+    "Die normale Linie 107 kontrolliert, dass die Auskunft auch eigene Farben pro Linie anwendet."
+  ],
+  "route_changes": {
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "before": {
+        "line": "16",
+        "status": "default"
+      },
+      "after": {
+        "line": "16",
+        "status": "estimated",
+        "colors": [
+          "#7BB600",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "after_evidence": {
+        "type": "estimated_from_first_party_timetable_number_badge_default_style",
+        "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+        "document_sha256": "04b8bcc411bea642ca69b11c3800797bc8cbffcfb5e3941540ac0181f10be45a",
+        "operator": "792",
+        "mode": "700",
+        "line": "16",
+        "route_id": "92-16-H-j27-1",
+        "placement": {
+          "exact_label": "16",
+          "selector": "span.ligne.l-16",
+          "validated_visible_labels": [
+            {
+              "query_time": "00:57",
+              "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+              "from": "La Chaux-de-Fonds, Morgarten",
+              "to": "Neuchâtel, Place Pury",
+              "requested_date": "01.01.27",
+              "number_markup": {
+                "tag": "span",
+                "classes": "ligne l-16",
+                "style": null,
+                "target": null,
+                "width": 31.40625,
+                "height": 21.40625,
+                "text": "rgb(255, 255, 255)",
+                "background": "rgb(123, 182, 0)",
+                "background_image": "none",
+                "border": "rgb(255, 255, 255)"
+              },
+              "rendered_colors": [
+                "#7BB600",
+                "#FFFFFF"
+              ],
+              "rendered_crop": {
+                "sha256": "8fc4ef87fc3a01dd2a33dd049b0f77c6109b2fd06738cdffda30ab6efaddf4ba",
+                "pixel_size": [
+                  32,
+                  22
+                ],
+                "pixel_rgb_counts": [
+                  [
+                    "#7BB600",
+                    491
+                  ],
+                  [
+                    "#FFFFFF",
+                    66
+                  ],
+                  [
+                    "#A4CD50",
+                    10
+                  ],
+                  [
+                    "#CDE39E",
+                    8
+                  ],
+                  [
+                    "#E2EFC7",
+                    4
+                  ],
+                  [
+                    "#D9EAB6",
+                    4
+                  ],
+                  [
+                    "#97C537",
+                    4
+                  ],
+                  [
+                    "#B4D66F",
+                    3
+                  ],
+                  [
+                    "#A0CA48",
+                    3
+                  ],
+                  [
+                    "#88BD1A",
+                    3
+                  ],
+                  [
+                    "#D5E8AF",
+                    3
+                  ],
+                  [
+                    "#82BA0F",
+                    3
+                  ]
+                ]
+              },
+              "DIDOK": [
+                "8579720",
+                "8504261"
+              ],
+              "planned_departure": "2027-01-01T01:00:00+01:00",
+              "planned_arrival": "2027-01-01T01:36:00+01:00",
+              "gtfs_trip_id": ".ojp-92-16-H.1.TA.3.j27",
+              "course": "1",
+              "gtfs_service_date": "2026-12-31"
+            },
+            {
+              "query_time": "01:35",
+              "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+              "from": "Neuchâtel, Place Pury",
+              "to": "Le Locle, gare/centre ville",
+              "requested_date": "01.01.27",
+              "number_markup": {
+                "tag": "span",
+                "classes": "ligne l-16",
+                "style": null,
+                "target": null,
+                "width": 31.40625,
+                "height": 21.40625,
+                "text": "rgb(255, 255, 255)",
+                "background": "rgb(123, 182, 0)",
+                "background_image": "none",
+                "border": "rgb(255, 255, 255)"
+              },
+              "rendered_colors": [
+                "#7BB600",
+                "#FFFFFF"
+              ],
+              "rendered_crop": {
+                "sha256": "8fc4ef87fc3a01dd2a33dd049b0f77c6109b2fd06738cdffda30ab6efaddf4ba",
+                "pixel_size": [
+                  32,
+                  22
+                ],
+                "pixel_rgb_counts": [
+                  [
+                    "#7BB600",
+                    491
+                  ],
+                  [
+                    "#FFFFFF",
+                    66
+                  ],
+                  [
+                    "#A4CD50",
+                    10
+                  ],
+                  [
+                    "#CDE39E",
+                    8
+                  ],
+                  [
+                    "#E2EFC7",
+                    4
+                  ],
+                  [
+                    "#D9EAB6",
+                    4
+                  ],
+                  [
+                    "#97C537",
+                    4
+                  ],
+                  [
+                    "#B4D66F",
+                    3
+                  ],
+                  [
+                    "#A0CA48",
+                    3
+                  ],
+                  [
+                    "#88BD1A",
+                    3
+                  ],
+                  [
+                    "#D5E8AF",
+                    3
+                  ],
+                  [
+                    "#82BA0F",
+                    3
+                  ]
+                ]
+              },
+              "DIDOK": [
+                "8504261",
+                "8596101"
+              ],
+              "planned_departure": "2027-01-01T01:38:00+01:00",
+              "planned_arrival": "2027-01-01T02:34:00+01:00",
+              "gtfs_trip_id": ".ojp-92-16-H.1.TA.1.j27",
+              "course": "2",
+              "gtfs_service_date": "2026-12-31"
+            },
+            {
+              "query_time": "02:57",
+              "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+              "from": "La Chaux-de-Fonds, Morgarten",
+              "to": "Neuchâtel, Place Pury",
+              "requested_date": "01.01.27",
+              "number_markup": {
+                "tag": "span",
+                "classes": "ligne l-16",
+                "style": null,
+                "target": null,
+                "width": 31.40625,
+                "height": 21.40625,
+                "text": "rgb(255, 255, 255)",
+                "background": "rgb(123, 182, 0)",
+                "background_image": "none",
+                "border": "rgb(255, 255, 255)"
+              },
+              "rendered_colors": [
+                "#7BB600",
+                "#FFFFFF"
+              ],
+              "rendered_crop": {
+                "sha256": "8fc4ef87fc3a01dd2a33dd049b0f77c6109b2fd06738cdffda30ab6efaddf4ba",
+                "pixel_size": [
+                  32,
+                  22
+                ],
+                "pixel_rgb_counts": [
+                  [
+                    "#7BB600",
+                    491
+                  ],
+                  [
+                    "#FFFFFF",
+                    66
+                  ],
+                  [
+                    "#A4CD50",
+                    10
+                  ],
+                  [
+                    "#CDE39E",
+                    8
+                  ],
+                  [
+                    "#E2EFC7",
+                    4
+                  ],
+                  [
+                    "#D9EAB6",
+                    4
+                  ],
+                  [
+                    "#97C537",
+                    4
+                  ],
+                  [
+                    "#B4D66F",
+                    3
+                  ],
+                  [
+                    "#A0CA48",
+                    3
+                  ],
+                  [
+                    "#88BD1A",
+                    3
+                  ],
+                  [
+                    "#D5E8AF",
+                    3
+                  ],
+                  [
+                    "#82BA0F",
+                    3
+                  ]
+                ]
+              },
+              "DIDOK": [
+                "8579720",
+                "8504261"
+              ],
+              "planned_departure": "2027-01-01T03:00:00+01:00",
+              "planned_arrival": "2027-01-01T03:36:00+01:00",
+              "gtfs_trip_id": ".ojp-92-16-H.1.TA.4.j27",
+              "course": "3",
+              "gtfs_service_date": "2026-12-31"
+            },
+            {
+              "query_time": "03:35",
+              "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+              "from": "Neuchâtel, Place Pury",
+              "to": "Le Locle, gare/centre ville",
+              "requested_date": "01.01.27",
+              "number_markup": {
+                "tag": "span",
+                "classes": "ligne l-16",
+                "style": null,
+                "target": null,
+                "width": 31.40625,
+                "height": 21.40625,
+                "text": "rgb(255, 255, 255)",
+                "background": "rgb(123, 182, 0)",
+                "background_image": "none",
+                "border": "rgb(255, 255, 255)"
+              },
+              "rendered_colors": [
+                "#7BB600",
+                "#FFFFFF"
+              ],
+              "rendered_crop": {
+                "sha256": "8fc4ef87fc3a01dd2a33dd049b0f77c6109b2fd06738cdffda30ab6efaddf4ba",
+                "pixel_size": [
+                  32,
+                  22
+                ],
+                "pixel_rgb_counts": [
+                  [
+                    "#7BB600",
+                    491
+                  ],
+                  [
+                    "#FFFFFF",
+                    66
+                  ],
+                  [
+                    "#A4CD50",
+                    10
+                  ],
+                  [
+                    "#CDE39E",
+                    8
+                  ],
+                  [
+                    "#E2EFC7",
+                    4
+                  ],
+                  [
+                    "#D9EAB6",
+                    4
+                  ],
+                  [
+                    "#97C537",
+                    4
+                  ],
+                  [
+                    "#B4D66F",
+                    3
+                  ],
+                  [
+                    "#A0CA48",
+                    3
+                  ],
+                  [
+                    "#88BD1A",
+                    3
+                  ],
+                  [
+                    "#D5E8AF",
+                    3
+                  ],
+                  [
+                    "#82BA0F",
+                    3
+                  ]
+                ]
+              },
+              "DIDOK": [
+                "8504261",
+                "8596101"
+              ],
+              "planned_departure": "2027-01-01T03:38:00+01:00",
+              "planned_arrival": "2027-01-01T04:34:00+01:00",
+              "gtfs_trip_id": ".ojp-92-16-H.1.TA.2.j27",
+              "course": "4",
+              "gtfs_service_date": "2026-12-31"
+            }
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.transn.ch/typo3temp/assets/compressed/merged-b8e2f536fd09452230be80f5b1c9d8f1-5da3f870368ee02fdee6de3c95f017d0.css?1798033111",
+            "sha256": "04b8bcc411bea642ca69b11c3800797bc8cbffcfb5e3941540ac0181f10be45a",
+            "base_rule": {
+              "selectors": "a.fancyboxcorr,.ligne,span.ligne",
+              "declarations": [
+                "color:#fff",
+                "background:#7bb600"
+              ]
+            },
+            "role": "Das gemeinsame Farbpaar der nummerierten Plaketten gilt für die angezeigte Linie 16. Andere Nummern besitzen eigene CSS-Farben."
+          }
+        ],
+        "method": "Die vier morgendlichen Kurse des GTFS-Betriebstags 31.12.2026 erscheinen am 01.01.2027 in der öffentlichen transN-Auskunft. Start- und Zielhalte, Abfahrt, Ankunft sowie die RGB-Werte der gerenderten Plakette stimmen überein. Die eigene Regel für Linie 16 fehlt im öffentlichen CSS. Die angezeigte Standardfarbe des Betreibers stützt eine Schätzung.",
+        "service_days": {
+          "first": "20261231",
+          "last": "20261231",
+          "active_days": 1
+        },
+        "review_record": "docs/line-color-audits/2026-12-26-transn-line16-dated-original-signs.json"
+      }
+    }
+  },
+  "control_107": {
+    "query_time": "16:45",
+    "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire",
+    "from": "Neuchâtel, Place Pury",
+    "to": "Neuchâtel, gare sud",
+    "requested_date": "26.12.26",
+    "number_markup": {
+      "tag": "span",
+      "classes": "ligne l-107",
+      "style": null,
+      "target": null,
+      "width": 31.40625,
+      "height": 21.40625,
+      "text": "rgb(255, 255, 255)",
+      "background": "rgb(235, 30, 35)",
+      "background_image": "none",
+      "border": "rgb(255, 255, 255)"
+    },
+    "rendered_colors": [
+      "#EB1E23",
+      "#FFFFFF"
+    ],
+    "rendered_crop": {
+      "sha256": "9a95068a306a5f7f3efe835d251daa8a86dc193ff96e60685709d49f5a5e77dc",
+      "pixel_size": [
+        32,
+        22
+      ],
+      "pixel_rgb_counts": [
+        [
+          "#EB1E23",
+          469
+        ],
+        [
+          "#FFFFFF",
+          66
+        ],
+        [
+          "#F27275",
+          10
+        ],
+        [
+          "#F69C9E",
+          10
+        ],
+        [
+          "#FBCFD0",
+          7
+        ],
+        [
+          "#FBCDCE",
+          5
+        ],
+        [
+          "#ED3439",
+          5
+        ],
+        [
+          "#F9BEC0",
+          4
+        ],
+        [
+          "#EB1F24",
+          4
+        ],
+        [
+          "#EF4E52",
+          4
+        ],
+        [
+          "#F47F82",
+          3
+        ],
+        [
+          "#FEF0F1",
+          3
+        ]
+      ]
+    },
+    "DIDOK": [
+      "8504261",
+      "8571849"
+    ]
+  },
+  "secondary_transit_style_comparison": {
+    "routes": {
+      "16": {
+        "url": "https://transitapp.com/en/region/neuch%C3%A2tel/transports-publics-neuch%C3%A2telois/bus-16",
+        "sha256": "34048489c4c7a595f30aa19303806b7d44f948dfe923669d8f0b6bef8c637460",
+        "route_number_style": "--color-original:#7bb600;--color-text:#000000;--color-light-bg:#d6e8b0;--color-light-route:#7bb600;--color-light-high:#568100;--color-light-highest:#223600;--color-neon-bg:#588300;--color-neon-route:#7bb600;--color-neon-high:#7bb600;--color-neon-secondary:#a4d56c;--color-neon-primary:#dafbbd;--color-royale-rays:#7fbc00"
+      },
+      "101": {
+        "url": "https://transitapp.com/en/region/neuch%C3%A2tel/transports-publics-neuch%C3%A2telois/bus-101",
+        "sha256": "817bbbee90ace7dc2a478f05a58535be859b7f3720a3deca9daa1a21c8c83f40",
+        "route_number_style": "--color-original:#7bb600;--color-text:#000000;--color-light-bg:#d6e8b0;--color-light-route:#7bb600;--color-light-high:#568100;--color-light-highest:#223600;--color-neon-bg:#588300;--color-neon-route:#7bb600;--color-neon-high:#7bb600;--color-neon-secondary:#a4d56c;--color-neon-primary:#dafbbd;--color-royale-rays:#7fbc00"
+      },
+      "302": {
+        "url": "https://transitapp.com/en/region/neuch%C3%A2tel/transports-publics-neuch%C3%A2telois/bus-302",
+        "sha256": "6e480e7ccb39bd867429ccabd835b983199a027349b33ec6462e222d2f212e8a",
+        "route_number_style": "--color-original:#7bb600;--color-text:#000000;--color-light-bg:#d6e8b0;--color-light-route:#7bb600;--color-light-high:#568100;--color-light-highest:#223600;--color-neon-bg:#588300;--color-neon-route:#7bb600;--color-neon-high:#7bb600;--color-neon-secondary:#a4d56c;--color-neon-primary:#dafbbd;--color-royale-rays:#7fbc00"
+      }
+    },
+    "finding": "Die drei Drittanbieter-Plaketten verwenden Grün mit Schwarz. Die Betreiber-Auskunft zeigt für 16 weisse Schrift. Für den Eintrag zählt die Originaldarstellung."
+  },
+  "followup": "Zeitnahes Silvester-Merkblatt mit einer eigenen Nummernplakette prüfen, wenn ein solches veröffentlicht wird.",
+  "verification": {
+    "repository_test_cases_passed": 52,
+    "syntax_checks_passed": true,
+    "national_route_records_checked_per_app": 4646,
+    "color_lookup_checks_per_app": 4734,
+    "mismatches": 0,
+    "exact_new_year_course_ids_verified_per_app": 4,
+    "identity_paths_per_course": [
+      "GTFS-Trip-ID",
+      "GTFS-Routen-ID mit Betreiberkennung"
+    ],
+    "catalogue_and_evidence_copies_match": true
+  }
+}

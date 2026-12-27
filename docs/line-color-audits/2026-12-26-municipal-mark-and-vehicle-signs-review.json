@@ -1,0 +1,1445 @@
+{
+  "checked_at": "2026-12-26T00:48:52+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 8154,
+  "active_review_time_seconds": null,
+  "review_baseline": "f974e391d713d583884754c77c7a3f8165272c22",
+  "previous_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Betreiberplaketten und Fahrzeuganzeigen mit amtlichen Fahrplanfeldern, bestehender Konzession und öffentlichen Kursen abgeglichen.",
+    "Streckenkarten, Fahrplantabellen und farbige Originalmarken im Nachweis unterschieden."
+  ],
+  "summary": {
+    "initial_cases": 80,
+    "initial_variants": 81,
+    "variants_with_new_operator_evidence": 7,
+    "new_confirmed_color_cases": 1,
+    "new_estimates": 3,
+    "open_cases": 79,
+    "open_variants": 80,
+    "active_fallback_counts": {
+      "default": 30,
+      "estimated": 50
+    },
+    "weekly_confirmed": 269,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "routes": [
+        "92-492-C-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "before": {
+        "line": "492",
+        "status": "default"
+      },
+      "after": {
+        "line": "492",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_municipal_service_badge_with_current_identity",
+        "url": "https://sde192c6062e1ae76.jimcontent.com/download/version/1794572180/module/9498304076/name/BB%20Fahrplan%202024.pdf",
+        "document_sha256": "3d6661ba0006d88c8b3c379ddd0c2d40a029ad590589bf3bf426812353063e0b",
+        "operator": "7045",
+        "mode": "715",
+        "line": "492",
+        "route_id": "92-492-C-j27-1",
+        "placement": {
+          "page": 1,
+          "badge": "BÜRGERBUS",
+          "badge_image_bbox_points": [
+            20.850000381469727,
+            14.199974060058594,
+            90.0999984741211,
+            114.3499755859375
+          ],
+          "sample_bbox_points": [
+            21.0,
+            15.0,
+            142.0,
+            142.0
+          ],
+          "render_rgb_counts": {
+            "#FFFFFF": 94412,
+            "#000000": 10469,
+            "#FEFEFE": 5840,
+            "#FDFDFD": 4052,
+            "#FCFCFC": 1874,
+            "#010101": 1830,
+            "#020202": 1218,
+            "#FBFBFB": 1185,
+            "#FAFAFA": 1027,
+            "#F9F9F9": 730,
+            "#030303": 699,
+            "#F8F8F8": 554,
+            "#040404": 495,
+            "#050505": 443
+          },
+          "scope": "Gondiswil-Huttwil mit den Halten Weieracker, Schwimmbad, Stadt und Bahnhof."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.gondiswil.ch/portrait-1/infrastruktur/verkehr/",
+            "sha256": "e51d69b292e4cd1e9e8f00065f18577907893f96a0bd1061d1b0117e7ca39cef"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/30.492.pdf",
+            "sha256": "0f8cdb30d453f6354c40674ed36652641c451486700d491af050b10448486854",
+            "header": [
+              "FAHRPLANJAHR 2027",
+              "30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) ",
+              "Stand: 7. Oktober 2026",
+              "100",
+              "101",
+              "103",
+              "105",
+              "107",
+              "109"
+            ],
+            "contact_match": [
+              "30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) ",
+              "30.492 Huttwil - Gondiswil - Ufhusen (Bürgerbus) ",
+              "Gruppen-Reservation: Tel. +41 79 530 10 10",
+              "Bürgerbus Gondiswil-Huttwil-Ufhusen",
+              "Eventro GmbH"
+            ]
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/30.492.pdf",
+            "sha256": "d8f96c5abe129de5b76c0412daf5c6cf02d42ab23b88f671347be0e551b4be6a",
+            "header": [
+              "FAHRPLANJAHR 2025",
+              "30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) ",
+              "Stand: 25. Oktober 2024",
+              "100",
+              "101",
+              "103",
+              "105",
+              "107",
+              "109"
+            ],
+            "contact_match": [
+              "30.492 Ufhusen - Gondiswil - Huttwil (Bürgerbus) ",
+              "30.492 Huttwil - Gondiswil - Ufhusen (Bürgerbus) ",
+              "Gruppen-Reservation: Tel. +41 79 530 10 10",
+              "Bürgerbus Gondiswil-Huttwil-Ufhusen",
+              "Betrieb: Jakob Schärli, 6153 Ufhusen"
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Huttwil%2C+Weieracker&datetime=2026-12-28+06%3A32&limit=16",
+            "sha256": "94e02d3597501e361b87a3d96b887fbe338041de0c063a427d32f7d747757727",
+            "matches": [
+              {
+                "name": "000100",
+                "number": "492",
+                "category": "RUB",
+                "operator": "GHU",
+                "to": "Huttwil, Bahnhof",
+                "departure": "2026-12-28T06:32:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Huttwil%2C+Bahnhof&datetime=2026-12-28+06%3A45&limit=16",
+            "sha256": "176f037887f562cf92c5086afe8d9c7eaf1e6989cf357227230b1d19845436da",
+            "matches": [
+              {
+                "name": "000001",
+                "number": "492",
+                "category": "RUB",
+                "operator": "GHU",
+                "to": "Gondiswil, Gemeindehaus",
+                "departure": "2026-12-28T06:45:00+0100"
+              }
+            ]
+          }
+        ],
+        "method": "Die Gemeinde Gondiswil bietet für den Bürgerbus auf ihrer aktuellen Verkehrsseite den eigenen Fahrplan mit einer gerahmten schwarz-weissen Bürgerbus-Plakette an. Die Plakette trägt dieselbe Reservationsnummer wie das amtliche Feld 30.492 für 2027. Beide Dokumente führen Eventro als ausführenden Betrieb, im älteren Gemeindefahrplan im Auftrag der Garage Jakob Schärli AG. Im aktuellen Kurs 100 ab Weieracker und Kurs 1 ab Huttwil stimmt die Linie 492 mit dem dargestellten Teil der Bürgerbusstrecke überein. Die roten und grünen Tabellenspalten unterscheidet die Legende nach Betrieb und Wochentag.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 254
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-492-C.1.TA.1.j27",
+            "course": "100",
+            "departure": "2026-12-28T06:32:00+01:00",
+            "station": "Huttwil, Weieracker",
+            "destination": "Huttwil, Bahnhof",
+            "stops": [
+              "Huttwil, Weieracker",
+              "Huttwil, Schwimmbad",
+              "Huttwil, Stadt",
+              "Huttwil, Bahnhof"
+            ]
+          },
+          {
+            "trip": ".ojp-92-492-C.1.TA.22.j27",
+            "course": "1",
+            "departure": "2026-12-28T06:45:00+01:00",
+            "station": "Huttwil, Bahnhof",
+            "destination": "Gondiswil, Gemeindehaus",
+            "stops": [
+              "Huttwil, Bahnhof",
+              "Huttwil, Stadt",
+              "Huttwil, Schwimmbad",
+              "Huttwil, Weieracker",
+              "Huttwil, Industrie",
+              "Huttwil, Schwende",
+              "Gondiswil, Haltestelle",
+              "Gondiswil, Hünigen"
+            ]
+          }
+        ]
+      }
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "before": {
+        "line": "159",
+        "status": "default"
+      },
+      "after": {
+        "line": "159",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#ED1C24"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_current_timetable_and_route_operator_mark",
+        "url": "https://meiringen-hasliberg.ch/cmsfiles/haesli-taxi_a5_bmh_print.pdf",
+        "document_sha256": "977e472e9181dd69f54e3d560c54de86c262427c48e70d92d3c74ac3531b4903",
+        "operator": "7070",
+        "mode": "700",
+        "line": "159",
+        "route_id": "92-159-A-j27-1",
+        "placement": {
+          "page": 1,
+          "title": "Fahrplan Häsli-Taxi",
+          "bbox_points": [
+            46.51,
+            37.23,
+            314.6,
+            78.47
+          ],
+          "title_color": "#ED1C24",
+          "title_background": "#FFFFFF",
+          "cartographic_color": "Rot bezeichnet den Twing–Bidmi-Pendelweg und seine Zwischenhalte.",
+          "unlisted_gtfs_departures": [
+            "05:40 ab Bidmi",
+            "06:12 ab Twing"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://haesli-taxi.ch/",
+            "sha256": "f6c21f6046868beefc02b4191644c99bc385cb0794a161e7d0071b20cf341f12"
+          },
+          {
+            "url": "https://haesli-taxi.ch/assets/images/hasliberg-karte-gross.jpg",
+            "sha256": "8770ac6fd489899d6faf65dd8eeaa4b4401d5c414c4f43caccdb05d38247edc7"
+          },
+          {
+            "url": "https://haesli-taxi.ch/assets/images/logo-rot-217x128.png",
+            "sha256": "4570d62aa055716533f4cfec79bdf5fe0df1c7c1253a4f52adde013d80f92c20"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.159.pdf",
+            "sha256": "aca028038b1c287aa8095d70c338a96c581fa6ac77188613cd3534efbf18a17f"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hasliberg+Wasserwendi%2C+Bidmi&datetime=2026-12-26+05%3A40&limit=16",
+            "sha256": "8c430860034240a98dcb1c0c20ecdceb8085088a41f6e8b7c0aee4dca74d9236",
+            "matches": [
+              {
+                "name": "000001",
+                "number": "159",
+                "category": "B",
+                "operator": "TWS",
+                "to": "Hasliberg Wasserwendi, Twing",
+                "departure": "2026-12-26T05:40:00+0100"
+              }
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hasliberg+Wasserwendi%2C+Twing&datetime=2026-12-26+06%3A12&limit=16",
+            "sha256": "43127f0bb996927c96e6c67e462dc340e6a71d7ba9ef3515a6bc976640630fd0",
+            "matches": [
+              {
+                "name": "000002",
+                "number": "159",
+                "category": "B",
+                "operator": "TWS",
+                "to": "Hasliberg Wasserwendi, Bidmi",
+                "departure": "2026-12-26T06:12:00+0100"
+              }
+            ]
+          }
+        ],
+        "method": "Häsli-Taxi und der Winterfahrplan der Bergbahnen zeigen den benannten Twing–Bidmi-Verkehr rot auf Weiss. Die Betreiberunterlagen und das amtliche Feld 31.159 führen dieselbe Rufnummer, und die öffentliche Fahrplanauskunft meldet 159 bei TWS in beiden Richtungen. Die beiden frühen GTFS-Fahrten stehen ausserhalb der im gestalteten Winterflyer ausgeschriebenen Publikumsfahrten. Die offizielle Darstellung des benannten Pendeldienstes ist deshalb eine Schätzung für die Katalogroute.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-159-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T05:40:00+01:00",
+            "station": "Hasliberg Wasserwendi, Bidmi",
+            "destination": "Hasliberg Wasserwendi, Twing",
+            "stops": [
+              "Hasliberg Wasserwendi, Bidmi",
+              "Hasliberg Wasserwendi, Twing"
+            ]
+          },
+          {
+            "trip": ".ojp-92-159-A.1.TA.2.j27",
+            "course": "2",
+            "departure": "2026-12-26T06:12:00+01:00",
+            "station": "Hasliberg Wasserwendi, Twing",
+            "destination": "Hasliberg Wasserwendi, Bidmi",
+            "stops": [
+              "Hasliberg Wasserwendi, Twing",
+              "Hasliberg Wasserwendi, Bidmi"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "start": "2026-12-19",
+          "end": "2027-03-29"
+        }
+      }
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "before": {
+        "line": "240",
+        "status": "default"
+      },
+      "after": {
+        "line": "240",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#846871"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_named_vehicle_destination_panel",
+        "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/gasterntal_006.avif",
+        "document_sha256": "5aaf6e1cf56db27ede024c8144c35e6b0a2604fc6a4f28083bb2aa247c2e70bc",
+        "operator": "7025",
+        "mode": "700",
+        "line": "240",
+        "route_id": "92-240-j27-1",
+        "placement": {
+          "photo_size": [
+            800,
+            800
+          ],
+          "front_label": "Gasterntal",
+          "foreground_sample_bbox": [
+            471,
+            359,
+            700,
+            402
+          ],
+          "foreground_sample_median": "#846871",
+          "physical_background": "Weisse Beschriftungsfläche auf zwei Fahrzeugen der Strecke."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://kander-reisen.b-cdn.net/wp-content/uploads/gasterntal_005.avif",
+            "sha256": "d4085d1ebce6f423290149c96ca2b073b2bc3dc495f5f524e4af2563fe8ae34a"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/31.240.pdf",
+            "sha256": "0cd402626e1bdf5f6ff6ffc6b44d589bf87ca884a98bf742810e27ef8c6c3de4"
+          },
+          {
+            "url": "https://www.kisc.ch/programme-adventure/bus-selden",
+            "sha256": "ce758712f593ad3ab56647759be6f938dd1f41e947fa8998165bc8602b90dd1f"
+          },
+          {
+            "url": "https://kander-reisen.ch/busbetrieb/kandersteg-gasterntal/",
+            "sha256": "7b536f26fbf418442f134adf83ab99654965bb83d3b97a70c994c2509acc6aa7"
+          }
+        ],
+        "method": "Auf den Bildern der Kander-Reisen-Streckenseite tragen zwei Busse die Frontbeschriftung Gasterntal auf Weiss. Die Vordergrundfarbe des deutlicher lesbaren Schilds ist im Foto dunkel rotbraun. Das amtliche Feld 31.240 und der KISC-Fahrgastlink bestätigen den benannten Bus von Kandersteg nach Selden. Das Foto gibt eine begründbare Schätzung. Die numerische Plakette 240 und eine Farbvorlage für den aktuellen Wagen stehen aus.",
+        "service_days": {
+          "first": "20270529",
+          "last": "20271003",
+          "active_days": 128
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-240.1.TA.4.j27",
+            "course": "3",
+            "departure": "2027-05-29T08:50:00+02:00",
+            "station": "Kandersteg, Bahnhof",
+            "destination": "Selden, Gasthaus Steinbock",
+            "stops": [
+              "Kandersteg, Bahnhof",
+              "Kandersteg, Kasernement Bären",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Selden, Gasthaus Steinbock"
+            ]
+          },
+          {
+            "trip": ".ojp-92-240.1.TA.8.j27",
+            "course": "4",
+            "departure": "2027-05-29T09:10:00+02:00",
+            "station": "Selden, Gasthaus Steinbock",
+            "destination": "Kandersteg, Bahnhof",
+            "stops": [
+              "Selden, Gasthaus Steinbock",
+              "Kandersteg, Neubrücke/Waldhaus",
+              "Kandersteg, Bahnhof"
+            ]
+          }
+        ]
+      }
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "before": {
+        "line": "422",
+        "status": "default"
+      },
+      "after": {
+        "line": "422",
+        "status": "estimated",
+        "colors": [
+          "#1D2321",
+          "#79953E"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_named_local_route_vehicle_display",
+        "url": "https://ik.imagekit.io/andermatt/tr:ar-6-7,fo-auto,w-800/wp-content/uploads/2025/11/Dorfbus_AUT-1279x1279-880x880-1.webp",
+        "document_sha256": "155560c97dd9ecb90761089143169b5e4ff1188a08ceb362e1b1948b8f0715e5",
+        "operator": "7095",
+        "mode": "700",
+        "line": "422",
+        "route_id": "92-422-D-j27-1",
+        "placement": {
+          "advertised_label": "Linie 2",
+          "foreground_sample_bbox": [
+            198,
+            419,
+            282,
+            447
+          ],
+          "sample_median_light_emitting_pixels": "#79953E",
+          "dark_display_sample": "#1D2321",
+          "image_size": [
+            800,
+            933
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.andermatt-swissalps.ch/de/andermatt/unterwegs-in-andermatt/",
+            "sha256": "ea96a7d772ffa492c129999697715f4a67adcb960ce6455a125510ae6d5bb1c1"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.422.pdf",
+            "sha256": "d61319c502d7154dc5c9be7ee9bcde566198db8fb6d1948f65dea88952535856"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/60.422.pdf",
+            "sha256": "b04769cf32e371196d350991bffd78d3e9106995c69677faa1102204393ce044"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.422.pdf",
+            "sha256": "bfad0c989aa1875b03f1c147a8d1f7316bb025faa05a8fb1084502375f94018c"
+          }
+        ],
+        "method": "Die offizielle Andermatt-Mobilitätsseite illustriert den Ortsbus Ursern mit der grün leuchtenden Anzeige «Linie 2» auf dunklem Grund. Die amtlichen Felder 60.422 mehrerer Fahrplanjahre weisen den wiederkehrenden Ortsbus zwischen Hospental und Andermatt aus. Eine 2027 bestätigte farbige Nummernplakette für 422 fehlt. Die Farbe der sichtbaren Fahrzeuganzeige bleibt eine Schätzung für diese Linie.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-422-D.1.TA.25.j27",
+            "course": "2200",
+            "departure": "2026-12-26T08:17:00+01:00",
+            "station": "Andermatt, Bahnhofplatz",
+            "destination": "Hospental, Jugendherberge",
+            "stops": [
+              "Andermatt, Bahnhofplatz",
+              "Andermatt, Reuss Parking",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Gemsstockbahn",
+              "Hospental, Jugendherberge"
+            ]
+          },
+          {
+            "trip": ".ojp-92-422-D.1.TA.8.j27",
+            "course": "2201",
+            "departure": "2026-12-26T08:27:00+01:00",
+            "station": "Hospental, Jugendherberge",
+            "destination": "Andermatt, Bahnhofplatz",
+            "stops": [
+              "Hospental, Jugendherberge",
+              "Hospental, Gotthardreussbrücke",
+              "Hospental, Dorf",
+              "Andermatt, Gemsstockbahn",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Eiboden",
+              "Andermatt, Bahnhofplatz"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "photograph_used_for_winter_local_service": [
+            "2025-12-14",
+            "2026-04-06"
+          ],
+          "current_gtfs_service": [
+            "2026-12-13",
+            "2027-04-04"
+          ]
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.valsurses.ch/de/sommerbus-radons-tigignas",
+            "sha256": "2a48dd6b77a21f0da6060f606704e2ef1b80ad532719092de94c1fc7856f22b0"
+          },
+          "figure": {
+            "url": "https://www.valsurses.ch/sites/valsurses/files/styles/large_teaser_small/public/2026-04/busradons.jpg?h=252916d7&itok=RsIKNhlx",
+            "sha256": "1b62e07c1014b53e5f29e0f173d55e8a2a87d394304edd7e5a3d2036a39bba72"
+          },
+          "finding": "Das Radons-Angebot in der offiziellen Sommerplanung nennt den direkten Bus zwischen Tigignas und Radons um 14:00 und 15:00 und zeigt ein silbernes Fahrzeug ohne lesbare Linienmarke. Der konkrete 2027er Kurs 585 startet bereits in Savognin und ist um 08:00 vorgesehen. Die Publikation liefert keine Nummernplakette für diesen Kurs."
+        }
+      ],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die Gemeinde Gondiswil bietet für den Bürgerbus auf ihrer aktuellen Verkehrsseite den eigenen Fahrplan mit einer gerahmten schwarz-weissen Bürgerbus-Plakette an. Die Plakette trägt dieselbe Reservationsnummer wie das amtliche Feld 30.492 für 2027. Beide Dokumente führen Eventro als ausführenden Betrieb, im älteren Gemeindefahrplan im Auftrag der Garage Jakob Schärli AG. Im aktuellen Kurs 100 ab Weieracker und Kurs 1 ab Huttwil stimmt die Linie 492 mit dem dargestellten Teil der Bürgerbusstrecke überein. Die roten und grünen Tabellenspalten unterscheidet die Legende nach Betrieb und Wochentag."
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Häsli-Taxi und der Winterfahrplan der Bergbahnen zeigen den benannten Twing–Bidmi-Verkehr rot auf Weiss. Die Betreiberunterlagen und das amtliche Feld 31.159 führen dieselbe Rufnummer, und die öffentliche Fahrplanauskunft meldet 159 bei TWS in beiden Richtungen. Die beiden frühen GTFS-Fahrten stehen ausserhalb der im gestalteten Winterflyer ausgeschriebenen Publikumsfahrten. Die offizielle Darstellung des benannten Pendeldienstes ist deshalb eine Schätzung für die Katalogroute."
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Auf den Bildern der Kander-Reisen-Streckenseite tragen zwei Busse die Frontbeschriftung Gasterntal auf Weiss. Die Vordergrundfarbe des deutlicher lesbaren Schilds ist im Foto dunkel rotbraun. Das amtliche Feld 31.240 und der KISC-Fahrgastlink bestätigen den benannten Bus von Kandersteg nach Selden. Das Foto gibt eine begründbare Schätzung. Die numerische Plakette 240 und eine Farbvorlage für den aktuellen Wagen stehen aus."
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.421.pdf",
+            "sha256": "3fd70af922d9104648b4d6ea7960fff09df5ec70e3ff4b358f7ce25df9c20b07"
+          },
+          "figure": {
+            "url": "https://ik.imagekit.io/andermatt/tr:ar-6-7,fo-auto,w-800/wp-content/uploads/2025/11/Dorfbus_AUT-1279x1279-880x880-1.webp",
+            "sha256": "155560c97dd9ecb90761089143169b5e4ff1188a08ceb362e1b1948b8f0715e5"
+          },
+          "finding": "Für 421 ist der Winterrundkurs Bahnhof–Gemsstockbahn–Bahnhof offiziell belegt. Das Farbfoto der Betreiberinformation zeigt die Linie 2. Damit lässt sich für 421 keine eigene Farbdarstellung ableiten."
+        }
+      ],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die offizielle Andermatt-Mobilitätsseite illustriert den Ortsbus Ursern mit der grün leuchtenden Anzeige «Linie 2» auf dunklem Grund. Die amtlichen Felder 60.422 mehrerer Fahrplanjahre weisen den wiederkehrenden Ortsbus zwischen Hospental und Andermatt aus. Eine 2027 bestätigte farbige Nummernplakette für 422 fehlt. Die Farbe der sichtbaren Fahrzeuganzeige bleibt eine Schätzung für diese Linie."
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.423.pdf",
+            "sha256": "4729a3f3dc7cf7fcec7f85d18d45cb27cefd2959c81ab53e10178e0ccc89ff0c"
+          },
+          "figure": {
+            "url": "https://ik.imagekit.io/andermatt/tr:ar-6-7,fo-auto,w-800/wp-content/uploads/2025/11/Dorfbus_AUT-1279x1279-880x880-1.webp",
+            "sha256": "155560c97dd9ecb90761089143169b5e4ff1188a08ceb362e1b1948b8f0715e5"
+          },
+          "finding": "Das aktuelle Feld 60.423 belegt den Ortsbus Nordic House–Bahnhofplatz. Die Fotodarstellung der Linie 2 ist kein Beleg für die Nummer 423."
+        }
+      ],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": {
+    "palette_source_types": [
+      "Gemeindefahrplan mit über die Rufnummer identifizierter Originalplakette",
+      "Beschriftete Fahrzeuge auf ihrer konkreten Betreiber-Streckenseite",
+      "Unabhängige amtliche Fahrplandaten mehrerer Jahre"
+    ]
+  },
+  "verification": {
+    "npm_test": "8 passed",
+    "npm_run_check": "passed",
+    "both_catalogs_and_evidence_identical": true,
+    "targeted_runtime_route_checks_each_app": 4734,
+    "current_phase_published": false
+  }
+}

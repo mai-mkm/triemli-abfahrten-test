@@ -1,0 +1,846 @@
+{
+  "checked_at": "2026-12-26T17:43:25+01:00",
+  "review_commit": "18a15e4e67fe11bf56e92f673bfa03858e36a8e3",
+  "open_cases": 46,
+  "open_routes": 47,
+  "weekly_confirmed": 297,
+  "new_confirmed_colours": 0,
+  "raebwier": {
+    "route_id": "92-517-A-j27-1",
+    "operator_id": "280",
+    "stop_didok": "8571142",
+    "current_status": "default",
+    "historic_photographs": {
+      "163593668947015": {
+        "source_page": "https://www.mapillary.com/app/?pKey=163593668947015",
+        "source_html_sha256": "b79d0aab3fe94c139b92dd2f993a6b51834cc8560e116402b82763881bb23c1a",
+        "status": 200,
+        "dimensions": [
+          1024,
+          768
+        ],
+        "format": "JPEG",
+        "image_sha256": "bb3b6a7b615b5e6b4d20d3dd64b57c5ae5d7997926fac3e6c3be9b998ae67805"
+      },
+      "475071166880523": {
+        "source_page": "https://www.mapillary.com/app/?pKey=475071166880523",
+        "source_html_sha256": "2bb6bfa26217198fdbb498133b6d0856c71f737568f4957ba616868b105666ae",
+        "status": 200,
+        "dimensions": [
+          1024,
+          768
+        ],
+        "format": "JPEG",
+        "image_sha256": "c0101a97ad05940c5675232a746a7283a077747ad58d31790e0d5c49d1e6f509"
+      }
+    },
+    "source_metadata": {
+      "163593668947015": {
+        "url": "https://www.mapillary.com/app/?pKey=163593668947015",
+        "status": 200,
+        "sha256": "040b8296d43d75d106b583cc7350a034a2e7f97e8dc400892b2d0e818ffd62ad",
+        "public_descriptions": [
+          "Mapillary",
+          "Street-level imagery, powered by collaboration and computer vision.",
+          "Street-level imagery, powered by collaboration and computer vision."
+        ],
+        "capture_date_fields": []
+      },
+      "475071166880523": {
+        "url": "https://www.mapillary.com/app/?pKey=475071166880523",
+        "status": 200,
+        "sha256": "7f96b1c2cd89250f03b00c8c674df4ae05a6f771cfd4666a0b06068c7289462d",
+        "public_descriptions": [
+          "Mapillary",
+          "Street-level imagery, powered by collaboration and computer vision.",
+          "Street-level imagery, powered by collaboration and computer vision."
+        ],
+        "capture_date_fields": []
+      }
+    },
+    "stop_source_locations": [
+      {
+        "type": "node",
+        "id": 983985622,
+        "lat": 46.2354415,
+        "lon": 7.8741004,
+        "source_tags": {
+          "highway": "bus_stop",
+          "mapillary": "163593668947015",
+          "name": "Staldenried, Rebwyer",
+          "operator": "PAG",
+          "public_transport": "platform",
+          "ref": "1"
+        },
+        "reference": "https://www.openstreetmap.org/node/983985622"
+      },
+      {
+        "type": "node",
+        "id": 1323360882,
+        "lat": 46.2358744,
+        "lon": 7.8746012,
+        "source_tags": {
+          "highway": "bus_stop",
+          "mapillary": "475071166880523",
+          "name": "Staldenried, Rebwyer",
+          "operator": "PAG",
+          "public_transport": "platform",
+          "ref": "2"
+        },
+        "reference": "https://www.openstreetmap.org/node/1323360882"
+      }
+    ],
+    "visible_in_photos": [
+      "Zwei gelbe Haltestellenköpfe an gegenüberliegenden Strassenseiten am amtlichen Standort Räbwier.",
+      "Die Liniennummer 517 und eine eigene Plakette des Rufbusses sind in den Bildern nicht lesbar. Ein Aufnahmedatum ist in der angezeigten Bildquelle nicht ausgewiesen."
+    ],
+    "official_timetable_field": {
+      "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf",
+      "status": 200,
+      "sha256": "2d9140783c808c6a568d716942282407c7fafa5faa6a46faa8fecb30354123bd",
+      "pages": [
+        {
+          "page": 1,
+          "relevant_lines": [
+            "12.517 Stalden VS - Staldenried (Rufbus)",
+            "Staldenried, Z'Furrersch Hüs",
+            "Staldenried, Niderried",
+            "Staldenried, Bätzia",
+            "Staldenried, Räbwier",
+            "Anschluss an Postauto. Reservation 24 Std im Voraus",
+            "Anschluss an Postauto",
+            "Stalden-Gspon",
+            "LSG, Staldenried",
+            "www.staldenried.ch"
+          ]
+        }
+      ]
+    },
+    "public_departure_sampling": {
+      "2026-12-27 06:45": {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8571142&datetime=2026-12-27+06%3A45&limit=12",
+        "status": 200,
+        "sha256": "71ff20c8d34e29c77513c455f505d7b3f318acbf65ebbe31dc19b3b37e43ad63",
+        "courses": [
+          {
+            "departure": "2026-12-27T07:02:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551108",
+            "gtfs_trip": ".ojp-96-651.1.TA.590.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-27T07:16:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551111",
+            "gtfs_trip": ".ojp-96-651.1.TA.101.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-27T07:32:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551110",
+            "gtfs_trip": ".ojp-96-651.1.TA.582.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-27T07:51:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551113",
+            "gtfs_trip": ".ojp-96-651.1.TA.188.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-27T08:02:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551112",
+            "gtfs_trip": ".ojp-96-651.1.TA.707.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-27T08:21:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551115",
+            "gtfs_trip": ".ojp-96-651.1.TA.214.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-27T08:23:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551114",
+            "gtfs_trip": ".ojp-96-651.1.TA.822.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-27T08:51:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551117",
+            "gtfs_trip": ".ojp-96-651.1.TA.233.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-27T08:53:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551116",
+            "gtfs_trip": ".ojp-96-651.1.TA.851.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-27T09:21:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551119",
+            "gtfs_trip": ".ojp-96-651.1.TA.284.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-27T09:23:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551118",
+            "gtfs_trip": ".ojp-96-651.1.TA.973.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-27T09:51:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551121",
+            "gtfs_trip": ".ojp-96-651.1.TA.328.j27",
+            "gtfs_service_date": "2026-12-27",
+            "to": "Saas-Fee, Busterminal"
+          }
+        ]
+      },
+      "2026-12-28 06:45": {
+        "url": "https://transport.opendata.ch/v1/stationboard?id=8571142&datetime=2026-12-28+06%3A45&limit=12",
+        "status": 200,
+        "sha256": "bfca0c3ae725b2cda7b368a6c219be96c835956518061de10de4577a1a2569cc",
+        "courses": [
+          {
+            "departure": "2026-12-28T07:02:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551108",
+            "gtfs_trip": ".ojp-96-651.1.TA.602.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-28T07:16:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551111",
+            "gtfs_trip": ".ojp-96-651.1.TA.104.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-28T07:32:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551110",
+            "gtfs_trip": ".ojp-96-651.1.TA.575.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-28T07:51:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551113",
+            "gtfs_trip": ".ojp-96-651.1.TA.277.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-28T08:02:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551112",
+            "gtfs_trip": ".ojp-96-651.1.TA.712.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-28T08:21:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551115",
+            "gtfs_trip": ".ojp-96-651.1.TA.198.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-28T08:23:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551114",
+            "gtfs_trip": ".ojp-96-651.1.TA.852.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-28T08:51:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551117",
+            "gtfs_trip": ".ojp-96-651.1.TA.249.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-28T08:53:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551116",
+            "gtfs_trip": ".ojp-96-651.1.TA.806.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-28T09:21:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551119",
+            "gtfs_trip": ".ojp-96-651.1.TA.321.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Saas-Fee, Busterminal"
+          },
+          {
+            "departure": "2026-12-28T09:23:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551118",
+            "gtfs_trip": ".ojp-96-651.1.TA.980.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Brig, Bahnhof"
+          },
+          {
+            "departure": "2026-12-28T09:51:00+0100",
+            "station": "Staldenried, Räbwier",
+            "platform": null,
+            "number": "511",
+            "operator": "PAG",
+            "course": "551121",
+            "gtfs_trip": ".ojp-96-651.1.TA.354.j27",
+            "gtfs_service_date": "2026-12-28",
+            "to": "Saas-Fee, Busterminal"
+          }
+        ]
+      }
+    },
+    "method": "Abgleich der amtlichen Haltekennung mit zwei markierten Haltepunkten und deren verlinkten Fotos. Kontrolle der Betreiberangaben per amtlichem Feld 12.517 und den öffentlichen Abfahrten am gleichen Halt.",
+    "finding": "Der gelbe Haltestellenkopf kennzeichnet den gemeinsam genutzten Standort. In den Stationsabfragen erscheint Linie 511 unter PAG. Das amtliche Feld führt den Rufbus 517 unter Stalden-Gspon und nennt den Anschluss an PostAuto. Eine eigene Farbzuordnung für 517 bleibt offen.",
+    "previous_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json"
+  },
+  "honegg": {
+    "route_id": "92-318-j27-1",
+    "operator_id": "812",
+    "stop_didok": "8509033",
+    "current_status": "estimated",
+    "historical_original_photo": {
+      "timestamp": "2020-04-27T19:09:15Z",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Wanderwegweiser_Parkplatz_Honegg_899.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wanderwegweiser_Parkplatz_Honegg_899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Wanderwegweiser_Parkplatz_Honegg_899.jpg/1280px-Wanderwegweiser_Parkplatz_Honegg_899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "document_date": "2020-04-25 09:48:28",
+      "description": "Wanderwegweiser Parkplatz Honegg 899, Ennetbürgen NW",
+      "status": 200,
+      "photo_sha256": "fc99ede7c2ec9e75aea20c48cd7c9b755886b9e426d370bea4c27a33b24b4ff5"
+    },
+    "visible_in_photo": "Gelber Wanderwegweiser und grüne Nummer 561 des Bürgenstock-Wegs. Das Motiv zeigt die Beschilderung des Wanderwegs am Parkplatz.",
+    "finding": "Die georeferenzierte Aufnahme vom April 2020 belegt den Ort und die Wanderwegkennzeichnung. Die Farbschätzung für Linie 318 stammt weiterhin aus dem Schulaushang.",
+    "previous_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json"
+  },
+  "photographic_source_inventory": {
+    "osm_route_termini": {
+      "source": "https://overpass.osm.ch/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A14%5D%3B%28nwr%28around%3A85%2C46.38135091%2C7.63146682%29%5B%22image%22%5D%3Bnwr%28around%3A85%2C46.38135091%2C7.63146682%29%5B%22wikimedia_commons%22%5D%3Bnwr%28around%3A85%2C46.38135091%2C7.63146682%29%5B%22mapillary%22%5D%3Bnwr%28around%3A85%2C47.24924184%2C8.97476258%29%5B%22image%22%5D%3Bnwr%28around%3A85%2C47.24924184%2C8.97476258%29%5B%22wikimedia_commons%22%5D%3Bnwr%28around%3A85%2C47.24924184%2C8.97476258%29%5B%22mapillary%22%5D%3Bnwr%28around%3A85%2C47.27335338%2C9.02762843%29%5B%22image%22%5D%3Bnwr%28around%3A85%2C47.27335338%2C9.02762843%29%5B%22wikimedia_commons%22%5D%3Bnwr%28around%3A85%2C47.27335338%2C9.02762843%29%5B%22mapillary%22%5D%3Bnwr%28around%3A85%2C46.98330838%2C8.41252501%29%5B%22image%22%5D%3Bnwr%28around%3A85%2C46.98330838%2C8.41252501%29%5B%22wikimedia_commons%22%5D%3Bnwr%28around%3A85%2C46.98330838%2C8.41252501%29%5B%22mapillary%22%5D%3Bnwr%28around%3A85%2C46.9937808%2C8.39981385%29%5B%22image%22%5D%3Bnwr%28around%3A85%2C46.9937808%2C8.39981385%29%5B%22wikimedia_commons%22%5D%3Bnwr%28around%3A85%2C46.9937808%2C8.39981385%29%5B%22mapillary%22%5D%3Bnwr%28around%3A85%2C46.84020897%2C9.65387995%29%5B%22image%22%5D%3Bnwr%28around%3A85%2C46.84020897%2C9.65387995%29%5B%22wikimedia_commons%22%5D%3Bnwr%28around%3A85%2C46.84020897%2C9.65387995%29%5B%22mapillary%22%5D%3B%29%3Bout+tags+center+40%3B",
+      "source_stops": {
+        "481_Obere_Maressen": "8594506",
+        "624_Holz": "8594375",
+        "624_Oberricken": "8594382",
+        "318_Schule": "8509030",
+        "318_Honegg": "8509033",
+        "43_Hochwang": "8509565"
+      },
+      "response_sha256": "a8020ae426bf454ac7670a2267434bf86ad0d6c11909f8a773cee5da39729d17",
+      "linked_photos": [
+        {
+          "type": "node",
+          "id": 2313332342,
+          "lat": 46.9938649,
+          "lon": 8.3995766,
+          "tags": {
+            "name": "Parkplatz Honegg",
+            "wikimedia_commons": "File:Wanderwegweiser_Parkplatz_Honegg_899.jpg"
+          }
+        }
+      ]
+    },
+    "kartaview": {
+      "checked_at": "2026-12-26T17:41:36+01:00",
+      "public_api_reference": "https://kartaview.org/",
+      "coverage": {
+        "517_Furrersch": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.2306848&lng=7.87676977&radius=70&itemsPerPage=30",
+          "didok": "8571035",
+          "coordinates": [
+            46.2306848,
+            7.87676977
+          ],
+          "status": 200,
+          "response_sha256": "a013715e93b397e16640e94313e0527945d5dcee0fc11530965f515f63152351",
+          "returned_photos": 0,
+          "local_photos": []
+        },
+        "517_Raebwier": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.23541357&lng=7.87407483&radius=70&itemsPerPage=30",
+          "didok": "8571142",
+          "coordinates": [
+            46.23541357,
+            7.87407483
+          ],
+          "status": 200,
+          "response_sha256": "5478111f1f3497e806863a577e6e5105a5f08c8f20cea9dc32723be573773fd2",
+          "returned_photos": 2,
+          "local_photos": [
+            {
+              "id": "342397535",
+              "sequence_id": "1319949",
+              "lat": 46.23544,
+              "lng": 7.87414,
+              "distance_m": 5.8,
+              "date": "2018-12-28 08:18:35.000",
+              "heading": "200",
+              "thumbnail": "https://storage8.openstreetcam.org/files/photo/2018/12/29/lth/1319949_406f2_950.jpg",
+              "public_image_template": "https://storage8.openstreetcam.org/files/photo/2018/12/29/{{sizeprefix}}/1319949_406f2_950.jpg"
+            },
+            {
+              "id": "342376473",
+              "sequence_id": "1319931",
+              "lat": 46.235429,
+              "lng": 7.874225,
+              "distance_m": 11.7,
+              "date": "2018-12-28 12:32:57.000",
+              "heading": "19",
+              "thumbnail": "https://storage8.openstreetcam.org/files/photo/2018/12/28/lth/1319931_d7103_1204.jpg",
+              "public_image_template": "https://storage8.openstreetcam.org/files/photo/2018/12/28/{{sizeprefix}}/1319931_d7103_1204.jpg"
+            }
+          ]
+        },
+        "619_Adelheid": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=47.14130364&lng=8.5919006&radius=70&itemsPerPage=30",
+          "didok": "8595726",
+          "coordinates": [
+            47.14130364,
+            8.5919006
+          ],
+          "status": 200,
+          "response_sha256": "f29216c876d32b6b8dff5dbb3d01ea3d75e8dd06d49fdf9d890ca26022f646aa",
+          "returned_photos": 0,
+          "local_photos": []
+        },
+        "619_Chloesterli": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=47.13138574&lng=8.57626992&radius=70&itemsPerPage=30",
+          "didok": "8595727",
+          "coordinates": [
+            47.13138574,
+            8.57626992
+          ],
+          "status": 200,
+          "response_sha256": "9739663b5f120cd22868c4448ed0166705299cd91651a51c4a189ab2dfaef9f2",
+          "returned_photos": 0,
+          "local_photos": []
+        },
+        "624_Gallenkappel": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=47.24600378&lng=8.97160051&radius=70&itemsPerPage=30",
+          "didok": "8506487",
+          "coordinates": [
+            47.24600378,
+            8.97160051
+          ],
+          "status": 200,
+          "response_sha256": "cef8047c47bcc3d478797faced3bfbfe4c8b767ee850be713afb4a812ab0e670",
+          "returned_photos": 2,
+          "local_photos": [
+            {
+              "id": "1354879425",
+              "sequence_id": "3764269",
+              "lat": 47.246025,
+              "lng": 8.971648,
+              "distance_m": 4.3,
+              "date": "2019-06-08 13:43:59.000",
+              "heading": "75.81",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/8/7/lth/3764269_487c0_610e506536adb.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/8/7/{{sizeprefix}}/3764269_487c0_610e506536adb.jpg"
+            },
+            {
+              "id": "1376214501",
+              "sequence_id": "3844521",
+              "lat": 47.246063,
+              "lng": 8.971748,
+              "distance_m": 12.9,
+              "date": "2021-09-17 08:49:12.000",
+              "heading": "252.53",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/9/17/lth/3844521_75d77_614504205421b.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/9/17/{{sizeprefix}}/3844521_75d77_614504205421b.jpg"
+            }
+          ]
+        },
+        "43_Molinis": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.82684853&lng=9.65546098&radius=70&itemsPerPage=30",
+          "didok": "8509555",
+          "coordinates": [
+            46.82684853,
+            9.65546098
+          ],
+          "status": 200,
+          "response_sha256": "78dab9db269c60374b0afee0281e19ee2a20ef69594503cac23af64242b236a0",
+          "returned_photos": 0,
+          "local_photos": []
+        },
+        "318_Schule": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.98330838&lng=8.41252501&radius=70&itemsPerPage=30",
+          "didok": "8509030",
+          "coordinates": [
+            46.98330838,
+            8.41252501
+          ],
+          "status": 200,
+          "response_sha256": "db45732e638ee69a386c55da21b51f867c8b5b588c23806b75174381076c5dba",
+          "returned_photos": 0,
+          "local_photos": []
+        },
+        "318_Honegg": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.9937808&lng=8.39981385&radius=70&itemsPerPage=30",
+          "didok": "8509033",
+          "coordinates": [
+            46.9937808,
+            8.39981385
+          ],
+          "status": 200,
+          "response_sha256": "34f95a6b19a5ddaf3180718331fb803d42c1b1777f1526cab5e98a8b27adb1fb",
+          "returned_photos": 0,
+          "local_photos": []
+        },
+        "624_Holz": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=47.24924184&lng=8.97476258&radius=70&itemsPerPage=30",
+          "didok": "8594375",
+          "coordinates": [
+            47.24924184,
+            8.97476258
+          ],
+          "status": 200,
+          "response_sha256": "94b32f5e215e8f8f67277d2d8fd19d0f9b0af992bc2be16654cea04691cf6ebc",
+          "returned_photos": 1,
+          "local_photos": [
+            {
+              "id": "1354881821",
+              "sequence_id": "3764269",
+              "lat": 47.249199,
+              "lng": 8.974737,
+              "distance_m": 5.1,
+              "date": "2019-06-08 13:44:59.000",
+              "heading": "12.86",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/8/7/lth/3764269_65a71_610e51633084e.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/8/7/{{sizeprefix}}/3764269_65a71_610e51633084e.jpg"
+            }
+          ]
+        },
+        "624_Oberricken": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=47.27335338&lng=9.02762843&radius=70&itemsPerPage=30",
+          "didok": "8594382",
+          "coordinates": [
+            47.27335338,
+            9.02762843
+          ],
+          "status": 200,
+          "response_sha256": "beb07a6cf4c983dc0a5bc3d29e0893af878ce4eb284db8bf52808afc2974886c",
+          "returned_photos": 3,
+          "local_photos": [
+            {
+              "id": "1354892141",
+              "sequence_id": "3764341",
+              "lat": 47.273315,
+              "lng": 9.027681,
+              "distance_m": 5.8,
+              "date": "2019-06-10 10:45:26.000",
+              "heading": "227.84",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/8/7/lth/3764341_84e48_610e55a684912.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/8/7/{{sizeprefix}}/3764341_84e48_610e55a684912.jpg"
+            },
+            {
+              "id": "1354882481",
+              "sequence_id": "3764273",
+              "lat": 47.273299,
+              "lng": 9.02763,
+              "distance_m": 6.0,
+              "date": "2019-06-08 13:56:25.000",
+              "heading": "41.18",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/8/7/lth/3764273_6dbb7_610e51a935933.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/8/7/{{sizeprefix}}/3764273_6dbb7_610e51a935933.jpg"
+            },
+            {
+              "id": "1354891289",
+              "sequence_id": "3764345",
+              "lat": 47.27311,
+              "lng": 9.027014,
+              "distance_m": 53.7,
+              "date": "2019-06-10 10:45:32.000",
+              "heading": "261.59",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/8/7/lth/3764345_c0a3d_610e55506623e.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/8/7/{{sizeprefix}}/3764345_c0a3d_610e55506623e.jpg"
+            }
+          ]
+        },
+        "481_Obere_Maressen": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.38135091&lng=7.63146682&radius=70&itemsPerPage=30",
+          "didok": "8594506",
+          "coordinates": [
+            46.38135091,
+            7.63146682
+          ],
+          "status": 200,
+          "response_sha256": "0670b01cfe72f3967b43831fab28d7e2f4f71f545bbbadbc35a73e293a32db41",
+          "returned_photos": 5,
+          "local_photos": [
+            {
+              "id": "1386151813",
+              "sequence_id": "3876185",
+              "lat": 46.381354,
+              "lng": 7.631408,
+              "distance_m": 4.5,
+              "date": "2021-10-13 10:19:59.000",
+              "heading": "219.06",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/10/13/lth/3876185_42c58350197807c829265435d4c93d3a.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/10/13/{{sizeprefix}}/3876185_42c58350197807c829265435d4c93d3a.jpg"
+            },
+            {
+              "id": "1039073986",
+              "sequence_id": "2883918",
+              "lat": 46.381395,
+              "lng": 7.631359,
+              "distance_m": 9.6,
+              "date": "2020-08-08 08:25:35.000",
+              "heading": "213.17",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2020/8/8/lth/2883918_f6096295a2ebf89c1aec164262350149.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2020/8/8/{{sizeprefix}}/2883918_f6096295a2ebf89c1aec164262350149.jpg"
+            },
+            {
+              "id": "1239091001",
+              "sequence_id": "3416217",
+              "lat": 46.381395,
+              "lng": 7.631358,
+              "distance_m": 9.7,
+              "date": "2021-02-15 09:25:51.000",
+              "heading": "215.6",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/2/15/lth/3416217_065d92814ff5feeffe1e28539194aced.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/2/15/{{sizeprefix}}/3416217_065d92814ff5feeffe1e28539194aced.jpg"
+            },
+            {
+              "id": "426191366",
+              "sequence_id": "1467266",
+              "lat": 46.381418,
+              "lng": 7.631374,
+              "distance_m": 10.3,
+              "date": "2019-06-04 06:50:31.000",
+              "heading": "216.2",
+              "thumbnail": "https://storage11.openstreetcam.org/files/photo/2019/6/4/lth/1467266_4_f407a_9.jpg",
+              "public_image_template": "https://storage11.openstreetcam.org/files/photo/2019/6/4/{{sizeprefix}}/1467266_4_f407a_9.jpg"
+            },
+            {
+              "id": "1385243601",
+              "sequence_id": "3873277",
+              "lat": 46.381419,
+              "lng": 7.631351,
+              "distance_m": 11.7,
+              "date": "2021-10-09 07:43:27.000",
+              "heading": "217.32",
+              "thumbnail": "https://storage13.openstreetcam.org/files/photo/2021/10/9/lth/3873277_f5d402ee4b2eb56312baeff2361c50bd.jpg",
+              "public_image_template": "https://storage13.openstreetcam.org/files/photo/2021/10/9/{{sizeprefix}}/3873277_f5d402ee4b2eb56312baeff2361c50bd.jpg"
+            }
+          ]
+        },
+        "43_Hochwang": {
+          "url": "https://api.kartaview.org/2.0/photo/?lat=46.84020897&lng=9.65387995&radius=70&itemsPerPage=30",
+          "didok": "8509565",
+          "coordinates": [
+            46.84020897,
+            9.65387995
+          ],
+          "status": 200,
+          "response_sha256": "b0f55727145c83fae62d5d114d8f95bd72a810d878895c7dd1803668337a3b91",
+          "returned_photos": 0,
+          "local_photos": []
+        }
+      }
+    },
+    "kartaview_images_checked": {
+      "342397535": {
+        "url": "https://storage8.openstreetcam.org/files/photo/2018/12/29/proc/1319949_406f2_950.jpg",
+        "http_status": 503
+      },
+      "342376473": {
+        "url": "https://storage8.openstreetcam.org/files/photo/2018/12/28/proc/1319931_d7103_1204.jpg",
+        "http_status": 503
+      },
+      "1354879425": {
+        "url": "https://storage13.openstreetcam.org/files/photo/2021/8/7/wrapped_proc/3764269_487c0_610e506536adb.jpg",
+        "http_status": 503
+      },
+      "1376214501": {
+        "url": "https://storage13.openstreetcam.org/files/photo/2021/9/17/proc/3844521_75d77_614504205421b.jpg",
+        "http_status": 503
+      }
+    },
+    "note": "Öffentliche Aufnahmen und Standortdaten wurden anhand amtlicher Haltekoordinaten gesucht. Die geprüften KartaView-Dateien lieferten HTTP 503. Für diese Treffer konnte der Bildinhalt nicht bewertet werden."
+  },
+  "comparison_photographs_near_hirzel_and_unteraegeri": {
+    "method": "Öffentlich verlinkte Strassenaufnahmen im Umkreis der amtlichen DIDOK-Haltepunkte geprüft. Die Distanz bezieht sich auf das verlinkende Kartenobjekt.",
+    "photos": [
+      {
+        "node": 11410777470,
+        "mapillary": "184784446845388",
+        "nearest_didok": "8573565",
+        "name": "Hirzel, Spitzen",
+        "distance_m": 10.5,
+        "kind": "street_lamp",
+        "source_page": "https://www.mapillary.com/app/?pKey=184784446845388",
+        "page_sha256": "2f7158fa6eddc44fd7298ed4b1005378d2977a478d29675c4f5a739645f3b9c8",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          768
+        ],
+        "photo_sha256": "d363383cce21588a3f1b87ce8469f51ea359c210737a4a7e92e81ff11fb5f79a"
+      },
+      {
+        "node": 11384585669,
+        "mapillary": "752610725405127",
+        "nearest_didok": "8573565",
+        "name": "Hirzel, Spitzen",
+        "distance_m": 13.9,
+        "kind": "street_lamp",
+        "source_page": "https://www.mapillary.com/app/?pKey=752610725405127",
+        "page_sha256": "ca73ce0aea7fafcb9a83563ac1f482152be367c1ccf5141ac67146c785f99045",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          768
+        ],
+        "photo_sha256": "a50b0daf6576a7df75f4758cbabd07c1fbf01803d74e592eb89deb4b9bd860f4"
+      },
+      {
+        "node": 11410774777,
+        "mapillary": "499268691271138",
+        "nearest_didok": "8573565",
+        "name": "Hirzel, Spitzen",
+        "distance_m": 25.0,
+        "kind": "street_lamp",
+        "source_page": "https://www.mapillary.com/app/?pKey=499268691271138",
+        "page_sha256": "e85e0579d87867d084c29c790d2bf1d4913b8043bf970f8b886b7ee068a1d9bc",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          768
+        ],
+        "photo_sha256": "1f7e920cd3f9553158fc4045701444672a240d4920df4a35907aeafe184dad98"
+      },
+      {
+        "node": 2526366153,
+        "mapillary": "342787824063285",
+        "nearest_didok": "8502286",
+        "name": "Unterägeri, Zentrum",
+        "distance_m": 41.2,
+        "kind": "crossing",
+        "source_page": "https://www.mapillary.com/app/?pKey=342787824063285",
+        "page_sha256": "8189671893d3e4e269e441382652f16a559b32fe08d110ec6246495d7f44bcaf",
+        "format": "JPEG",
+        "dimensions": [
+          1024,
+          512
+        ],
+        "photo_sha256": "9d131bd0275735bd78a0923ae446d91dfc58c4c03aed7abe1daa5127058af009"
+      }
+    ],
+    "hirzel_spitzen_E": {
+      "gtfs_route": "92-E-K-j27-1",
+      "view": "In einer Aufnahme ist ein gelbes Fahrzeug bei Hirzel, Spitzen sichtbar. Die Zielanzeige zeigt in der verfügbaren Auflösung keine sicher lesbare Linienbezeichnung.",
+      "conclusion": "Die Zuordnung zu den veröffentlichten SZU-Kursen mit Linienzeichen E bleibt offen."
+    },
+    "unteraegeri_zentrum_619": {
+      "gtfs_route": "92-619-j27-1",
+      "view": "Die Panoramaaufnahme zeigt das Strassenumfeld nahe dem Zentrum. Eine Nummernplakette für 619 ist nicht erkennbar.",
+      "conclusion": "Die gegebenen Fahrplanfarben der Varianten bleiben separat belegt."
+    }
+  }
+}

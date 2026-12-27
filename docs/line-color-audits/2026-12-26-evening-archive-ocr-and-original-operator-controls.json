@@ -1,0 +1,1613 @@
+{
+  "checked_at": "2026-12-26T16:48:58+01:00",
+  "review_commit": "184f0261938c008f5bbd61edb461a2dd77329648",
+  "summary": {
+    "new_confirmed_color_cases": 0,
+    "weekly_confirmed": 297,
+    "remaining_cases": 46,
+    "remaining_route_variants": 47
+  },
+  "graubuenden_archived_originals": {
+    "cantonal_index": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/angebote/liniennetz/Seiten/liniennetz.aspx",
+    "scope_of_public_line_numbers": [
+      "188",
+      "43",
+      "584",
+      "585",
+      "586",
+      "587",
+      "588",
+      "589",
+      "592",
+      "593",
+      "599"
+    ],
+    "method": "Einseitige kantonale Netzgrafiken der Fahrplanjahre 2023, 2024 und 2025. Native PDF-Textebene ohne verwertbaren Inhalt. Die Seite je in vier überlappende Ausschnitte gerendert und mit Tesseract ab 48 Prozent Wortkonfidenz geprüft. Treffer sind mit PDF-Koordinaten und benachbarten Wörtern nachvollziehbar.",
+    "files": {
+      "2023": {
+        "url": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/dokumenteoev/netzgrafikgr2023.pdf",
+        "document_sha256": "f2b936d556fca8474b35127a1e33f6413a0287e6fe92237c9e22f72decd68663",
+        "checked_at": "2026-12-26T16:48:27+01:00",
+        "measured_ocr_seconds": 29.619,
+        "quarters": [
+          {
+            "quarter": 1,
+            "raster_pixels": [
+              3551,
+              2540
+            ],
+            "words_above_threshold": 288,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 82.413025,
+                "pdf_reference_points": [
+                  785.12,
+                  430.49,
+                  791.95,
+                  435.12
+                ],
+                "neighbouring_ocr_words": [
+                  "07|",
+                  "Rjterstutz/Aeuli",
+                  "36]",
+                  "03",
+                  "20",
+                  "05",
+                  "33",
+                  "43",
+                  "50",
+                  "1355",
+                  "35",
+                  "57",
+                  "04"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 90.609726,
+                "pdf_reference_points": [
+                  785.12,
+                  487.07,
+                  791.46,
+                  491.95
+                ],
+                "neighbouring_ocr_words": [
+                  "58",
+                  "31",
+                  "28",
+                  "13",
+                  "43",
+                  "43",
+                  "13",
+                  "92",
+                  "RE",
+                  "55",
+                  "04",
+                  "IR"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 90.609726,
+                "pdf_reference_points": [
+                  794.39,
+                  489.27,
+                  801.22,
+                  493.9
+                ],
+                "neighbouring_ocr_words": [
+                  "58",
+                  "31",
+                  "28",
+                  "13",
+                  "43",
+                  "43",
+                  "13",
+                  "92",
+                  "RE",
+                  "55",
+                  "04",
+                  "IR"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 92.992355,
+                "pdf_reference_points": [
+                  692.44,
+                  545.85,
+                  699.51,
+                  550.73
+                ],
+                "neighbouring_ocr_words": [
+                  "25",
+                  "25",
+                  "35",
+                  "9g",
+                  "34140",
+                  "47",
+                  "43",
+                  "47",
+                  "44",
+                  "16",
+                  "16",
+                  "47",
+                  "Domat/Ems",
+                  "08",
+                  "47"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 2,
+            "raster_pixels": [
+              3551,
+              2541
+            ],
+            "words_above_threshold": 540,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 96.79171,
+                "pdf_reference_points": [
+                  147.56,
+                  1082.9,
+                  154.63,
+                  1087.78
+                ],
+                "neighbouring_ocr_words": [
+                  "50",
+                  "41",
+                  "00!72|42",
+                  "39",
+                  "09",
+                  "17]",
+                  "41",
+                  "11",
+                  "55",
+                  "16)13",
+                  "43",
+                  "414144",
+                  "46",
+                  "16",
+                  "|"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.173149,
+                "pdf_reference_points": [
+                  483.9,
+                  1108.03,
+                  490.98,
+                  1112.66
+                ],
+                "neighbouring_ocr_words": [
+                  "43",
+                  "3",
+                  "Soglio,",
+                  "Villaggio",
+                  "@",
+                  "34",
+                  "22",
+                  "[20"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 3,
+            "raster_pixels": [
+              3552,
+              2540
+            ],
+            "words_above_threshold": 423,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 96.91597,
+                "pdf_reference_points": [
+                  906.09,
+                  173.41,
+                  913.16,
+                  178.29
+                ],
+                "neighbouring_ocr_words": [
+                  "30",
+                  "26",
+                  "15",
+                  "45",
+                  "21",
+                  "28",
+                  "33",
+                  "41",
+                  "11",
+                  "36",
+                  "Bad",
+                  "Ragaz",
+                  "12",
+                  "42",
+                  "08",
+                  "43",
+                  "13",
+                  "48",
+                  "12",
+                  "42",
+                  "07",
+                  "43",
+                  "13",
+                  "Maienfeld",
+                  "'"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.92878,
+                "pdf_reference_points": [
+                  906.09,
+                  198.29,
+                  913.16,
+                  203.17
+                ],
+                "neighbouring_ocr_words": [
+                  "43",
+                  "13",
+                  "48",
+                  "12",
+                  "42",
+                  "07",
+                  "43",
+                  "13",
+                  "Maienfeld",
+                  "'",
+                  "47,18",
+                  "25",
+                  "21",
+                  "09",
+                  "39",
+                  "47",
+                  "21",
+                  "12",
+                  "42",
+                  "33",
+                  "37",
+                  "48",
+                  "18"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.912621,
+                "pdf_reference_points": [
+                  872.19,
+                  304.15,
+                  879.02,
+                  308.78
+                ],
+                "neighbouring_ocr_words": [
+                  "16",
+                  "24",
+                  "19",
+                  "09",
+                  "39",
+                  "37",
+                  "07/46]",
+                  "48)",
+                  "43",
+                  "34",
+                  "38",
+                  "48",
+                  "18",
+                  "17",
+                  "3.03",
+                  "|",
+                  "26",
+                  "56",
+                  "|"
+                ]
+              },
+              {
+                "text": "43]",
+                "confidence": 77.760468,
+                "pdf_reference_points": [
+                  883.41,
+                  412.68,
+                  890.48,
+                  417.32
+                ],
+                "neighbouring_ocr_words": [
+                  "27|",
+                  "2",
+                  "16}",
+                  "11]",
+                  "01}",
+                  "31",
+                  "36]",
+                  "06",
+                  "23",
+                  "43]",
+                  "48]",
+                  "56",
+                  "|",
+                  "26",
+                  "IC",
+                  "3",
+                  "RE",
+                  "IR13812"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 4,
+            "raster_pixels": [
+              3552,
+              2541
+            ],
+            "words_above_threshold": 418,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 96.101631,
+                "pdf_reference_points": [
+                  1045.36,
+                  907.05,
+                  1052.43,
+                  911.68
+                ],
+                "neighbouring_ocr_words": [
+                  "00",
+                  "25",
+                  "30",
+                  "42",
+                  "56",
+                  "70",
+                  "—",
+                  "S|",
+                  "43",
+                  "29",
+                  "+",
+                  "+",
+                  "96",
+                  "45",
+                  "97",
+                  "36",
+                  "36",
+                  "26",
+                  "47",
+                  "26",
+                  "18",
+                  "18",
+                  "07"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.889206,
+                "pdf_reference_points": [
+                  1469.26,
+                  952.17,
+                  1475.11,
+                  956.56
+                ],
+                "neighbouring_ocr_words": [
+                  "36",
+                  "00",
+                  "11",
+                  "|",
+                  "57",
+                  "00",
+                  "36",
+                  "414",
+                  "11",
+                  "56",
+                  "43",
+                  "43",
+                  "57",
+                  "56",
+                  "5",
+                  "Martina,",
+                  "cunfin",
+                  "Pfunds,",
+                  "4"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 78.092705,
+                "pdf_reference_points": [
+                  1505.84,
+                  952.17,
+                  1511.94,
+                  956.56
+                ],
+                "neighbouring_ocr_words": [
+                  "36",
+                  "11",
+                  "|",
+                  "36",
+                  "414",
+                  "11",
+                  "43",
+                  "43",
+                  "57",
+                  "56",
+                  "cunfin",
+                  "Pfunds,",
+                  "4"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "2024": {
+        "url": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/dokumenteoev/netzgrafikgr2024.pdf",
+        "document_sha256": "2f041e5cd44b3ecb1ac76f5fdd441fd5553092a1fc2d655be34393854105cf55",
+        "checked_at": "2026-12-26T16:48:22+01:00",
+        "measured_ocr_seconds": 24.884,
+        "quarters": [
+          {
+            "quarter": 1,
+            "raster_pixels": [
+              3551,
+              2540
+            ],
+            "words_above_threshold": 306,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 92.560432,
+                "pdf_reference_points": [
+                  785.12,
+                  487.07,
+                  791.46,
+                  491.95
+                ],
+                "neighbouring_ocr_words": [
+                  "58",
+                  "31",
+                  "28",
+                  "49",
+                  "43",
+                  "49",
+                  "13",
+                  "92",
+                  "RE7",
+                  "55",
+                  "04",
+                  "IR38"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 92.992355,
+                "pdf_reference_points": [
+                  692.44,
+                  545.85,
+                  699.51,
+                  550.73
+                ],
+                "neighbouring_ocr_words": [
+                  "25",
+                  "25",
+                  "35",
+                  "9g",
+                  "34140",
+                  "47",
+                  "43",
+                  "46",
+                  "44",
+                  "16",
+                  "16",
+                  "46",
+                  "Domat/Ems",
+                  "08",
+                  "16"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 2,
+            "raster_pixels": [
+              3551,
+              2541
+            ],
+            "words_above_threshold": 576,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 95.989899,
+                "pdf_reference_points": [
+                  557.56,
+                  804.37,
+                  564.63,
+                  809.0
+                ],
+                "neighbouring_ocr_words": [
+                  "52",
+                  "05135",
+                  "35125101",
+                  "04",
+                  "|",
+                  "51",
+                  "|",
+                  "04",
+                  "43,",
+                  "43",
+                  "16",
+                  "og",
+                  "|",
+                  "16",
+                  "og",
+                  "46",
+                  "73",
+                  "46",
+                  "73"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.79171,
+                "pdf_reference_points": [
+                  147.56,
+                  1082.9,
+                  154.63,
+                  1087.78
+                ],
+                "neighbouring_ocr_words": [
+                  "50",
+                  "41",
+                  "00",
+                  "39",
+                  "09",
+                  "41",
+                  "11",
+                  "55|46",
+                  "43",
+                  "46",
+                  "16"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.173149,
+                "pdf_reference_points": [
+                  483.9,
+                  1108.03,
+                  490.98,
+                  1112.66
+                ],
+                "neighbouring_ocr_words": [
+                  "43",
+                  "3",
+                  "Soglio,",
+                  "Villaggio",
+                  "@",
+                  "34",
+                  "22",
+                  "[20"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 3,
+            "raster_pixels": [
+              3552,
+              2540
+            ],
+            "words_above_threshold": 451,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 96.91597,
+                "pdf_reference_points": [
+                  906.09,
+                  173.41,
+                  913.16,
+                  178.29
+                ],
+                "neighbouring_ocr_words": [
+                  "30",
+                  "26",
+                  "15",
+                  "45",
+                  "21",
+                  "28",
+                  "33",
+                  "41",
+                  "11",
+                  "136",
+                  "Bad",
+                  "Ragaz",
+                  "12",
+                  "42",
+                  "08",
+                  "43",
+                  "13",
+                  "48",
+                  "12",
+                  "42",
+                  "07",
+                  "41]",
+                  "43",
+                  "13",
+                  "4",
+                  "'",
+                  "Maienfeld"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.893135,
+                "pdf_reference_points": [
+                  1260.97,
+                  193.41,
+                  1268.04,
+                  198.29
+                ],
+                "neighbouring_ocr_words": [
+                  "44",
+                  "42:12",
+                  "43",
+                  "aI",
+                  "45",
+                  "43\"",
+                  "3",
+                  "St.",
+                  "31",
+                  "31",
+                  "01"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.92878,
+                "pdf_reference_points": [
+                  906.09,
+                  198.29,
+                  913.16,
+                  203.17
+                ],
+                "neighbouring_ocr_words": [
+                  "43",
+                  "13",
+                  "48",
+                  "12",
+                  "42",
+                  "07",
+                  "41]",
+                  "43",
+                  "13",
+                  "4",
+                  "'",
+                  "Maienfeld",
+                  "48,18",
+                  "25",
+                  "21",
+                  "09",
+                  "39",
+                  "47",
+                  "21",
+                  "ll",
+                  "41",
+                  "33",
+                  "37",
+                  "48",
+                  "18",
+                  "11"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 82.896667,
+                "pdf_reference_points": [
+                  980.24,
+                  279.27,
+                  986.82,
+                  284.15
+                ],
+                "neighbouring_ocr_words": [
+                  "RE24",
+                  "10",
+                  "20",
+                  "RE13",
+                  "39",
+                  "45",
+                  "53",
+                  "14",
+                  "43",
+                  "06",
+                  "99",
+                  "45",
+                  "36",
+                  "Landquart",
+                  "49]",
+                  "04"
+                ]
+              },
+              {
+                "text": "43]",
+                "confidence": 66.810974,
+                "pdf_reference_points": [
+                  883.41,
+                  412.68,
+                  890.48,
+                  417.32
+                ],
+                "neighbouring_ocr_words": [
+                  "O2",
+                  "loe",
+                  "16]",
+                  "11}",
+                  "01}",
+                  "31",
+                  "22",
+                  "43]",
+                  "48]",
+                  "56]",
+                  "26",
+                  "IC3",
+                  "IR",
+                  "IR",
+                  "$12",
+                  "35",
+                  "13"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 4,
+            "raster_pixels": [
+              3552,
+              2541
+            ],
+            "words_above_threshold": 405,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 64.081352,
+                "pdf_reference_points": [
+                  926.09,
+                  611.68,
+                  935.84,
+                  619.0
+                ],
+                "neighbouring_ocr_words": [
+                  "51",
+                  "Chur",
+                  "ool30",
+                  "Jos",
+                  "13",
+                  "43",
+                  "16",
+                  "1",
+                  "Maladers,",
+                  "Dorf",
+                  "°"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.101631,
+                "pdf_reference_points": [
+                  1045.36,
+                  907.05,
+                  1052.43,
+                  911.68
+                ],
+                "neighbouring_ocr_words": [
+                  "00",
+                  "25",
+                  "30",
+                  "42",
+                  "09",
+                  "56",
+                  "10",
+                  "43",
+                  "28",
+                  "45",
+                  "98",
+                  "36",
+                  "38",
+                  "28",
+                  "49",
+                  "25",
+                  "17",
+                  "16",
+                  "05"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.972961,
+                "pdf_reference_points": [
+                  1408.53,
+                  1040.71,
+                  1415.36,
+                  1045.59
+                ],
+                "neighbouring_ocr_words": [
+                  "37",
+                  "20",
+                  "37",
+                  "Nauders,",
+                  "Muhle",
+                  "43",
+                  "14",
+                  "46",
+                  "03",
+                  "—>",
+                  "03",
+                  "55",
+                  "20"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "2025": {
+        "url": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/dokumenteoev/netzgrafikgr2025.pdf",
+        "document_sha256": "66c37c8b81699e2fa47203ae2df19347a002b294103e51acc34df4a4de2e0700",
+        "checked_at": "2026-12-26T16:37:30+01:00",
+        "measured_ocr_seconds": 23.414,
+        "quarters": [
+          {
+            "quarter": 1,
+            "raster_pixels": [
+              3551,
+              2540
+            ],
+            "words_above_threshold": 315,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 90.271538,
+                "pdf_reference_points": [
+                  786.1,
+                  487.07,
+                  793.17,
+                  491.95
+                ],
+                "neighbouring_ocr_words": [
+                  "58",
+                  "34",
+                  "28",
+                  "49",
+                  "43",
+                  "49",
+                  "13",
+                  "92",
+                  "RE7",
+                  "55",
+                  "04",
+                  "IR38"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 92.992355,
+                "pdf_reference_points": [
+                  692.44,
+                  545.85,
+                  699.51,
+                  550.73
+                ],
+                "neighbouring_ocr_words": [
+                  "25",
+                  "25",
+                  "35",
+                  "9g",
+                  "34140",
+                  "47",
+                  "43",
+                  "46",
+                  "44",
+                  "16",
+                  "16",
+                  "43",
+                  "Domat/Ems",
+                  "09",
+                  "13"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.540314,
+                "pdf_reference_points": [
+                  749.51,
+                  557.32,
+                  756.59,
+                  561.95
+                ],
+                "neighbouring_ocr_words": [
+                  "9g",
+                  "34140",
+                  "28",
+                  "18",
+                  "43",
+                  "46",
+                  "44",
+                  "39",
+                  "52",
+                  "16",
+                  "43",
+                  "08",
+                  "92",
+                  "09",
+                  "13",
+                  "50",
+                  "32",
+                  "39",
+                  "20",
+                  "Marchesa",
+                  "02"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 2,
+            "raster_pixels": [
+              3551,
+              2541
+            ],
+            "words_above_threshold": 587,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 96.247429,
+                "pdf_reference_points": [
+                  748.05,
+                  767.54,
+                  755.12,
+                  772.17
+                ],
+                "neighbouring_ocr_words": [
+                  "52",
+                  "41|11",
+                  "Zorten",
+                  "43",
+                  "1548",
+                  "41",
+                  "24",
+                  "42",
+                  "44",
+                  "14"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 88.935379,
+                "pdf_reference_points": [
+                  525.37,
+                  804.12,
+                  532.44,
+                  809.0
+                ],
+                "neighbouring_ocr_words": [
+                  "36",
+                  "52",
+                  "22",
+                  "04",
+                  "51",
+                  "-",
+                  "—4",
+                  ".-",
+                  "04",
+                  "43",
+                  "43]",
+                  "—",
+                  "—",
+                  "|",
+                  "—",
+                  "16",
+                  "og",
+                  "16",
+                  "og",
+                  "46",
+                  "46"
+                ]
+              },
+              {
+                "text": "43]",
+                "confidence": 74.75795,
+                "pdf_reference_points": [
+                  563.17,
+                  804.37,
+                  572.93,
+                  811.68
+                ],
+                "neighbouring_ocr_words": [
+                  "52",
+                  "04",
+                  "51",
+                  "|",
+                  "-",
+                  "—4",
+                  ".-",
+                  "04",
+                  "43",
+                  "43]",
+                  "|",
+                  "—",
+                  "|",
+                  "—",
+                  "16",
+                  "og",
+                  "16",
+                  "og",
+                  "46",
+                  "46",
+                  "|"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 87.041954,
+                "pdf_reference_points": [
+                  724.39,
+                  1031.2,
+                  730.73,
+                  1036.07
+                ],
+                "neighbouring_ocr_words": [
+                  "06",
+                  "23",
+                  "29",
+                  "36",
+                  "50",
+                  "30",
+                  "18",
+                  "43",
+                  "57",
+                  "39",
+                  "48",
+                  "43",
+                  "27",
+                  "18",
+                  "Silvaplana"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 94.280258,
+                "pdf_reference_points": [
+                  723.9,
+                  1042.42,
+                  730.73,
+                  1047.29
+                ],
+                "neighbouring_ocr_words": [
+                  "29",
+                  "36",
+                  "50",
+                  "30",
+                  "18",
+                  "43",
+                  "57",
+                  "39",
+                  "48",
+                  "43",
+                  "27",
+                  "18",
+                  "Silvaplana"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.886871,
+                "pdf_reference_points": [
+                  125.85,
+                  1085.59,
+                  132.93,
+                  1090.46
+                ],
+                "neighbouring_ocr_words": [
+                  "17",
+                  "20",
+                  "50",
+                  "41",
+                  "11115'45'56)",
+                  "00",
+                  "12",
+                  "42",
+                  "39",
+                  "09",
+                  "16",
+                  "13",
+                  "43",
+                  "11",
+                  "14",
+                  "44",
+                  "46",
+                  "16"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 95.784248,
+                "pdf_reference_points": [
+                  626.34,
+                  1101.93,
+                  633.41,
+                  1106.56
+                ],
+                "neighbouring_ocr_words": [
+                  "O",
+                  "15",
+                  "45",
+                  "44114",
+                  "Surlej,",
+                  "12",
+                  "43",
+                  "54]",
+                  "24|57",
+                  "27134]",
+                  "04"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 3,
+            "raster_pixels": [
+              3552,
+              2540
+            ],
+            "words_above_threshold": 453,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 96.93988,
+                "pdf_reference_points": [
+                  906.09,
+                  180.73,
+                  913.16,
+                  185.61
+                ],
+                "neighbouring_ocr_words": [
+                  "28",
+                  "58",
+                  "15",
+                  "45",
+                  "24",
+                  "54",
+                  "30",
+                  "00",
+                  "41",
+                  "11",
+                  "33",
+                  "03",
+                  "Bad",
+                  "24",
+                  "54",
+                  "12",
+                  "42",
+                  "08",
+                  "38",
+                  "33",
+                  "03",
+                  "43",
+                  "13",
+                  "50",
+                  "20",
+                  "24",
+                  "54",
+                  "12",
+                  "42",
+                  "07"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 95.31398,
+                "pdf_reference_points": [
+                  1260.97,
+                  197.8,
+                  1268.04,
+                  202.44
+                ],
+                "neighbouring_ocr_words": [
+                  "44",
+                  "14,",
+                  "43",
+                  "13,",
+                  "-—",
+                  "-",
+                  "45",
+                  "43,1",
+                  "3",
+                  "St.",
+                  "41",
+                  "31",
+                  "01",
+                  "\"53"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 96.379204,
+                "pdf_reference_points": [
+                  906.09,
+                  205.61,
+                  913.16,
+                  210.24
+                ],
+                "neighbouring_ocr_words": [
+                  "33",
+                  "03",
+                  "43",
+                  "13",
+                  "50",
+                  "20",
+                  "24",
+                  "54",
+                  "12",
+                  "42",
+                  "07",
+                  "37",
+                  "33",
+                  "03",
+                  "43",
+                  "13",
+                  "51",
+                  "Maienfeld",
+                  "48°18",
+                  "20",
+                  "51",
+                  "09",
+                  "39",
+                  "47",
+                  "17"
+                ]
+              },
+              {
+                "text": "43",
+                "confidence": 85.581123,
+                "pdf_reference_points": [
+                  1116.58,
+                  233.9,
+                  1123.41,
+                  238.78
+                ],
+                "neighbouring_ocr_words": [
+                  "02",
+                  "56156",
+                  "yn",
+                  "58",
+                  "32",
+                  "43",
+                  "04",
+                  "46",
+                  "59",
+                  "54",
+                  "90",
+                  "00",
+                  "39",
+                  "59",
+                  "31"
+                ]
+              }
+            ]
+          },
+          {
+            "quarter": 4,
+            "raster_pixels": [
+              3552,
+              2541
+            ],
+            "words_above_threshold": 483,
+            "local_place_matches": [],
+            "numeric_matches": [
+              {
+                "text": "43",
+                "confidence": 64.081352,
+                "pdf_reference_points": [
+                  926.09,
+                  611.68,
+                  935.84,
+                  619.0
+                ],
+                "neighbouring_ocr_words": [
+                  "51",
+                  "Chur",
+                  "Jos",
+                  "ool30",
+                  "13",
+                  "43",
+                  "1",
+                  "Maladers,",
+                  "Dorf"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "conclusion": "Auf den technischen Fahrplangrafiken lassen sich aus den Zahlentreffern keine eindeutig zugeordneten Linienplaketten für diesen Bestand ableiten. Belegte Strecken-, Halte- und Fahrerinformationen aus anderen Originalen bleiben einzeln verzeichnet."
+  },
+  "aletsch_express_641": {
+    "exact_route_id": "92-641-j27-1",
+    "official_annual_timetable_checks": {
+      "checked_at": "2026-12-26T16:31:42+01:00",
+      "operator_current_links": {
+        "source": "https://www.aletscharena.ch/planen-buchen/anreise-mobilitaet/fahrplan-betriebszeiten",
+        "sha256": "00ffaeaed4f98ff22762141a51650f1931b884b30d5fffc60efc1192a1057538"
+      },
+      "original_timetable_results": [
+        {
+          "source": "https://www.aletscharena.ch/fileadmin/Mediendatenbank/Dokumente/Aletsch_Bahnen_AG/Fahrplaene/Jahresfahrplan_2027_Mitte_mit_Links.pdf",
+          "title": "Jahresfahrplan Bettmeralp 2027",
+          "sha256": "362384071184572ffca410b366e509d3b8041f1c56ad000b4c6f38dfa0284678",
+          "pages_checked": 1,
+          "matched_route_names_and_numbers": [],
+          "document_role_controls": [
+            {
+              "page": 1,
+              "title_or_document_intro": [
+                "H3 BETTMERALP TALSTATION – BETTMERALP",
+                "FAHRPLAN BETTMERALP",
+                "TIMETABLE | HORAIRE",
+                "13.12.2026 – 11.12.2027",
+                "aletscharena.ch/fahrplan",
+                "Grösster Gletscher der Alpen",
+                "H1 BETTMERALP TALSTATION – BETTEN DORF",
+                "Bettmeralp Talstation – Betten Dorf (4 Minuten)",
+                "6.20",
+                "6.50"
+              ],
+              "has_photo_content": true
+            }
+          ]
+        },
+        {
+          "source": "https://www.aletscharena.ch/fileadmin/Mediendatenbank/Dokumente/Aletsch_Bahnen_AG/Fahrplaene/Jahresfahrplan_2027_Ost_mit_Links_2.pdf",
+          "title": "Jahresfahrplan Fiescheralp 2027",
+          "sha256": "58187c202aecb8dff1b380905b9135f8dbe5682333d362b943ae4b50f5f52245",
+          "pages_checked": 1,
+          "matched_route_names_and_numbers": [],
+          "document_role_controls": [
+            {
+              "page": 1,
+              "title_or_document_intro": [
+                "R FIESCH – FIESCHERALP",
+                "FAHRPLAN FIESCHERALP",
+                "TIMETABLE | HORAIRE",
+                "13.12.2026 – 11.12.2027",
+                "aletscharena.ch/fahrplan",
+                "Grösster Gletscher der Alpen",
+                "Durchgehender Betrieb (bei durchgehendem Betrieb keine Gewähr auf Anschluss)",
+                "Continuous operation (no guarantee of connection during continuous operation)",
+                "Service continu (en cas de fonctionnement continu, aucune garantie de connexion)",
+                "Fiesch – Fiescheralp | Fiescheralp – Fiesch (Fahrzeit 10 Minuten)"
+              ],
+              "has_photo_content": true
+            }
+          ]
+        },
+        {
+          "source": "https://www.aletscharena.ch/fileadmin/Mediendatenbank/Dokumente/Aletsch_Bahnen_AG/Fahrplaene/Jahresfahrplan_2027_West_mit_Links.pdf",
+          "title": "Jahresfahrplan Riederalp 2027",
+          "sha256": "d5ae150a209e7530a2bad02dcf58a59253b84d010c21feaf78bfb4b31bb43a0d",
+          "pages_checked": 1,
+          "matched_route_names_and_numbers": [],
+          "document_role_controls": [
+            {
+              "page": 1,
+              "title_or_document_intro": [
+                "A3 MÖREL – RIEDERALP MITTE",
+                "FAHRPLAN RIEDERALP",
+                "TIMETABLE | HORAIRE",
+                "13.12.2026 – 11.12.2027",
+                "Bei durchgehendem Betrieb keine Gewähr auf Anschluss",
+                "No guarantee of connection during continuous operation",
+                "En cas de fonctionnement continu, aucune garantie de connexion",
+                "1–6 Montag bis Samstag",
+                "Monday to Saturday",
+                "Du lundi au samedi"
+              ],
+              "has_photo_content": true
+            }
+          ]
+        }
+      ]
+    },
+    "conclusion": "Die drei aktuellen Fahrpläne betreffen die Bergbahnen in Bettmeralp, Fiescheralp und Riederalp. Der Aletsch-Express benötigt eine eigene Darstellungsquelle. Der frühere Fahrzeugnachweis bleibt der begründete Farbhinweis."
+  },
+  "additional_operator_originals": {
+    "auto_ag_schwyz_e": {
+      "source": "https://www.aags.ch/service/extrafahrten",
+      "final_url": "https://www.aags.ch/service/extrafahrten",
+      "status": 200,
+      "title": "Extrafahrten | Auto AG Schwyz",
+      "sha256": "f4beca8b7d019ae3671160a34cfe7769faf08a65d38cdb40db1fe27f92bafb03",
+      "selected_passages": [
+        "Extrafahrten",
+        "Extrafahrten mit den Linienbussen oder unserem Saurer Oldtimer"
+      ],
+      "conclusion": "Der Betrieb bestätigt Linienbusse oder einen Saurer Oldtimer für Extrafahrten. Für die zwei konkreten Routen fehlt die Zuordnung eines Fahrzeugs oder eines Linienzeichens."
+    },
+    "staldenried_517": {
+      "source": "https://staldenried.ch/fahrplanwechsel-am-sonntag-13-dezember-2026/",
+      "final_url": "https://staldenried.ch/fahrplanwechsel-am-sonntag-13-dezember-2026/",
+      "status": 200,
+      "title": "Fahrplanwechsel am Sonntag, 13. Dezember 2026 - Gemeinde Staldenried",
+      "sha256": "4d6c8c9211ec4f0f55902bd9377a1ce510bbaafca6e7ac5df9b39dd93112fc31",
+      "selected_passages": [
+        "2026-Fahrplan 2026_2027.pdf",
+        "Fahrplanwechsel am Sonntag, 13. Dezember 2026",
+        "Morgen Sonntag, den 13. Dezember 2026 tritt der neue Fahrplan in Kraft."
+      ],
+      "conclusion": "Der Gemeindehinweis führt zum Aushang der Luftseilbahn. Die vier Rufbus-Halte bleiben über das amtliche Fahrplanfeld 12.517 einzeln prüfbar."
+    },
+    "winter_radons": {
+      "source": "https://www.valsurses.ch/en/region-entdecken/transport-ort/busbetrieb-savognin-radons",
+      "final_url": "https://www.valsurses.ch/en/region-entdecken/transport-ort/busbetrieb-savognin-radons",
+      "status": 200,
+      "title": "Savognin–Tigia (Radons) bus service | Val Surses Savognin Bivio",
+      "sha256": "28bf163af5ec011a4e980f8e1cb40a42b4796bf4f0e00801637fca37145cdecf",
+      "selected_passages": [
+        "** A maximum of one item of luggage per person may be carried. Anything that cannot be classified as a day rucksack is considered an item of luggage. This includes rucksacks up to 35 litres or a shopping bag. If you are staying overnight in Radons, your rucksack counts as an item of luggage. For holidaymakers travelling with skis and snowboards: these items are also considered luggage and will be charged accordingly.",
+        "Are you staying one or more nights in Radons and travelling with luggage? If your accommodation provider offers a luggage service, you can leave your luggage in the luggage container at the terminus. It will be collected by the accommodation provider after the ski area’s piste inspection and delivered to you. For more information about this service, please contact your accommodation provider directly.",
+        "Are you travelling as a group or with luggage? A booking is required for groups of eight or more people and for luggage transport.Please contact us by email at info@taxijaeger.ch by 6.00 pm the day before at the latest.",
+        "Days of operation: The bus runs weekly from Thursday to Sunday. These days were chosen based on passenger numbers recorded in recent years. View the timetableFares: Fares have been adjusted; you can find an overview here.New terminus: The bus stop is now located at the junction of Veia Punt Pajer and Veia Val Nandro. From there, it’s a short walk to Radons (600 metres, approximately 10 to 12 minutes’ walk).Luggage storage: There is a luggage storage facility for people staying overnight in the mountain village. Find out more here."
+      ],
+      "conclusion": "Die Seite nennt das winterliche Angebot ab Savognin und dessen Buchungsbedingungen. Die sommerliche Fahrgastdarstellung der Linie 585 bleibt separat belegt."
+    }
+  },
+  "cantonal_interactive_source_checks": {
+    "checked_at": "2026-12-26T16:36:56+01:00",
+    "sources": {
+      "zug_interactive_tools": {
+        "source": "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen/interaktive-karten-zum-klicken",
+        "final_url": "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen/interaktive-karten-zum-klicken",
+        "sha256": "7021371cd7033d691d8e934568b139daca12382ce15cc28e7f6a569372cf1ae3",
+        "title": "Interaktive Karten zum klicken",
+        "references": [
+          [
+            "https://zugmap.ch",
+            "ZugMap starten",
+            "a"
+          ],
+          [
+            "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen/zugmap-historie",
+            "zur ZugMap Versions-Historie",
+            "a"
+          ],
+          [
+            "https://zg.ch/de/planen-bauen/grundbuch/eigentuemerauskunft/sperrung-der-eigentuemerdaten-im-internet",
+            "Sperrung Eigentümerdaten in ZugMap",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=s2fJUaoJsH4&t=1s",
+            "ZugMap Thema darstellen",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=RWof1Or32Pc",
+            "ZugMap Karte drehen",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=ogUvkVxGcho",
+            "ZugMap Liegenschaft suchen",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=cjQaCXRvaf8",
+            "ZugMap Eigentümer suchen",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=LOxNQymjJ6I",
+            "ZugMap mehrere Suchresultate",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=ejPQZruXPbE",
+            "ZugMap Beschreibung zum Thema (Metadaten)",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=Z8BdQrTUFmI",
+            "ZugMap Export Skizze",
+            "a"
+          ],
+          [
+            "https://www.youtube.com/watch?v=Xu_-3nhFoXM",
+            "ZugMap Datenbezug (Download)",
+            "a"
+          ]
+        ]
+      },
+      "zug_catalogue": {
+        "source": "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen",
+        "final_url": "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen",
+        "sha256": "3b3e1e7ad4e60d81c7838586303c7012a234ff973bd429182c88ca6c14b51db4",
+        "title": "Geoinformationen nutzen",
+        "references": [
+          [
+            "https://zugmap.ch",
+            "ZugMap starten",
+            "a"
+          ],
+          [
+            "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen/interaktive-karten-zum-klicken",
+            "mehr Informationen zu ZugMap",
+            "a"
+          ],
+          [
+            "https://zg.ch/de/planen-bauen/geoinformation/geoinformationen-nutzen/zugmap-historie",
+            "zur ZugMap Versions-Historie",
+            "a"
+          ]
+        ]
+      },
+      "sz_public_transport_map": {
+        "source": "https://map.geo.sz.ch/s/sz_webgis_K1dZeh",
+        "final_url": "https://map.geo.sz.ch/?lang=de&baselayer_ref=Landeskarte%20(grau)&map_x=2698075&map_y=1216525&map_zoom=0&tree_group_layers_grp_Naturrisiken_Naturgefahrenkarte_V2=ch.sz.a012b.naturgefahrenkarte.perimeter_in_ueberarbeitung%2Cch.sz.a012b.naturgefahrenkarte.gefahrenflaechen.ueberlagert%2Cch.sz.a012b.naturgefahrenkarte.hinweisflaechen.ueberlagert%2Cch.sz.a012b.naturgefahrenkarte.perimeter_nicht_beurteilt&tree_group_layers_grp_Grenzen_Gemeindegrenzen=ch.sz.a055a.gemeindegrenze%2Cch.sz.a055a.gemeindenamen&tree_group_layers_grp_WaldFloraFauna_Waldreservate=ch.sz.a117.waldreservate&tree_group_layers_grp_Verk_Flughindernisse=ch.sz.a130a.flughindernisse.seillinie&tree_group_layers_grp_Energie_Hochspannungsleitung=ch.sz.a135a.nis.hochspannungsleitung&tree_group_opacity_grp_Energie_Hochspannungsleitung=1&tree_group_layers_grp_Energie_Netzgebiete=ch.sz.hba.netzgebiet.netzebene_3%2Cch.sz.hba.netzgebiet.netzebene_5%2Cch.sz.hba.netzgebiet.netzebene_7&tree_group_layers_grp_GS_Kat_Liegenschaftenkataster_HBA=ch.sz.a139a.liegenschaftenkataster.eigene_liegenschaften%2Cch.sz.a139a.liegenschaftenkataster.fremde_liegenschaften&tree_group_layers_grp_NLS_Komm_Schutzzonen=ch.sz.anjf.komm_schutzzonen&tree_group_layers_grp_Gew_Referenzdaten_Gew_Netz=ch.sz.a041b.gewaessernetz.mwert.karto&tree_group_layers_grp_Verk_Haltestellen=ch.sz.tba_haltestellen.haltestellen&tree_groups=grp_Verk_Haltestellen",
+        "sha256": "ed84f8b18b03dc38951f5cd1a4e88e83138162329ac83a809d997bb749e394d0",
+        "title": "GeoMapFish",
+        "references": []
+      },
+      "gr_linked_transport_information": {
+        "source": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/angebote/liniennetz/Seiten/liniennetz.aspx",
+        "final_url": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/angebote/liniennetz/Seiten/liniennetz.aspx",
+        "sha256": "027a7fe5509afdb68dd738ad7c1bb8128c696fa1e414c864829031d389e087db",
+        "title": "\n\tÖV - Liniennetz - ÖV Angebot\n",
+        "references": [
+          [
+            "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/angebote/liniennetz/Seiten/liniennetz.aspx",
+            "Liniennetz",
+            "a"
+          ],
+          [
+            "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/fahrplanverfahren/Seiten/fahrplanverfahren.aspx",
+            "Fahrplanverfahren",
+            "a"
+          ],
+          [
+            "https://gr-invia.ch/DE/linienplan.html",
+            "graubünden invia",
+            "a"
+          ],
+          [
+            "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/dokumenteoev/netzgrafikgr2023.pdf",
+            "Netzgrafik Fahrplan 2023",
+            "a"
+          ],
+          [
+            "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/dokumenteoev/netzgrafikgr2024.pdf",
+            "Netzgrafik Fahrplan 2024",
+            "a"
+          ],
+          [
+            "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/dokumenteoev/netzgrafikgr2025.pdf",
+            "Netzgrafik Fahrplan 2025",
+            "a"
+          ]
+        ]
+      }
+    }
+  }
+}

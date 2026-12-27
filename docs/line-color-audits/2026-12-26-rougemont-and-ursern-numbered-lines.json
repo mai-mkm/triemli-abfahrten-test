@@ -1,0 +1,2380 @@
+{
+  "checked_at": "2026-12-26T01:39:04+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 11166,
+  "active_review_time_seconds": null,
+  "review_baseline": "e0babad09074d6dd25d03938147a6ff58aeaadb9",
+  "previous_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Aktuelle offizielle Linienüberschriften im Urserntal und in Rougemont mit Kursen, Haltestellen und bestätigten Fahrtzielen verbunden.",
+    "Gedruckte Linienfarben von Kartenstrichen, Werbeflächen und Haltekanten unterschieden."
+  ],
+  "summary": {
+    "initial_cases": 75,
+    "initial_variants": 76,
+    "variants_with_new_operator_evidence": 13,
+    "new_confirmed_color_cases": 5,
+    "new_estimates": 1,
+    "open_cases": 70,
+    "open_variants": 71,
+    "active_fallback_counts": {
+      "default": 26,
+      "estimated": 45
+    },
+    "weekly_confirmed": 278,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "routes": [
+        "92-188-B-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "routes": [
+        "92-189-A-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "routes": [
+        "92-421-D-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "routes": [
+        "92-422-D-j27-1"
+      ]
+    },
+    {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "routes": [
+        "92-423-B-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "before": {
+        "line": "188",
+        "status": "estimated",
+        "colors": [
+          "#FFC000",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "188",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "colorsByDestination": {
+          "Rougemont, La Videmanette": [
+            "#FFFFFF",
+            "#1D4ED8"
+          ],
+          "Rougemont, Les Allamans": [
+            "#FFFFFF",
+            "#B45309"
+          ]
+        }
+      },
+      "previous_effective_colors": [
+        "#FFC000",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "historical_operator_timetable_palette",
+        "url": "https://storage.e.jimdo.com/image/536434550/0384a3c5-26b5-4a2b-bdaa-70560288ca38.png",
+        "document_sha256": "261a41518d18ba88695969de19376a36764ce6767a9ca1a71af8dde78c9f217f",
+        "operator_index": {
+          "url": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "requested": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "sha256": "9c2376d60baf01083c11340325f857e74839a09b0c1a0d3fdde0c7d8abc3d9eb",
+          "status": 200
+        },
+        "operator": "654",
+        "mode": "700",
+        "line": "188",
+        "route_id": "92-188-B-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Les Allamans identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus.",
+        "placement": {
+          "type": "historical_operator_timetable_palette",
+          "samples": [
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                48,
+                450,
+                85
+              ],
+              "pixels": {
+                "#FFC000": 4874,
+                "#FFFFFF": 4856,
+                "#000000": 1297,
+                "#F6B900": 421,
+                "#040300": 412,
+                "#090909": 405,
+                "#5F4700": 402,
+                "#F3F3F3": 401,
+                "#FEBF00": 88
+              }
+            },
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                301,
+                450,
+                317
+              ],
+              "pixels": {
+                "#FFC000": 4390,
+                "#000000": 83,
+                "#FEBF00": 82,
+                "#FABC00": 37,
+                "#E2AA00": 34,
+                "#FCBD00": 29,
+                "#816100": 29,
+                "#D6A100": 27,
+                "#3B2C00": 24,
+                "#F8BA00": 24,
+                "#ECB100": 23,
+                "#E5AC00": 21
+              }
+            }
+          ],
+          "times_identified": [
+            "08h38",
+            "09h08"
+          ]
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17140",
+            "trip": ".ojp-92-188-B.1.TA.2.j27",
+            "departure": "2026-12-26T08:38:00+01:00",
+            "station": "Rougemont, Les Allamans",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, Les Allamans",
+              "Rougemont, chemin du Rouet",
+              "Ch. du Perrex",
+              "Rougemont, pl. de la Fontaine",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "course": "17141",
+            "trip": ".ojp-92-188-B.1.TA.19.j27",
+            "departure": "2026-12-26T09:08:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, Les Allamans",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, pl. de la Fontaine",
+              "Ch. du Perrex",
+              "Rougemont, chemin du Rouet",
+              "Rougemont, Les Allamans"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2025-12-20",
+            "2026-03-15"
+          ]
+        ]
+      },
+      "before_estimate": {
+        "type": "historical_operator_timetable_palette",
+        "url": "https://storage.e.jimdo.com/image/536434550/0384a3c5-26b5-4a2b-bdaa-70560288ca38.png",
+        "document_sha256": "261a41518d18ba88695969de19376a36764ce6767a9ca1a71af8dde78c9f217f",
+        "operator_index": {
+          "url": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "requested": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "sha256": "9c2376d60baf01083c11340325f857e74839a09b0c1a0d3fdde0c7d8abc3d9eb",
+          "status": 200
+        },
+        "operator": "654",
+        "mode": "700",
+        "line": "188",
+        "route_id": "92-188-B-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Les Allamans identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus.",
+        "placement": {
+          "type": "historical_operator_timetable_palette",
+          "samples": [
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                48,
+                450,
+                85
+              ],
+              "pixels": {
+                "#FFC000": 4874,
+                "#FFFFFF": 4856,
+                "#000000": 1297,
+                "#F6B900": 421,
+                "#040300": 412,
+                "#090909": 405,
+                "#5F4700": 402,
+                "#F3F3F3": 401,
+                "#FEBF00": 88
+              }
+            },
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                301,
+                450,
+                317
+              ],
+              "pixels": {
+                "#FFC000": 4390,
+                "#000000": 83,
+                "#FEBF00": 82,
+                "#FABC00": 37,
+                "#E2AA00": 34,
+                "#FCBD00": 29,
+                "#816100": 29,
+                "#D6A100": 27,
+                "#3B2C00": 24,
+                "#F8BA00": 24,
+                "#ECB100": 23,
+                "#E5AC00": 21
+              }
+            }
+          ],
+          "times_identified": [
+            "08h38",
+            "09h08"
+          ]
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17140",
+            "trip": ".ojp-92-188-B.1.TA.2.j27",
+            "departure": "2026-12-26T08:38:00+01:00",
+            "station": "Rougemont, Les Allamans",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, Les Allamans",
+              "Rougemont, chemin du Rouet",
+              "Ch. du Perrex",
+              "Rougemont, pl. de la Fontaine",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "course": "17141",
+            "trip": ".ojp-92-188-B.1.TA.19.j27",
+            "departure": "2026-12-26T09:08:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, Les Allamans",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, pl. de la Fontaine",
+              "Ch. du Perrex",
+              "Rougemont, chemin du Rouet",
+              "Rougemont, Les Allamans"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2025-12-20",
+            "2026-03-15"
+          ]
+        ]
+      },
+      "after_evidence": {
+        "type": "official_current_numbered_line_heading",
+        "url": "https://web-prod.o-i.ch/uploads/760501948345355e0dae165c4f6a6d6d/documents/Affiche_horaires_2026-2027_1796827909.pdf",
+        "document_sha256": "d0eda3d5981549034c72e52cd40bb426a769583a3ea63d3981714946ec583945",
+        "operator": "654",
+        "mode": "700",
+        "line": "188",
+        "route_id": "92-188-B-j27-1",
+        "placement": {
+          "line_caption": "Ligne 12.188",
+          "official_colors_by_trip_destination": {
+            "Rougemont, La Videmanette": {
+              "page": 1,
+              "bbox_points": [
+                63,
+                125,
+                176,
+                159
+              ],
+              "background": "#FFFFFF",
+              "foreground_source": "#1D4ED8",
+              "rendered_sample_colors": {
+                "#FFFFFF": 51252,
+                "#1C4ED8": 8128
+              },
+              "method": "Originaltext bzw. Vektorzeichen sowie gerenderte Farbrollen getrennt geprüft."
+            },
+            "Rougemont, Les Allamans": {
+              "page": 1,
+              "bbox_points": [
+                63,
+                346,
+                176,
+                382
+              ],
+              "background": "#FFFFFF",
+              "foreground_source": "#B45309",
+              "rendered_sample_colors": {
+                "#FFFFFF": 54868,
+                "#B45309": 8128
+              },
+              "method": "Originaltext bzw. Vektorzeichen sowie gerenderte Farbrollen getrennt geprüft."
+            }
+          },
+          "common_departures": {
+            "La Videmanette": "08:38",
+            "Les Allamans": "09:08"
+          },
+          "previous_differentiation": "Die Ausgabe 2025/26 verwendete einen einheitlich goldgelben Fahrplankopf. Die Ausgabe 2026/27 zeigt getrennte Farben für Hin- und Rückfahrt.",
+          "missing_destination_fallback": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.portail-denhaut.ch/actualites/veille-rougemont-navette-gratuite-hiver-20261209",
+            "sha256": "cb8955d466ec46ba2d91dd403882205588f270c7bd853d2216817e80d22170a2"
+          }
+        ],
+        "method": "Der aktuelle Gander-Fahrplanaushang für 12.188 zeigt zwei nummerierte Fahrtrichtungsköpfe. Die Fahrten nach La Videmanette verwenden Blau auf Weiss, die Fahrten nach Les Allamans Orangebraun auf Weiss. Die beiden Richtungen teilen sich eine GTFS-Routenkennung. Die Apps benutzen das belegte Fahrtziel; bei fehlendem oder unbekanntem Ziel zeigen sie Weiss mit Schwarz.",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-188-B.1.TA.2.j27",
+            "course": "17140",
+            "departure": "2026-12-26T08:38:00+01:00",
+            "station": "Rougemont, Les Allamans",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, Les Allamans",
+              "Rougemont, chemin du Rouet",
+              "Ch. du Perrex",
+              "Rougemont, pl. de la Fontaine",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "trip": ".ojp-92-188-B.1.TA.19.j27",
+            "course": "17141",
+            "departure": "2026-12-26T09:08:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, Les Allamans",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, pl. de la Fontaine",
+              "Ch. du Perrex",
+              "Rougemont, chemin du Rouet",
+              "Rougemont, Les Allamans"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-03-14"
+          ]
+        ]
+      }
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "before": {
+        "line": "189",
+        "status": "estimated",
+        "colors": [
+          "#FFC000",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "189",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#0F766E"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFC000",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "historical_operator_timetable_palette",
+        "url": "https://storage.e.jimdo.com/image/536434550/0384a3c5-26b5-4a2b-bdaa-70560288ca38.png",
+        "document_sha256": "261a41518d18ba88695969de19376a36764ce6767a9ca1a71af8dde78c9f217f",
+        "operator_index": {
+          "url": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "requested": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "sha256": "9c2376d60baf01083c11340325f857e74839a09b0c1a0d3fdde0c7d8abc3d9eb",
+          "status": 200
+        },
+        "operator": "654",
+        "mode": "700",
+        "line": "189",
+        "route_id": "92-189-A-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Flendruz identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus.",
+        "placement": {
+          "type": "historical_operator_timetable_palette",
+          "samples": [
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                515,
+                450,
+                545
+              ],
+              "pixels": {
+                "#FFFFFF": 5924,
+                "#FFC000": 2324,
+                "#000000": 1697,
+                "#B2B2B2": 409,
+                "#4E4E4E": 406,
+                "#B08400": 405,
+                "#4C4C4C": 398,
+                "#FEFEFE": 23,
+                "#FDFDFD": 16
+              }
+            }
+          ],
+          "times_identified": [
+            "09h28",
+            "16h48"
+          ]
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17101",
+            "trip": ".ojp-92-189-A.1.TA.2.j27",
+            "departure": "2026-12-26T09:28:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Flendruz, village",
+              "Flendruz, gare",
+              "Flendruz, Le Crêt",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "course": "17102",
+            "trip": ".ojp-92-189-A.1.TA.7.j27",
+            "departure": "2026-12-26T16:48:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Flendruz, village",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Flendruz, Le Crêt",
+              "Flendruz, gare",
+              "Flendruz, village"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2025-12-20",
+            "2026-03-15"
+          ]
+        ]
+      },
+      "before_estimate": {
+        "type": "historical_operator_timetable_palette",
+        "url": "https://storage.e.jimdo.com/image/536434550/0384a3c5-26b5-4a2b-bdaa-70560288ca38.png",
+        "document_sha256": "261a41518d18ba88695969de19376a36764ce6767a9ca1a71af8dde78c9f217f",
+        "operator_index": {
+          "url": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "requested": "https://www.gander-autocar.ch/bus-navette-de-rougemont/",
+          "sha256": "9c2376d60baf01083c11340325f857e74839a09b0c1a0d3fdde0c7d8abc3d9eb",
+          "status": 200
+        },
+        "operator": "654",
+        "mode": "700",
+        "line": "189",
+        "route_id": "92-189-A-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Der ältere, weiterhin vom Betreiber gezeigte Fahrplan verwendet für den über Flendruz identifizierten Abschnitt ein goldgelbes Tabellenband mit schwarzer Schrift. Die Kurszeiten und Stopps bleiben im aktuellen Fahrplan nachvollziehbar. Ein aktuelles eigenes Linienzeichen steht aus.",
+        "placement": {
+          "type": "historical_operator_timetable_palette",
+          "samples": [
+            {
+              "bbox_pixels_within_timetable_crop": [
+                45,
+                515,
+                450,
+                545
+              ],
+              "pixels": {
+                "#FFFFFF": 5924,
+                "#FFC000": 2324,
+                "#000000": 1697,
+                "#B2B2B2": 409,
+                "#4E4E4E": 406,
+                "#B08400": 405,
+                "#4C4C4C": 398,
+                "#FEFEFE": 23,
+                "#FDFDFD": 16
+              }
+            }
+          ],
+          "times_identified": [
+            "09h28",
+            "16h48"
+          ]
+        },
+        "checked_trip_examples": [
+          {
+            "course": "17101",
+            "trip": ".ojp-92-189-A.1.TA.2.j27",
+            "departure": "2026-12-26T09:28:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Flendruz, village",
+              "Flendruz, gare",
+              "Flendruz, Le Crêt",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "course": "17102",
+            "trip": ".ojp-92-189-A.1.TA.7.j27",
+            "departure": "2026-12-26T16:48:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Flendruz, village",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Flendruz, Le Crêt",
+              "Flendruz, gare",
+              "Flendruz, village"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2025-12-20",
+            "2026-03-15"
+          ]
+        ]
+      },
+      "after_evidence": {
+        "type": "official_current_numbered_line_heading",
+        "url": "https://web-prod.o-i.ch/uploads/760501948345355e0dae165c4f6a6d6d/documents/Affiche_horaires_2026-2027_1796827909.pdf",
+        "document_sha256": "d0eda3d5981549034c72e52cd40bb426a769583a3ea63d3981714946ec583945",
+        "operator": "654",
+        "mode": "700",
+        "line": "189",
+        "route_id": "92-189-A-j27-1",
+        "placement": {
+          "line_caption": "Ligne 12.189",
+          "route_caption": "La Videmanette → Flendruz",
+          "numbered_heading": {
+            "page": 1,
+            "bbox_points": [
+              63,
+              570,
+              176,
+              608
+            ],
+            "background": "#FFFFFF",
+            "foreground_source": "#0F766E",
+            "rendered_sample_colors": {
+              "#FFFFFF": 58498,
+              "#0E756E": 8123
+            },
+            "method": "Originaltext bzw. Vektorzeichen sowie gerenderte Farbrollen getrennt geprüft."
+          },
+          "regular_departure": "09:28",
+          "special_evening_departure": "16:48",
+          "evening_course_in_same_teal_frame": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.portail-denhaut.ch/actualites/veille-rougemont-navette-gratuite-hiver-20261209",
+            "sha256": "cb8955d466ec46ba2d91dd403882205588f270c7bd853d2216817e80d22170a2"
+          }
+        ],
+        "method": "Der aktuelle Gander-Fahrplanaushang für 12.189 zeigt die passende Liniennummer in Dunkeltürkis auf Weiss. Die Halte in Flendruz und die Abfahrten 09:28 und 16:48 decken den Rundkurs und den zugehörigen Abendkurs ab. Der Abendkurs steht im gleichfarbigen Rahmen.",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-189-A.1.TA.2.j27",
+            "course": "17101",
+            "departure": "2026-12-26T09:28:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Rougemont, La Videmanette",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Flendruz, village",
+              "Flendruz, gare",
+              "Flendruz, Le Crêt",
+              "Rougemont, chemin des Palettes",
+              "Rougemont, La Videmanette"
+            ]
+          },
+          {
+            "trip": ".ojp-92-189-A.1.TA.7.j27",
+            "course": "17102",
+            "departure": "2026-12-26T16:48:00+01:00",
+            "station": "Rougemont, La Videmanette",
+            "destination": "Flendruz, village",
+            "stops": [
+              "Rougemont, La Videmanette",
+              "Rougemont, gare",
+              "Rougemont, chemin des Palettes",
+              "Flendruz, Le Crêt",
+              "Flendruz, gare",
+              "Flendruz, village"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-03-14"
+          ]
+        ]
+      }
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "before": {
+        "line": "421",
+        "status": "default"
+      },
+      "after": {
+        "line": "421",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#BE1E2D"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_current_numbered_line_heading",
+        "url": "https://assets.contenthub.dev/u5sjtnkypgsp/ccb5f585dc647676d356fe88e9bbf0e3/Busfahrplan_Winter%2026_27.pdf",
+        "document_sha256": "ccb5f585dc647676d356fe88e9bbf0e32b60632238cead9fa7781cc82408ff1e",
+        "operator": "7095",
+        "mode": "700",
+        "line": "421",
+        "route_id": "92-421-D-j27-1",
+        "placement": {
+          "public_line_caption": "Linie 421",
+          "route_caption": "Bahnhof − Gemsstockbahn − Oberwiler − Bahnhof",
+          "legend_label": "rote Linie",
+          "numbered_heading": {
+            "page": 1,
+            "bbox_points": [
+              42,
+              486,
+              150,
+              505
+            ],
+            "background": "#FFFFFF",
+            "foreground_source": "#BE1E2D",
+            "rendered_sample_colors": {
+              "#FFFFFF": 23759,
+              "#BD101E": 6110
+            },
+            "method": "Originaltext bzw. Vektorzeichen sowie gerenderte Farbrollen getrennt geprüft."
+          },
+          "route_stroke_separate": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/products/esportbus-urserntal-202426",
+            "sha256": "0f2a9f57ad3f56a3d943415e843061ca850312db02d7aaf49eec4ff5a9574d2a"
+          }
+        ],
+        "method": "Der aktuell offiziell verlinkte Busfahrplan Ursern beschriftet die zum Schweizer Fahrplan passende Linie 421 als rote Linie. Die Liniennummer steht farbig auf Weiss. Das Farbpaar stammt vom beschrifteten Fahrplankopf, mit zusätzlichem Abgleich der Legende und des gerenderten Originals.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-421-D.1.TA.13.j27",
+            "course": "2101",
+            "departure": "2026-12-26T08:35:00+01:00",
+            "station": "Andermatt, Bahnhof",
+            "destination": "Andermatt, Gemsstockbahn",
+            "stops": [
+              "Andermatt, Bahnhof",
+              "Andermatt, Bodenstrasse 1",
+              "Andermatt, Bodenstrasse 2",
+              "Andermatt, Gemeinde Werkhof",
+              "Andermatt, Gemeindehaus",
+              "Andermatt, Gemsstockbahn"
+            ]
+          },
+          {
+            "trip": ".ojp-92-421-D.1.TA.22.j27",
+            "course": "2102",
+            "departure": "2026-12-26T08:45:00+01:00",
+            "station": "Andermatt, Gemsstockbahn",
+            "destination": "Andermatt, Bahnhof",
+            "stops": [
+              "Andermatt, Gemsstockbahn",
+              "Andermatt, Krone",
+              "Andermatt, Brücke",
+              "Andermatt, Kreisel Oberalp Süd",
+              "Andermatt, Unterwiler",
+              "Andermatt, Unteralp",
+              "Andermatt, Oberwiler",
+              "Andermatt, Unteralp"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-12",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "before": {
+        "line": "422",
+        "status": "estimated",
+        "colors": [
+          "#1D2321",
+          "#79953E"
+        ]
+      },
+      "after": {
+        "line": "422",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#00904C"
+        ]
+      },
+      "previous_effective_colors": [
+        "#1D2321",
+        "#79953E"
+      ],
+      "before_evidence": {
+        "type": "estimated_from_named_local_route_vehicle_display",
+        "url": "https://ik.imagekit.io/andermatt/tr:ar-6-7,fo-auto,w-800/wp-content/uploads/2025/11/Dorfbus_AUT-1279x1279-880x880-1.webp",
+        "document_sha256": "155560c97dd9ecb90761089143169b5e4ff1188a08ceb362e1b1948b8f0715e5",
+        "operator": "7095",
+        "mode": "700",
+        "line": "422",
+        "route_id": "92-422-D-j27-1",
+        "placement": {
+          "advertised_label": "Linie 2",
+          "foreground_sample_bbox": [
+            198,
+            419,
+            282,
+            447
+          ],
+          "sample_median_light_emitting_pixels": "#79953E",
+          "dark_display_sample": "#1D2321",
+          "image_size": [
+            800,
+            933
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.andermatt-swissalps.ch/de/andermatt/unterwegs-in-andermatt/",
+            "sha256": "ea96a7d772ffa492c129999697715f4a67adcb960ce6455a125510ae6d5bb1c1"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.422.pdf",
+            "sha256": "d61319c502d7154dc5c9be7ee9bcde566198db8fb6d1948f65dea88952535856"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/60.422.pdf",
+            "sha256": "b04769cf32e371196d350991bffd78d3e9106995c69677faa1102204393ce044"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.422.pdf",
+            "sha256": "bfad0c989aa1875b03f1c147a8d1f7316bb025faa05a8fb1084502375f94018c"
+          }
+        ],
+        "method": "Die offizielle Andermatt-Mobilitätsseite illustriert den Ortsbus Ursern mit der grün leuchtenden Anzeige «Linie 2» auf dunklem Grund. Die amtlichen Felder 60.422 mehrerer Fahrplanjahre weisen den wiederkehrenden Ortsbus zwischen Hospental und Andermatt aus. Eine 2027 bestätigte farbige Nummernplakette für 422 fehlt. Die Farbe der sichtbaren Fahrzeuganzeige bleibt eine Schätzung für diese Linie.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-422-D.1.TA.25.j27",
+            "course": "2200",
+            "departure": "2026-12-26T08:17:00+01:00",
+            "station": "Andermatt, Bahnhofplatz",
+            "destination": "Hospental, Jugendherberge",
+            "stops": [
+              "Andermatt, Bahnhofplatz",
+              "Andermatt, Reuss Parking",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Gemsstockbahn",
+              "Hospental, Jugendherberge"
+            ]
+          },
+          {
+            "trip": ".ojp-92-422-D.1.TA.8.j27",
+            "course": "2201",
+            "departure": "2026-12-26T08:27:00+01:00",
+            "station": "Hospental, Jugendherberge",
+            "destination": "Andermatt, Bahnhofplatz",
+            "stops": [
+              "Hospental, Jugendherberge",
+              "Hospental, Gotthardreussbrücke",
+              "Hospental, Dorf",
+              "Andermatt, Gemsstockbahn",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Eiboden",
+              "Andermatt, Bahnhofplatz"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "photograph_used_for_winter_local_service": [
+            "2025-12-14",
+            "2026-04-06"
+          ],
+          "current_gtfs_service": [
+            "2026-12-13",
+            "2027-04-04"
+          ]
+        }
+      },
+      "before_estimate": {
+        "type": "estimated_from_named_local_route_vehicle_display",
+        "url": "https://ik.imagekit.io/andermatt/tr:ar-6-7,fo-auto,w-800/wp-content/uploads/2025/11/Dorfbus_AUT-1279x1279-880x880-1.webp",
+        "document_sha256": "155560c97dd9ecb90761089143169b5e4ff1188a08ceb362e1b1948b8f0715e5",
+        "operator": "7095",
+        "mode": "700",
+        "line": "422",
+        "route_id": "92-422-D-j27-1",
+        "placement": {
+          "advertised_label": "Linie 2",
+          "foreground_sample_bbox": [
+            198,
+            419,
+            282,
+            447
+          ],
+          "sample_median_light_emitting_pixels": "#79953E",
+          "dark_display_sample": "#1D2321",
+          "image_size": [
+            800,
+            933
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.andermatt-swissalps.ch/de/andermatt/unterwegs-in-andermatt/",
+            "sha256": "ea96a7d772ffa492c129999697715f4a67adcb960ce6455a125510ae6d5bb1c1"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/60.422.pdf",
+            "sha256": "d61319c502d7154dc5c9be7ee9bcde566198db8fb6d1948f65dea88952535856"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/60.422.pdf",
+            "sha256": "b04769cf32e371196d350991bffd78d3e9106995c69677faa1102204393ce044"
+          },
+          {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.422.pdf",
+            "sha256": "bfad0c989aa1875b03f1c147a8d1f7316bb025faa05a8fb1084502375f94018c"
+          }
+        ],
+        "method": "Die offizielle Andermatt-Mobilitätsseite illustriert den Ortsbus Ursern mit der grün leuchtenden Anzeige «Linie 2» auf dunklem Grund. Die amtlichen Felder 60.422 mehrerer Fahrplanjahre weisen den wiederkehrenden Ortsbus zwischen Hospental und Andermatt aus. Eine 2027 bestätigte farbige Nummernplakette für 422 fehlt. Die Farbe der sichtbaren Fahrzeuganzeige bleibt eine Schätzung für diese Linie.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-422-D.1.TA.25.j27",
+            "course": "2200",
+            "departure": "2026-12-26T08:17:00+01:00",
+            "station": "Andermatt, Bahnhofplatz",
+            "destination": "Hospental, Jugendherberge",
+            "stops": [
+              "Andermatt, Bahnhofplatz",
+              "Andermatt, Reuss Parking",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Gemsstockbahn",
+              "Hospental, Jugendherberge"
+            ]
+          },
+          {
+            "trip": ".ojp-92-422-D.1.TA.8.j27",
+            "course": "2201",
+            "departure": "2026-12-26T08:27:00+01:00",
+            "station": "Hospental, Jugendherberge",
+            "destination": "Andermatt, Bahnhofplatz",
+            "stops": [
+              "Hospental, Jugendherberge",
+              "Hospental, Gotthardreussbrücke",
+              "Hospental, Dorf",
+              "Andermatt, Gemsstockbahn",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Eiboden",
+              "Andermatt, Bahnhofplatz"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "photograph_used_for_winter_local_service": [
+            "2025-12-14",
+            "2026-04-06"
+          ],
+          "current_gtfs_service": [
+            "2026-12-13",
+            "2027-04-04"
+          ]
+        }
+      },
+      "after_evidence": {
+        "type": "official_current_numbered_line_heading",
+        "url": "https://assets.contenthub.dev/u5sjtnkypgsp/ccb5f585dc647676d356fe88e9bbf0e3/Busfahrplan_Winter%2026_27.pdf",
+        "document_sha256": "ccb5f585dc647676d356fe88e9bbf0e32b60632238cead9fa7781cc82408ff1e",
+        "operator": "7095",
+        "mode": "700",
+        "line": "422",
+        "route_id": "92-422-D-j27-1",
+        "placement": {
+          "public_line_caption": "Linie 422",
+          "route_caption": "Bahnhofplatz − Gemsstockbahn − Hospental − Gemsstockbahn − Bahnhofplatz",
+          "legend_label": "grüne Linie",
+          "numbered_heading": {
+            "page": 1,
+            "bbox_points": [
+              42,
+              696,
+              150,
+              714
+            ],
+            "background": "#FFFFFF",
+            "foreground_source": "#00904C",
+            "rendered_sample_colors": {
+              "#FFFFFF": 23641,
+              "#00813B": 4897
+            },
+            "method": "Originaltext bzw. Vektorzeichen sowie gerenderte Farbrollen getrennt geprüft."
+          },
+          "route_stroke_separate": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/products/esportbus-urserntal-202426",
+            "sha256": "0f2a9f57ad3f56a3d943415e843061ca850312db02d7aaf49eec4ff5a9574d2a"
+          }
+        ],
+        "method": "Der aktuell offiziell verlinkte Busfahrplan Ursern beschriftet die zum Schweizer Fahrplan passende Linie 422 als grüne Linie. Die Liniennummer steht farbig auf Weiss. Das Farbpaar stammt vom beschrifteten Fahrplankopf, mit zusätzlichem Abgleich der Legende und des gerenderten Originals.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-422-D.1.TA.25.j27",
+            "course": "2200",
+            "departure": "2026-12-26T08:17:00+01:00",
+            "station": "Andermatt, Bahnhofplatz",
+            "destination": "Hospental, Jugendherberge",
+            "stops": [
+              "Andermatt, Bahnhofplatz",
+              "Andermatt, Reuss Parking",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Gemsstockbahn",
+              "Hospental, Jugendherberge"
+            ]
+          },
+          {
+            "trip": ".ojp-92-422-D.1.TA.8.j27",
+            "course": "2201",
+            "departure": "2026-12-26T08:27:00+01:00",
+            "station": "Hospental, Jugendherberge",
+            "destination": "Andermatt, Bahnhofplatz",
+            "stops": [
+              "Hospental, Jugendherberge",
+              "Hospental, Gotthardreussbrücke",
+              "Hospental, Dorf",
+              "Andermatt, Gemsstockbahn",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Eiboden",
+              "Andermatt, Bahnhofplatz"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-12",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "before": {
+        "line": "423",
+        "status": "default"
+      },
+      "after": {
+        "line": "423",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#009BDF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_current_numbered_line_heading",
+        "url": "https://assets.contenthub.dev/u5sjtnkypgsp/ccb5f585dc647676d356fe88e9bbf0e3/Busfahrplan_Winter%2026_27.pdf",
+        "document_sha256": "ccb5f585dc647676d356fe88e9bbf0e32b60632238cead9fa7781cc82408ff1e",
+        "operator": "7095",
+        "mode": "700",
+        "line": "423",
+        "route_id": "92-423-B-j27-1",
+        "placement": {
+          "public_line_caption": "Linie 423",
+          "route_caption": "Bahnhofplatz − Gemsstockbahn − The Nordic House − Gemsstockbahn − Bahnhofplatz",
+          "legend_label": "blaue Linie",
+          "numbered_heading": {
+            "page": 1,
+            "bbox_points": [
+              42,
+              850,
+              150,
+              868
+            ],
+            "background": "#FFFFFF",
+            "foreground_source": "#009BDF",
+            "rendered_sample_colors": {
+              "#FFFFFF": 22336,
+              "#0090D6": 6167
+            },
+            "method": "Originaltext bzw. Vektorzeichen sowie gerenderte Farbrollen getrennt geprüft."
+          },
+          "route_stroke_separate": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/products/esportbus-urserntal-202426",
+            "sha256": "0f2a9f57ad3f56a3d943415e843061ca850312db02d7aaf49eec4ff5a9574d2a"
+          }
+        ],
+        "method": "Der aktuell offiziell verlinkte Busfahrplan Ursern beschriftet die zum Schweizer Fahrplan passende Linie 423 als blaue Linie. Die Liniennummer steht farbig auf Weiss. Das Farbpaar stammt vom beschrifteten Fahrplankopf, mit zusätzlichem Abgleich der Legende und des gerenderten Originals.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20270404",
+          "active_days": 113
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-423-B.1.TA.18.j27",
+            "course": "2302",
+            "departure": "2026-12-26T08:34:00+01:00",
+            "station": "Andermatt, Bahnhofplatz",
+            "destination": "Andermatt, The Nordic House",
+            "stops": [
+              "Andermatt, Bahnhofplatz",
+              "Andermatt, Reuss Parking",
+              "Andermatt, Konzerthalle",
+              "Andermatt, Altkirch",
+              "Andermatt, Tourist Info",
+              "Andermatt, Kreisel Oberalp Süd",
+              "Andermatt, Brücke",
+              "Andermatt, Krone"
+            ]
+          },
+          {
+            "trip": ".ojp-92-423-B.1.TA.14.j27",
+            "course": "2303",
+            "departure": "2026-12-26T08:46:00+01:00",
+            "station": "Andermatt, The Nordic House",
+            "destination": "Andermatt, Bahnhofplatz",
+            "stops": [
+              "Andermatt, The Nordic House",
+              "Andermatt, Gemsstockbahn",
+              "Andermatt, Krone",
+              "Andermatt, Brücke",
+              "Andermatt, Kreisel Oberalp Süd",
+              "Andermatt, Tourist Info",
+              "Andermatt, Altkirch",
+              "Andermatt, Konzerthalle"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-12",
+            "2027-04-04"
+          ]
+        ]
+      }
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "before": {
+        "line": "T1",
+        "status": "default"
+      },
+      "after": {
+        "line": "T1",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#143A84"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_named_current_route_operator_sign",
+        "url": "https://www.dfb.ch/themes/dfb/assets/logo.svg",
+        "document_sha256": "4e758c6bc358ce63f0587155e5d4cb215efc17da50347907b6ace1d8af29f400",
+        "operator": "160",
+        "mode": "116",
+        "line": "T1",
+        "route_id": "93-T1-j27-1",
+        "placement": {
+          "logo_text": "dampfbahn furka bergstrecke",
+          "route_name_vector_ink": "#143A84",
+          "secondary_company_label_ink": "#1D1D1B",
+          "logo_background": "transparent, displayed on white by operator",
+          "service_copies": "Realp – Gletsch – Oberwald 2027",
+          "timetable_uses_generic_black_train_icons": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.dfb.ch/de/stories/fahrplan",
+            "sha256": "bc8d1b1108e1e9c743f57094b197cfb3d6de0b82da6c227efa7ab24f5859d5d4"
+          },
+          {
+            "url": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+            "sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52"
+          }
+        ],
+        "method": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten.",
+        "service_days": {
+          "first": "20270617",
+          "last": "20270926",
+          "active_days": 60
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-93-T1.1.TA.5.j27",
+            "course": "325",
+            "departure": "2027-06-17T09:15:00+02:00",
+            "station": "Realp DFB",
+            "destination": "Oberwald",
+            "stops": [
+              "Realp DFB",
+              "Tiefenbach DFB",
+              "Furka DFB",
+              "Muttbach-Belvédère",
+              "Gletsch",
+              "Oberwald"
+            ]
+          },
+          {
+            "trip": ".ojp-93-T1.1.TA.6.j27",
+            "course": "238",
+            "departure": "2027-06-17T11:45:00+02:00",
+            "station": "Oberwald",
+            "destination": "Gletsch",
+            "stops": [
+              "Oberwald",
+              "Gletsch"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2027-06-17",
+            "2027-09-26"
+          ]
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.salue-mobile.ch/",
+          "sha256": "1d94ee73080fb75b539a7700facef897a0a7925b60b0a90911968d9d50246441",
+          "operator_claim": {
+            "url": "https://www.salue-mobile.ch/ueber-uns/blog/was-ist-salue",
+            "sha256": "82eca4dc9d10f5f3c9b7e0089e99c4d59385b34737ba7c8c3895717700da4a0b"
+          },
+          "common_company_reference": {
+            "url": "https://www.busost.ch/",
+            "sha256": "c10628712e68ac279f99e861416d9f4a79676840d3bf2a4192f008453844b5fc"
+          },
+          "finding": "Die Angebotsseite bestätigt das heutige WilMobil-Abendangebot SALÜ und zeigt dessen blaues Angebotslogo. Der aktuelle Netzplan benutzt für das On-Demand-Angebot eine anthrazitfarbene Legende. Eine direkte farbige Liniennummer 700 fehlt. Die bisherige Schätzung bleibt bestehen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.eschenbach.ch/dienstleistungen/117061",
+          "sha256": "c69431a937b3e9f46bea0de7ab2e0486b45d4ebcb4cf630d20088926686de12c",
+          "finding": "Die Gemeinde bestätigt den gemeinsam mit der Firma Waespi betriebenen Ortsbus über Rüeterswil und Walde. Der verlinkte Schulaushang wurde in beiden Jahrgängen geprüft. Es gibt darin keine eigene farbige Plakette für 624.",
+          "school_public_timetable_index": {
+            "url": "https://www.esgo.ch/orstbusstgallenkappel/958",
+            "sha256": "e32d23e41cdfc9a624508c6dcd44013aee5079ba439bc9b5e2cc52372d18cd55"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.klinik-adelheid.ch/media/busfahrplan.pdf",
+          "sha256": "996851425ffb26651950d7e9da00010a361bfbfc66bfa75565c7c89effba1210",
+          "finding": "Der öffentliche Klinikaushang 60.619 stimmt für den Samstagskurs ab Klinik um 06:18 und die Abfahrtszeit 06:33 ab Zentrum. Rot hebt in beiden Richtungen den Namen der Klinik hervor. Die Linienüberschrift und die separate Kurskennung NFB 19 sind schwarz auf Weiss. Der Hof Chlösterli ist im Klinikaushang nicht erfasst. Der Ersatzwert gilt weiterhin.",
+          "current_network_pdf": {
+            "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/ZVB/2027/Liniennetzplan.pdf",
+            "sha256": "edba7d84e8279e5ca7197c6c83ec2046211f2fec012abbe6338b8f0a48287808"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.aags.ch/fileadmin/Files/Documents/Situationsplan_Haltekanten_Schwyz_ab_26.6.26.JPG",
+          "sha256": "6203a7a308cc971055273fe4fe294c2378bcd5455537bd694c01e112b7eb71e0",
+          "finding": "Der gerenderte aktuelle Haltekantenplan zeigt die gewöhnlichen Schwyzer Linien. Seine gelben und roten Markierungen bezeichnen Abfahrts- und Wartekanten. Die Linie 41 Lauerz–Steinen steht dort nicht."
+        }
+      ],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://blonay-chamby.ch/horaires-tarifs/",
+          "sha256": "27e472e1cd080b0cc31d6f815ff5c66db506275782f19c2f02c9f8b6182bac59",
+          "findings": "Die offizielle Seite zeigt dasselbe Linienzeichen T2 in drei nach Verkehrstag unterschiedlich eingefärbten Fahrplantabellen der Saison 2026. Die graue, lachsrote und hellblaue Tabellengestaltung enthält kein einheitliches Farbpaar für die Linie.",
+          "rendered_documents": [
+            {
+              "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-blanc-2025.png",
+              "sha256": "c1a8c409438652b9d94f2e6e01ed9bf187972e1dc705a2e4e4600e737123d683"
+            },
+            {
+              "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-rouge-2025.png",
+              "sha256": "ae9cbde0fc98fce70435e52ad7a6635ddf943bf8c0390ee6d24c6127a7730733"
+            },
+            {
+              "url": "https://blonay-chamby.ch/wp-content/uploads/2024/11/horaire-bleu-2025.png",
+              "sha256": "3592a7000eeeb4f57dd48cc3fba4370f1021fd222810f9c2e9f9074094762b1f"
+            }
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://blonay-chamby.ch/riviera-belle-epoque/",
+          "sha256": "21792b7b4e113d730935ce99e71690b091d3371068b2cfde6a52767aa717492f",
+          "exact_2027_dates": [
+            "2027-05-30",
+            "2027-06-27",
+            "2027-07-25",
+            "2027-08-29",
+            "2027-09-26",
+            "2027-10-31"
+          ],
+          "finding": "Die offizielle Angebotsseite beziffert sechs Fahrsonntage und die Abfahrt Vevey 10:40. Sie belegt damit das konkrete Angebot «Riviera Belle-Epoque» für die GTFS-Streckenvariante. Ein eigenständiges Linienzeichen T3 war auf dieser Seite nicht sichtbar."
+        }
+      ],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der aktuelle Gander-Fahrplanaushang für 12.188 zeigt zwei nummerierte Fahrtrichtungsköpfe. Die Fahrten nach La Videmanette verwenden Blau auf Weiss, die Fahrten nach Les Allamans Orangebraun auf Weiss. Die beiden Richtungen teilen sich eine GTFS-Routenkennung. Die Apps benutzen das belegte Fahrtziel; bei fehlendem oder unbekanntem Ziel zeigen sie Weiss mit Schwarz."
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der aktuelle Gander-Fahrplanaushang für 12.189 zeigt die passende Liniennummer in Dunkeltürkis auf Weiss. Die Halte in Flendruz und die Abfahrten 09:28 und 16:48 decken den Rundkurs und den zugehörigen Abendkurs ab. Der Abendkurs steht im gleichfarbigen Rahmen."
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der aktuell offiziell verlinkte Busfahrplan Ursern beschriftet die zum Schweizer Fahrplan passende Linie 421 als rote Linie. Die Liniennummer steht farbig auf Weiss. Das Farbpaar stammt vom beschrifteten Fahrplankopf, mit zusätzlichem Abgleich der Legende und des gerenderten Originals."
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der aktuell offiziell verlinkte Busfahrplan Ursern beschriftet die zum Schweizer Fahrplan passende Linie 422 als grüne Linie. Die Liniennummer steht farbig auf Weiss. Das Farbpaar stammt vom beschrifteten Fahrplankopf, mit zusätzlichem Abgleich der Legende und des gerenderten Originals."
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der aktuell offiziell verlinkte Busfahrplan Ursern beschriftet die zum Schweizer Fahrplan passende Linie 423 als blaue Linie. Die Liniennummer steht farbig auf Weiss. Das Farbpaar stammt vom beschrifteten Fahrplankopf, mit zusätzlichem Abgleich der Legende und des gerenderten Originals."
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten."
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/plan_reseau_2027.pdf",
+          "sha256": "a5f80b4120088e8a233f231ec087ed6158200bfec3002675da9392d6eac2eabd",
+          "findings": "Der aktuelle reguläre Netzplan und die Fahrplanwechselseite bestätigen den regulären Fahrgastbestand. Sie enthalten keine eindeutige Darstellung für die allein am Silvesterabend geführten Fahrten mit Kennung 16.",
+          "carrier_timetable_year_index": {
+            "url": "https://www.transn.ch/changementdhoraire/",
+            "sha256": "55e3a2510cc89d0c5d605b61476f0fc3f453d318f8e88697dcc7ba214a701964"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": "Aktuelle, öffentlich verlinkte Originalfahrpläne; Richtungsschilder und Tabellenfarben getrennt von Liniengeometrie geprüft.",
+  "following_pass": [
+    "Aktuelle Ansichten und Anbieterpublikationen für Spezialverkehre weiter gegen konkrete Kursnummern und Fahrplanperioden prüfen."
+  ],
+  "confirmed_departure_board_inputs": [
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Rougemont%2C+Les+Allamans&datetime=2026-12-26+08%3A36&limit=20",
+      "station": "Rougemont, Les Allamans",
+      "course": "17140",
+      "sha256": "a2abc0ca524f40573b3fb5fb11e985132c14b3ad84ebf2a1bcadb3582acc84e2",
+      "rows": [
+        {
+          "name": "017140",
+          "number": "188",
+          "to": "Rougemont, La Videmanette",
+          "operator": "GAA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-188-B.1.TA.2.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#1D4ED8"
+      ]
+    },
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Rougemont%2C+La+Videmanette&datetime=2026-12-26+09%3A06&limit=20",
+      "station": "Rougemont, La Videmanette",
+      "course": "17141",
+      "sha256": "6e3736aff889548d2c805a3720a04e20ce2f4633f0e16e4d79d1f18902f70949",
+      "rows": [
+        {
+          "name": "017141",
+          "number": "188",
+          "to": "Rougemont, Les Allamans",
+          "operator": "GAA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-188-B.1.TA.19.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#B45309"
+      ]
+    },
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Rougemont%2C+La+Videmanette&datetime=2026-12-26+09%3A26&limit=20",
+      "station": "Rougemont, La Videmanette",
+      "course": "17101",
+      "sha256": "8b8549c65bf7af0233aa5f6217992fb533ae656ae88f01b8fe7390d710546ec3",
+      "rows": [
+        {
+          "name": "017101",
+          "number": "189",
+          "to": "Rougemont, La Videmanette",
+          "operator": "GAA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-189-A.1.TA.2.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#0F766E"
+      ]
+    },
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Rougemont%2C+La+Videmanette&datetime=2026-12-26+16%3A46&limit=20",
+      "station": "Rougemont, La Videmanette",
+      "course": "17102",
+      "sha256": "cc7d5b7ae3156bb84671b06c852d16e77cbcbd5a21676c61eebd395f4288dc82",
+      "rows": [
+        {
+          "name": "017102",
+          "number": "189",
+          "to": "Flendruz, village",
+          "operator": "GAA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-189-A.1.TA.7.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#0F766E"
+      ]
+    },
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Bahnhof&datetime=2026-12-26+08%3A33&limit=20",
+      "station": "Andermatt, Bahnhof",
+      "course": "2101",
+      "sha256": "605a1c564a6c9691de951abdc3c25efea11f27cb9c6052d92831d2ccca4264a8",
+      "rows": [
+        {
+          "name": "002101",
+          "number": "421",
+          "to": "Andermatt, Gemsstockbahn",
+          "operator": "OBA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-421-D.1.TA.13.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#BE1E2D"
+      ]
+    },
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Bahnhofplatz&datetime=2026-12-26+08%3A15&limit=20",
+      "station": "Andermatt, Bahnhofplatz",
+      "course": "2200",
+      "sha256": "28d9735e0e78fcd0551fa37c3d32129094374f7f2be19d31ff5e2a4929a1fb83",
+      "rows": [
+        {
+          "name": "002200",
+          "number": "422",
+          "to": "Hospental, Jugendherberge",
+          "operator": "OBA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-422-D.1.TA.25.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#00904C"
+      ]
+    },
+    {
+      "url": "https://transport.opendata.ch/v1/stationboard?station=Andermatt%2C+Bahnhofplatz&datetime=2026-12-26+08%3A32&limit=20",
+      "station": "Andermatt, Bahnhofplatz",
+      "course": "2302",
+      "sha256": "7a52c87db5b760c48d2fbe923680a61ec09bd3e195ba688f3d6d1061b0350af3",
+      "rows": [
+        {
+          "name": "002302",
+          "number": "423",
+          "to": "Andermatt, The Nordic House",
+          "operator": "OBA",
+          "category": "B",
+          "trip": {
+            "id": ".ojp-92-423-B.1.TA.18.j27",
+            "date": "2026-12-26"
+          },
+          "route_id": null,
+          "agency_id": null
+        }
+      ],
+      "verified_palette": [
+        "#FFFFFF",
+        "#009BDF"
+      ]
+    }
+  ],
+  "validation": {
+    "npm_test": "8/8",
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "actual_departure_inputs_verified_in_both_resolvers": 7,
+    "catalog_and_evidence_match_byte_for_byte": true
+  }
+}

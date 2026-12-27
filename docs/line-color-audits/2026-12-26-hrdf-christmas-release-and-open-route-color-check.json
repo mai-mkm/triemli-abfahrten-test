@@ -1,0 +1,1444 @@
+{
+  "checked_at": "2026-12-26T20:34:04+01:00",
+  "index": "https://data.opentransportdata.swiss/en/dataset/timetable-54-2027-hrdf",
+  "format_reference": {
+    "url": "https://www.oev-info.ch/sites/default/files/2024-12/hrdf_2_0_7_d.pdf",
+    "sha256": "f4d8942dbec6e8b33f23757e6e2bdefca6de52cf28fb4d9302584036b64748ee",
+    "relevant_pages": [
+      26,
+      27
+    ],
+    "F": "Linienfarbe",
+    "B": "Linienhintergrundfarbe"
+  },
+  "verified_comparison": {
+    "compared_releases": [
+      {
+        "date": "20261225",
+        "url": "https://data.opentransportdata.swiss/dataset/d99dab43-e094-458d-8480-d4f622139cf4/resource/92686a6c-fc57-4131-b1d3-240d2fc23a85/download/oev_sammlung_ch_hrdf_5_40_41_2027_20261225_204353.zip",
+        "archive_bytes": 279285308,
+        "verified_selected_members": {
+          "LINIE": {
+            "crc32": "d6d18d68",
+            "sha256": "dc97e783c48968e5e8de52385c61e9100d746130a6a53fdabfd2f2cc7f143d65"
+          },
+          "ZUGART": {
+            "crc32": "840aac9d",
+            "sha256": "2a812e3bc335b224ed332e8e5dbeec21b469a5c1416675266f550216b8a79b1b"
+          },
+          "BAHNHOF": {
+            "crc32": "c13f1729",
+            "sha256": "abfed32cf63c5dd1c2cef60b1cdb770c009220d001c5fd390299fe4ee8eb4379"
+          },
+          "METABHF": {
+            "crc32": "d6924850",
+            "sha256": "a337d536ee63b4337f1597129447622c5c233007a35adc60faefd3ca17d5fdbb"
+          },
+          "ECKDATEN": {
+            "crc32": "1549b385",
+            "sha256": "ddd955be7062ac4c6f58a040bdbc88a24078dbab025a5058488d0358f1c45772"
+          }
+        }
+      },
+      {
+        "date": "20261222",
+        "url": "https://data.opentransportdata.swiss/dataset/d99dab43-e094-458d-8480-d4f622139cf4/resource/9f33c0a7-b7ba-428c-8b74-492766583eaa/download/oev_sammlung_ch_hrdf_5_40_41_2027_20261222_204454.zip",
+        "archive_bytes": 279180739,
+        "verified_selected_members": {
+          "LINIE": {
+            "crc32": "89869571",
+            "sha256": "860cec33d8849eee3ae5272ba32c878446f5e250295c622810f179f4886c07fe"
+          },
+          "ZUGART": {
+            "crc32": "651a05ab",
+            "sha256": "99191264c0d75609d73faf5ac1af8b8aa2ae82fabcb3ac85c96dcff49aa96555"
+          },
+          "BAHNHOF": {
+            "crc32": "6ec978d9",
+            "sha256": "8b7279378fb7083c83dcca40530aefc7ffd86a0272270081b68e2ac049411262"
+          },
+          "METABHF": {
+            "crc32": "b9d4365e",
+            "sha256": "9c6daf793f0f47de0791a0995806dd36ad7ec9cc9ae9b0d9a7b40d2db22cb534"
+          },
+          "ECKDATEN": {
+            "crc32": "6d60cf44",
+            "sha256": "75723778bbecf1e490744b531bb2340ffeaaa006eb86514f5ac052be334c5c16"
+          }
+        }
+      }
+    ],
+    "changed_archive_member_checksums": {
+      "BITFIELD": [
+        "e0745350",
+        "15e8d0a0"
+      ],
+      "BITFELD": [
+        "e0745350",
+        "15e8d0a0"
+      ],
+      "KMINFO": [
+        "cc633130",
+        "e6cb1af7"
+      ],
+      "FPLAN": [
+        "a51c9d25",
+        "2a80f7ef"
+      ],
+      "BFKOORD_LV95": [
+        "ed4f570d",
+        "c2a3cfa6"
+      ],
+      "ECKDATEN": [
+        "6d60cf44",
+        "1549b385"
+      ],
+      "INFOTEXT_EN": [
+        "7cc18500",
+        "77a03311"
+      ],
+      "DURCHBI": [
+        "dfbd1c8e",
+        "2383ccce"
+      ],
+      "BAHNHOF": [
+        "6ec978d9",
+        "c13f1729"
+      ],
+      "INFOTEXT_IT": [
+        "c38f039f",
+        "7ad2f4e2"
+      ],
+      "LINIE": [
+        "89869571",
+        "d6d18d68"
+      ],
+      "UMSTEIGB": [
+        "ff97067b",
+        "0f33bb8e"
+      ],
+      "INFOTEXT_FR": [
+        "52ae204a",
+        "8ffd0c24"
+      ],
+      "UMSTEIGL": [
+        "783a7f73",
+        "ab0f4be6"
+      ],
+      "BFKOORD_WGS": [
+        "15d43fd8",
+        "ca1c6d1c"
+      ],
+      "METABHF": [
+        "b9d4365e",
+        "d6924850"
+      ],
+      "GLEISE_LV95": [
+        "7d4a0f04",
+        "a1e6e81b"
+      ],
+      "INFOTEXT_DE": [
+        "f60c61ed",
+        "fc64b5ce"
+      ],
+      "ZUGART": [
+        "651a05ab",
+        "840aac9d"
+      ],
+      "BHFART": [
+        "ecef0eb3",
+        "0de4be38"
+      ],
+      "UMSTEIGZ": [
+        "6f5db7ef",
+        "49b3e674"
+      ],
+      "BFPRIOS": [
+        "aa92806d",
+        "46d5e69c"
+      ],
+      "GLEISE_WGS": [
+        "92060232",
+        "6a8c5dc3"
+      ]
+    },
+    "old_keyed_line_count": 454,
+    "new_keyed_line_count": 456,
+    "non_keyed_color_record_counts": [
+      0,
+      0
+    ],
+    "public_number_coincidences_for_open_cases": 18,
+    "removed_lines_with_color": [],
+    "effretikon_and_oberkempttal_station_records": {
+      "20261225": [
+        {
+          "member": "BAHNHOF",
+          "value": "8575918     Effretikon, Bahnhof$<1>"
+        },
+        {
+          "member": "METABHF",
+          "value": "8575918 8503305 003"
+        },
+        {
+          "member": "METABHF",
+          "value": "8575918:  8503305  8575918"
+        }
+      ],
+      "20261222": [
+        {
+          "member": "BAHNHOF",
+          "value": "8575918     Effretikon, Bahnhof$<1>"
+        },
+        {
+          "member": "METABHF",
+          "value": "8575918 8503305 003"
+        },
+        {
+          "member": "METABHF",
+          "value": "8575918:  8503305  8575918"
+        }
+      ]
+    },
+    "coverage_limits": "Geprüft wurden die gespeicherten Linien- und Haltestellendaten. Der geänderte Gesamtfahrplan FPLAN wurde in diesem Arbeitsschritt nicht ausgewertet.",
+    "substantive_existing_line_field_changes_excluding_I": 0,
+    "additional_hrdf_identities_already_present_in_gtfs_20261219": {
+      "ch:1:slnid:1025105": {
+        "hrdf_line_record": {
+          "K": [
+            "ch:1:slnid:1025105"
+          ],
+          "N": [
+            "T 2792"
+          ],
+          "L": [
+            "T 2792"
+          ],
+          "R": [
+            "T f.2792"
+          ],
+          "D": [
+            "T Flumserberg Tannenboden - Maschgenkamm"
+          ]
+        },
+        "existing_gtfs_route": {
+          "route_id": "93-279-2-j27-1",
+          "agency_id": "265",
+          "route_short_name": "2792",
+          "route_long_name": "",
+          "route_desc": "GB",
+          "route_type": "1300"
+        },
+        "catalogue_record_both_apps": {
+          "line": "2792",
+          "status": "cableway_standard",
+          "colors": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      "ch:1:slnid:1025111": {
+        "hrdf_line_record": {
+          "K": [
+            "ch:1:slnid:1025111"
+          ],
+          "N": [
+            "T 2793"
+          ],
+          "L": [
+            "T 2793"
+          ],
+          "R": [
+            "T f.2793"
+          ],
+          "D": [
+            "T Flumserberg Tannenboden - Chrüz"
+          ]
+        },
+        "existing_gtfs_route": {
+          "route_id": "93-279-3-j27-1",
+          "agency_id": "265",
+          "route_short_name": "2793",
+          "route_long_name": "",
+          "route_desc": "SL",
+          "route_type": "1300"
+        },
+        "catalogue_record_both_apps": {
+          "line": "2793",
+          "status": "cableway_standard",
+          "colors": [
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      }
+    },
+    "gtfs_routes_member_crc32": "da830e14"
+  },
+  "previously_colored_records_with_changed_I_field": [
+    {
+      "slnid": "ch:1:slnid:1024394",
+      "before": {
+        "line_internal_id": "0000002",
+        "key": [
+          "ch:1:slnid:1024394"
+        ],
+        "label": [
+          "R20"
+        ],
+        "short": [
+          "20"
+        ],
+        "branch": [
+          "b1.R20"
+        ],
+        "background": [
+          "#5AB031"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne - Echallens - Bercher"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000002",
+        "key": [
+          "ch:1:slnid:1024394"
+        ],
+        "label": [
+          "R20"
+        ],
+        "short": [
+          "20"
+        ],
+        "branch": [
+          "b1.R20"
+        ],
+        "background": [
+          "#5AB031"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne - Echallens - Bercher"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000955994"
+        ],
+        [
+          "000956198"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1028590",
+      "before": {
+        "line_internal_id": "0000003",
+        "key": [
+          "ch:1:slnid:1028590"
+        ],
+        "label": [
+          "R25"
+        ],
+        "short": [
+          "25"
+        ],
+        "branch": [
+          "b1.R25"
+        ],
+        "background": [
+          "#5AB031"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne - Echallens"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000003",
+        "key": [
+          "ch:1:slnid:1028590"
+        ],
+        "label": [
+          "R25"
+        ],
+        "short": [
+          "25"
+        ],
+        "branch": [
+          "b1.R25"
+        ],
+        "background": [
+          "#5AB031"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne - Echallens"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000955994"
+        ],
+        [
+          "000956198"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1028615",
+      "before": {
+        "line_internal_id": "0000049",
+        "key": [
+          "ch:1:slnid:1028615"
+        ],
+        "label": [
+          "20"
+        ],
+        "short": [
+          "20"
+        ],
+        "branch": [
+          "r.10.020"
+        ],
+        "background": [
+          "#DE7610"
+        ],
+        "foreground": [],
+        "description": [
+          "Lausanne gare - Chauderon - Blécherette"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000049",
+        "key": [
+          "ch:1:slnid:1028615"
+        ],
+        "label": [
+          "20"
+        ],
+        "short": [
+          "20"
+        ],
+        "branch": [
+          "r.10.020"
+        ],
+        "background": [
+          "#DE7610"
+        ],
+        "foreground": [],
+        "description": [
+          "Lausanne gare - Chauderon - Blécherette"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025400",
+      "before": {
+        "line_internal_id": "0000051",
+        "key": [
+          "ch:1:slnid:1025400"
+        ],
+        "label": [
+          "24"
+        ],
+        "short": [
+          "24"
+        ],
+        "branch": [],
+        "background": [
+          "#91B672"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne Tour Haldimand-Lac - Ouchy-Olympique - Bourdonnette"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000051",
+        "key": [
+          "ch:1:slnid:1025400"
+        ],
+        "label": [
+          "24"
+        ],
+        "short": [
+          "24"
+        ],
+        "branch": [],
+        "background": [
+          "#91B672"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne Tour Haldimand-Lac - Ouchy-Olympique - Bourdonnette"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025403",
+      "before": {
+        "line_internal_id": "0000053",
+        "key": [
+          "ch:1:slnid:1025403"
+        ],
+        "label": [
+          "31"
+        ],
+        "short": [
+          "31"
+        ],
+        "branch": [
+          "r.10.031"
+        ],
+        "background": [
+          "#5E9DB7"
+        ],
+        "foreground": [],
+        "description": [
+          "St-Sulpice VD - Ecublens VD - Chavannes-près-Renens - Renens VD"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000053",
+        "key": [
+          "ch:1:slnid:1025403"
+        ],
+        "label": [
+          "31"
+        ],
+        "short": [
+          "31"
+        ],
+        "branch": [
+          "r.10.031"
+        ],
+        "background": [
+          "#5E9DB7"
+        ],
+        "foreground": [],
+        "description": [
+          "St-Sulpice VD - Ecublens VD - Chavannes-près-Renens - Renens VD"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025406",
+      "before": {
+        "line_internal_id": "0000056",
+        "key": [
+          "ch:1:slnid:1025406"
+        ],
+        "label": [
+          "35"
+        ],
+        "short": [
+          "35"
+        ],
+        "branch": [
+          "r.10.035"
+        ],
+        "background": [
+          "#FAA22B"
+        ],
+        "foreground": [],
+        "description": [
+          "Bussigny - Villars-Ste-Croix"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000056",
+        "key": [
+          "ch:1:slnid:1025406"
+        ],
+        "label": [
+          "35"
+        ],
+        "short": [
+          "35"
+        ],
+        "branch": [
+          "r.10.035"
+        ],
+        "background": [
+          "#FAA22B"
+        ],
+        "foreground": [],
+        "description": [
+          "Bussigny - Villars-Ste-Croix"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025407",
+      "before": {
+        "line_internal_id": "0000057",
+        "key": [
+          "ch:1:slnid:1025407"
+        ],
+        "label": [
+          "36"
+        ],
+        "short": [
+          "36"
+        ],
+        "branch": [
+          "r.10.036"
+        ],
+        "background": [
+          "#9BB5BD"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD gare - Crissier Closalet"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000057",
+        "key": [
+          "ch:1:slnid:1025407"
+        ],
+        "label": [
+          "36"
+        ],
+        "short": [
+          "36"
+        ],
+        "branch": [
+          "r.10.036"
+        ],
+        "background": [
+          "#9BB5BD"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD gare - Crissier Closalet"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025408",
+      "before": {
+        "line_internal_id": "0000058",
+        "key": [
+          "ch:1:slnid:1025408"
+        ],
+        "label": [
+          "38"
+        ],
+        "short": [
+          "38"
+        ],
+        "branch": [
+          "r.10.038"
+        ],
+        "background": [
+          "#B58021"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD gare - Temple de Broye"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000058",
+        "key": [
+          "ch:1:slnid:1025408"
+        ],
+        "label": [
+          "38"
+        ],
+        "short": [
+          "38"
+        ],
+        "branch": [
+          "r.10.038"
+        ],
+        "background": [
+          "#B58021"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD gare - Temple de Broye"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025411",
+      "before": {
+        "line_internal_id": "0000061",
+        "key": [
+          "ch:1:slnid:1025411"
+        ],
+        "label": [
+          "44"
+        ],
+        "short": [
+          "44"
+        ],
+        "branch": [
+          "r.10.044"
+        ],
+        "background": [
+          "#F599B1"
+        ],
+        "foreground": [],
+        "description": [
+          "Epalinges Croisettes - Montéclard - Ballègue"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000061",
+        "key": [
+          "ch:1:slnid:1025411"
+        ],
+        "label": [
+          "44"
+        ],
+        "short": [
+          "44"
+        ],
+        "branch": [
+          "r.10.044"
+        ],
+        "background": [
+          "#F599B1"
+        ],
+        "foreground": [],
+        "description": [
+          "Epalinges Croisettes - Montéclard - Ballègue"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025416",
+      "before": {
+        "line_internal_id": "0000066",
+        "key": [
+          "ch:1:slnid:1025416"
+        ],
+        "label": [
+          "49"
+        ],
+        "short": [
+          "49"
+        ],
+        "branch": [
+          "r.10.049"
+        ],
+        "background": [
+          "#C382C8"
+        ],
+        "foreground": [],
+        "description": [
+          "Pully gare - Belmont-sur-Lausanne Grands Champs"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000066",
+        "key": [
+          "ch:1:slnid:1025416"
+        ],
+        "label": [
+          "49"
+        ],
+        "short": [
+          "49"
+        ],
+        "branch": [
+          "r.10.049"
+        ],
+        "background": [
+          "#C382C8"
+        ],
+        "foreground": [],
+        "description": [
+          "Pully gare - Belmont-sur-Lausanne Grands Champs"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025420",
+      "before": {
+        "line_internal_id": "0000067",
+        "key": [
+          "ch:1:slnid:1025420"
+        ],
+        "label": [
+          "54"
+        ],
+        "short": [
+          "54"
+        ],
+        "branch": [
+          "r.10.054"
+        ],
+        "background": [
+          "#B55840"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD - Cheseaux-sur-Lausanne - Le Mont-sur-Lausanne - Epalinges"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000067",
+        "key": [
+          "ch:1:slnid:1025420"
+        ],
+        "label": [
+          "54"
+        ],
+        "short": [
+          "54"
+        ],
+        "branch": [
+          "r.10.054"
+        ],
+        "background": [
+          "#B55840"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD - Cheseaux-sur-Lausanne - Le Mont-sur-Lausanne - Epalinges"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025422",
+      "before": {
+        "line_internal_id": "0000069",
+        "key": [
+          "ch:1:slnid:1025422"
+        ],
+        "label": [
+          "58"
+        ],
+        "short": [
+          "58"
+        ],
+        "branch": [
+          "r.10.058"
+        ],
+        "background": [
+          "#00BAD0"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD - Mex VD - Cossonay-Penthalaz"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000069",
+        "key": [
+          "ch:1:slnid:1025422"
+        ],
+        "label": [
+          "58"
+        ],
+        "short": [
+          "58"
+        ],
+        "branch": [
+          "r.10.058"
+        ],
+        "background": [
+          "#00BAD0"
+        ],
+        "foreground": [],
+        "description": [
+          "Renens VD - Mex VD - Cossonay-Penthalaz"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1024380",
+      "before": {
+        "line_internal_id": "0000074",
+        "key": [
+          "ch:1:slnid:1024380"
+        ],
+        "label": [
+          "M1"
+        ],
+        "short": [
+          "M1"
+        ],
+        "branch": [
+          "b1.m1"
+        ],
+        "background": [
+          "#EC008C"
+        ],
+        "foreground": [],
+        "description": [
+          "Lausanne, Flon - Renens VD, gare"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000074",
+        "key": [
+          "ch:1:slnid:1024380"
+        ],
+        "label": [
+          "M1"
+        ],
+        "short": [
+          "M1"
+        ],
+        "branch": [
+          "b1.m1"
+        ],
+        "background": [
+          "#EC008C"
+        ],
+        "foreground": [],
+        "description": [
+          "Lausanne, Flon - Renens VD, gare"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025541",
+      "before": {
+        "line_internal_id": "0000075",
+        "key": [
+          "ch:1:slnid:1025541"
+        ],
+        "label": [
+          "N1"
+        ],
+        "short": [
+          "N1"
+        ],
+        "branch": [
+          "r.10.N1"
+        ],
+        "background": [
+          "#DF0915"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Le Mont-sur-Lausanne Grand-Mont"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000075",
+        "key": [
+          "ch:1:slnid:1025541"
+        ],
+        "label": [
+          "N1"
+        ],
+        "short": [
+          "N1"
+        ],
+        "branch": [
+          "r.10.N1"
+        ],
+        "background": [
+          "#DF0915"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Le Mont-sur-Lausanne Grand-Mont"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025542",
+      "before": {
+        "line_internal_id": "0000076",
+        "key": [
+          "ch:1:slnid:1025542"
+        ],
+        "label": [
+          "N2"
+        ],
+        "short": [
+          "N2"
+        ],
+        "branch": [
+          "r.10.N2"
+        ],
+        "background": [
+          "#A46E5D"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Vers-Chez-les-Blanc"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000076",
+        "key": [
+          "ch:1:slnid:1025542"
+        ],
+        "label": [
+          "N2"
+        ],
+        "short": [
+          "N2"
+        ],
+        "branch": [
+          "r.10.N2"
+        ],
+        "background": [
+          "#A46E5D"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Vers-Chez-les-Blanc"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025543",
+      "before": {
+        "line_internal_id": "0000077",
+        "key": [
+          "ch:1:slnid:1025543"
+        ],
+        "label": [
+          "N3"
+        ],
+        "short": [
+          "N3"
+        ],
+        "branch": [
+          "r.10.N3"
+        ],
+        "background": [
+          "#F19203"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Praz-Séchaud"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000077",
+        "key": [
+          "ch:1:slnid:1025543"
+        ],
+        "label": [
+          "N3"
+        ],
+        "short": [
+          "N3"
+        ],
+        "branch": [
+          "r.10.N3"
+        ],
+        "background": [
+          "#F19203"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Praz-Séchaud"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025544",
+      "before": {
+        "line_internal_id": "0000078",
+        "key": [
+          "ch:1:slnid:1025544"
+        ],
+        "label": [
+          "N4"
+        ],
+        "short": [
+          "N4"
+        ],
+        "branch": [
+          "r.10.N4"
+        ],
+        "background": [
+          "#217A98"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne - Prilly - Renens VD - Crissier - Bussigny - Villars-Ste-Croix"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000078",
+        "key": [
+          "ch:1:slnid:1025544"
+        ],
+        "label": [
+          "N4"
+        ],
+        "short": [
+          "N4"
+        ],
+        "branch": [
+          "r.10.N4"
+        ],
+        "background": [
+          "#217A98"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne - Prilly - Renens VD - Crissier - Bussigny - Villars-Ste-Croix"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025545",
+      "before": {
+        "line_internal_id": "0000079",
+        "key": [
+          "ch:1:slnid:1025545"
+        ],
+        "label": [
+          "N5"
+        ],
+        "short": [
+          "N5"
+        ],
+        "branch": [
+          "r.10.N5"
+        ],
+        "background": [
+          "#8FBF1F"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - St-Sulpice VD Venoge sud"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000079",
+        "key": [
+          "ch:1:slnid:1025545"
+        ],
+        "label": [
+          "N5"
+        ],
+        "short": [
+          "N5"
+        ],
+        "branch": [
+          "r.10.N5"
+        ],
+        "background": [
+          "#8FBF1F"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - St-Sulpice VD Venoge sud"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1025546",
+      "before": {
+        "line_internal_id": "0000080",
+        "key": [
+          "ch:1:slnid:1025546"
+        ],
+        "label": [
+          "N6"
+        ],
+        "short": [
+          "N6"
+        ],
+        "branch": [
+          "r.10.N6"
+        ],
+        "background": [
+          "#9E456F"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Grandvaux Pra Grana"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000080",
+        "key": [
+          "ch:1:slnid:1025546"
+        ],
+        "label": [
+          "N6"
+        ],
+        "short": [
+          "N6"
+        ],
+        "branch": [
+          "r.10.N6"
+        ],
+        "background": [
+          "#9E456F"
+        ],
+        "foreground": [
+          "#FFFFFF"
+        ],
+        "description": [
+          "Lausanne St-François - Grandvaux Pra Grana"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    },
+    {
+      "slnid": "ch:1:slnid:1024381",
+      "before": {
+        "line_internal_id": "0000081",
+        "key": [
+          "ch:1:slnid:1024381"
+        ],
+        "label": [
+          "M2"
+        ],
+        "short": [
+          "M2"
+        ],
+        "branch": [
+          "b1.m2"
+        ],
+        "background": [
+          "#EE1490"
+        ],
+        "foreground": [],
+        "description": [
+          "Lausanne, Ouchy - Epalinges, Croisettes"
+        ]
+      },
+      "after": {
+        "line_internal_id": "0000081",
+        "key": [
+          "ch:1:slnid:1024381"
+        ],
+        "label": [
+          "M2"
+        ],
+        "short": [
+          "M2"
+        ],
+        "branch": [
+          "b1.m2"
+        ],
+        "background": [
+          "#EE1490"
+        ],
+        "foreground": [],
+        "description": [
+          "Lausanne, Ouchy - Epalinges, Croisettes"
+        ]
+      },
+      "non_color_I_field_before_after": [
+        [
+          "000956017"
+        ],
+        [
+          "000956221"
+        ]
+      ]
+    }
+  ],
+  "color_values_changed_in_those_records": 0,
+  "only_open_number_coincidence_bearing_color": {
+    "line_internal_id": "0000058",
+    "key": [
+      "ch:1:slnid:1025408"
+    ],
+    "label": [
+      "38"
+    ],
+    "short": [
+      "38"
+    ],
+    "branch": [
+      "r.10.038"
+    ],
+    "background": [
+      "#B58021"
+    ],
+    "foreground": [],
+    "description": [
+      "Renens VD gare - Temple de Broye"
+    ]
+  },
+  "findings": {
+    "archive_change": "Das amtliche HRDF-Paket vom 25. Dezember ist neuer als das bereits geprüfte Paket vom 22. Dezember. Die ZIP-Verzeichnisse wurden paarweise verglichen, die Linien- und Haltestellendateien gezielt per Bytebereich gelesen und gegen ihre Prüfsummen geprüft.",
+    "actual_color_change_count": "Bei den zwanzig farbtragenden Linienzeilen mit geändertem Datensatz unterscheiden sich die I-Felder. Ihre F- und B-Farbwerte sind byteinhaltlich identisch. In den verbliebenen Fällen passt nur eine farbtragende Liniennummer. Sie gehört zum Lausanner Bus 38.",
+    "rhb_line_38": "Der Hintergrund #B58021 ist über SLNID ch:1:slnid:1025408 und den Zweig r.10.038 bei Renens–Temple de Broye gebunden. Die als EXT geführten RhB-Kurse 38 fahren im Engadin. Der Lausanner Nachweis gibt keinen Farbwert für die RhB-Fahrgastplakette.",
+    "vbg_e": "In beiden veröffentlichten HRDF-Ausgaben ist der Stationscode 8575918 für Effretikon vorhanden. Oberkempttal 8595082 fehlt in BAHNHOF und METABHF. Das bestätigt die beobachtete Informationslücke in ZVV und Search.ch gegenüber den SBB-Soll-Einträgen. Aktueller Betrieb und eigene Plakette bleiben offen.",
+    "new_hrdf_line_records": "Neu im HRDF-Linienanhang sind die beiden Flumserberger Seilbahnangebote 2792 und 2793. Beide stehen bereits im geprüften nationalen GTFS und in beiden gleichlautenden Katalogkopien auf Weiss mit Schwarz als cableway_standard."
+  },
+  "new_confirmed_palettes": 0
+}

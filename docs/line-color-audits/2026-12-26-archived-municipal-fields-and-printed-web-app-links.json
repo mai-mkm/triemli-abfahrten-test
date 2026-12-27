@@ -1,0 +1,442 @@
+{
+  "checked_at": "2026-12-26T06:51:45+01:00",
+  "review_baseline": "152967099a9a7ee42277882f9a49aa1863a33ba2",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-rhb-christmas-shuttle-official-operations-and-archive-review.json",
+  "scope": "Amtliche alte und neue Fahrplantafeln, gedruckter Betreiberlink und unabhängige Streckenreferenzen.",
+  "summary": {
+    "open_cases": 51,
+    "open_variants": 52,
+    "weekly_confirmed": 295,
+    "new_confirmed_color_cases": 0
+  },
+  "open_map_secondary_control": {
+    "queries": [
+      {
+        "query": "valais-short-routes",
+        "sources": [
+          {
+            "url": "https://overpass.osm.ch/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%3B%28rel%5B%22type%22%3D%22route%22%5D%5B%22route%22~%22bus%7Ctrain%7Ctram%22%5D%5B%22ref%22~%22%5E%28%2812%5C.%29%3F2246%7C481%7C517%7C580%7C641%7C256%29%24%22%5D%2846.04%2C7.12%2C46.47%2C8.20%29%3Brel%5B%22type%22%3D%22route_master%22%5D%5B%22ref%22~%22%5E%28%2812%5C.%29%3F2246%7C481%7C517%7C580%7C641%7C256%29%24%22%5D%2846.04%2C7.12%2C46.47%2C8.20%29%3B%29%3Bout+tags%3B",
+            "response_sha256": "e27ce400a7aece4c860133180cf196fac4b501ce03915069ea45e675bfbb5247",
+            "map_data_at": "119458",
+            "relations": 3
+          }
+        ]
+      },
+      {
+        "query": "graubuenden-short-routes",
+        "sources": [
+          {
+            "url": "https://overpass.osm.ch/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%3B%28rel%5B%22type%22%3D%22route%22%5D%5B%22route%22~%22bus%7Ctrain%7Ctram%22%5D%5B%22ref%22~%22%5E%28T1%7C43%7C188%7C584%7C585%7C586%7C587%7C588%7C589%7C591%7C592%7C593%7C599%7C619%29%24%22%5D%2846.30%2C8.83%2C47.04%2C10.20%29%3Brel%5B%22type%22%3D%22route_master%22%5D%5B%22ref%22~%22%5E%28T1%7C43%7C188%7C584%7C585%7C586%7C587%7C588%7C589%7C591%7C592%7C593%7C599%7C619%29%24%22%5D%2846.30%2C8.83%2C47.04%2C10.20%29%3B%29%3Bout+tags%3B",
+            "response_sha256": "f2d9dfabbdc1f1727e119b1f5f9f0e1e21546c045a0e3b34bc1073108b466f1b",
+            "map_data_at": "119458",
+            "relations": 8
+          }
+        ]
+      },
+      {
+        "query": "central-northern-small-buses",
+        "sources": [
+          {
+            "url": "https://overpass.osm.ch/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%3B%28rel%5B%22type%22%3D%22route%22%5D%5B%22route%22~%22bus%7Ctrain%7Ctram%22%5D%5B%22ref%22~%22%5E%28318%7C391%7C435%7C624%7C820%7C945%7CNT%7CE%29%24%22%5D%2846.83%2C8.05%2C47.65%2C9.85%29%3Brel%5B%22type%22%3D%22route_master%22%5D%5B%22ref%22~%22%5E%28318%7C391%7C435%7C624%7C820%7C945%7CNT%7CE%29%24%22%5D%2846.83%2C8.05%2C47.65%2C9.85%29%3B%29%3Bout+tags%3B",
+            "response_sha256": "e34422c4a50ce85490cf4b60aac8d229a376acb859e910ff871ddd0bb2cc38ee",
+            "map_data_at": "119458",
+            "relations": 16
+          }
+        ]
+      },
+      {
+        "query": "bern-tourism",
+        "sources": [
+          {
+            "url": "https://overpass.osm.ch/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%3B%28rel%5B%22type%22%3D%22route%22%5D%5B%22route%22~%22bus%7Ctrain%7Ctram%22%5D%5B%22ref%22~%22%5E%28B%7C159%7C272%7C540%7C616%7CT7%29%24%22%5D%2846.52%2C7.03%2C47.02%2C8.84%29%3Brel%5B%22type%22%3D%22route_master%22%5D%5B%22ref%22~%22%5E%28B%7C159%7C272%7C540%7C616%7CT7%29%24%22%5D%2846.52%2C7.03%2C47.02%2C8.84%29%3B%29%3Bout+tags%3B",
+            "response_sha256": "2ae234874528172fe3c98a025c62971481209a834f9c9d0a125ccf13fdf691ab",
+            "map_data_at": "119458",
+            "relations": 2
+          }
+        ]
+      }
+    ],
+    "selected_relations": {
+      "14551379": {
+        "fee": "yes",
+        "from": "Leukerbad, Busterminal",
+        "name": "Ortsbus 481: Ring-Jet Leukerbad",
+        "nat_ref": "12.481",
+        "operator": "Leukerbad Busbetriebe",
+        "public_transport:version": "2",
+        "ref": "481",
+        "roundtrip": "yes",
+        "route": "bus",
+        "shelter": "yes",
+        "to": "Leukerbad, Busterminal",
+        "type": "route"
+      },
+      "21297796": {
+        "colour:text": "#000000",
+        "from": "Riederalp West",
+        "gtfs:route_id:CH-Alle": "92-641-j26-1",
+        "gtfs:trip_id:sample:CH-Alle": ".ojp-92-641.1.TA.22.j26",
+        "name": "Bus 641: Riederalp West => Bettmeralp",
+        "official_name": "Aletsch Express",
+        "operator": "Aletsch-Express Riederalp-Bettmeralp",
+        "operator:wikidata": "Q131850507",
+        "public_transport:version": "2",
+        "ref": "641",
+        "ref_trips": ".ojp-92-641.1.TA.22.j26",
+        "route": "bus",
+        "to": "Bettmeralp",
+        "type": "route"
+      },
+      "21297797": {
+        "colour:text": "#000000",
+        "from": "Bettmeralp",
+        "gtfs:route_id:CH-Alle": "92-641-j26-1",
+        "gtfs:trip_id:sample:CH-Alle": ".ojp-92-641.1.TA.35.j26",
+        "name": "Bus 641: Bettmeralp => Riederalp West",
+        "official_name": "Aletsch Express",
+        "operator": "Aletsch-Express Riederalp-Bettmeralp",
+        "operator:wikidata": "Q131850507",
+        "public_transport:version": "2",
+        "ref": "641",
+        "ref_trips": ".ojp-92-641.1.TA.35.j26",
+        "route": "bus",
+        "to": "Riederalp West",
+        "type": "route"
+      },
+      "1749747": {
+        "from": "Bergün/Bravuogn, staziun",
+        "name": "Bus 592: Bergün/Bravuogn => Val Tuors",
+        "nat_ref": "90.592",
+        "network": "CH-GR",
+        "operator": "BGB",
+        "public_transport:version": "2",
+        "ref": "592",
+        "route": "bus",
+        "seasonal": "yes",
+        "to": "Bergün/Bravuogn, Tuors Chants",
+        "type": "route"
+      },
+      "12270491": {
+        "from": "Bergün/Bravuogn, Tuors Chants",
+        "name": "Bus 592: Val Tuors => Bergün/Bravuogn",
+        "nat_ref": "90.592",
+        "network": "CH-GR",
+        "operator": "BGB",
+        "public_transport:version": "2",
+        "ref": "592",
+        "route": "bus",
+        "seasonal": "yes",
+        "to": "Bergün/Bravuogn, staziun",
+        "type": "route"
+      },
+      "12270538": {
+        "from": "Chamues-ch, plaz",
+        "name": "Bus 593: Chamues-ch => Preda",
+        "nat_ref": "90.593",
+        "network": "CH-GR",
+        "operator": "LPF",
+        "public_transport:version": "2",
+        "ref": "593",
+        "route": "bus",
+        "seasonal": "yes",
+        "to": "Preda, Hotel Kulm/Bahnhof",
+        "type": "route"
+      },
+      "12270539": {
+        "from": "Preda, Hotel Kulm/Bahnhof",
+        "name": "Bus 593: Preda => Chamues-ch",
+        "nat_ref": "90.593",
+        "network": "CH-GR",
+        "operator": "LPF",
+        "public_transport:version": "2",
+        "ref": "593",
+        "route": "bus",
+        "seasonal": "yes",
+        "to": "Chamues-ch, plaz",
+        "type": "route"
+      },
+      "12043585": {
+        "duration": "00:12",
+        "from": "St. Gallenkappel, Schule",
+        "gtfs:feed": "CH-Alle",
+        "gtfs:release_date": "2023-12-13",
+        "gtfs:route_id": "92-624-j24-1",
+        "gtfs:trip_id:like": "%92-624-j24-1.3.H",
+        "gtfs:trip_id:sample": "10.TA.92-624-j24-1.3.H",
+        "name": "Bus 624: St. Gallenkappel, Schule → Walde SG, Oberricken",
+        "nat_ref": "80.624",
+        "network": "Ostwind",
+        "network:wikidata": "Q2394207",
+        "operator": "BBO",
+        "public_transport:version": "2",
+        "ref": "624",
+        "ref_trips": "92-624-j24-1.3.H",
+        "route": "bus",
+        "to": "Walde SG, Oberricken",
+        "type": "route"
+      },
+      "12043586": {
+        "duration": "00:13",
+        "from": "Walde SG, Oberricken",
+        "gtfs:feed": "CH-Alle",
+        "gtfs:release_date": "2023-12-13",
+        "gtfs:route_id": "92-624-j24-1",
+        "gtfs:trip_id:like": "%92-624-j24-1.5.R",
+        "gtfs:trip_id:sample": "12.TA.92-624-j24-1.5.R",
+        "name": "Bus 624: Walde SG, Oberricken → St. Gallenkappel, Schule",
+        "nat_ref": "80.624",
+        "network": "Ostwind",
+        "network:wikidata": "Q2394207",
+        "operator": "BBO",
+        "public_transport:version": "2",
+        "ref": "624",
+        "ref_trips": "92-624-j24-1.5.R",
+        "route": "bus",
+        "to": "St. Gallenkappel, Schule",
+        "type": "route"
+      },
+      "20613155": {
+        "duration": "00:20",
+        "from": "Ennetbürgen, Schule/MZA",
+        "gtfs:feed": "CH-Alle",
+        "gtfs:release_date": "2025-12-18",
+        "gtfs:route_id": "92-318-j26-1",
+        "gtfs:trip_id:like": "%92-318-j26-1.3.H",
+        "gtfs:trip_id:sample": "4.TA.92-318-j26-1.3.H",
+        "name": "Bus 318: Ennetbürgen, Schule/MZA → Ennetbürgen, Parkplatz Honegg",
+        "nat_ref": "60.318",
+        "network": "Passepartout",
+        "network:wikidata": "Q2394205",
+        "operator": "AAGR",
+        "public_transport:version": "2",
+        "ref": "318",
+        "ref_trips": "4.TA.92-318-j26-1.3.H",
+        "route": "bus",
+        "to": "Ennetbürgen, Parkplatz Honegg",
+        "type": "route"
+      },
+      "20613156": {
+        "duration": "00:20",
+        "from": "Ennetbürgen, Parkplatz Honegg",
+        "gtfs:feed": "CH-Alle",
+        "gtfs:release_date": "2025-12-18",
+        "gtfs:route_id": "92-318-j26-1",
+        "gtfs:trip_id:like": "%92-318-j26-1.4.R",
+        "gtfs:trip_id:sample": "10.TA.92-318-j26-1.4.R",
+        "name": "Bus 318: Ennetbürgen, Parkplatz Honegg → Ennetbürgen, Schule/MZA",
+        "nat_ref": "60.318",
+        "network": "Passepartout",
+        "network:wikidata": "Q2394205",
+        "operator": "AAGR",
+        "public_transport:version": "2",
+        "ref": "318",
+        "ref_trips": "10.TA.92-318-j26-1.4.R",
+        "route": "bus",
+        "to": "Ennetbürgen, Schule/MZA",
+        "type": "route"
+      }
+    },
+    "controls": [
+      "Die Schweizer Instanz liefert die benötigten öffentlichen Relationen. Für 481, 592 und 593 werden Strecke beziehungsweise Fahrplanfeld bestätigt. Die Relationen enthalten keine Linienfarben.",
+      "Die gefundenen Farben von 391 in Lenzburg und 820 in Vorarlberg betreffen andere Betreiber oder Strecken als die gleich nummerierten offenen Schweizer Fälle."
+    ]
+  },
+  "old_official_feed_comparison": {
+    "20261210": {
+      "source_url": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/68e2c930-3d2f-44ae-b600-55b009588d52/download/gtfs_fp2026_20261210.zip",
+      "route_fields": [
+        "route_id",
+        "agency_id",
+        "route_short_name",
+        "route_long_name",
+        "route_desc",
+        "route_type"
+      ],
+      "crc32": "1348b96d",
+      "exact_routes": [
+        {
+          "route_id": "92-318-j26-1",
+          "agency_id": "812",
+          "route_short_name": "318",
+          "route_long_name": "",
+          "route_desc": "B",
+          "route_type": "700"
+        },
+        {
+          "route_id": "92-481-j26-1",
+          "agency_id": "855",
+          "route_short_name": "481",
+          "route_long_name": "",
+          "route_desc": "B",
+          "route_type": "700"
+        },
+        {
+          "route_id": "92-517-A-j26-1",
+          "agency_id": "280",
+          "route_short_name": "517",
+          "route_long_name": "",
+          "route_desc": "B",
+          "route_type": "700"
+        },
+        {
+          "route_id": "92-624-j26-1",
+          "agency_id": "7017",
+          "route_short_name": "624",
+          "route_long_name": "",
+          "route_desc": "B",
+          "route_type": "700"
+        },
+        {
+          "route_id": "92-641-j26-1",
+          "agency_id": "3002",
+          "route_short_name": "641",
+          "route_long_name": "",
+          "route_desc": "B",
+          "route_type": "700"
+        }
+      ]
+    }
+  },
+  "case_checks": {
+    "92-517-A-j27-1": {
+      "state": "default",
+      "source": {
+        "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.517.pdf",
+        "sha256": "2d9140783c808c6a568d716942282407c7fafa5faa6a46faa8fecb30354123bd",
+        "pages": 1
+      },
+      "separate_cableway_notice": {
+        "url": "https://staldenried.ch/fahrplanwechsel-am-sonntag-13-dezember-2026/",
+        "pdf": {
+          "url": "https://d1oh1gq3c6bbc1.cloudfront.net/public/media/47cd717c9bfa50a3e6c2be8dab245984e437d6bcd0c07236acfbfa01d19a59e8-321340.pdf",
+          "sha256": "47cd717c9bfa50a3e6c2be8dab245984e437d6bcd0c07236acfbfa01d19a59e8",
+          "pages": 1
+        }
+      },
+      "course_observation": {
+        "route_id": "92-517-A-j27-1",
+        "trip_id": ".ojp-92-517-A.1.TA.1.j27",
+        "course": "101",
+        "origin_stop": "Staldenried, Z'Furrersch Hüs",
+        "origin_didok": "8571035",
+        "scheduled_departure": "2026-12-26T06:52:00+01:00",
+        "direction": "0",
+        "destination": "Staldenried, Räbwier",
+        "checked_at": "2026-12-26T06:45:00+01:00",
+        "source": "https://transport.opendata.ch/v1/stationboard?station=Staldenried%2C+Z%27Furrersch+H%C3%BCs&datetime=2026-12-26+06%3A49&limit=32",
+        "http_status": 200,
+        "sha256": "dc5910c5d0a0ddac8d2ee85415993ac862cff6a853e09fc3675f1be47ee30c2d",
+        "matching_course": [
+          {
+            "course_name": "000101",
+            "number": "517",
+            "category": "B",
+            "operator": "LSG",
+            "destination": "Staldenried, Räbwier",
+            "departure": "2026-12-26T06:52:00+0100",
+            "real_time_departure": null
+          }
+        ]
+      },
+      "assessment": "Das amtliche Feld 12.517 nennt die vier Halte der heutigen Fahrt um 06.52–07.00 Uhr, Stalden-Gspon als Transportunternehmen und die Reservierung 24 Stunden im Voraus. In der zeitnahen öffentlichen Auskunft erscheint Kurs 101 als B 517 von LSG, ohne Echtzeitprognose. Der separate Gemeindeaushang zeigt die Luftseilbahn. Eine eigene Farbe für den Rufbus ist auf keinem der beiden Aushänge ausgewiesen."
+    },
+    "92-624-j27-1": {
+      "state": "default",
+      "sources": [
+        {
+          "url": "https://www.oev-info.ch/sites/default/files/fap/2024/pdf/80.624.pdf",
+          "sha256": "44865bb3724843f0ebbbc368fe8282a311e29dfa40a659ca76df9e8f8537e0f1",
+          "pages": 1
+        },
+        {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/80.624.pdf",
+          "sha256": "719bf9b4d3fbb0cb4a949cd057f88b0ea10ca752fee3faf189df4a363c6a7e5e",
+          "pages": 1
+        }
+      ],
+      "historical_open_map_ids": [
+        12043585,
+        12043586
+      ],
+      "assessment": "Das Feld 80.624 nennt in den Originalen 2024 und 2027 die Gemeinde St. Gallenkappel mit dem Kürzel BBO und Waespi-Reisen als Betrieb. Beide Aushänge führen 624 schwarz auf Weiss im Standard-Jahresfahrplan. Die OpenStreetMap-Relationen mit BBO und älterer GTFS-Referenz bestätigen die Haltefolge und enthalten keine Linienfarbe."
+    },
+    "92-318-j27-1": {
+      "state": "estimated",
+      "source": {
+        "url": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/60.318.pdf",
+        "sha256": "e62fa2c7fddf785f55aea1f09dc98554b30ba902992a0d6718045d64b83889bb",
+        "pages": 1
+      },
+      "historical_open_map_ids": [
+        20613155,
+        20613156
+      ],
+      "assessment": "Das amtliche Blatt 2026 und die offenen Kartenrelationen stützen beide Richtungen der Verbindung von der Schule Ennetbürgen bis Parkplatz Honegg. Ein Linienfarbwert fehlt in beiden Quellen. Blau mit Weiss ist weiterhin aus dem eigenständig gestalteten Schulaushang abgeleitet."
+    },
+    "92-641-j27-1": {
+      "state": "estimated",
+      "sources": [
+        {
+          "url": "https://www.oev-info.ch/sites/default/files/fap/2026/pdf/12.641.pdf",
+          "sha256": "b4fb4cccb64e788ce604ce6ac07de96ba43bf4002948f7a1f2e2ac7cbcd2a533",
+          "pages": 2
+        },
+        {
+          "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.641.pdf",
+          "sha256": "1f91f48b6721bbba7755e6bba59a6d328e218ac45ab26f2f3539eb145cf4fe24",
+          "pages": 2
+        }
+      ],
+      "historical_open_map_ids": [
+        21297796,
+        21297797
+      ],
+      "assessment": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt."
+    },
+    "92-945-j27-1": {
+      "state": "estimated",
+      "official_qr_source": {
+        "url": "https://www.tga.ch/clubdesk/fileservlet?type=image&id=1000318&s=djEtvcdOvbS-2ahR3KqR97MLIcXcfvJa0KAUTo7wYjXiPhM=",
+        "sha256": "408351deee7dbb3caced760a4e5f2119cdebe817d3cfae3222e434dc12afd48e",
+        "raw_size": [
+          1118,
+          742
+        ],
+        "readable_qr": [
+          "https://vtmn2.ch/a99c0950"
+        ],
+        "method": "Original JPEG, libzbar, full image plus grayscale and thresholded QR crops."
+      },
+      "qr_destination": {
+        "qr_url": "https://vtmn2.ch/a99c0950",
+        "final_url": "https://www.tga.ch/artour",
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "8d9b981935c2fcab43dc5f47f46ed2161907726b05fa5552f7fcd0ec775fa67c",
+        "bytes": 66044,
+        "headings": [
+          "ARTOUR - TGA",
+          "ARTOUR ist ab 25.10.2026 wie folgt unterwegs",
+          "TV Berichte über ARTOUR",
+          "ARTOUR ist gestartet...."
+        ],
+        "related_links": [
+          [
+            "https://www.tga.ch/artour/Fahrplan",
+            "Fahrplan"
+          ],
+          [
+            "https://www.tga.ch/artour/Fahrplan",
+            "Fahrplan"
+          ],
+          [
+            "https://www.tga.ch/artour/Fahrplan",
+            "Fahrplan"
+          ]
+        ]
+      },
+      "assessment": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945."
+    }
+  },
+  "route_changes": {}
+}

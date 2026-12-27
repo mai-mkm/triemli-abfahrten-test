@@ -139,3 +139,89 @@ test('verifies the published catalogs for all fixed line colors in both apps', (
     }
   }
 });
+
+test('uses the published Rougemont line 188 color for each destination', () => {
+  const evidence = JSON.parse(readFileSync(new URL('../data/national-line-color-evidence.json', import.meta.url)));
+  const input = { agency_id: '654', trip: { date: '2026-12-26' } };
+  const blue = ['#FFFFFF', '#1D4ED8'];
+  const orange = ['#FFFFFF', '#B45309'];
+  const directionExamples = [
+    { to: 'Rougemont, La Videmanette', colors: blue },
+    { to: 'Rougemont, Les Allamans', colors: orange },
+    { to: 'Rougemont, gare', colors: neutral },
+    { to: undefined, colors: neutral },
+  ];
+
+  const standard = createLineColorLookup(catalog, evidence);
+  const ojp = createOjpLineColorLookup(catalog, evidence);
+  const options = [
+    { lookup: standard, ids: { route_id: '92-188-B-j27-1' } },
+    { lookup: standard, ids: {} },
+    { lookup: ojp, ids: { trip: { date: '2026-12-26', id: '.ojp-92-188-B.1.TA.1.j27' } } },
+    { lookup: ojp, ids: { lineRef: 'ojp:92188:B' } },
+  ];
+
+  for (const { lookup, ids } of options) {
+    for (const { to, colors } of directionExamples) {
+      assert.deepEqual(lookup({ ...input, ...ids, to }, '188', 'Bus'), colors);
+    }
+  }
+
+  for (const lookup of [standard, ojp]) {
+    assert.deepEqual(lookup({ ...input, route_id: '92-189-A-j27-1', to: 'Flendruz, village' }, '189', 'Bus'),
+      ['#FFFFFF', '#0F766E']);
+  }
+});
+
+test('distinguishes the Chlösterli and Klinik Adelheid trips that share a destination', () => {
+  const trip = { id: '.ojp-92-619.1.TA.81.j27', date: '2026-12-26' };
+  const chloesterli = '8595727';
+  const clinic = '8595726';
+  const center = '8502286';
+  const green = ['#FFFFFF', '#006600'];
+  const cases = [
+    [chloesterli, 'Unterägeri, Zentrum', green],
+    [clinic, 'Unterägeri, Zentrum', neutral],
+    [center, 'Unterägeri, Chlösterli', green],
+    [center, 'Unterägeri, Klinik Adelheid', neutral],
+    [undefined, 'Unterägeri, Zentrum', neutral],
+  ];
+
+  for (const createLookup of [createLineColorLookup, createOjpLineColorLookup]) {
+    const lookup = createLookup(catalog);
+    for (const [stationId, to, colors] of cases) {
+      assert.deepEqual(lookup({ trip, to, stop: { station: { id: stationId } } }, '619', 'Bus'), colors);
+    }
+    assert.deepEqual(lookup({ trip, route_id: 'missing-j27-1', stop: { station: { id: chloesterli } } }, '619', 'Bus'),
+      neutral);
+  }
+});
+
+test('uses neutral replacement colors only for confirmed RhB holiday trips', () => {
+  const evidence = JSON.parse(readFileSync(new URL('../data/national-line-color-evidence.json', import.meta.url)));
+  const estimated = ['#EB0000', '#FFFFFF'];
+  const standard = createLineColorLookup(catalog, evidence);
+  const ojp = createOjpLineColorLookup(catalog, evidence);
+  const routeId = '91-38-C-j27-1';
+  const tripId = '.ojp-91-38-C.1.TA.1.j27';
+
+  for (const [date, colors] of [
+    ['2026-12-24', estimated],
+    ['2026-12-25', neutral],
+    ['2027-01-03', neutral],
+    ['2027-01-04', estimated],
+    ['2027-03-14', estimated],
+  ]) {
+    assert.deepEqual(standard({ route_id: routeId, trip: { date } }, '38', 'Zug'), colors);
+    assert.deepEqual(ojp({ trip: { id: tripId, date } }, '38', 'Zug'), colors);
+    assert.deepEqual(ojp({ lineRef: 'ojp:91038:C', trip: { date } }, '38', 'Zug'), colors);
+  }
+
+  for (const lookup of [standard, ojp]) {
+    const departure = { route_id: routeId, stop: { departure: '2026-12-24T23:17:00Z' } };
+    assert.deepEqual(lookup(departure, '38', 'Zug'), neutral);
+    assert.deepEqual(lookup({ route_id: routeId }, '38', 'Zug'), estimated);
+    assert.deepEqual(lookup({ agency_id: '72', trip: { date: '2026-12-26' } }, '38', 'Zug'), estimated);
+    assert.deepEqual(lookup({ ...departure, route_id: '91-38-j27-1' }, 'IR38', 'Zug'), ['#EA8F16', '#FFFFFF']);
+  }
+});

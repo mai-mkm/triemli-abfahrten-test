@@ -1,0 +1,413 @@
+{
+  "checked_at": "2026-12-26T08:29:38+01:00",
+  "review_baseline": "06ce0170c144447753fbff92d54c6feff8f6fd86",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
+  "scope": "Zeitnahe Abfahrtsabfragen und der tatsächlich verwendete Farbabruf über die öffentlichen Fahrtkennungen.",
+  "summary": {
+    "routes": 6,
+    "board_checks": 9,
+    "matched_course_and_destination": 9,
+    "unmatched_board_checks": 0,
+    "observations_with_real_time_departure": 2,
+    "new_confirmed_color_cases": 0,
+    "weekly_confirmed": 298,
+    "open_cases": 48,
+    "open_route_variants": 49
+  },
+  "board_checks": {
+    "92-481-j27-1": {
+      "operator": "855",
+      "mode": "700",
+      "line": "481",
+      "previous_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "board_observations": [
+        {
+          "route_id": "92-481-j27-1",
+          "trip_id": ".ojp-92-481.1.TA.144.j27",
+          "course": "48101",
+          "origin_stop": "Leukerbad, Busterminal",
+          "origin_didok": "8501656",
+          "scheduled_departure": "2026-12-26T08:20:00+01:00",
+          "direction": "0",
+          "destination": "Leukerbad, Obere Maressen",
+          "checked_at": "2026-12-26T08:13:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Busterminal&datetime=2026-12-26+08%3A17&limit=32",
+          "http_status": 200,
+          "sha256": "59aae8b8cf4590837a682e90a9751924b709ab2aaa4151fe03a22075cda38a2b",
+          "matching_course": [
+            {
+              "course_name": "048101",
+              "number": "481",
+              "category": "B",
+              "operator": "LLB",
+              "destination": "Leukerbad, Obere Maressen",
+              "departure": "2026-12-26T08:20:00+0100",
+              "real_time_departure": "2026-12-26T08:20:00+0100"
+            }
+          ]
+        },
+        {
+          "route_id": "92-481-j27-1",
+          "trip_id": ".ojp-92-481.1.TA.470.j27",
+          "course": "48102",
+          "origin_stop": "Leukerbad, Obere Maressen",
+          "origin_didok": "8594506",
+          "scheduled_departure": "2026-12-26T08:30:00+01:00",
+          "direction": "1",
+          "destination": "Leukerbad, Busterminal",
+          "checked_at": "2026-12-26T08:23:01+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Leukerbad%2C+Obere+Maressen&datetime=2026-12-26+08%3A27&limit=32",
+          "http_status": 200,
+          "sha256": "4a2a1980025c5214b0d3af9b86f50d65e14ebb8e6ac4a7e15a57b130f64f84f3",
+          "matching_course": [
+            {
+              "course_name": "048102",
+              "number": "481",
+              "category": "B",
+              "operator": "LLB",
+              "destination": "Leukerbad, Busterminal",
+              "departure": "2026-12-26T08:30:00+0100",
+              "real_time_departure": "2026-12-26T08:31:00+0100"
+            }
+          ]
+        }
+      ],
+      "current_color_status": "estimated"
+    },
+    "92-619-j27-1": {
+      "operator": "839",
+      "mode": "700",
+      "line": "619",
+      "previous_evidence": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+      "board_observations": [
+        {
+          "route_id": "92-619-j27-1",
+          "trip_id": ".ojp-92-619.1.TA.25.j27",
+          "course": "19700",
+          "origin_stop": "Unterägeri, Klinik Adelheid",
+          "origin_didok": "8595726",
+          "scheduled_departure": "2026-12-26T06:18:00+01:00",
+          "direction": "0",
+          "destination": "Unterägeri, Zentrum",
+          "checked_at": "2026-12-26T06:11:49+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Klinik+Adelheid&datetime=2026-12-26+06%3A15&limit=32",
+          "http_status": 200,
+          "sha256": "b9907481d525245836433b2b4685ef99fb926d8b5c4f1b76d341c5ae3d9e4746",
+          "matching_course": [
+            {
+              "course_name": "019700",
+              "number": "619",
+              "category": "B",
+              "operator": "ZVB",
+              "destination": "Unterägeri, Zentrum",
+              "departure": "2026-12-26T06:18:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        },
+        {
+          "route_id": "92-619-j27-1",
+          "trip_id": ".ojp-92-619.1.TA.62.j27",
+          "course": "19701",
+          "origin_stop": "Unterägeri, Zentrum",
+          "origin_didok": "8502286",
+          "scheduled_departure": "2026-12-26T06:33:00+01:00",
+          "direction": "1",
+          "destination": "Unterägeri, Klinik Adelheid",
+          "checked_at": "2026-12-26T06:26:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Unter%C3%A4geri%2C+Zentrum&datetime=2026-12-26+06%3A30&limit=32",
+          "http_status": 200,
+          "sha256": "69ed4ef537f1fe7493e64239873cab5cd56ab099b0cf2523acedcaadd490323f",
+          "matching_course": [
+            {
+              "course_name": "019701",
+              "number": "619",
+              "category": "B",
+              "operator": "ZVB",
+              "destination": "Unterägeri, Klinik Adelheid",
+              "departure": "2026-12-26T06:33:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        }
+      ],
+      "current_color_status": "default"
+    },
+    "92-435-A-j27-1": {
+      "operator": "138",
+      "mode": "700",
+      "line": "435",
+      "previous_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "board_observations": [
+        {
+          "route_id": "92-435-A-j27-1",
+          "trip_id": ".ojp-92-435-A.1.TA.38.j27",
+          "course": "51435",
+          "origin_stop": "Heiligkreuz (Mels), Untergasse",
+          "origin_didok": "8579880",
+          "scheduled_departure": "2026-12-26T07:44:00+01:00",
+          "direction": "0",
+          "destination": "Wangs, Talstation Pizolbahn",
+          "checked_at": "2026-12-26T07:37:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Heiligkreuz+%28Mels%29%2C+Untergasse&datetime=2026-12-26+07%3A41&limit=32",
+          "http_status": 200,
+          "sha256": "d58ad4e8464cd61904501cb97ed5f160cf6b17ef342be6f7086fb5259fdb84e4",
+          "matching_course": [
+            {
+              "course_name": "051435",
+              "number": "435",
+              "category": "B",
+              "operator": "BOS",
+              "destination": "Wangs, Talstation Pizolbahn",
+              "departure": "2026-12-26T07:44:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        },
+        {
+          "route_id": "92-435-A-j27-1",
+          "trip_id": ".ojp-92-435-A.1.TA.231.j27",
+          "course": "51436",
+          "origin_stop": "Wangs, Talstation Pizolbahn",
+          "origin_didok": "8513064",
+          "scheduled_departure": "2026-12-26T08:02:00+01:00",
+          "direction": "1",
+          "destination": "Heiligkreuz (Mels), Untergasse",
+          "checked_at": "2026-12-26T07:55:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Wangs%2C+Talstation+Pizolbahn&datetime=2026-12-26+07%3A59&limit=32",
+          "http_status": 200,
+          "sha256": "82198d0270ff9f10b9f1ecc73cd75d38176c808b890ea7d4aef885b7804ac783",
+          "matching_course": [
+            {
+              "course_name": "051436",
+              "number": "435",
+              "category": "B",
+              "operator": "BOS",
+              "destination": "Heiligkreuz (Mels), Untergasse",
+              "departure": "2026-12-26T08:02:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        }
+      ],
+      "current_color_status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "operator": "280",
+      "mode": "700",
+      "line": "517",
+      "previous_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
+      "board_observations": [
+        {
+          "route_id": "92-517-A-j27-1",
+          "trip_id": ".ojp-92-517-A.1.TA.1.j27",
+          "course": "101",
+          "origin_stop": "Staldenried, Z'Furrersch Hüs",
+          "origin_didok": "8571035",
+          "scheduled_departure": "2026-12-26T06:52:00+01:00",
+          "direction": "0",
+          "destination": "Staldenried, Räbwier",
+          "checked_at": "2026-12-26T06:45:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Staldenried%2C+Z%27Furrersch+H%C3%BCs&datetime=2026-12-26+06%3A49&limit=32",
+          "http_status": 200,
+          "sha256": "dc5910c5d0a0ddac8d2ee85415993ac862cff6a853e09fc3675f1be47ee30c2d",
+          "matching_course": [
+            {
+              "course_name": "000101",
+              "number": "517",
+              "category": "B",
+              "operator": "LSG",
+              "destination": "Staldenried, Räbwier",
+              "departure": "2026-12-26T06:52:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        }
+      ],
+      "current_color_status": "default"
+    },
+    "92-945-j27-1": {
+      "operator": "873",
+      "mode": "700",
+      "line": "945",
+      "previous_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
+      "board_observations": [
+        {
+          "route_id": "92-945-j27-1",
+          "trip_id": ".ojp-92-945.1.TA.21.j27",
+          "course": "94502",
+          "origin_stop": "Arbon, Bahnhof Ost",
+          "origin_didok": "8507329",
+          "scheduled_departure": "2026-12-26T08:36:00+01:00",
+          "direction": "0",
+          "destination": "Arbon, Bahnhof Ost",
+          "checked_at": "2026-12-26T08:29:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Arbon%2C+Bahnhof+Ost&datetime=2026-12-26+08%3A33&limit=32",
+          "http_status": 200,
+          "sha256": "1d46a049a765cb8a7e8dc9b562d6e52244226b9fd11d1681a9bbc9c97f60dff2",
+          "matching_course": [
+            {
+              "course_name": "094502",
+              "number": "945",
+              "category": "B",
+              "operator": "RBL",
+              "destination": "Arbon, Bahnhof Ost",
+              "departure": "2026-12-26T08:36:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        }
+      ],
+      "current_color_status": "estimated"
+    },
+    "92-43-j27-1": {
+      "operator": "3042",
+      "mode": "700",
+      "line": "43",
+      "previous_evidence": "docs/line-color-audits/2026-12-26-pizol-current-skibus-and-winter-source-controls.json",
+      "board_observations": [
+        {
+          "route_id": "92-43-j27-1",
+          "trip_id": ".ojp-92-43.1.TA.46.j27",
+          "course": "4303",
+          "origin_stop": "Molinis, Dorf",
+          "origin_didok": "8509555",
+          "scheduled_departure": "2026-12-26T08:30:00+01:00",
+          "direction": "0",
+          "destination": "St. Peter Fatschel, Hochwang",
+          "checked_at": "2026-12-26T08:23:00+01:00",
+          "source": "https://transport.opendata.ch/v1/stationboard?station=Molinis%2C+Dorf&datetime=2026-12-26+08%3A27&limit=32",
+          "http_status": 200,
+          "sha256": "0760229123491969db6efa9ad4969da9506673c92980f4d4aeef66a5886f8dae",
+          "matching_course": [
+            {
+              "course_name": "004303",
+              "number": "43",
+              "category": "B",
+              "operator": "SFT",
+              "destination": "St. Peter Fatschel, Hochwang",
+              "departure": "2026-12-26T08:30:00+0100",
+              "real_time_departure": null
+            }
+          ]
+        }
+      ],
+      "current_color_status": "estimated"
+    }
+  },
+  "standard_app_real_payload_checks": {
+    "checked_at": "2026-12-26T07:16:07.978Z",
+    "exact_real_stationboard_samples": 4,
+    "tested_ojp_constructed_references": 4,
+    "matches": {
+      "92-619-j27-1": {
+        "line": "619",
+        "status": "default",
+        "standard_exact_trip_id": ".ojp-92-619.1.TA.62.j27",
+        "simulated_ojp_line_ref": "ojp:92619:",
+        "catalogue_colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "92-517-A-j27-1": {
+        "line": "517",
+        "status": "default",
+        "standard_exact_trip_id": ".ojp-92-517-A.1.TA.1.j27",
+        "simulated_ojp_line_ref": "ojp:92517:A",
+        "catalogue_colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "92-435-A-j27-1": {
+        "line": "435",
+        "status": "estimated",
+        "standard_exact_trip_id": ".ojp-92-435-A.1.TA.231.j27",
+        "simulated_ojp_line_ref": "ojp:92435:A",
+        "catalogue_colors": [
+          "#42404B",
+          "#E3B16A"
+        ]
+      },
+      "92-481-j27-1": {
+        "line": "481",
+        "status": "estimated",
+        "standard_exact_trip_id": ".ojp-92-481.1.TA.144.j27",
+        "simulated_ojp_line_ref": "ojp:92481:",
+        "catalogue_colors": [
+          "#161A1B",
+          "#79954E"
+        ]
+      }
+    },
+    "mismatches": 0
+  },
+  "finding": "Die zeitnahen Auskünfte prüfen Kurs, Ziel und Betreiber vor der jeweiligen Abfahrt. Für ausgewählte Kurse wurde zusätzlich der tatsächliche Datensatz der Standard-App im Code des Prüfbranches verwendet. Die OJP-Prüfwerte wurden aus denselben amtlichen Routenreferenzen konstruiert. Prognosen und Identitätsdaten der Abfahrtstafel enthalten keine Hintergrund- oder Schriftfarbe.",
+  "read_only_atlas_v3_release_check": {
+    "public_sources": {
+      "checked_at": "2026-12-26T08:21:20+01:00",
+      "sources": {
+        "cookbook": {
+          "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+          "final_url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+          "sha256": "9726b2c43dc24c808ef662be6c03b105d3dc050018adbee88bac0578be255ed8",
+          "links": [],
+          "passages": [
+            "Das Schweizer Linienverzeichnis (Swiss Line Directory) heisst atlas (s. Anleitung). Hier werden die Liniennummern und Teilliniennummern mit einer schweizweit eindeutigen Nummer (Swiss Line ID – SLNID) geführt. Die Daten stützen sich auf die Konzessionierung der einzelnen Linien und enthalten die Schweizer Liniennummer vom BAV (CHLNR). Seit dem 17. März 2025 werden die Daten selbstständig durch die Transportunternehmen in atlas gepflegt.",
+            "Für unsere Datensätze auf opentransportdata.swiss bedeutet dies folgendes: Wir werden voraussichtlich ab Mitte Dezember 2026 einen Datensatz “Integration” und ab Mitte Januar 2027 den neuen Datensatz V3 (“Produktion”) anbieten, weiterhin als täglich aktualisierte CSV-Datei. Die bisherigen Datensätze V2 Linien und Teillinen werden wir ab 1. März 2027 nicht mehr aktualisieren und am 31. August 2027 ausser Betrieb nehmen.",
+            "Die Implementation der SLNID in die Kundeninformation (Fahrplandaten) ist aktuell in der Umsetzung und noch nicht vollständig abgeschlossen."
+          ]
+        },
+        "slnid-catalog": {
+          "url": "https://data.opentransportdata.swiss/de/dataset/?q=SLNID",
+          "final_url": "https://data.opentransportdata.swiss/de/dataset/?q=SLNID",
+          "sha256": "11a4f6257bc6f91fac9d1333fdaf6d26bda033aa000b0ec1c490de4d8458dd6c",
+          "links": [
+            [
+              "https://data.opentransportdata.swiss/de/dataset/?q=SLNID&organization=oevch",
+              "Geschäftsstelle SKI - 2"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/?q=SLNID&groups=mastermetadata",
+              "Stammdaten und Metadaten - 2"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/?q=SLNID&res_format=CSV",
+              "CSV - 2"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/?q=SLNID&keywords_de=linien",
+              "linien - 1"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/?q=SLNID&keywords_de=schweiz",
+              "schweiz - 1"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/?q=SLNID&keywords_de=slnid",
+              "slnid - 1"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/line-v2",
+              "Linien SLNID"
+            ],
+            [
+              "https://data.opentransportdata.swiss/de/dataset/subline-v2",
+              "Teillinien SLNID"
+            ]
+          ]
+        },
+        "integration-catalog": {
+          "url": "https://data.opentransportdata.swiss/de/dataset/?q=Linienverzeichnis+Integration",
+          "final_url": "https://data.opentransportdata.swiss/de/dataset/?q=Linienverzeichnis+Integration",
+          "sha256": "062e16a994b3593dd30043bf26d1d389a54435c5c7514a288335b247e8c94f4a",
+          "links": []
+        }
+      }
+    },
+    "finding": "Der öffentlich erreichbare Datenkatalog führt für SLNID weiterhin zwei V2-Exporte. Ein Integration- oder Produktions-CSV für V3 war über diese offiziellen Links am Prüfzeitpunkt nicht verfügbar."
+  },
+  "route_changes": {}
+}

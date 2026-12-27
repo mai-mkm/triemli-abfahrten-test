@@ -1,0 +1,1428 @@
+{
+  "checked_at": "2026-12-26T01:26:09+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 10391,
+  "active_review_time_seconds": null,
+  "review_baseline": "9920fdf3a5bbe3485c5733287e5e6ae644cda287",
+  "previous_review": "docs/line-color-audits/2026-12-26-greina-foreground-correction.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Amtliche vollständige Haltefolgen und Fahrzeugbeschriftungen abgleichen.",
+    "Frühere Betreiberpläne heranziehen und Darstellung der Linie von Kartenstrichen und Wagenlackierung unterscheiden."
+  ],
+  "summary": {
+    "initial_cases": 75,
+    "initial_variants": 76,
+    "variants_with_new_operator_evidence": 10,
+    "new_confirmed_color_cases": 0,
+    "new_estimates": 2,
+    "open_cases": 75,
+    "open_variants": 76,
+    "active_fallback_counts": {
+      "default": 29,
+      "estimated": 47
+    },
+    "weekly_confirmed": 273,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "before": {
+        "line": "585",
+        "status": "default"
+      },
+      "after": {
+        "line": "585",
+        "status": "estimated",
+        "colors": [
+          "#FBEA68",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.valsurses.ch/sites/valsurses/files/styles/hero_large/public/d7/content/mountainbiken-savognin-bike-wanderbus_2.jpg?h=c3635fa2&itok=syZGuIK4",
+        "document_sha256": "9f11e5caec6e3984139ab22bf01834386cd38cb48c178bc6b675579df1aff34d",
+        "operator": "637",
+        "mode": "700",
+        "line": "585",
+        "route_id": "92-585-A-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#FBEA68",
+            "crop": [
+              195,
+              378,
+              594,
+              564
+            ],
+            "image_size": [
+              1024,
+              688
+            ],
+            "samples": 3133
+          },
+          "ski_network_geometry_excluded": true,
+          "operator_branding": "Bike- & Wanderbus",
+          "verified_destination": "Parsonz, Radons",
+          "public_operator_timetable_edition": 2026,
+          "matched_gtfs_timetable_year": 2027
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.valsurses.ch/de/aktivitaeten/sommer/bike-wanderbus",
+            "status": 200,
+            "sha256": "5f4650eafab43ac77fe8eee8b068b04bd33b066ea377e9a8de4d789f0c582931"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/transport-ort",
+            "status": 200,
+            "sha256": "888c5793e352cd87e6077785720c4d867bcd7bdb751f4a4b3326b9a5e9551fc1"
+          },
+          {
+            "url": "https://www.valsurses.ch/de/touren/radons-tigia-parnoz-savognin",
+            "sha256": "ec8d623236c8779060adb149e8d10dcec7d73f3d08640e6e995915fd3b06abc2",
+            "passenger_information": [
+              "Oder man fährt donnerstags mit dem Wanderbus von Savognin nach Radons.",
+              "Radons erreichen Sie mit dem Bike- und Wanderbus oder mit dem Auto.",
+              "Mit dem Bus Radons gelangen Sie am Nachmittag zweimal von Tigignas nach Radons und zurück."
+            ]
+          }
+        ],
+        "method": "Der Tourismusbetreiber ordnet die durchgehende Fahrt Savognin–Radons dem Bike- und Wanderbus zu. Der eigens beschriebene Nachmittagsbus Tigignas–Radons hat einen anderen Fahrplan. Für die durchgehende Linie 585 ist der gelbe Streifen mit dunkler Beschriftung des Bike- und Wanderbusses ein Farbindiz. Eine eigene Linienplakette für 585 oder ein farbverbindlicher Saisonbeleg 2027 steht aus.",
+        "service_days": {
+          "first": "20270515",
+          "last": "20271017",
+          "active_days": 132
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-585-A.1.TA.4.j27",
+            "course": "1",
+            "departure": "2027-05-15T08:00:00+02:00",
+            "station": "Savognin, pendicularas/Bahnen",
+            "destination": "Parsonz, Radons",
+            "stops": [
+              "Savognin, pendicularas/Bahnen",
+              "Savognin, posta",
+              "Cunter, vischnanca",
+              "Riom, vischnanca",
+              "Parsonz, vischnanca",
+              "Parsonz, Tigignas",
+              "Parsonz, Radons"
+            ]
+          },
+          {
+            "trip": ".ojp-92-585-A.1.TA.7.j27",
+            "course": "2",
+            "departure": "2027-05-15T08:31:00+02:00",
+            "station": "Parsonz, Radons",
+            "destination": "Savognin, posta",
+            "stops": [
+              "Parsonz, Radons",
+              "Parsonz, Tigignas",
+              "Parsonz, vischnanca",
+              "Riom, vischnanca",
+              "Cunter, vischnanca",
+              "Savognin, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "before": {
+        "line": "580",
+        "status": "estimated",
+        "colors": [
+          "#C52829",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "580",
+        "status": "estimated",
+        "colors": [
+          "#F3E3C2",
+          "#433B32"
+        ]
+      },
+      "previous_effective_colors": [
+        "#C52829",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.riffelalp.com/about/arrival-and-departure/",
+        "document_sha256": "a36ee1dafe45f657412d0b330afac1edd6add949e4d00158c9f9d091d2110c10",
+        "operator": "7005",
+        "mode": "900",
+        "line": "580",
+        "route_id": "91-580-j27-1",
+        "placement": {
+          "visible_service": "Riffelalp Tram",
+          "photo_region_pixels": [
+            132,
+            184,
+            178,
+            216
+          ],
+          "observed_red_pixels": 1015,
+          "median_vehicle_red": "#C52829",
+          "gold_trim_sample": "#E6B487",
+          "selected_text_contrast_with_white": 5.66
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.riffelalp.com/media/m2qir1hz/riffelalp-resort-arrival-departure-en.pdf",
+            "requested": "https://www.riffelalp.com/media/m2qir1hz/riffelalp-resort-arrival-departure-en.pdf",
+            "status": 200,
+            "sha256": "fe8c98d41b8b0c3f8ed491f728b4aca33f1ba6386afa5362b7b40de7c2a628d6"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Riffelalptram_3_2021-08-21.jpg",
+            "requested": "https://commons.wikimedia.org/wiki/File:Riffelalptram_3_2021-08-21.jpg",
+            "status": 200,
+            "sha256": "a33e61985afc9f9c6d31fc51687665ce3c30b220aeb000112db085c4246afb50"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riffelalptram_3_2021-08-21.jpg/330px-Riffelalptram_3_2021-08-21.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "requested": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riffelalptram_3_2021-08-21.jpg/330px-Riffelalptram_3_2021-08-21.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "status": 200,
+            "sha256": "0363b624f7439b771d36f9247b11dc4fc76814c3500ddcec41be1b07646ac319"
+          }
+        ],
+        "method": "Die offizielle Anreisebeschreibung nennt das Riffelalp-Tram zwischen Station und Hotel. Ihre Karte zeichnet dort die roten Tramwagen ein. Ein eindeutig zugeordnetes Fahrzeugfoto bestätigt die rote Gestaltung. Rot mit kontrastreicher weisser Schrift bleibt eine App-Schätzung, weil das Farbfoto keine Nummernplakette 580 zeigt.",
+        "service_days": {
+          "first": "20270620",
+          "last": "20270925",
+          "active_days": 98
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-580.1.TA.1.j27",
+            "course": "58001",
+            "departure": "2027-06-20T11:20:00+02:00",
+            "station": "Riffelalp, Hotel",
+            "destination": "Riffelalp, Station",
+            "stops": [
+              "Riffelalp, Hotel",
+              "Riffelalp, Station"
+            ]
+          },
+          {
+            "trip": ".ojp-91-580.1.TA.20.j27",
+            "course": "58002",
+            "departure": "2027-06-20T11:34:00+02:00",
+            "station": "Riffelalp, Station",
+            "destination": "Riffelalp, Hotel",
+            "stops": [
+              "Riffelalp, Station",
+              "Riffelalp, Hotel"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://www.riffelalp.com/about/arrival-and-departure/",
+        "document_sha256": "a36ee1dafe45f657412d0b330afac1edd6add949e4d00158c9f9d091d2110c10",
+        "operator": "7005",
+        "mode": "900",
+        "line": "580",
+        "route_id": "91-580-j27-1",
+        "placement": {
+          "visible_service": "Riffelalp Tram",
+          "photo_region_pixels": [
+            132,
+            184,
+            178,
+            216
+          ],
+          "observed_red_pixels": 1015,
+          "median_vehicle_red": "#C52829",
+          "gold_trim_sample": "#E6B487",
+          "selected_text_contrast_with_white": 5.66
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.riffelalp.com/media/m2qir1hz/riffelalp-resort-arrival-departure-en.pdf",
+            "requested": "https://www.riffelalp.com/media/m2qir1hz/riffelalp-resort-arrival-departure-en.pdf",
+            "status": 200,
+            "sha256": "fe8c98d41b8b0c3f8ed491f728b4aca33f1ba6386afa5362b7b40de7c2a628d6"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Riffelalptram_3_2021-08-21.jpg",
+            "requested": "https://commons.wikimedia.org/wiki/File:Riffelalptram_3_2021-08-21.jpg",
+            "status": 200,
+            "sha256": "a33e61985afc9f9c6d31fc51687665ce3c30b220aeb000112db085c4246afb50"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riffelalptram_3_2021-08-21.jpg/330px-Riffelalptram_3_2021-08-21.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "requested": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Riffelalptram_3_2021-08-21.jpg/330px-Riffelalptram_3_2021-08-21.jpg?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "status": 200,
+            "sha256": "0363b624f7439b771d36f9247b11dc4fc76814c3500ddcec41be1b07646ac319"
+          }
+        ],
+        "method": "Die offizielle Anreisebeschreibung nennt das Riffelalp-Tram zwischen Station und Hotel. Ihre Karte zeichnet dort die roten Tramwagen ein. Ein eindeutig zugeordnetes Fahrzeugfoto bestätigt die rote Gestaltung. Rot mit kontrastreicher weisser Schrift bleibt eine App-Schätzung, weil das Farbfoto keine Nummernplakette 580 zeigt.",
+        "service_days": {
+          "first": "20270620",
+          "last": "20270925",
+          "active_days": 98
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-580.1.TA.1.j27",
+            "course": "58001",
+            "departure": "2027-06-20T11:20:00+02:00",
+            "station": "Riffelalp, Hotel",
+            "destination": "Riffelalp, Station",
+            "stops": [
+              "Riffelalp, Hotel",
+              "Riffelalp, Station"
+            ]
+          },
+          {
+            "trip": ".ojp-91-580.1.TA.20.j27",
+            "course": "58002",
+            "departure": "2027-06-20T11:34:00+02:00",
+            "station": "Riffelalp, Station",
+            "destination": "Riffelalp, Hotel",
+            "stops": [
+              "Riffelalp, Station",
+              "Riffelalp, Hotel"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "estimated_named_service_printed_vehicle_badge",
+        "url": "https://www.riffelalp.com/media/khadckns/outdoor_106.jpg?width=2000&height=1125&quality=80&v=1dd17bf93a15880",
+        "document_sha256": "79f3152b04f297737734c18777f2b8239beeefcd1eba5b9134d6a8fc0f7c8ca9",
+        "operator": "7005",
+        "mode": "900",
+        "line": "580",
+        "route_id": "91-580-j27-1",
+        "placement": {
+          "printed_vehicle_badge": "RIFFELALP 2222m",
+          "image_size": [
+            2000,
+            1125
+          ],
+          "crop": [
+            684,
+            492,
+            985,
+            580
+          ],
+          "surface_samples": [
+            "#F4E5C5",
+            "#F2E1BF"
+          ],
+          "representative_letters": "#433B32",
+          "carriage_livery_separate": true
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.riffelalp.com/de/entdecken/die-riffelalp-tram/",
+            "role": "Die Betreiberseite zeigt das beschriftete Schild am Tram."
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/12.580.pdf",
+            "sha256": "49a3f1bdee3e165a3efe2025558f0cd7891cb5cbebd287b93abf8dfd2b6704ce",
+            "role": "Amtliches Fahrplanfeld 12.580 für 2027."
+          }
+        ],
+        "method": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu.",
+        "service_days": {
+          "first": "20270620",
+          "last": "20270925",
+          "active_days": 98
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-580.1.TA.1.j27",
+            "course": "58001",
+            "departure": "2027-06-20T11:20:00+02:00",
+            "station": "Riffelalp, Hotel",
+            "destination": "Riffelalp, Station",
+            "stops": [
+              "Riffelalp, Hotel",
+              "Riffelalp, Station"
+            ]
+          },
+          {
+            "trip": ".ojp-91-580.1.TA.20.j27",
+            "course": "58002",
+            "departure": "2027-06-20T11:34:00+02:00",
+            "station": "Riffelalp, Station",
+            "destination": "Riffelalp, Hotel",
+            "stops": [
+              "Riffelalp, Station",
+              "Riffelalp, Hotel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Tourismusbetreiber ordnet die durchgehende Fahrt Savognin–Radons dem Bike- und Wanderbus zu. Der eigens beschriebene Nachmittagsbus Tigignas–Radons hat einen anderen Fahrplan. Für die durchgehende Linie 585 ist der gelbe Streifen mit dunkler Beschriftung des Bike- und Wanderbusses ein Farbindiz. Eine eigene Linienplakette für 585 oder ein farbverbindlicher Saisonbeleg 2027 steht aus."
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://blonay-chamby.ch/wp-content/uploads/2026/10/Horaire-BC-LaDer-2026-03_A3.pdf",
+          "sha256": "db5e8aac11496cc5402cb135b1ed832c07e67a172b9b042fee316d0b77796ddf",
+          "finding": "Die eigenständige Betreiberpublikation wurde gerendert geprüft. Sie enthält keinen farbig gestalteten Liniennamen und keine zugeordnete Nummernplakette."
+        }
+      ],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu."
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://sufers.ch/wp-content/uploads/2019/08/20190603_Flyer_Wanderbus.pdf",
+          "sha256": "46dc18d199825b1c0beeb18caefd4ef5ed8e69ef4a95852a0e2384847894911a",
+          "finding": "Der Gemeinde-Flyer von 2019 benennt beide heutigen Buskorridore und zeigt die Verbindung auf der Karte. Dort ist die blaue Strecke geometrisch dargestellt. Die Karte versieht die heutigen Liniennummern 553 und 557 mit keiner farbigen Plakette. Die bestehende Schätzung bleibt erhalten."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://sufers.ch/wp-content/uploads/2019/08/20190603_Flyer_Wanderbus.pdf",
+          "sha256": "46dc18d199825b1c0beeb18caefd4ef5ed8e69ef4a95852a0e2384847894911a",
+          "finding": "Der Gemeinde-Flyer von 2019 benennt beide heutigen Buskorridore und zeigt die Verbindung auf der Karte. Dort ist die blaue Strecke geometrisch dargestellt. Die Karte versieht die heutigen Liniennummern 553 und 557 mit keiner farbigen Plakette. Die bestehende Schätzung bleibt erhalten."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://web.archive.org/web/20260713154828/https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus/nachttaxi.html/2785",
+          "sha256": "0f97fe4c64f39f6f61b77488072160ebb2c2176f22ea5d8a987f5c5e3c001998",
+          "linked_document_attempts": [
+            {
+              "url": "https://www.frauenfeld.ch/public/upload/assets/46985/Nachttaxi.pdf?fp=1",
+              "error": "HTTP Error 503: Service Unavailable"
+            },
+            {
+              "url": "https://web.archive.org/web/20260713154828id_/https://www.frauenfeld.ch/public/upload/assets/46985/Nachttaxi.pdf?fp=1",
+              "error": "HTTP Error 404: Not Found"
+            }
+          ],
+          "finding": "Die frühere offizielle Stadtseite benennt das Angebot StadtBUS Nachttaxi. Der dort verlinkte Originalflyer war weder direkt noch im geprüften Archivabruf lesbar. Kein Farbwert hergeleitet."
+        }
+      ],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://assets.contenthub.dev/s54wddymsrke/eafcf358dcc38e416ed7dc9678790a8c/DFB-Fahrplan_Preise-2027-V1026.pdf",
+          "sha256": "eafcf358dcc38e416ed7dc9678790a8c9fef5c5e4b45376b5ef292f6333d1a52",
+          "finding": "Die eigenständige Betreiberpublikation wurde gerendert geprüft. Sie enthält keinen farbig gestalteten Liniennamen und keine zugeordnete Nummernplakette."
+        }
+      ],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+          "archive_bytes": 48918597,
+          "relevant_member_crc32": {
+            "routes.txt": "b2208900",
+            "trips.txt": "529ad13a",
+            "stops.txt": "0608d356",
+            "stop_times.txt": "4eeb5789"
+          },
+          "exact_stop_pattern_matches": [
+            {
+              "historical_route": {
+                "route_id": "33-435-P-j27-1",
+                "agency_id": "",
+                "route_short_name": "E",
+                "route_long_name": "",
+                "route_type": "3",
+                "route_color": "",
+                "route_text_color": ""
+              },
+              "same_full_stops_in_order_count": 2,
+              "full_pattern_equality": true,
+              "current_pattern_count": 2,
+              "zvv_legacy_pattern_count": 2,
+              "shared_sequences": [
+                [
+                  "Bahnhof",
+                  "Effretikon, Oberkempttal"
+                ],
+                [
+                  "Effretikon, Oberkempttal",
+                  "Bahnhof"
+                ]
+              ]
+            }
+          ],
+          "finding": "Bei den Zürcher Varianten mit identischer vollständiger Haltefolge sind Hintergrund und Schriftfarbe beide leer."
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+          "archive_bytes": 48918597,
+          "relevant_member_crc32": {
+            "routes.txt": "b2208900",
+            "trips.txt": "529ad13a",
+            "stops.txt": "0608d356",
+            "stop_times.txt": "4eeb5789"
+          },
+          "exact_stop_pattern_matches": [
+            {
+              "historical_route": {
+                "route_id": "51-138-P-j27-1",
+                "agency_id": "",
+                "route_short_name": "E",
+                "route_long_name": "",
+                "route_type": "3",
+                "route_color": "",
+                "route_text_color": ""
+              },
+              "same_full_stops_in_order_count": 2,
+              "full_pattern_equality": false,
+              "current_pattern_count": 3,
+              "zvv_legacy_pattern_count": 2,
+              "shared_sequences": [
+                [
+                  "Bahnhof",
+                  "Horgen, untere Mühle",
+                  "Horgen, Wannenthal",
+                  "Horgen, Teufenbach",
+                  "Horgen, Glärnischhof",
+                  "Horgen, Käpfnach",
+                  "Horgen, Risi/Dow",
+                  "Wädenswil, Neubühl",
+                  "Wädenswil, Hintere Rüti Ost"
+                ],
+                [
+                  "Hirzel, Spitzen",
+                  "Hirzel, Wässeri",
+                  "Hirzel, Kirche",
+                  "Hirzel, Wolfisbühl",
+                  "Strickler",
+                  "Hirzel, Neuhaus",
+                  "Widenbach",
+                  "Horgenberg, Vorderklausen",
+                  "Horgenberg, Hinterklausen",
+                  "Horgenberg, Wührenbach",
+                  "Moorschwand",
+                  "Fischenrüti",
+                  "Horgen, Ebnetstrasse",
+                  "Bergli",
+                  "Stocker",
+                  "Horgen, Altes Gemeindehaus",
+                  "Bahnhof"
+                ]
+              ]
+            },
+            {
+              "historical_route": {
+                "route_id": "51-420-P-j27-1",
+                "agency_id": "",
+                "route_short_name": "E",
+                "route_long_name": "",
+                "route_type": "3",
+                "route_color": "",
+                "route_text_color": ""
+              },
+              "same_full_stops_in_order_count": 1,
+              "full_pattern_equality": false,
+              "current_pattern_count": 3,
+              "zvv_legacy_pattern_count": 1,
+              "shared_sequences": [
+                [
+                  "Hirzel, Spitzen",
+                  "Hirzel, Wässeri",
+                  "Hirzel, Kirche",
+                  "Hirzel, Wolfisbühl",
+                  "Strickler",
+                  "Hirzel, Neuhaus",
+                  "Widenbach",
+                  "Horgenberg, Vorderklausen",
+                  "Horgenberg, Hinterklausen",
+                  "Horgenberg, Wührenbach",
+                  "Moorschwand",
+                  "Fischenrüti",
+                  "Horgen, Ebnetstrasse",
+                  "Horgen, Heubach"
+                ]
+              ]
+            }
+          ],
+          "finding": "Bei den Zürcher Varianten mit identischer vollständiger Haltefolge sind Hintergrund und Schriftfarbe beide leer."
+        }
+      ],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs/download/2027_google_transit.zip",
+          "archive_bytes": 48918597,
+          "relevant_member_crc32": {
+            "routes.txt": "b2208900",
+            "trips.txt": "529ad13a",
+            "stops.txt": "0608d356",
+            "stop_times.txt": "4eeb5789"
+          },
+          "exact_stop_pattern_matches": [
+            {
+              "historical_route": {
+                "route_id": "61-688-P-j27-1",
+                "agency_id": "",
+                "route_short_name": "EV9",
+                "route_long_name": "",
+                "route_type": "3",
+                "route_color": "",
+                "route_text_color": ""
+              },
+              "same_full_stops_in_order_count": 6,
+              "full_pattern_equality": false,
+              "current_pattern_count": 7,
+              "zvv_legacy_pattern_count": 6,
+              "shared_sequences": [
+                [
+                  "Bahnhof",
+                  "Embrach-Rorbas, Bahnhof",
+                  "Bahnhof",
+                  "Winterthur, Bahnhof Wülflingen",
+                  "Winterthur, Gaswerk",
+                  "Hauptbahnhof"
+                ],
+                [
+                  "Hauptbahnhof",
+                  "Winterthur, Gaswerk",
+                  "Winterthur, Bahnhof Wülflingen"
+                ],
+                [
+                  "Hauptbahnhof",
+                  "Winterthur, Gaswerk",
+                  "Winterthur, Bahnhof Wülflingen",
+                  "Bahnhof"
+                ],
+                [
+                  "Hauptbahnhof",
+                  "Winterthur, Gaswerk",
+                  "Winterthur, Bahnhof Wülflingen",
+                  "Bahnhof",
+                  "Embrach-Rorbas, Bahnhof",
+                  "Bahnhof"
+                ],
+                [
+                  "Bahnhof",
+                  "Winterthur, Bahnhof Wülflingen",
+                  "Winterthur, Gaswerk",
+                  "Hauptbahnhof"
+                ],
+                [
+                  "Winterthur, Bahnhof Wülflingen",
+                  "Winterthur, Gaswerk",
+                  "Hauptbahnhof"
+                ]
+              ]
+            }
+          ],
+          "finding": "Bei den Zürcher Varianten mit identischer vollständiger Haltefolge sind Hintergrund und Schriftfarbe beide leer."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "current_zvv_crc32": {
+      "routes.txt": "b2208900",
+      "trips.txt": "529ad13a",
+      "stops.txt": "0608d356",
+      "stop_times.txt": "4eeb5789"
+    },
+    "matched_zvv_rows": 18,
+    "distinct_full_zvv_patterns": {
+      "92-E-C-j27-1": 1,
+      "92-E-K-j27-1": 2,
+      "92-EV9-B-j27-1": 1
+    }
+  },
+  "coverage_scope": "Abgleich der vollständigen Haltefolgen der nationalen und Zürcher GTFS-Daten, älterer Betreiberpläne und sichtbarer Angebotsschilder.",
+  "following_pass": [
+    "Veröffentlichte Feiertagsfahrpläne der Betreiber gegen Fahrten und Darstellungen prüfen.",
+    "Bei den verbleibenden Saisonlinien aktuelle Anzeige, Altflyer und fotografisch belegte Angebotsschilder abgleichen."
+  ],
+  "validation": {
+    "npm_test": "8/8",
+    "npm_run_check": "passed",
+    "git_diff_check": "passed",
+    "rollback_and_policy_checks": "passed",
+    "runtime_lookups_each_app": 4734,
+    "runtime_mismatches": 0,
+    "catalog_and_evidence_match_byte_for_byte": true
+  }
+}

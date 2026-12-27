@@ -1,0 +1,1253 @@
+{
+  "checked_at": "2026-12-26T02:45:37+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 15159,
+  "active_review_time_seconds": null,
+  "review_baseline": "2976e4d3bb1802abb8b5803a107b82d9ad081b3e",
+  "previous_review": "docs/line-color-audits/2026-12-26-numbered-regional-plaques-and-lunabus.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 57,
+    "initial_variants": 58,
+    "variants_with_new_operator_evidence": 6,
+    "new_confirmed_color_cases": 1,
+    "closed_queue_records": 1,
+    "new_estimates": 1,
+    "open_cases": 56,
+    "open_variants": 57,
+    "active_fallback_counts": {
+      "estimated": 43,
+      "default": 14
+    },
+    "weekly_confirmed": 291,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "routes": [
+        "92-NT-A-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "before": {
+        "line": "NT",
+        "status": "default"
+      },
+      "after": {
+        "line": "NT",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#231F20"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_named_night_service_timetable_plaque",
+        "url": "https://ilg-taxi.ch/media/files/Nachttaxi-01.pdf",
+        "document_sha256": "e4813b7651f0540b9daca2ab5141bb86325537fa3352b5c4acc4bc4040c03ff3",
+        "operator": "797",
+        "mode": "700",
+        "line": "NT",
+        "route_id": "92-NT-A-j27-1",
+        "placement": {
+          "page": 1,
+          "text": "NachtTaxi",
+          "heading_box_points": [
+            106.31999969482422,
+            22.50985336303711,
+            171.57864379882812,
+            36.48985290527344
+          ],
+          "declared_text": "#231F20",
+          "rendered_background": "#FFFFFF",
+          "weekday_band_colors_role": "Blaue, gelbe und orange Bänder bezeichnen Wochentage.",
+          "header_sponsor_role": "Die rote StadtBUS-Wortmarke steht rechts vom Angebotsnamen.",
+          "national_timetable_start": {
+            "route_id": "92-NT-A-j27-1",
+            "agency_id": "797",
+            "route_short_name": "NT",
+            "route_long_name": "",
+            "route_desc": "B",
+            "route_type": "700"
+          },
+          "published_apparent_additional_service_dates": "Konkrete Festtagsdaten des älteren Blatts dienen ausschliesslich der historischen Einordnung.",
+          "matched_current_route_examples": [
+            {
+              "service_time": "22:20:00",
+              "courses": [
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.125.j27",
+                  "course": "52001",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Marktplatz",
+                  "scheduled_stop_count": 22
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.14.j27",
+                  "course": "51001",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Langfeldkreisel",
+                  "scheduled_stop_count": 20
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.141.j27",
+                  "course": "52001",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Marktplatz",
+                  "scheduled_stop_count": 22
+                }
+              ]
+            },
+            {
+              "service_time": "22:50:00",
+              "courses": [
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.10.j27",
+                  "course": "51003",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Langfeldkreisel",
+                  "scheduled_stop_count": 20
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.103.j27",
+                  "course": "53003",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Gerlikon, Dorf",
+                  "scheduled_stop_count": 31
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.113.j27",
+                  "course": "52003",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Marktplatz",
+                  "scheduled_stop_count": 22
+                }
+              ]
+            },
+            {
+              "service_time": "23:50:00",
+              "courses": [
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.104.j27",
+                  "course": "53007",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Gerlikon, Dorf",
+                  "scheduled_stop_count": 31
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.105.j27",
+                  "course": "53007",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Gerlikon, Dorf",
+                  "scheduled_stop_count": 31
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.127.j27",
+                  "course": "52007",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Marktplatz",
+                  "scheduled_stop_count": 22
+                }
+              ]
+            },
+            {
+              "service_time": "24:50:00",
+              "courses": [
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.106.j27",
+                  "course": "53031",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Gerlikon, Dorf",
+                  "scheduled_stop_count": 31
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.107.j27",
+                  "course": "53031",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Gerlikon, Dorf",
+                  "scheduled_stop_count": 31
+                },
+                {
+                  "trip": ".ojp-92-NT-A.1.TA.11.j27",
+                  "course": "51011",
+                  "from": "Frauenfeld, Bahnhof",
+                  "destination": "Frauenfeld, Langfeldkreisel",
+                  "scheduled_stop_count": 20
+                }
+              ]
+            }
+          ],
+          "matched_current_endpoints": {
+            "Frauenfeld, Langfeldkreisel": 55,
+            "Gerlikon, Dorf": 55,
+            "Frauenfeld, Marktplatz": 55
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://ilg-taxi.ch/nachttaxi.html",
+            "sha256": "655edf3bf9aae599306e2b4de092ab3a7dffe51daac6438d6e1fb3ff0610ca46",
+            "role": "Die beauftragte Firma beschreibt das seit 1998 für die Stadt betriebene Angebot, mit Bahnhof und halbstündlichen Fahrten."
+          },
+          {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+            "release_date": "20261219",
+            "role": "Die NachtTaxikennung NT, derselbe Bahnhof und die Zielgebiete Frauenfeld sowie Gerlikon sind im amtlichen Fahrplan erfasst."
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Frauenfeld%2C+Bahnhof&datetime=2026-12-26+22%3A17&limit=60",
+            "sha256": "c063f17c2c769d3eb3699e006123a452e7e664bad15164b869eb1e97d8248389",
+            "available_rows": 61,
+            "matching_trips": 12
+          }
+        ],
+        "method": "Die ausführende Firma Ilg veröffentlicht die Fahrtinformation des StadtBUS-NachtTaxis mit einer weiss hinterlegten und schwarzgrau beschrifteten Namenstafel. Die aktuelle Leistungsbeschreibung nennt den Bahnhof und die Fahrten im Halbstundentakt bis 23.50 bzw. 00.50 Uhr. Nationaler Fahrplan und Tafel stimmen in den Abfahrtsminuten, dem Bahnhof und den bedienten Gebieten Frauenfeld und Gerlikon überein. Für Feiertagszeiten ist ausschliesslich der aktuelle Fahrplan massgebend.",
+        "service_days": {
+          "first": "20261213",
+          "last": "20271211",
+          "active_days": 364
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-NT-A.1.TA.123.j27",
+            "course": "52033",
+            "departure": "2026-12-25T20:50:00+01:00",
+            "station": "Frauenfeld, Bahnhof",
+            "destination": "Frauenfeld, Marktplatz",
+            "stops": [
+              "Frauenfeld, Bahnhof",
+              "Frauenfeld, Marktplatz"
+            ]
+          },
+          {
+            "trip": ".ojp-92-NT-A.1.TA.33.j27",
+            "course": "51025",
+            "departure": "2026-12-25T20:50:00+01:00",
+            "station": "Frauenfeld, Bahnhof",
+            "destination": "Frauenfeld, Langfeldkreisel",
+            "stops": [
+              "Frauenfeld, Bahnhof",
+              "Frauenfeld, Langfeldkreisel"
+            ]
+          }
+        ]
+      }
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "before": {
+        "line": "B",
+        "status": "estimated",
+        "colors": [
+          "#CD9527",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "B",
+        "status": "estimated",
+        "colors": [
+          "#EC174A",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#CD9527",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://dvzo.ch/wp-content/uploads/2025/01/IMG_4262-1024x683.jpg",
+        "document_sha256": "5bd0811ec0a254477bf907c4d9955ee9a7124850f56cd4b938e13335845dbcf2",
+        "operator": "908",
+        "mode": "700",
+        "line": "B",
+        "route_id": "92-93-Y-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#CD9527",
+            "crop": [
+              369,
+              376,
+              717,
+              560
+            ],
+            "image_size": [
+              1024,
+              683
+            ],
+            "samples": 14467
+          },
+          "service_name": "Wanderexpress / Oldtimer-Postauto",
+          "operator_times": {
+            "Bauma Bahnhof": "09:30",
+            "Mühlrüti Hulftegg": "09:55"
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://dvzo.ch/wanderexpress/",
+            "status": 200,
+            "sha256": "74299df84f38e05823550741e2eefb42e2477989c09b7f3b44e1b7ed351f4aa9"
+          },
+          {
+            "url": "https://dvzo.ch/rundfahrten/",
+            "status": 200,
+            "sha256": "d39458a39b83b92c020d26ceffbfc88e1472aac1c40fb7a2ee288baac0b38359"
+          },
+          {
+            "url": "https://dvzo.ch/wp-content/uploads/2024/11/IMG_4138-1024x683.jpg",
+            "status": 200,
+            "sha256": "b1b6653aef25bceb4928ab52e990583fbfbd1ccf72fd40908423db5829059892"
+          }
+        ],
+        "method": "Der DVZO nennt Fahrplan und Halte der konkreten Kurse Bauma–Hulftegg im Jahr 2027. Das beschriftete Bild des Wanderexpress und das zweite Bild auf der Rundfahrtseite zeigen dieselbe gelbe Fahrzeugdarstellung. Die App übernimmt Gelb und Schwarz als Schätzung für den eigenständigen DVZO-Bus.",
+        "service_days": {
+          "first": "20270502",
+          "last": "20271031",
+          "active_days": 15
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-93-Y.1.TA.9.j27",
+            "course": "1",
+            "departure": "2027-05-02T09:30:00+02:00",
+            "station": "Bauma, Bahnhof",
+            "destination": "Mühlrüti, Hulftegg",
+            "stops": [
+              "Bauma, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Steg im Tösstal, Bahnhof",
+              "Steg im Tösstal, Chlital",
+              "Mühlrüti, Hulftegg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-93-Y.1.TA.6.j27",
+            "course": "2",
+            "departure": "2027-05-02T09:55:00+02:00",
+            "station": "Mühlrüti, Hulftegg",
+            "destination": "Bauma, Bahnhof",
+            "stops": [
+              "Mühlrüti, Hulftegg",
+              "Steg im Tösstal, Chlital",
+              "Steg im Tösstal, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Bauma, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "before_estimate": {
+        "type": "estimated_named_service_vehicle_graphics",
+        "url": "https://dvzo.ch/wp-content/uploads/2025/01/IMG_4262-1024x683.jpg",
+        "document_sha256": "5bd0811ec0a254477bf907c4d9955ee9a7124850f56cd4b938e13335845dbcf2",
+        "operator": "908",
+        "mode": "700",
+        "line": "B",
+        "route_id": "92-93-Y-j27-1",
+        "placement": {
+          "vehicle_sample": {
+            "hex": "#CD9527",
+            "crop": [
+              369,
+              376,
+              717,
+              560
+            ],
+            "image_size": [
+              1024,
+              683
+            ],
+            "samples": 14467
+          },
+          "service_name": "Wanderexpress / Oldtimer-Postauto",
+          "operator_times": {
+            "Bauma Bahnhof": "09:30",
+            "Mühlrüti Hulftegg": "09:55"
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://dvzo.ch/wanderexpress/",
+            "status": 200,
+            "sha256": "74299df84f38e05823550741e2eefb42e2477989c09b7f3b44e1b7ed351f4aa9"
+          },
+          {
+            "url": "https://dvzo.ch/rundfahrten/",
+            "status": 200,
+            "sha256": "d39458a39b83b92c020d26ceffbfc88e1472aac1c40fb7a2ee288baac0b38359"
+          },
+          {
+            "url": "https://dvzo.ch/wp-content/uploads/2024/11/IMG_4138-1024x683.jpg",
+            "status": 200,
+            "sha256": "b1b6653aef25bceb4928ab52e990583fbfbd1ccf72fd40908423db5829059892"
+          }
+        ],
+        "method": "Der DVZO nennt Fahrplan und Halte der konkreten Kurse Bauma–Hulftegg im Jahr 2027. Das beschriftete Bild des Wanderexpress und das zweite Bild auf der Rundfahrtseite zeigen dieselbe gelbe Fahrzeugdarstellung. Die App übernimmt Gelb und Schwarz als Schätzung für den eigenständigen DVZO-Bus.",
+        "service_days": {
+          "first": "20270502",
+          "last": "20271031",
+          "active_days": 15
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-93-Y.1.TA.9.j27",
+            "course": "1",
+            "departure": "2027-05-02T09:30:00+02:00",
+            "station": "Bauma, Bahnhof",
+            "destination": "Mühlrüti, Hulftegg",
+            "stops": [
+              "Bauma, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Steg im Tösstal, Bahnhof",
+              "Steg im Tösstal, Chlital",
+              "Mühlrüti, Hulftegg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-93-Y.1.TA.6.j27",
+            "course": "2",
+            "departure": "2027-05-02T09:55:00+02:00",
+            "station": "Mühlrüti, Hulftegg",
+            "destination": "Bauma, Bahnhof",
+            "stops": [
+              "Mühlrüti, Hulftegg",
+              "Steg im Tösstal, Chlital",
+              "Steg im Tösstal, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Bauma, Bahnhof"
+            ]
+          }
+        ]
+      },
+      "after_evidence": {
+        "type": "estimated_from_identified_historical_passenger_service_badge",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Zueri_Oberland/DVZO-Fahrplanflyer-2021-DIGITAL_.pdf",
+        "document_sha256": "5a1b353b573e5adcc38af279f5e2129da37d06201689f0736e23229455c1cf36",
+        "operator": "908",
+        "mode": "700",
+        "line": "B",
+        "route_id": "92-93-Y-j27-1",
+        "placement": {
+          "page": 1,
+          "public_label": "AB MAI OLDTIMERBUS",
+          "historic_season": 2021,
+          "badge": {
+            "text": "OLDTIMERBUS",
+            "text_rect": [
+              212.47030639648438,
+              380.46630859375,
+              281.4952087402344,
+              404.7388916015625
+            ],
+            "fills": [
+              {
+                "rect": [
+                  208.15789794921875,
+                  343.70098876953125,
+                  289.60589599609375,
+                  424.7720031738281
+                ],
+                "background": "#EC174A"
+              }
+            ]
+          },
+          "separate_vehicle_livery": "Postautogelb mit rotem Streifen auf dem fotografierten Fahrzeug.",
+          "current_line_corridor": "Bauma – Mühlrüti, Hulftegg",
+          "current_departures_per_official_field": [
+            "09:30",
+            "10:20",
+            "11:20",
+            "12:15",
+            "14:15",
+            "15:15"
+          ]
+        },
+        "confirming_sources": [
+          {
+            "url": "https://dvzo.ch/rundfahrten/",
+            "sha256": "d39458a39b83b92c020d26ceffbfc88e1472aac1c40fb7a2ee288baac0b38359"
+          },
+          {
+            "url": "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/entdecken-und-erleben/dampfbahnfahrt-bauma-baeretswil-hinwil.html",
+            "sha256": "78197b9fcb606f3c56cd23ae95a48d5314eb901c7dc5d5458768d8b4d8d0e0a0"
+          },
+          {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/70.877.pdf",
+            "sha256": "a517e01d611437236dc4ebad1d5d94f249854ba699cf07ef0f77b1c6a1fc1dce"
+          }
+        ],
+        "method": "Das amtliche Feld 70.877 und das aktuelle Angebot des DVZO belegen den Oldtimerbus Bauma–Hulftegg. Auf der älteren Fahrgastbroschüre findet sich für den Oldtimerbus ein eigener roter Hinweis mit weisser Schrift. Er ist von der gelben Fahrzeuglackierung und vom blauen Titel für das Gesamtangebot getrennt. Für die Saison 2027 bleibt das historische Farbpaar eine Schätzung.",
+        "service_days": {
+          "first": "20270502",
+          "last": "20271031",
+          "active_days": 15
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-93-Y.1.TA.9.j27",
+            "course": "1",
+            "departure": "2027-05-02T09:30:00+02:00",
+            "station": "Bauma, Bahnhof",
+            "destination": "Mühlrüti, Hulftegg",
+            "stops": [
+              "Bauma, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Steg im Tösstal, Bahnhof",
+              "Steg im Tösstal, Chlital",
+              "Mühlrüti, Hulftegg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-93-Y.1.TA.6.j27",
+            "course": "2",
+            "departure": "2027-05-02T09:55:00+02:00",
+            "station": "Mühlrüti, Hulftegg",
+            "destination": "Bauma, Bahnhof",
+            "stops": [
+              "Mühlrüti, Hulftegg",
+              "Steg im Tösstal, Chlital",
+              "Steg im Tösstal, Bahnhof",
+              "Bauma, Lipperschwändi",
+              "Bauma, Bahnhof"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Gallenkappel%2C+Schule&datetime=2027-01-05+11%3A30&limit=60",
+            "sha256": "be59ded26e4e39ec0ee774c4fecaf651da6ed81cbc0f2176f8415f2d2cf51f2f",
+            "available_rows": 9,
+            "matching_trips": 9
+          },
+          "finding": "Die öffentliche Abfahrtstafel zeigt die Linie 624 mit konkreten Kursnummern und der Betreiberkennung BBO ab St. Gallenkappel, Schule nach Walde sowie Oberricken. Die Antwort bestätigt die Zuordnung, enthält aber kein Farbpaar."
+        }
+      ],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [
+        {
+          "documents": [
+            {
+              "url": "https://www.aletscharena.ch/fileadmin/Mediendatenbank/Dokumente/Aletsch_Bahnen_AG/Fahrplaene/Jahresfahrplan_2027_West_mit_Links.pdf",
+              "sha256": "d5ae150a209e7530a2bad02dcf58a59253b84d010c21feaf78bfb4b31bb43a0d"
+            },
+            {
+              "url": "https://www.aletscharena.ch/fileadmin/Mediendatenbank/Dokumente/Aletsch_Bahnen_AG/Fahrplaene/Jahresfahrplan_2027_Mitte_mit_Links.pdf",
+              "sha256": "362384071184572ffca410b366e509d3b8041f1c56ad000b4c6f38dfa0284678"
+            }
+          ],
+          "finding": "Die Jahresfahrpläne der Bahn- und Stationsangebote Riederalp und Bettmeralp 2027 verweisen auf die allgemeine Mobilitätsseite. Die Sommerseite des Busbetreibers stellt weiterhin die Ausgabe 2026 bereit. Die 2027-Pläne liefern für 641 kein neues Farbpaar hinter der separat fotografierten Namenstafel."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+            "crcs": {
+              "routes.txt": "da830e14",
+              "trips.txt": "7549596e",
+              "stops.txt": "1634c8da",
+              "stop_times.txt": "15437ab1"
+            }
+          },
+          "finding": "Am Betriebstag 18. Januar 2027 sind acht Umläufe der Sonderlinie 820 mit demselben Verlauf und 30 Haltepositionen erfasst. Die Kurse beginnen zwischen 22.25 und 02.00 Uhr am Bahnhof. Der vollständige StadtBUS-Abgleich liefert teilweise Übereinstimmungen mit NachtTaxi, 815 und 801, jedoch keinen identischen Laufweg mit einer bereits belegten Linienplakette.",
+          "timed_seconds": 30.7,
+          "all_operator_trips": 5411,
+          "courses_same_sole_operating_day": [
+            "53900",
+            "53902",
+            "53904",
+            "53906",
+            "53908",
+            "53910",
+            "53912",
+            "53914"
+          ],
+          "public_date_and_control": [
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Frauenfeld%2C+Bahnhof&datetime=2027-01-18+22%3A22&limit=60",
+              "sha256": "0761ed629ea46562495d300174996076259d7626cacc34d3ea64d5a99f83772f",
+              "available_rows": 61,
+              "matching_trips": 8
+            },
+            {
+              "url": "https://transport.opendata.ch/v1/stationboard?station=Frauenfeld%2C+Bahnhof&datetime=2027-01-19+22%3A22&limit=60",
+              "sha256": "a9f805ed7f74be49f9bf8e006ca533088593775d7048629d4099be92c7fb9727",
+              "available_rows": 60,
+              "matching_trips": 0
+            }
+          ],
+          "best_candidates": [
+            {
+              "line": "NT",
+              "example_trip": ".ojp-92-NT-A.1.TA.100.j27",
+              "shared_stops": 15,
+              "matched_in_order": 15
+            },
+            {
+              "line": "815",
+              "example_trip": ".ojp-92-815-B.1.TA.1.j27",
+              "shared_stops": 11,
+              "matched_in_order": 12
+            },
+            {
+              "line": "801",
+              "example_trip": ".ojp-92-801-A.1.TA.100.j27",
+              "shared_stops": 12,
+              "matched_in_order": 9
+            },
+            {
+              "line": "813",
+              "example_trip": ".ojp-92-813-B.1.TA.1.j27",
+              "shared_stops": 7,
+              "matched_in_order": 8
+            }
+          ]
+        }
+      ],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die ausführende Firma Ilg veröffentlicht die Fahrtinformation des StadtBUS-NachtTaxis mit einer weiss hinterlegten und schwarzgrau beschrifteten Namenstafel. Die aktuelle Leistungsbeschreibung nennt den Bahnhof und die Fahrten im Halbstundentakt bis 23.50 bzw. 00.50 Uhr. Nationaler Fahrplan und Tafel stimmen in den Abfahrtsminuten, dem Bahnhof und den bedienten Gebieten Frauenfeld und Gerlikon überein. Für Feiertagszeiten ist ausschliesslich der aktuelle Fahrplan massgebend."
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.dfb.ch/de/pages/fahrten-und-sonderangebote-buchen",
+            "sha256": "82be22a9427dc2a5d5e79fdd33531074d5865336acae45577d825e331bb05c60"
+          },
+          "finding": "Die Betreiberbuchung nennt den Saisonbeginn am 17. Juni 2027 und die Strecke Realp–Gletsch–Oberwald. Die Seite verwendet die bisher bekannte DFB-Wortmarke; eine gesonderte T1-Plakette ist in der Angebotsdarstellung nicht ausgewiesen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Das amtliche Feld 70.877 und das aktuelle Angebot des DVZO belegen den Oldtimerbus Bauma–Hulftegg. Auf der älteren Fahrgastbroschüre findet sich für den Oldtimerbus ein eigener roter Hinweis mit weisser Schrift. Er ist von der gelben Fahrzeuglackierung und vom blauen Titel für das Gesamtangebot getrennt. Für die Saison 2027 bleibt das historische Farbpaar eine Schätzung."
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "official_postauto_region_map_assets_examined": 99,
+    "exact_target_line_with_numbered_plaque_in_maps": "159"
+  },
+  "coverage_scope": "Auswertungen der direkten Anbieter-Webseiten und ihrer älteren, weiterhin öffentlichen Fahrgastdokumente, ergänzt um den vollständigen amtlichen Fahrplan der NachtTaxikennung.",
+  "following_pass": [
+    "Die zeitgenauen Sonderfahrten der nächsten Betriebsfenster gegen die öffentlichen Abfahrtstafeln prüfen.",
+    "Die aktuelle Linienplakette des DVZO für den Oldtimerbus in den nächsten Saisonpublikationen suchen."
+  ],
+  "verification": {
+    "catalog_and_evidence_mirrors_identical": true,
+    "catalog_policy_integrity_and_rollback": "passed",
+    "unit_tests_passed": 50,
+    "syntax_checks": "passed",
+    "route_lookups_per_app": 4734,
+    "lookup_mismatches": 0,
+    "whitespace_check": "passed"
+  }
+}

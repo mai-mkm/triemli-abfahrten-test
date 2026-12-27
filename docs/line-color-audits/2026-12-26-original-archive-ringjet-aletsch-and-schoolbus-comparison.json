@@ -1,0 +1,789 @@
+{
+  "checked_at": "2026-12-26T18:11:05+01:00",
+  "review_commit": "7c0a6846c06c220b9af8361c66c1a4dad84ec9cd",
+  "open_cases": 46,
+  "open_variants": 47,
+  "confirmed_this_source_review": 0,
+  "weekly_confirmed": 297,
+  "archive_method": "Öffentliche, archivierte Dateien der Betreiber und Gemeinden anhand des Original-URLs und der Archiv-Prüfsumme geprüft. Ausgewählte Originale gerendert und Text-, Bild- und Flächenfarben mit den aktuellen Fahrwegen verglichen.",
+  "ringjet_481": {
+    "route_id": "92-481-j27-1",
+    "sources": [
+      {
+        "capture": "20230405204137",
+        "url": "https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ortsbus-Ringjet.pdf",
+        "replay_url": "https://web.archive.org/web/20230405204137id_/https://leukerbad.ch/assets/content/documents-website/Fahrplan-LLB/Ortsbus-Ringjet.pdf",
+        "sha256": "a3bb9d239e6689405c9a20073c208afd2886776055e50c6852b78f31cc4a0808",
+        "mimetype": "application/pdf",
+        "bytes": 129436,
+        "status": 200,
+        "sha1_base32": "FSEZYC6XBVGR4WQ2SAVS2S4GAADZL4QB"
+      },
+      {
+        "capture": "20191206082047",
+        "url": "http://www.llbreisen.ch:80/fahrplan/2019fahrplanring-jetwinter.pdf",
+        "replay_url": "https://web.archive.org/web/20191206082047id_/http://www.llbreisen.ch:80/fahrplan/2019fahrplanring-jetwinter.pdf",
+        "sha256": "8d22afaee6a244b2452456f6b2576fb65321a0e30a6f008691d298460af3dd8f",
+        "mimetype": "application/pdf",
+        "bytes": 97238,
+        "status": 200,
+        "sha1_base32": "IDL2UZDLR7IKXWMYFF3HUZOTEBEMFDMQ"
+      },
+      {
+        "capture": "20181209094501",
+        "url": "http://www.llbreisen.ch/fahrplan/llbringjet.jpg",
+        "replay_url": "https://web.archive.org/web/20181209094501id_/http://www.llbreisen.ch/fahrplan/llbringjet.jpg",
+        "sha256": "cbc2c6c6a0ccd08e96cf0bb88422911b95a21c11e3c1d75c5dcd881e4e41bccd",
+        "mimetype": "image/jpeg",
+        "bytes": 38471,
+        "status": 200,
+        "sha1_base32": "2H2CMOMTGTBSJXDOZ6KWFI7SCBV4DMQ4",
+        "photo_dimensions": [
+          220,
+          155
+        ]
+      },
+      {
+        "capture": "20180904064041",
+        "url": "http://www.llbreisen.ch/fahrplan/ringjetleukerbad17_18.pdf",
+        "replay_url": "https://web.archive.org/web/20180904064041id_/http://www.llbreisen.ch/fahrplan/ringjetleukerbad17_18.pdf",
+        "sha256": "b78ae2e72d7648583aa087ee0f90e7dedfa843cc60ad263037f5299ea266bd16",
+        "mimetype": "application/pdf",
+        "bytes": 47199,
+        "status": 200,
+        "sha1_base32": "UO4QBTA7Z3LFFLOZKF25UO3WV2LLDV2N"
+      },
+      {
+        "capture": "20210507015008",
+        "url": "https://www.llbreisen.ch/fahrplanringjetsommer2021.pdf",
+        "replay_url": "https://web.archive.org/web/20210507015008id_/https://www.llbreisen.ch/fahrplanringjetsommer2021.pdf",
+        "sha256": "ecf93bc032c9aae28c50561390292dff6dc0d343ca0c98b74a5f71ce2f93c3fc",
+        "mimetype": "application/pdf",
+        "bytes": 85052,
+        "status": 200,
+        "sha1_base32": "HL4JVSAJU5AYKJ5RY7IYXOLIPT6J4CVT"
+      },
+      {
+        "capture": "20200923062049",
+        "url": "https://www.llbreisen.ch/ortbusring-jet2020.pdf",
+        "replay_url": "https://web.archive.org/web/20200923062049id_/https://www.llbreisen.ch/ortbusring-jet2020.pdf",
+        "sha256": "310f38d63f9cf5345d45087b750a44c79376be367de0396296de2daed8859e81",
+        "mimetype": "application/pdf",
+        "bytes": 98228,
+        "status": 200,
+        "sha1_base32": "KKXMTLRAZQE4OAXWXBCEYWIP2P5G2IQA"
+      }
+    ],
+    "archive_2023_field_span_examples": [
+      {
+        "text": "12.481",
+        "color": "#231F20",
+        "bounds": [
+          42.52080154418945,
+          41.2685546875,
+          72.00080871582031,
+          54.2685546875
+        ],
+        "font_size": 10.0
+      },
+      {
+        "text": " Leukerbad - Obere Maressen (Ortsbus Ring-Jet) ",
+        "color": "#231F20",
+        "bounds": [
+          72.00080871582031,
+          41.2685546875,
+          283.42999267578125,
+          54.2685546875
+        ],
+        "font_size": 10.0
+      },
+      {
+        "text": "12.481",
+        "color": "#231F20",
+        "bounds": [
+          42.52080154418945,
+          335.0837707519531,
+          72.00080871582031,
+          348.0837707519531
+        ],
+        "font_size": 10.0
+      },
+      {
+        "text": " Obere Maressen - Leukerbad (Ortsbus Ring-Jet) ",
+        "color": "#231F20",
+        "bounds": [
+          72.00080871582031,
+          335.0837707519531,
+          283.42999267578125,
+          348.0837707519531
+        ],
+        "font_size": 10.0
+      },
+      {
+        "text": "12.481",
+        "color": "#231F20",
+        "bounds": [
+          42.52080154418945,
+          628.8989868164062,
+          72.00080871582031,
+          641.8989868164062
+        ],
+        "font_size": 10.0
+      },
+      {
+        "text": " Leukerbad - Obere Maressen (Ortsbus Ring-Jet) ",
+        "color": "#231F20",
+        "bounds": [
+          72.00080871582031,
+          628.8989868164062,
+          283.42999267578125,
+          641.8989868164062
+        ],
+        "font_size": 10.0
+      }
+    ],
+    "findings": [
+      "Der Fahrplan 2023 trägt die Feldnummer 12.481. Der dokumentierte Hinweg führt vom Busterminal über City, Schulen, Gemmi-Bahnen, La Bohème und Diana nach Obere Maressen.",
+      "Die Betreiberpläne von 2019 und 2021 markieren einzelne Halte, beispielsweise Gemmi-Bahnen und Torrent-Bahnen, mit gelben Zeilen. Der Titel Ortsbus Ring-Jet steht schwarz auf Weiss.",
+      "Die archivierte Betreiberaufnahme zeigt eine blaue Fahrzeugbeklebung mit touristischen Motiven. Die Linienanzeige reicht in der Originalauflösung von 220 × 147 Pixeln für eine eigene Nummernzuordnung nicht aus.",
+      "Die stärkere Grundlage der App-Schätzung bleiben die bereits dokumentierten, lesbaren Ring-Jet-Frontanzeigen."
+    ]
+  },
+  "aletsch_641": {
+    "route_id": "92-641-j27-1",
+    "sources": [
+      {
+        "capture": "20160810064152",
+        "url": "http://www.aletscharena.ch/bergbahn/fahrplan/aletsch-express/",
+        "replay_url": "https://web.archive.org/web/20160810064152id_/http://www.aletscharena.ch/bergbahn/fahrplan/aletsch-express/",
+        "sha256": "5dbdfc59477798a16fed4a3795683c1567f7878a5e6fb94fe54352dcf7dbac19",
+        "mimetype": "text/html",
+        "bytes": 42456,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "XTYOHVUIJKU7YYTOGGXPE5PQLEO4DESL"
+      },
+      {
+        "capture": "20171122100753",
+        "url": "http://www.aletscharena.ch/bergbahn/fahrplan/aletsch-express/transport-aletsch-express-aletsch-arena-s.jpg",
+        "replay_url": "https://web.archive.org/web/20171122100753id_/http://www.aletscharena.ch/bergbahn/fahrplan/aletsch-express/transport-aletsch-express-aletsch-arena-s.jpg",
+        "sha256": "8b683967887e23b11130b18d0977dbd7fd4dec6f65dff63070e20b9b9a2248c7",
+        "mimetype": "image/jpeg",
+        "bytes": 87440,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "EXWCZNH3X3EZD2Y4JLZOTEBEQS6XBJAH"
+      },
+      {
+        "capture": "20250517124503",
+        "url": "https://www.aletscharena.ch/en/planning-booking/offers-experiences/aletsch-express",
+        "replay_url": "https://web.archive.org/web/20250517124503id_/https://www.aletscharena.ch/en/planning-booking/offers-experiences/aletsch-express",
+        "sha256": "54c581d9c4ff4868b2a5a2a5e0a9d7b43643b69a120eebdf667a6817e70108f5",
+        "mimetype": "text/html",
+        "bytes": 363298,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "HFIHAS4WWZ7GPYY3QMQNLFWA6SZXDLEY"
+      },
+      {
+        "capture": "20170703215221",
+        "url": "http://www.aletscharena.ch/remontees-mecaniques/horaire/aletsch-express/",
+        "replay_url": "https://web.archive.org/web/20170703215221id_/http://www.aletscharena.ch/remontees-mecaniques/horaire/aletsch-express/",
+        "sha256": "0558c12a8e892cb5292e55d3db0009bf8cdf9f604dba69f741eed85af35b92c1",
+        "mimetype": "text/html",
+        "bytes": 42742,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "STAFY227ORAVBZS23JEMYD65OMULK5YH"
+      }
+    ],
+    "regular_summer_2025": {
+      "url": "https://damstorage.destination.one/500C476F7BEFEABD8D490D9393B138BFCA2F54C09C888FB8BB1BCC7F6B2B4098.pdf",
+      "status": 200,
+      "sha256": "500c476f7befeabd8d490d9393b138bfca2f54c09c888fb8bb1bcc7f6b2b4098",
+      "matches_archive_digest": null,
+      "pages": [
+        {
+          "page": 1,
+          "spans": [
+            {
+              "text": "ALETSCH EXPRESS FAHRPLAN SOMMER",
+              "color": "#4D4D4F",
+              "bbox": [
+                65.1968994140625,
+                66.88983154296875,
+                940.1354370117188,
+                162.29046630859375
+              ]
+            },
+            {
+              "text": "aletscharena.ch/aletsch-express",
+              "color": "#FFFFFF",
+              "bbox": [
+                65.1968994140625,
+                1655.1348876953125,
+                357.8569030761719,
+                1681.6749267578125
+              ]
+            },
+            {
+              "text": "Aletsch Bahnen AG +41 27 928 41 41",
+              "color": "#4261A3",
+              "bbox": [
+                62.125999450683594,
+                1594.9842529296875,
+                377.77606201171875,
+                1632.6593017578125
+              ]
+            },
+            {
+              "text": "Riederalp West – Gondelbahn Bettmerhorn ",
+              "color": "#4261A3",
+              "bbox": [
+                99.97319793701172,
+                345.1177673339844,
+                391.9122009277344,
+                365.02276611328125
+              ]
+            },
+            {
+              "text": "Riederalp West",
+              "color": "#231F20",
+              "bbox": [
+                99.97319793701172,
+                370.6327819824219,
+                201.42723083496094,
+                390.53778076171875
+              ]
+            },
+            {
+              "text": "Bergbahnstation Riederalp Mitte",
+              "color": "#231F20",
+              "bbox": [
+                99.89129638671875,
+                445.8655700683594,
+                313.9713134765625,
+                465.77056884765625
+              ]
+            },
+            {
+              "text": "Bergbahnstation Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.21260070800781,
+                623.8090209960938,
+                289.1771545410156,
+                643.7140502929688
+              ]
+            },
+            {
+              "text": "Coop Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.1824951171875,
+                649.3240356445312,
+                211.36599731445312,
+                669.2290649414062
+              ]
+            },
+            {
+              "text": "Infocenter Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.30349731445312,
+                674.4736938476562,
+                247.27105712890625,
+                694.3787231445312
+              ]
+            },
+            {
+              "text": "Gondelbahn Bettmerhorn – Riederalp West ",
+              "color": "#4261A3",
+              "bbox": [
+                99.97329711914062,
+                830.5505981445312,
+                391.8927917480469,
+                850.4556274414062
+              ]
+            },
+            {
+              "text": "Infocenter Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.89117431640625,
+                931.29833984375,
+                244.90069580078125,
+                951.203369140625
+              ]
+            },
+            {
+              "text": "Coop Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.30349731445312,
+                957.0391235351562,
+                212.883544921875,
+                976.9441528320312
+              ]
+            },
+            {
+              "text": "Bergbahnstation Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.2734375,
+                982.5541381835938,
+                286.0834655761719,
+                1002.4591674804688
+              ]
+            },
+            {
+              "text": "Bergbahnstation Riederalp Mitte",
+              "color": "#231F20",
+              "bbox": [
+                99.30349731445312,
+                1159.9068603515625,
+                317.6795654296875,
+                1179.811767578125
+              ]
+            },
+            {
+              "text": "Riederalp West ",
+              "color": "#231F20",
+              "bbox": [
+                99.1826171875,
+                1236.4078369140625,
+                202.51913452148438,
+                1256.312744140625
+              ]
+            },
+            {
+              "text": "Es gelten nur Aletsch Express Tickets (Einzel-, Mehrfahrtenkarten, Monats- und Saisonabonnemente). Ermässigungen mit GA SBB, Tageskarte",
+              "color": "#8A8C8E",
+              "bbox": [
+                62.597808837890625,
+                1418.886962890625,
+                1143.0648193359375,
+                1441.446044921875
+              ]
+            },
+            {
+              "text": "SBB oder Gemeindetageskarten, Halbtax, etc. sowie der Aletsch Entdeckerpass oder weitere Billette der Aletsch Bahnen AG sind nicht gült",
+              "color": "#8A8C8E",
+              "bbox": [
+                62.597808837890625,
+                1437.8929443359375,
+                1122.3551025390625,
+                1460.4520263671875
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "spans": [
+            {
+              "text": "ALETSCH EXPRESS FAHRPLAN SOMMER",
+              "color": "#4D4D4F",
+              "bbox": [
+                65.1968994140625,
+                66.88983154296875,
+                940.1354370117188,
+                162.29046630859375
+              ]
+            },
+            {
+              "text": "aletscharena.ch/aletsch-express",
+              "color": "#FFFFFF",
+              "bbox": [
+                65.1968994140625,
+                1655.1348876953125,
+                357.8569030761719,
+                1681.6749267578125
+              ]
+            },
+            {
+              "text": "Aletsch Bahnen AG +41 27 928 41 41",
+              "color": "#4261A3",
+              "bbox": [
+                62.125999450683594,
+                1594.9842529296875,
+                377.77606201171875,
+                1632.6593017578125
+              ]
+            },
+            {
+              "text": "Riederalp West – Gondelbahn Bettmerhorn ",
+              "color": "#4261A3",
+              "bbox": [
+                99.97319793701172,
+                345.1177673339844,
+                391.9122009277344,
+                365.02276611328125
+              ]
+            },
+            {
+              "text": "Riederalp West",
+              "color": "#231F20",
+              "bbox": [
+                99.97319793701172,
+                370.6327819824219,
+                201.42723083496094,
+                390.53778076171875
+              ]
+            },
+            {
+              "text": "Bergbahn Riederalp Mitte",
+              "color": "#231F20",
+              "bbox": [
+                99.92120361328125,
+                445.8622741699219,
+                267.83575439453125,
+                465.76727294921875
+              ]
+            },
+            {
+              "text": "Bergbahn Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.21269989013672,
+                623.8090209960938,
+                242.42672729492188,
+                643.7140502929688
+              ]
+            },
+            {
+              "text": "Coop Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.302978515625,
+                649.3240356445312,
+                211.48648071289062,
+                669.2290649414062
+              ]
+            },
+            {
+              "text": "Infocenter Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.30349731445312,
+                674.4736938476562,
+                247.27105712890625,
+                694.3787231445312
+              ]
+            },
+            {
+              "text": "Gondelbahn Bettmerhorn – Riederalp West ",
+              "color": "#4261A3",
+              "bbox": [
+                99.97319793701172,
+                830.5505981445312,
+                391.8927001953125,
+                850.4556274414062
+              ]
+            },
+            {
+              "text": "Infocenter Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                100.011474609375,
+                932.0071411132812,
+                245.02099609375,
+                951.9121704101562
+              ]
+            },
+            {
+              "text": "Coop Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.30349731445312,
+                957.0391235351562,
+                212.883544921875,
+                976.9441528320312
+              ]
+            },
+            {
+              "text": "Bergbahn Bettmeralp",
+              "color": "#231F20",
+              "bbox": [
+                99.393798828125,
+                982.5541381835938,
+                240.03829956054688,
+                1002.4591674804688
+              ]
+            },
+            {
+              "text": "Bergbahn Riederalp Mitte",
+              "color": "#231F20",
+              "bbox": [
+                99.30349731445312,
+                1159.9068603515625,
+                270.92901611328125,
+                1179.811767578125
+              ]
+            },
+            {
+              "text": "Riederalp West ",
+              "color": "#231F20",
+              "bbox": [
+                99.302978515625,
+                1236.4078369140625,
+                202.63949584960938,
+                1256.312744140625
+              ]
+            },
+            {
+              "text": "Es gelten nur Aletsch Express Tickets (Einzel-, Mehrfahrtenkarten, Monats- und Saisonabonnemente). Ermässigungen mit GA SBB, Tageskarte",
+              "color": "#8A8C8E",
+              "bbox": [
+                62.597808837890625,
+                1418.886962890625,
+                1143.0648193359375,
+                1441.446044921875
+              ]
+            },
+            {
+              "text": "SBB oder Gemeindetageskarten, Halbtax, etc. sowie der Aletsch Entdeckerpass oder weitere Billette der Aletsch Bahnen AG sind nicht gült",
+              "color": "#8A8C8E",
+              "bbox": [
+                62.597808837890625,
+                1437.8929443359375,
+                1122.3551025390625,
+                1460.4520263671875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "halfmarathon_extra_2025": {
+      "url": "https://web.archive.org/web/20250614200524id_/https://www.aletscharena.ch/fileadmin/Mediendatenbank/Dokumente/Aletsch_Bahnen_AG/Fahrplaene/Extrafahrten_Aletsch_Express_Aletsch_Halbmarathon_2025.pdf",
+      "status": 200,
+      "sha256": "b451b70ff6aa499d262be48e6bee905f3fa28b598d1e9f37cd98eab24e819845",
+      "matches_archive_digest": true,
+      "pages": [
+        {
+          "page": 1,
+          "spans": [
+            {
+              "text": "EXTRAFAHRTEN ALETSCH EXPRESS ",
+              "color": "#C00000",
+              "bbox": [
+                49.560001373291016,
+                70.88999938964844,
+                424.4800109863281,
+                118.11000061035156
+              ]
+            },
+            {
+              "text": "FÜR DEN ALETSCH HALBMARATHON 2025 ",
+              "color": "#C00000",
+              "bbox": [
+                49.560001373291016,
+                118.12998962402344,
+                492.7200012207031,
+                165.34999084472656
+              ]
+            },
+            {
+              "text": "Riederalp West – Gondelbahn Bettmerhorn ",
+              "color": "#000000",
+              "bbox": [
+                49.560001373291016,
+                193.4345703125,
+                497.8420104980469,
+                220.5050048828125
+              ]
+            },
+            {
+              "text": "ab Riederalp  ab Bettmeralp  ",
+              "color": "#000000",
+              "bbox": [
+                49.560001373291016,
+                292.8799743652344,
+                251.60000610351562,
+                310.54998779296875
+              ]
+            },
+            {
+              "text": "     ab Riederalp          ab Bettmeralp ",
+              "color": "#000000",
+              "bbox": [
+                283.2799987792969,
+                292.8799743652344,
+                520.43994140625,
+                310.54998779296875
+              ]
+            },
+            {
+              "text": "Aletsch Halbmarathonlauf!",
+              "color": "#C00000",
+              "bbox": [
+                63.779998779296875,
+                688.97998046875,
+                244.47000122070312,
+                706.6499633789062
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "findings": [
+      "Die archivierte Aletsch-Arena-Seite benennt den Shuttle zwischen Riederalp und Bettmeralp. Das Originalfoto von 2017 zeigt weisse Schrift ALETSCH EXPRESS auf einem mehrfarbigen Fahrzeugmotiv.",
+      "Im Sommerfahrplan 2025 ist der Angebotsname dunkelgrau (#4D4D4F), während die Richtungsangaben blau (#4261A3) sind. Der Sonderfahrplan zum Halbmarathon 2025 verwendet Rot (#C00000) für den Veranstaltungstitel.",
+      "Für den regulären Shuttle bleibt die jüngere, separat abgebildete Frontanzeige die Grundlage der Schätzung. Ein nummeriertes Linienzeichen der Saison 2027 steht aus."
+    ]
+  },
+  "schulortsbus_624": {
+    "route_id": "92-624-j27-1",
+    "sources": [
+      {
+        "capture": "20260123072255",
+        "url": "https://www.esgo.ch/_docn/465637/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2025.pdf",
+        "replay_url": "https://web.archive.org/web/20260123072255id_/https://www.esgo.ch/_docn/465637/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2025.pdf",
+        "sha256": "7da5353874fc6010a723cb6695a114ca47bdb931e7c1e5bafd34782909f94b43",
+        "mimetype": "application/pdf",
+        "bytes": 161458,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "TXRPS6SUCZMP3FREI6CPVBG4KG2FTJ5U"
+      },
+      {
+        "capture": "20260808005158",
+        "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+        "replay_url": "https://web.archive.org/web/20260808005158id_/https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+        "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1",
+        "mimetype": "application/pdf",
+        "bytes": 145115,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "GEESOY5NHJTPRQSZAL5ELMQMNCTQLBSC"
+      },
+      {
+        "capture": "20240814202426",
+        "url": "https://www.esgo.ch/dl.php/de/666bd8371f6de/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2024.pdf",
+        "replay_url": "https://web.archive.org/web/20240814202426id_/https://www.esgo.ch/dl.php/de/666bd8371f6de/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2024.pdf",
+        "sha256": "cd442bd073f86138439de6b136c6b2e196e65c816f47844fc26cc9d78fce97b1",
+        "mimetype": "application/pdf",
+        "bytes": 45838,
+        "status": 200,
+        "matches_index_digest": true,
+        "sha1_base32": "X2AQES2P5OZCPVUD5YCCCPXYRKYQTWBD"
+      }
+    ],
+    "school_years": [
+      "2024/25",
+      "2025/26",
+      "2026/27"
+    ],
+    "finding": "Die drei Schulfahrpläne belegen den Korridor St. Gallenkappel–Rüeterswil–Walde–Oberricken und den ausführenden Betrieb Waespi über drei Schuljahre. Die schwarz-weissen Aushänge zeigen den Angebotsnamen. Die Farbschätzung bleibt auf die bereits zugeordnete Fahrzeuganzeige gestützt."
+  },
+  "val_surses": {
+    "archived_public_product_examples": [
+      {
+        "title": "Bike- & Wanderbus Cre digl Lai | Savognin",
+        "reference": {
+          "capture": "20210616140449",
+          "url": "https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-cre-digl-lai",
+          "replay_url": "https://web.archive.org/web/20210616140449id_/https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-cre-digl-lai",
+          "sha256": "5ae6c6aa374e93b9b117214ca3faf97909c1676366e2791bd4626fddf83cff3f",
+          "mimetype": "text/html",
+          "bytes": 137911,
+          "status": 200,
+          "matches_index_digest": true,
+          "sha1_base32": "A6UQIYTF44PFLCRBMM54QMTUIXYHVNPG"
+        },
+        "observed_heading": [
+          "Bike- & Wanderbus Cre digl Lai"
+        ]
+      },
+      {
+        "title": "Bike- & Wanderbus Munter | Savognin",
+        "reference": {
+          "capture": "20210616203221",
+          "url": "https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-munter",
+          "replay_url": "https://web.archive.org/web/20210616203221id_/https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-munter",
+          "sha256": "a259c5931cf649d8177fad6cb2cd1cac7ed3692172d52e28989665588755195a",
+          "mimetype": "text/html",
+          "bytes": 137758,
+          "status": 200,
+          "matches_index_digest": true,
+          "sha1_base32": "VXPEPG2LLNVJCSUGRWKJHPTL324A76BQ"
+        },
+        "observed_heading": [
+          "Bike- & Wanderbus Munter"
+        ]
+      },
+      {
+        "title": "Bike- & Wanderbus Pensa | Savognin",
+        "reference": {
+          "capture": "20210616145131",
+          "url": "https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-pensa",
+          "replay_url": "https://web.archive.org/web/20210616145131id_/https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-pensa",
+          "sha256": "54b2e2730233be96449f66f8111773bdb23a019f2becd9a9e496d3dbd2e9296f",
+          "mimetype": "text/html",
+          "bytes": 140581,
+          "status": 200,
+          "matches_index_digest": true,
+          "sha1_base32": "OHOJDDWDW6RBRDOMGVQYD5JAY7MF3JWG"
+        },
+        "observed_heading": [
+          "Bike- & Wanderbus Pensa"
+        ]
+      },
+      {
+        "title": "Bike- & Wanderbus Plang la Curvanera | Savognin",
+        "reference": {
+          "capture": "20210623060219",
+          "url": "https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-plang-la-curvanera",
+          "replay_url": "https://web.archive.org/web/20210623060219id_/https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-plang-la-curvanera",
+          "sha256": "1a4ce367dc36c96f0c4799f6c7f820bff8f46c09fbc2bc801d6d12ea0a5fee8a",
+          "mimetype": "text/html",
+          "bytes": 137852,
+          "status": 200,
+          "matches_index_digest": true,
+          "sha1_base32": "AKZCJYLIBSHKURDYLVV35XUGZW55L7E2"
+        },
+        "observed_heading": [
+          "Bike- & Wanderbus Plang la Curvanera"
+        ]
+      },
+      {
+        "title": "Bike- & Wanderbus Radons | Savognin",
+        "reference": {
+          "capture": "20210620001212",
+          "url": "https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-radons",
+          "replay_url": "https://web.archive.org/web/20210620001212id_/https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-radons",
+          "sha256": "09b4dee67f30506517d47269e0c490e3aa07573db06a6d71e8c44c726035bc77",
+          "mimetype": "text/html",
+          "bytes": 137724,
+          "status": 200,
+          "matches_index_digest": true,
+          "sha1_base32": "ZGEQH3LRSWXDURTSSDOBIS3OG25BVF6U"
+        },
+        "observed_heading": [
+          "Bike- & Wanderbus Radons"
+        ]
+      },
+      {
+        "title": "Bike- & Wanderbus Val Faller | Savognin",
+        "reference": {
+          "capture": "20210612230334",
+          "url": "https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-val-faller",
+          "replay_url": "https://web.archive.org/web/20210612230334id_/https://www.valsurses.ch/de/activities/veranstaltungen/bike-wanderbus-val-faller",
+          "sha256": "fce3e1286cf3b87a09732d0b4bc9a5aacbf9f8692356946f7c587da5448a34e2",
+          "mimetype": "text/html",
+          "bytes": 138499,
+          "status": 200,
+          "matches_index_digest": true,
+          "sha1_base32": "PB7PRK5BOY2O4XYIHUUYLFHIJKRMFDLF"
+        },
+        "observed_heading": [
+          "Bike- & Wanderbus Val Faller",
+          "Jeden Donnerstag führt Sie der Bike- und Wanderbus nach Radons oder ins Val Valler. Die beiden Talschaften lassen sich durch eine aussichtsreiche Tageswanderung über die Fuorcla Curtegns wunderbar verbinden. Fahrzeiten: Savognin nach Tga/Val Faller u"
+        ]
+      }
+    ],
+    "finding": "Die 2021er Originalseiten führen die einzelnen Wanderbusangebote unter ihren Zielnamen. Sie stützen die Trennung der Streckenvarianten. Die sichtbaren Überschriften liefern keine nummerierten Linienplaketten."
+  }
+}

@@ -1,0 +1,1678 @@
+{
+  "checked_at": "2026-12-25T23:49:02+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 4564,
+  "active_review_time_seconds": null,
+  "review_baseline": "35c19c37e11ca5d9a6436204d5831c055b19b973",
+  "previous_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Abgleich gleichnamiger Verkehre zwischen Betreibern, Kurskalender und tagesgenaue öffentliche Haltestellentafeln.",
+    "Überprüfung benannter Streckenfarben anhand gerenderter Kartenlegenden."
+  ],
+  "summary": {
+    "initial_cases": 82,
+    "initial_variants": 83,
+    "variants_with_new_operator_evidence": 10,
+    "new_confirmed_color_cases": 0,
+    "new_estimates": 3,
+    "open_cases": 82,
+    "open_variants": 83,
+    "active_fallback_counts": {
+      "default": 39,
+      "estimated": 44
+    },
+    "weekly_confirmed": 266,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "before": {
+        "line": "593",
+        "status": "estimated",
+        "colors": [
+          "#CEE7F8",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "593",
+        "status": "estimated",
+        "colors": [
+          "#0062AD",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#CEE7F8",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+        "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+        "type": "historic_operator_timetable_palette_estimate",
+        "published_label": "Albulapass",
+        "document_season": "Summer 2026",
+        "matched_stops": [
+          "Chamues-ch, plaz",
+          "Preda, Hotel Kulm/Bahnhof"
+        ],
+        "page": 1,
+        "sample_bbox_points": [
+          620,
+          165,
+          660,
+          260
+        ],
+        "rendered_palette_samples": {
+          "#CEE7F8": 41488,
+          "#000000": 1163
+        },
+        "method": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-06-19",
+        "last_service_date": "2027-10-17",
+        "scheduled_service_days": 121,
+        "destinations": [
+          "Chamues-ch, plaz",
+          "Preda, Hotel Kulm/Bahnhof"
+        ]
+      },
+      "before_estimate": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+        "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+        "type": "historic_operator_timetable_palette_estimate",
+        "published_label": "Albulapass",
+        "document_season": "Summer 2026",
+        "matched_stops": [
+          "Chamues-ch, plaz",
+          "Preda, Hotel Kulm/Bahnhof"
+        ],
+        "page": 1,
+        "sample_bbox_points": [
+          620,
+          165,
+          660,
+          260
+        ],
+        "rendered_palette_samples": {
+          "#CEE7F8": 41488,
+          "#000000": 1163
+        },
+        "method": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-06-19",
+        "last_service_date": "2027-10-17",
+        "scheduled_service_days": 121,
+        "destinations": [
+          "Chamues-ch, plaz",
+          "Preda, Hotel Kulm/Bahnhof"
+        ]
+      },
+      "after_evidence": {
+        "type": "estimate_from_official_mapped_route_stroke",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+        "document_sha256": "f618f74edff4b4216a42ab2b0d7fd797077744ff47962bf346042b177ed5aebe",
+        "operator": "3257",
+        "mode": "715",
+        "line": "593",
+        "route_id": "92-593-A-j27-1",
+        "placement": {
+          "legend_label": "Route Bus alpin Albulapass",
+          "palette_kind": "geometrische Linie",
+          "route_stroke_rgb": "#0062AD",
+          "pixel_check": {
+            "legend_rect_points": [
+              145.24220275878906,
+              1126.783935546875,
+              165.24220275878906,
+              1138.181396484375
+            ],
+            "count": 2184,
+            "dominant_histogram": {
+              "#0062AD": 2068,
+              "#2A7DBC": 94,
+              "#4B92C7": 22
+            }
+          },
+          "text_color_source": "kontrastreiche App-Schrift",
+          "separate_table_meaning": "Die hellblaue Tabellenfarbe hinterlegt die Busfahrten beider Angebote. Die Rahmen neben den Säulen gehören zur Buchung.",
+          "operator_plan_edition": "Sommersaison 2026",
+          "current_route_stops": [
+            "Chamues-ch, plaz",
+            "La Punt Chamues-ch, Bahnhof",
+            "La Punt, Alp Alesch",
+            "La Punt, Parkplatz Es-cha",
+            "Albulapass, Hospiz",
+            "Preda, Crap Alv",
+            "Preda, Lai da Palpuogna",
+            "Preda, Hotel Kulm/Bahnhof"
+          ],
+          "current_route_active": {
+            "first": "20270619",
+            "last": "20271017",
+            "active_days": 121
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+            "sha256": "0f0460b307b8e825190bbbcb893670b8c4fdc9670ffa289a60786c930572f84c"
+          },
+          {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9"
+          },
+          {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          }
+        ],
+        "method": "Die weiterhin verlinkte Karte weist in ihrer eigenen Legende der Strecke Albulapass ausdrücklich den gemessenen Strich zu. Die Halte sind im aktuellen Jahresfahrplan derselben Strecke zugeordnet. Die Farbe des Streckenstrichs und eine kontrastreiche App-Schrift bilden die Schätzung für das Liniensymbol. Ein Nachweis für die eigenständige Nummernplakette 2027 bleibt offen.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-593-A.1.TA.4.j27",
+            "course": "302",
+            "departure": "2027-06-19T08:35:00+02:00",
+            "station": "Chamues-ch, plaz",
+            "destination": "Preda, Hotel Kulm/Bahnhof",
+            "stops": [
+              "Chamues-ch, plaz",
+              "La Punt Chamues-ch, Bahnhof",
+              "La Punt, Alp Alesch",
+              "La Punt, Parkplatz Es-cha",
+              "Albulapass, Hospiz",
+              "Preda, Crap Alv",
+              "Preda, Lai da Palpuogna",
+              "Preda, Hotel Kulm/Bahnhof"
+            ]
+          },
+          {
+            "trip": ".ojp-92-593-A.1.TA.7.j27",
+            "course": "301",
+            "departure": "2027-06-19T09:35:00+02:00",
+            "station": "Preda, Hotel Kulm/Bahnhof",
+            "destination": "Chamues-ch, plaz",
+            "stops": [
+              "Preda, Hotel Kulm/Bahnhof",
+              "Preda, Lai da Palpuogna",
+              "Preda, Crap Alv",
+              "Albulapass, Hospiz",
+              "La Punt, Parkplatz Es-cha",
+              "La Punt, Alp Alesch",
+              "La Punt Chamues-ch, Bahnhof",
+              "Chamues-ch, plaz"
+            ]
+          }
+        ]
+      }
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "before": {
+        "line": "592",
+        "status": "estimated",
+        "colors": [
+          "#CEE7F8",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "592",
+        "status": "estimated",
+        "colors": [
+          "#F69E00",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#CEE7F8",
+        "#000000"
+      ],
+      "before_evidence": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+        "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+        "type": "historic_operator_timetable_palette_estimate",
+        "published_label": "Val Tuors",
+        "document_season": "Summer 2026",
+        "matched_stops": [
+          "Bergün/Bravuogn, staziun",
+          "Bergün/Bravuogn, Tuors Chants"
+        ],
+        "page": 1,
+        "sample_bbox_points": [
+          920,
+          157,
+          978,
+          177
+        ],
+        "rendered_palette_samples": {
+          "#CEE7F8": 15531,
+          "#000000": 291
+        },
+        "method": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-06-19",
+        "last_service_date": "2027-10-17",
+        "scheduled_service_days": 121,
+        "destinations": [
+          "Bergün/Bravuogn, Tuors Chants",
+          "Bergün/Bravuogn, staziun"
+        ]
+      },
+      "before_estimate": {
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+        "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9",
+        "type": "historic_operator_timetable_palette_estimate",
+        "published_label": "Val Tuors",
+        "document_season": "Summer 2026",
+        "matched_stops": [
+          "Bergün/Bravuogn, staziun",
+          "Bergün/Bravuogn, Tuors Chants"
+        ],
+        "page": 1,
+        "sample_bbox_points": [
+          920,
+          157,
+          978,
+          177
+        ],
+        "rendered_palette_samples": {
+          "#CEE7F8": 15531,
+          "#000000": 291
+        },
+        "method": "Der 2026-Flyer kennzeichnet die namentlich zugeordnete Bus-alpin-Verbindung in der Tabelle hellblau mit dunkler Schrift. Die Haltestellen stimmen mit dem Fahrplan 2027 überein. Der Flyer belegt keine eigenständige Linienplakette. Die Farbzuordnung bleibt deshalb geschätzt.",
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "first_service_date": "2027-06-19",
+        "last_service_date": "2027-10-17",
+        "scheduled_service_days": 121,
+        "destinations": [
+          "Bergün/Bravuogn, Tuors Chants",
+          "Bergün/Bravuogn, staziun"
+        ]
+      },
+      "after_evidence": {
+        "type": "estimate_from_official_mapped_route_stroke",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_2.pdf",
+        "document_sha256": "f618f74edff4b4216a42ab2b0d7fd797077744ff47962bf346042b177ed5aebe",
+        "operator": "7078",
+        "mode": "715",
+        "line": "592",
+        "route_id": "92-592-j27-1",
+        "placement": {
+          "legend_label": "Route Bus alpin Val Tuors",
+          "palette_kind": "geometrische Linie",
+          "route_stroke_rgb": "#F69E00",
+          "pixel_check": {
+            "legend_rect_points": [
+              145.24220275878906,
+              1142.783935546875,
+              165.24220275878906,
+              1154.181396484375
+            ],
+            "count": 2184,
+            "dominant_histogram": {
+              "#F69E00": 2068,
+              "#EFAD31": 94,
+              "#EAB957": 22
+            }
+          },
+          "text_color_source": "kontrastreiche App-Schrift",
+          "separate_table_meaning": "Die hellblaue Tabellenfarbe hinterlegt die Busfahrten beider Angebote. Die Rahmen neben den Säulen gehören zur Buchung.",
+          "operator_plan_edition": "Sommersaison 2026",
+          "current_route_stops": [
+            "Bergün/Bravuogn, staziun",
+            "Bergün/Bravuogn, Tuors Davant",
+            "Bergün/Bravuogn, Tuors Chants"
+          ],
+          "current_route_active": {
+            "first": "20270619",
+            "last": "20271017",
+            "active_days": 121
+          }
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/berguen-albulapass/sommer",
+            "sha256": "0f0460b307b8e825190bbbcb893670b8c4fdc9670ffa289a60786c930572f84c"
+          },
+          {
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/alp-flix/Flyer_Parc_Ela_2026_Seite_1.pdf",
+            "sha256": "10fbf13696fc3765948bc7f886084079b0b76a0c1b786d9b3230802dc8cbf4b9"
+          },
+          {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          }
+        ],
+        "method": "Die weiterhin verlinkte Karte weist in ihrer eigenen Legende der Strecke Val Tuors ausdrücklich den gemessenen Strich zu. Die Halte sind im aktuellen Jahresfahrplan derselben Strecke zugeordnet. Die Farbe des Streckenstrichs und eine kontrastreiche App-Schrift bilden die Schätzung für das Liniensymbol. Ein Nachweis für die eigenständige Nummernplakette 2027 bleibt offen.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-592.1.TA.1.j27",
+            "course": "102",
+            "departure": "2027-06-19T09:16:00+02:00",
+            "station": "Bergün/Bravuogn, staziun",
+            "destination": "Bergün/Bravuogn, Tuors Chants",
+            "stops": [
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, Tuors Davant",
+              "Bergün/Bravuogn, Tuors Chants"
+            ]
+          },
+          {
+            "trip": ".ojp-92-592.1.TA.6.j27",
+            "course": "101",
+            "departure": "2027-06-19T09:45:00+02:00",
+            "station": "Bergün/Bravuogn, Tuors Chants",
+            "destination": "Bergün/Bravuogn, staziun",
+            "stops": [
+              "Bergün/Bravuogn, Tuors Chants",
+              "Bergün/Bravuogn, Tuors Davant",
+              "Bergün/Bravuogn, staziun"
+            ]
+          }
+        ]
+      }
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "before": {
+        "line": "S42",
+        "status": "default"
+      },
+      "after": {
+        "line": "S42",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20270325",
+          "last": "20270325",
+          "active_days": 1
+        },
+        "source_urls": []
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_from_exact_public_line_and_mapped_route_section",
+        "url": "https://icons.app.sbb.ch/icons/s-42.svg",
+        "document_sha256": "bb5bdf75b6c1335198e723e029d683e0b9fb0dca55bf85f4e0139bd9cc4b4458",
+        "operator": "82",
+        "mode": "109",
+        "line": "S42",
+        "route_id": "91-42-F-j27-1",
+        "placement": {
+          "exact_sbb_pictogram": "s-42",
+          "reference_stops": [
+            {
+              "reference": "91-42-j26-1",
+              "year": "2026",
+              "reference_status": "official_badge",
+              "reference_operator": "11",
+              "label": "S42",
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "similarity": 0.9,
+              "relation": "contained",
+              "stops": [
+                "3000",
+                "3001",
+                "3508",
+                "2105",
+                "2211",
+                "2212",
+                "2213",
+                "2214",
+                "2215",
+                "5004"
+              ],
+              "reference_stops": [
+                "2215",
+                "2214",
+                "2213",
+                "2212",
+                "2211",
+                "2105",
+                "3508",
+                "3001",
+                "3000"
+              ],
+              "trips": 2,
+              "reference_trips": 58
+            },
+            {
+              "reference": "91-42-j27-1",
+              "year": "2027",
+              "reference_status": "official_badge",
+              "reference_operator": "11",
+              "label": "S42",
+              "reference_colors": [
+                "#FFFFFF",
+                "#000000"
+              ],
+              "similarity": 0.9,
+              "relation": "contained",
+              "stops": [
+                "3000",
+                "3001",
+                "3508",
+                "2105",
+                "2211",
+                "2212",
+                "2213",
+                "2214",
+                "2215",
+                "5004"
+              ],
+              "reference_stops": [
+                "2215",
+                "2214",
+                "2213",
+                "2212",
+                "2211",
+                "2105",
+                "3508",
+                "3001",
+                "3000"
+              ],
+              "trips": 2,
+              "reference_trips": 26
+            }
+          ],
+          "same_public_line_label": "S42",
+          "matched_service_date": "2027-03-25",
+          "other_local_s42_variant": "91-42-C-j27-1"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+            "routes_crc32": "da830e14",
+            "trips_crc32": "7549596e"
+          },
+          {
+            "url": "https://www.sob.ch/die-sob/baustellen-und-unterhalt/baustellen",
+            "sha256": "46e1a3bd4c63660ca58ce368c2d7c3e1aa323fa74d474d594955de0e139b5457",
+            "status": 200
+          }
+        ],
+        "method": "Die offiziellen SBB-Ausgaben 2026 und 2027 verwenden das weisse S42-Zeichen mit schwarzer Nummer. Die beiden SOB-Sonderkurse besitzen dieselbe öffentliche Kennung und enthalten neun Halte des zusammenhängenden SBB-Laufs. Der direkte Nachweis im Fahrgastzeichen dieser beiden Sonderkurse ist noch offen. Weiss und Schwarz sind deshalb als wahrscheinlichste Darstellung vermerkt.",
+        "service_days": {
+          "first": "20270325",
+          "last": "20270325",
+          "active_days": 1
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-91-42-F.1.TA.1.j27",
+            "course": "30050",
+            "departure": "2027-03-25T15:40:00+01:00",
+            "station": "Zürich HB",
+            "destination": "Locarno",
+            "stops": [
+              "Zürich HB",
+              "Zürich Altstetten",
+              "Dietikon",
+              "Othmarsingen",
+              "Hendschiken",
+              "Dottikon-Dintikon",
+              "Wohlen AG",
+              "Boswil-Bünzen"
+            ]
+          },
+          {
+            "trip": ".ojp-91-42-F.1.TA.2.j27",
+            "course": "30054",
+            "departure": "2027-03-25T17:40:00+01:00",
+            "station": "Zürich HB",
+            "destination": "Bellinzona",
+            "stops": [
+              "Zürich HB",
+              "Zürich Altstetten",
+              "Dietikon",
+              "Othmarsingen",
+              "Hendschiken",
+              "Dottikon-Dintikon",
+              "Wohlen AG",
+              "Boswil-Bünzen"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die weiterhin verlinkte Karte weist in ihrer eigenen Legende der Strecke Albulapass ausdrücklich den gemessenen Strich zu. Die Halte sind im aktuellen Jahresfahrplan derselben Strecke zugeordnet. Die Farbe des Streckenstrichs und eine kontrastreiche App-Schrift bilden die Schätzung für das Liniensymbol. Ein Nachweis für die eigenständige Nummernplakette 2027 bleibt offen."
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die weiterhin verlinkte Karte weist in ihrer eigenen Legende der Strecke Val Tuors ausdrücklich den gemessenen Strich zu. Die Halte sind im aktuellen Jahresfahrplan derselben Strecke zugeordnet. Die Farbe des Streckenstrichs und eine kontrastreiche App-Schrift bilden die Schätzung für das Liniensymbol. Ein Nachweis für die eigenständige Nummernplakette 2027 bleibt offen."
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die offiziellen SBB-Ausgaben 2026 und 2027 verwenden das weisse S42-Zeichen mit schwarzer Nummer. Die beiden SOB-Sonderkurse besitzen dieselbe öffentliche Kennung und enthalten neun Halte des zusammenhängenden SBB-Laufs. Der direkte Nachweis im Fahrgastzeichen dieser beiden Sonderkurse ist noch offen. Weiss und Schwarz sind deshalb als wahrscheinlichste Darstellung vermerkt."
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Effretikon%2C+Bahnhof&datetime=2026-12-28+06%3A20&limit=60",
+            "sha256": "63112c4cae1980f0e365222e5431b9e115e4121d36b365eeac7e2707aadc594c"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "616",
+          "observation": {
+            "number": "E",
+            "operator": "VBG",
+            "category": "B",
+            "destination": "Effretikon, Oberkempttal",
+            "display_time": "2026-12-28T06:23:00+0100"
+          }
+        },
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Effretikon%2C+Oberkempttal&datetime=2026-12-28+06%3A26&limit=60",
+            "sha256": "891773723df306900711d8bf59727fe55fe296db21701771ee2c947ac9887513"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "676",
+          "observation": {
+            "number": "E",
+            "operator": "VBG",
+            "category": "B",
+            "destination": "Effretikon, Bahnhof",
+            "display_time": "2026-12-28T06:29:00+0100"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Der Kurs 2395 mit der in der App geschätzten EV1-Farbe hat zwar in anderen Wochen dieselbe Haltefolge. Die am Servicetag 20. Juni nach Mitternacht fahrende separate Variante ist mit keinem der bereits belegten 2395-Kurse gleichzeitig gültig. Die Prüfung der Kurs- und Kalendertage begründet, warum die Farbe als Schätzung bleibt.",
+          "verified_service_days": [
+            "20270620"
+          ],
+          "reference_course_count": 35
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip"
+          },
+          "finding": "Am 16. April 2027 haben beide Varianten denselben Betreiber, die gleiche Haltefolge in Gegenrichtung sowie dieselbe öffentliche Kennung. Für die Gegenrichtung ist die orange EV2-Plakette dokumentiert, die hier geprüfte Richtung zeigt im bisherigen Web-Beleg B EV2. Die bestehende Schätzung bleibt plausibel.",
+          "courses_checked": [
+            "60210",
+            "60212",
+            "60214",
+            "60216"
+          ],
+          "reference_courses": [
+            "60209",
+            "60211",
+            "60213",
+            "60215",
+            "60217",
+            "60219"
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Hirzel%2C+Spitzen&datetime=2027-01-04+06%3A54&limit=60",
+            "sha256": "945e8343fe25810df933965ed889a2216e0d9885ae03c752d1fc199695f89a11"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "38001",
+          "observation": {
+            "number": "E",
+            "operator": "SZU Auto",
+            "category": "B",
+            "destination": "Horgen, Bahnhof",
+            "display_time": "2027-01-04T06:57:00+0100"
+          }
+        },
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Horgen%2C+Bahnhof&datetime=2027-01-04+07%3A16&limit=60",
+            "sha256": "c8936e8176f25eda7fab4d12f9776a4691cd044d98dad2b85549fb3c739c0366"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "38002",
+          "observation": {
+            "number": "E",
+            "operator": "SZU Auto",
+            "category": "B",
+            "destination": "Wädenswil, Hintere Rüti Ost",
+            "display_time": "2027-01-04T07:19:00+0100"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.oebb.at/de/dam/jcr:ec2cb155-aedd-450d-9d3e-dc1d5035c577/401.pdf",
+            "sha256": "a861cc896278516632697818a4e8ac85122e4c240e6c14339a9d8d4c9a4f3f1b"
+          },
+          "finding": "Die ÖBB-Fahrplanbilder 401 beschreiben den Eisenbahnabschnitt. Die beiden konkreten Fahrten 4022 und 4023 sind in der öffentlichen Auskunft als Extrabus veröffentlicht. Für den tatsächlich fahrenden Auftragnehmer liegt daraus noch kein Nachweis vor.",
+          "sbb_board_examples": [
+            {
+              "course": "004022",
+              "operator": "Extrabus",
+              "category": "EV",
+              "to": "St. Margrethen SG, Bahnhof",
+              "time": "2027-03-01T00:01:00+0100"
+            },
+            {
+              "course": "004023",
+              "operator": "Extrabus",
+              "category": "EV",
+              "to": "Lustenau, Bahnhof",
+              "time": "2027-03-01T00:25:00+0100"
+            }
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Brunnen%2C+See%2FSchiffstation&datetime=2027-02-05+00%3A27&limit=60",
+            "sha256": "d5e72233c728850a26b17ef782e579fc08b956ad726a07220a46beb3cac219b4"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "90001",
+          "observation": {
+            "number": "E",
+            "operator": "AAGS",
+            "category": "B",
+            "destination": "Steinen, Bahnhof",
+            "display_time": "2027-02-05T00:30:00+0100"
+          }
+        },
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Steinen%2C+Bahnhof&datetime=2027-02-05+00%3A57&limit=60",
+            "sha256": "489d20b0f3ef1e08c2649137e5223cb46305eda3d71be6feb86e06f2bc52be90"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "90002",
+          "observation": {
+            "number": "E",
+            "operator": "AAGS",
+            "category": "B",
+            "destination": "Brunnen, See/Schiffstation",
+            "display_time": "2027-02-05T01:00:00+0100"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Greppen%2C+Oberhaus&datetime=2027-02-04+03%3A32&limit=60",
+            "sha256": "3d20dbf7cd77a9e6f30be955e9c22ca50ee96ae3e4db9a6dd4ae721011bd1aef"
+          },
+          "finding": "Die öffentliche Haltestellentafel bestätigt die E-Fahrt über Betreiber, Ziel und minutengenaue Abfahrt am vorgesehenen Betriebstag. Die Datentafel enthält keine Farbinformation für die Plakette.",
+          "current_gtfs_course": "900",
+          "observation": {
+            "number": "E",
+            "operator": "AAGS",
+            "category": "B",
+            "destination": "Weggis, Schiffstation",
+            "display_time": "2027-02-04T03:35:00+0100"
+          }
+        }
+      ],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die E-Sonderkurse anhand datierter Betreiberpläne und Fahrgastdarstellungen prüfen.",
+      "Die derzeit aus den Parc-Ela-Streckenstrichen abgeleiteten Darstellungen mit den kommenden Sommerplänen abgleichen.",
+      "Die ausstehenden Farben und tatsächlichen Betreiber befristeter Ersatzfahrten anhand anlassbezogener offizieller Publikationen verfolgen."
+    ]
+  },
+  "parallel_source_checks": {
+    "cross_operator_corridor_verification": {
+      "gtfs_2026_routes_reviewed": 497,
+      "gtfs_2027_routes_reviewed": 409,
+      "route_supported_by_geographic_match_in_two_gtfs_years": "91-42-F-j27-1"
+    },
+    "map_legend_geometry": [
+      {
+        "legend_label": "Route Bus alpin Val Tuors",
+        "palette_kind": "geometrische Linie",
+        "route_stroke_rgb": "#F69E00",
+        "pixel_check": {
+          "legend_rect_points": [
+            145.24220275878906,
+            1142.783935546875,
+            165.24220275878906,
+            1154.181396484375
+          ],
+          "count": 2184,
+          "dominant_histogram": {
+            "#F69E00": 2068,
+            "#EFAD31": 94,
+            "#EAB957": 22
+          }
+        },
+        "text_color_source": "kontrastreiche App-Schrift",
+        "separate_table_meaning": "Die hellblaue Tabellenfarbe hinterlegt die Busfahrten beider Angebote. Die Rahmen neben den Säulen gehören zur Buchung.",
+        "operator_plan_edition": "Sommersaison 2026",
+        "current_route_stops": [
+          "Bergün/Bravuogn, staziun",
+          "Bergün/Bravuogn, Tuors Davant",
+          "Bergün/Bravuogn, Tuors Chants"
+        ],
+        "current_route_active": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        }
+      },
+      {
+        "legend_label": "Route Bus alpin Albulapass",
+        "palette_kind": "geometrische Linie",
+        "route_stroke_rgb": "#0062AD",
+        "pixel_check": {
+          "legend_rect_points": [
+            145.24220275878906,
+            1126.783935546875,
+            165.24220275878906,
+            1138.181396484375
+          ],
+          "count": 2184,
+          "dominant_histogram": {
+            "#0062AD": 2068,
+            "#2A7DBC": 94,
+            "#4B92C7": 22
+          }
+        },
+        "text_color_source": "kontrastreiche App-Schrift",
+        "separate_table_meaning": "Die hellblaue Tabellenfarbe hinterlegt die Busfahrten beider Angebote. Die Rahmen neben den Säulen gehören zur Buchung.",
+        "operator_plan_edition": "Sommersaison 2026",
+        "current_route_stops": [
+          "Chamues-ch, plaz",
+          "La Punt Chamues-ch, Bahnhof",
+          "La Punt, Alp Alesch",
+          "La Punt, Parkplatz Es-cha",
+          "Albulapass, Hospiz",
+          "Preda, Crap Alv",
+          "Preda, Lai da Palpuogna",
+          "Preda, Hotel Kulm/Bahnhof"
+        ],
+        "current_route_active": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        }
+      }
+    ],
+    "public_e_departures_exactly_matched": 7
+  },
+  "verification": {
+    "npm_test": "8/8",
+    "npm_run_check": "bestanden",
+    "queue_variants_checked": 83,
+    "runtime_lookup_paths_checked": 2,
+    "same_catalog_and_evidence_in_both_apps": true,
+    "operational_release": false
+  }
+}

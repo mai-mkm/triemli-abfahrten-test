@@ -1,0 +1,4634 @@
+{
+  "checked_at": "2026-12-26T12:01:53+01:00",
+  "review_base_commit": "5d8507311af3c32d6e93ea742c0c79992d8f6206",
+  "purpose": "Alle gerichteten Haltefolgen zu den offenen Farbzuordnungen erfassen und für die Wiederaufnahme konkrete amtliche Kursbeispiele hinterlegen.",
+  "method": "Die vollständigen GTFS-Fahrten und Betriebskalender nach Routenkennung mit den geordneten Stopptabellen und der Haltestellenliste der App verbunden. Die Kurse nach der vollständigen Folge der offiziellen Haltestellen-IDs gruppiert. Pro Fahrweg ist die erste im Referenzexport geplante Fahrt ab dem vereinbarten Stoppzeitpunkt vermerkt.",
+  "color_case_scope": "Unterschiedliche Haltefolgen bleiben unter derselben offenen Farbzuordnung, solange keine eigenständige Plakette oder Farbdarstellung nachgewiesen ist.",
+  "unmatched_names": "Bei fehlendem Klartext in der lokalen Haltestellenliste ist die Haltestellen-ID weiterhin vollständig enthalten.",
+  "catalogue_feed": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+  "official_archive_date": "20261219",
+  "source_file_crcs": {
+    "agency.txt": "95702a19",
+    "routes.txt": "da830e14",
+    "trips.txt": "7549596e",
+    "calendar.txt": "a7280eed",
+    "calendar_dates.txt": "8243d777"
+  },
+  "reference_stop_times_crc": "15437ab1",
+  "scope_open_routes": 47,
+  "active_trips_with_stop_sequences": 2195,
+  "catalogue_resume_day": "2026-12-26T16:00:00+01:00",
+  "route_groups": {
+    "91-15-F-j27-1": {
+      "public_number": "15",
+      "operator": "Rhätische Bahn",
+      "mode": "117",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509251",
+            "8509254",
+            "8509255"
+          ],
+          "termini": [
+            "Samedan",
+            "Pontresina"
+          ],
+          "public_headsigns": [
+            "Pontresina"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T16:18:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-15-F.1.TA.1.j27",
+            "course": "2981",
+            "display_destination": "Pontresina"
+          }
+        }
+      ]
+    },
+    "91-19-j27-1": {
+      "public_number": "19",
+      "operator": "Rhätische Bahn",
+      "mode": "117",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509255",
+            "8509253"
+          ],
+          "termini": [
+            "Pontresina",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T06:28:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-19.1.TA.1.j27",
+            "course": "2618",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509353",
+            "8509352",
+            "8509255",
+            "8509351",
+            "8509350",
+            "8509253"
+          ],
+          "termini": [
+            "Morteratsch",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T06:41:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-19.1.TA.3.j27",
+            "course": "2620",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509255",
+            "8509351",
+            "8509350",
+            "8509253"
+          ],
+          "termini": [
+            "Pontresina",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T07:16:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-19.1.TA.2.j27",
+            "course": "2622",
+            "display_destination": "St. Moritz"
+          }
+        }
+      ]
+    },
+    "91-2-D-j27-1": {
+      "public_number": "2",
+      "operator": "Rhätische Bahn",
+      "mode": "117",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509072",
+            "8509073",
+            "8509075",
+            "8509076",
+            "8509078",
+            "8509195",
+            "8509197",
+            "8509198",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Davos Dorf",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T05:04:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-2-D.1.TA.1.j27",
+            "course": "2101",
+            "display_destination": "St. Moritz"
+          }
+        }
+      ]
+    },
+    "91-3-S-j27-1": {
+      "public_number": "EC3",
+      "operator": "Schweizerische Bundesbahnen SBB",
+      "mode": "102",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20270103",
+        "last": "20270103",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8503000",
+            "8500010"
+          ],
+          "termini": [
+            "Zürich HB",
+            "Basel SBB"
+          ],
+          "public_headsigns": [
+            "Basel SBB"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-01-03",
+          "last_operating_day": "2027-01-03",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-03T19:59:00+01:00",
+            "timetable_service_day": "2027-01-03",
+            "trip_id": ".ojp-91-3-S.1.TA.1.j27",
+            "course": "30459",
+            "display_destination": "Basel SBB"
+          }
+        }
+      ]
+    },
+    "91-3-V-j27-1": {
+      "public_number": "3",
+      "operator": "Rhätische Bahn",
+      "mode": "117",
+      "schedules": 8,
+      "calendar_verified": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509002",
+            "8509059",
+            "8509060",
+            "8509062",
+            "8509064",
+            "8509065",
+            "8509067",
+            "8509068",
+            "8509262",
+            "8517481",
+            "8509259",
+            "8509258",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509253"
+          ],
+          "termini": [
+            "Landquart",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T04:11:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.20.j27",
+            "course": "2307",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509002",
+            "8509060",
+            "8509064",
+            "8509067",
+            "8509068",
+            "8509263",
+            "8509262",
+            "8517481",
+            "8509259",
+            "8509258",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Landquart",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T05:03:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.19.j27",
+            "course": "2311",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509262",
+            "8509260",
+            "8517481",
+            "8509259",
+            "8509258",
+            "8509257",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Zernez",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 2,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T05:05:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.16.j27",
+            "course": "2305",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509258",
+            "8509257",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Zuoz",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T05:25:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.1.j27",
+            "course": "2903",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509002",
+            "8509060",
+            "8509064",
+            "8509067",
+            "8509068",
+            "8509263",
+            "9262_gen",
+            "8509258",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Landquart",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T05:33:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.18.j27",
+            "course": "2313",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509260",
+            "8517481",
+            "8509259",
+            "8509258",
+            "8509257",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Cinuos-chel-Brail",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T07:01:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.15.j27",
+            "course": "2911",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509259",
+            "8509258",
+            "8509257",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "S-chanf",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 12,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T07:24:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.2.j27",
+            "course": "2811",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8517481",
+            "8509259",
+            "8509258",
+            "8509257",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "S-chanf Marathon",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T11:44:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-3-V.1.TA.14.j27",
+            "course": "2809",
+            "display_destination": "St. Moritz"
+          }
+        }
+      ]
+    },
+    "91-38-C-j27-1": {
+      "public_number": "38",
+      "operator": "Rhätische Bahn",
+      "mode": "117",
+      "schedules": 4,
+      "calendar_verified": {
+        "first": "20261225",
+        "last": "20270314",
+        "active_days": 11
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Samedan",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 10,
+          "first_operating_day": "2026-12-25",
+          "last_operating_day": "2027-01-03",
+          "trip_rows": 6,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:17:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-91-38-C.1.TA.2.j27",
+            "course": "2149",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509253",
+            "8509252",
+            "8509251"
+          ],
+          "termini": [
+            "St. Moritz",
+            "Samedan"
+          ],
+          "public_headsigns": [
+            "Samedan"
+          ],
+          "active_days": 10,
+          "first_operating_day": "2026-12-25",
+          "last_operating_day": "2027-01-03",
+          "trip_rows": 5,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:36:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-91-38-C.1.TA.10.j27",
+            "course": "2158",
+            "display_destination": "Samedan"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509002",
+            "8509054",
+            "8509053",
+            "8509000",
+            "8509180",
+            "8509181",
+            "8509183",
+            "8509184",
+            "8509185",
+            "8509188",
+            "8509189",
+            "8509192",
+            "8509199",
+            "8509251",
+            "8509253"
+          ],
+          "termini": [
+            "Landquart",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T04:25:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-38-C.1.TA.7.j27",
+            "course": "2103",
+            "display_destination": "St. Moritz"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509253",
+            "8509252",
+            "8509251",
+            "8509197",
+            "8509195",
+            "8509192",
+            "8509189",
+            "8509000"
+          ],
+          "termini": [
+            "St. Moritz",
+            "Chur"
+          ],
+          "public_headsigns": [
+            "Chur"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T14:44:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-38-C.1.TA.13.j27",
+            "course": "2150",
+            "display_destination": "Chur"
+          }
+        }
+      ]
+    },
+    "91-4-B-j27-1": {
+      "public_number": "4",
+      "operator": "Rhätische Bahn",
+      "mode": "117",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20270314",
+        "last": "20270314",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509268",
+            "8509267",
+            "8509266",
+            "8509265",
+            "8509264",
+            "8509263",
+            "8509262",
+            "8509260",
+            "8517481",
+            "8509259",
+            "8509258",
+            "8509257",
+            "8509256",
+            "8509250",
+            "8509251",
+            "8509252",
+            "8509253"
+          ],
+          "termini": [
+            "Scuol-Tarasp",
+            "St. Moritz"
+          ],
+          "public_headsigns": [
+            "St. Moritz"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-03-14",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-03-14T05:26:00+01:00",
+            "timetable_service_day": "2027-03-14",
+            "trip_id": ".ojp-91-4-B.1.TA.1.j27",
+            "course": "2907",
+            "display_destination": "St. Moritz"
+          }
+        }
+      ]
+    },
+    "91-580-j27-1": {
+      "public_number": "580",
+      "operator": "Riffelalp Resort AG Zermatt",
+      "mode": "900",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270620",
+        "last": "20270925",
+        "active_days": 98
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8594342",
+            "8594341"
+          ],
+          "termini": [
+            "Riffelalp, Hotel",
+            "Riffelalp, Station"
+          ],
+          "public_headsigns": [
+            "Riffelalp, Station"
+          ],
+          "active_days": 98,
+          "first_operating_day": "2027-06-20",
+          "last_operating_day": "2027-09-25",
+          "trip_rows": 12,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-20T11:20:00+02:00",
+            "timetable_service_day": "2027-06-20",
+            "trip_id": ".ojp-91-580.1.TA.1.j27",
+            "course": "58001",
+            "display_destination": "Riffelalp, Station"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8594341",
+            "8594342"
+          ],
+          "termini": [
+            "Riffelalp, Station",
+            "Riffelalp, Hotel"
+          ],
+          "public_headsigns": [
+            "Riffelalp, Hotel"
+          ],
+          "active_days": 98,
+          "first_operating_day": "2027-06-20",
+          "last_operating_day": "2027-09-25",
+          "trip_rows": 12,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-20T11:34:00+02:00",
+            "timetable_service_day": "2027-06-20",
+            "trip_id": ".ojp-91-580.1.TA.20.j27",
+            "course": "58002",
+            "display_destination": "Riffelalp, Hotel"
+          }
+        }
+      ]
+    },
+    "91-619-j27-1": {
+      "public_number": "619",
+      "operator": "Alpintrans GmbH",
+      "mode": "900",
+      "schedules": 6,
+      "calendar_verified": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8587889",
+            "8510673",
+            "8510674",
+            "8587852",
+            "8510675",
+            "8510676"
+          ],
+          "termini": [
+            "Zuoz, staziun",
+            "S-chanf, Varusch"
+          ],
+          "public_headsigns": [
+            "S-chanf, Varusch"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T08:20:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-91-619.1.TA.7.j27",
+            "course": "1",
+            "display_destination": "S-chanf, Varusch"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8510676",
+            "8510675",
+            "8587852",
+            "8510674",
+            "8510673"
+          ],
+          "termini": [
+            "S-chanf, Varusch",
+            "S-chanf, staziun"
+          ],
+          "public_headsigns": [
+            "S-chanf, staziun"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T08:58:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-91-619.1.TA.11.j27",
+            "course": "2",
+            "display_destination": "S-chanf, staziun"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8510673",
+            "8510674",
+            "8587852",
+            "8510675",
+            "8510676"
+          ],
+          "termini": [
+            "S-chanf, staziun",
+            "S-chanf, Varusch"
+          ],
+          "public_headsigns": [
+            "S-chanf, Varusch"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T09:34:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-91-619.1.TA.3.j27",
+            "course": "3",
+            "display_destination": "S-chanf, Varusch"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8510676",
+            "8510675",
+            "8587852"
+          ],
+          "termini": [
+            "S-chanf, Varusch",
+            "S-chanf, Parc Naziunal"
+          ],
+          "public_headsigns": [
+            "S-chanf, Parc Naziunal"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T09:58:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-91-619.1.TA.8.j27",
+            "course": "4",
+            "display_destination": "S-chanf, Parc Naziunal"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8587852",
+            "8510675",
+            "8510676"
+          ],
+          "termini": [
+            "S-chanf, Parc Naziunal",
+            "S-chanf, Varusch"
+          ],
+          "public_headsigns": [
+            "S-chanf, Varusch"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T10:45:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-91-619.1.TA.1.j27",
+            "course": "5",
+            "display_destination": "S-chanf, Varusch"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8510676",
+            "8510675",
+            "8587852",
+            "8510674",
+            "8510673",
+            "8587889"
+          ],
+          "termini": [
+            "S-chanf, Varusch",
+            "Zuoz, staziun"
+          ],
+          "public_headsigns": [
+            "Zuoz, staziun"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T10:58:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-91-619.1.TA.12.j27",
+            "course": "6",
+            "display_destination": "Zuoz, staziun"
+          }
+        }
+      ]
+    },
+    "91-T2-j27-1": {
+      "public_number": "T2",
+      "operator": "Société coopérative du Chemin de fer - Musée Blonay-Chamby",
+      "mode": "106",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270501",
+        "last": "20271031",
+        "active_days": 54
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8501281",
+            "8501376",
+            "8501306"
+          ],
+          "termini": [
+            "Blonay",
+            "Chamby-Musée"
+          ],
+          "public_headsigns": [
+            "Chamby-Musée"
+          ],
+          "active_days": 54,
+          "first_operating_day": "2027-05-01",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 11,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-01T10:10:00+02:00",
+            "timetable_service_day": "2027-05-01",
+            "trip_id": ".ojp-91-T2.1.TA.4.j27",
+            "course": "9",
+            "display_destination": "Chamby-Musée"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501306",
+            "8501281"
+          ],
+          "termini": [
+            "Chamby-Musée",
+            "Blonay"
+          ],
+          "public_headsigns": [
+            "Blonay"
+          ],
+          "active_days": 54,
+          "first_operating_day": "2027-05-01",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 10,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-01T10:40:00+02:00",
+            "timetable_service_day": "2027-05-01",
+            "trip_id": ".ojp-91-T2.1.TA.18.j27",
+            "course": "12",
+            "display_destination": "Blonay"
+          }
+        }
+      ]
+    },
+    "91-T3-A-j27-1": {
+      "public_number": "T3",
+      "operator": "Société coopérative du Chemin de fer - Musée Blonay-Chamby",
+      "mode": "106",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20270530",
+        "last": "20271031",
+        "active_days": 6
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8501281",
+            "8501200"
+          ],
+          "termini": [
+            "Blonay",
+            "Vevey"
+          ],
+          "public_headsigns": [
+            "Vevey"
+          ],
+          "active_days": 6,
+          "first_operating_day": "2027-05-30",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-30T09:28:00+02:00",
+            "timetable_service_day": "2027-05-30",
+            "trip_id": ".ojp-91-T3-A.1.TA.1.j27",
+            "course": "1716",
+            "display_destination": "Vevey"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501200",
+            "8501281",
+            "8501306"
+          ],
+          "termini": [
+            "Vevey",
+            "Chamby-Musée"
+          ],
+          "public_headsigns": [
+            "Chamby-Musée"
+          ],
+          "active_days": 6,
+          "first_operating_day": "2027-05-30",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-30T10:40:00+02:00",
+            "timetable_service_day": "2027-05-30",
+            "trip_id": ".ojp-91-T3-A.1.TA.4.j27",
+            "course": "1721",
+            "display_destination": "Chamby-Musée"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501306",
+            "8501281",
+            "8501200"
+          ],
+          "termini": [
+            "Chamby-Musée",
+            "Vevey"
+          ],
+          "public_headsigns": [
+            "Vevey"
+          ],
+          "active_days": 6,
+          "first_operating_day": "2027-05-30",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-05-30T15:05:00+02:00",
+            "timetable_service_day": "2027-05-30",
+            "trip_id": ".ojp-91-T3-A.1.TA.2.j27",
+            "course": "1718",
+            "display_destination": "Vevey"
+          }
+        }
+      ]
+    },
+    "92-16-H-j27-1": {
+      "public_number": "16",
+      "operator": "Transports Publics Neuchâtelois SA (tc)",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261231",
+        "last": "20261231",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8579720",
+            "8504258",
+            "8571849",
+            "8504261"
+          ],
+          "termini": [
+            "La Chaux-de-Fonds, Morgarten",
+            "Neuchâtel, Place Pury"
+          ],
+          "public_headsigns": [
+            "Neuchâtel, Place Pury"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2026-12-31",
+          "last_operating_day": "2026-12-31",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-01T01:00:00+01:00",
+            "timetable_service_day": "2026-12-31",
+            "trip_id": ".ojp-92-16-H.1.TA.3.j27",
+            "course": "1",
+            "display_destination": "Neuchâtel, Place Pury"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8504261",
+            "8596102",
+            "8504764",
+            "8579720",
+            "8579002",
+            "8587366",
+            "8596101"
+          ],
+          "termini": [
+            "Neuchâtel, Place Pury",
+            "Le Locle, gare/centre ville"
+          ],
+          "public_headsigns": [
+            "Le Locle, gare/centre ville"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2026-12-31",
+          "last_operating_day": "2026-12-31",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-01T01:38:00+01:00",
+            "timetable_service_day": "2026-12-31",
+            "trip_id": ".ojp-92-16-H.1.TA.1.j27",
+            "course": "2",
+            "display_destination": "Le Locle, gare/centre ville"
+          }
+        }
+      ]
+    },
+    "92-188-A-j27-1": {
+      "public_number": "188",
+      "operator": "Gemeinde Surses - Cumegn Surses",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509889",
+            "8591719",
+            "8591720",
+            "8591721"
+          ],
+          "termini": [
+            "Sur, plazza dalla posta",
+            "Sur GR Alp Flix, Tigias Hotel"
+          ],
+          "public_headsigns": [
+            "Sur GR Alp Flix, Tigias Hotel"
+          ],
+          "active_days": 134,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 5,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T09:50:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-188-A.1.TA.2.j27",
+            "course": "1",
+            "display_destination": "Sur GR Alp Flix, Tigias Hotel"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8591721",
+            "8591719",
+            "8509889"
+          ],
+          "termini": [
+            "Sur GR Alp Flix, Tigias Hotel",
+            "Sur, plazza dalla posta"
+          ],
+          "public_headsigns": [
+            "Sur, plazza dalla posta"
+          ],
+          "active_days": 134,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 5,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T10:08:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-188-A.1.TA.7.j27",
+            "course": "2",
+            "display_destination": "Sur, plazza dalla posta"
+          }
+        }
+      ]
+    },
+    "92-224-6-j27-1": {
+      "public_number": "2246",
+      "operator": "Busbetrieb Oberems-Gruben",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270612",
+        "last": "20270912",
+        "active_days": 93
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8587454",
+            "8587456"
+          ],
+          "termini": [
+            "Oberems, Seilbahn",
+            "Gruben VS"
+          ],
+          "public_headsigns": [
+            "Gruben VS"
+          ],
+          "active_days": 93,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-12",
+          "trip_rows": 5,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T08:10:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-224-6.1.TA.4.j27",
+            "course": "1001",
+            "display_destination": "Gruben VS"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8587456",
+            "8587454"
+          ],
+          "termini": [
+            "Gruben VS",
+            "Oberems, Seilbahn"
+          ],
+          "public_headsigns": [
+            "Oberems, Seilbahn"
+          ],
+          "active_days": 93,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-12",
+          "trip_rows": 5,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T08:35:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-224-6.1.TA.6.j27",
+            "course": "1002",
+            "display_destination": "Oberems, Seilbahn"
+          }
+        }
+      ]
+    },
+    "92-256-j27-1": {
+      "public_number": "256",
+      "operator": "Service d'automobiles TMR",
+      "mode": "700",
+      "schedules": 6,
+      "calendar_verified": {
+        "first": "20270612",
+        "last": "20270920",
+        "active_days": 59
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8500945",
+            "8500947",
+            "8501765",
+            "8570690",
+            "8580396",
+            "8512918",
+            "8512917"
+          ],
+          "termini": [
+            "Bonatchiesse",
+            "Lourtier, Cabane Brunet"
+          ],
+          "public_headsigns": [
+            "Lourtier, Cabane Brunet"
+          ],
+          "active_days": 59,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-20",
+          "trip_rows": 7,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T08:10:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-256.1.TA.21.j27",
+            "course": "25651",
+            "display_destination": "Lourtier, Cabane Brunet"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512917",
+            "8512918",
+            "8580396"
+          ],
+          "termini": [
+            "Lourtier, Cabane Brunet",
+            "Lourtier, La Barmasse"
+          ],
+          "public_headsigns": [
+            "Lourtier, La Barmasse"
+          ],
+          "active_days": 59,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-20",
+          "trip_rows": 14,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T08:57:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-256.1.TA.35.j27",
+            "course": "25652",
+            "display_destination": "Lourtier, La Barmasse"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8580396",
+            "8512918",
+            "8512917"
+          ],
+          "termini": [
+            "Lourtier, La Barmasse",
+            "Lourtier, Cabane Brunet"
+          ],
+          "public_headsigns": [
+            "Lourtier, Cabane Brunet"
+          ],
+          "active_days": 59,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-20",
+          "trip_rows": 11,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T09:34:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-256.1.TA.4.j27",
+            "course": "25653",
+            "display_destination": "Lourtier, Cabane Brunet"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512917",
+            "8512918",
+            "8580396",
+            "8570690",
+            "8501765"
+          ],
+          "termini": [
+            "Lourtier, Cabane Brunet",
+            "Fionnay"
+          ],
+          "public_headsigns": [
+            "Fionnay"
+          ],
+          "active_days": 59,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-20",
+          "trip_rows": 9,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T11:06:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-256.1.TA.41.j27",
+            "course": "25656",
+            "display_destination": "Fionnay"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501765",
+            "8570690",
+            "8580396",
+            "8512918",
+            "8512917"
+          ],
+          "termini": [
+            "Fionnay",
+            "Lourtier, Cabane Brunet"
+          ],
+          "public_headsigns": [
+            "Lourtier, Cabane Brunet"
+          ],
+          "active_days": 59,
+          "first_operating_day": "2027-06-12",
+          "last_operating_day": "2027-09-20",
+          "trip_rows": 7,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-12T15:24:00+02:00",
+            "timetable_service_day": "2027-06-12",
+            "trip_id": ".ojp-92-256.1.TA.15.j27",
+            "course": "25657",
+            "display_destination": "Lourtier, Cabane Brunet"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512917",
+            "8512918",
+            "8580396",
+            "8570690",
+            "8501765",
+            "8500947",
+            "8500945"
+          ],
+          "termini": [
+            "Lourtier, Cabane Brunet",
+            "Bonatchiesse"
+          ],
+          "public_headsigns": [
+            "Bonatchiesse"
+          ],
+          "active_days": 29,
+          "first_operating_day": "2027-07-12",
+          "last_operating_day": "2027-09-20",
+          "trip_rows": 2,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-07-12T15:45:00+02:00",
+            "timetable_service_day": "2027-07-12",
+            "trip_id": ".ojp-92-256.1.TA.49.j27",
+            "course": "25608",
+            "display_destination": "Bonatchiesse"
+          }
+        }
+      ]
+    },
+    "92-272-B-j27-1": {
+      "public_number": "272",
+      "operator": "Trägerverein Historische Postautos",
+      "mode": "700",
+      "schedules": 4,
+      "calendar_verified": {
+        "first": "20270606",
+        "last": "20271003",
+        "active_days": 7
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8576664",
+            "8595991",
+            "8595990",
+            "8508774",
+            "8508879",
+            "8571752",
+            "8508750",
+            "8508751",
+            "8571749",
+            "8571747",
+            "8571748"
+          ],
+          "termini": [
+            "Langnau i.E., Bahnhof",
+            "Biglen, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Biglen, Bahnhof"
+          ],
+          "active_days": 7,
+          "first_operating_day": "2027-06-06",
+          "last_operating_day": "2027-10-03",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-06T10:15:00+02:00",
+            "timetable_service_day": "2027-06-06",
+            "trip_id": ".ojp-92-272-B.1.TA.3.j27",
+            "course": "27212",
+            "display_destination": "Biglen, Bahnhof"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8571748",
+            "8571749",
+            "8508751",
+            "8508750",
+            "8571752",
+            "8508879",
+            "8508774",
+            "8595990",
+            "8595991",
+            "8576664"
+          ],
+          "termini": [
+            "Biglen, Bahnhof",
+            "Langnau i.E., Bahnhof"
+          ],
+          "public_headsigns": [
+            "Langnau i.E., Bahnhof"
+          ],
+          "active_days": 7,
+          "first_operating_day": "2027-06-06",
+          "last_operating_day": "2027-10-03",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-06T11:25:00+02:00",
+            "timetable_service_day": "2027-06-06",
+            "trip_id": ".ojp-92-272-B.1.TA.6.j27",
+            "course": "27213",
+            "display_destination": "Langnau i.E., Bahnhof"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8576664",
+            "8595991",
+            "8595990",
+            "8508774",
+            "8508879"
+          ],
+          "termini": [
+            "Langnau i.E., Bahnhof",
+            "Waldhäusern BE, Kurhaus"
+          ],
+          "public_headsigns": [
+            "Waldhäusern BE, Kurhaus"
+          ],
+          "active_days": 7,
+          "first_operating_day": "2027-06-06",
+          "last_operating_day": "2027-10-03",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-06T12:15:00+02:00",
+            "timetable_service_day": "2027-06-06",
+            "trip_id": ".ojp-92-272-B.1.TA.1.j27",
+            "course": "27216",
+            "display_destination": "Waldhäusern BE, Kurhaus"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8508879",
+            "8508774",
+            "8595990",
+            "8595991",
+            "8576664"
+          ],
+          "termini": [
+            "Waldhäusern BE, Kurhaus",
+            "Langnau i.E., Bahnhof"
+          ],
+          "public_headsigns": [
+            "Langnau i.E., Bahnhof"
+          ],
+          "active_days": 7,
+          "first_operating_day": "2027-06-06",
+          "last_operating_day": "2027-10-03",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-06T14:40:00+02:00",
+            "timetable_service_day": "2027-06-06",
+            "trip_id": ".ojp-92-272-B.1.TA.4.j27",
+            "course": "27217",
+            "display_destination": "Langnau i.E., Bahnhof"
+          }
+        }
+      ]
+    },
+    "92-318-j27-1": {
+      "public_number": "318",
+      "operator": "Auto AG Rothenburg",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 184
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509030",
+            "8509029",
+            "8509031",
+            "8509032",
+            "8509033"
+          ],
+          "termini": [
+            "Ennetbürgen, Schule/MZA",
+            "Ennetbürgen, Parkplatz Honegg"
+          ],
+          "public_headsigns": [
+            "Ennetbürgen, Parkplatz Honegg"
+          ],
+          "active_days": 184,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 9,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-04T07:15:00+01:00",
+            "timetable_service_day": "2027-01-04",
+            "trip_id": ".ojp-92-318.1.TA.6.j27",
+            "course": "3181",
+            "display_destination": "Ennetbürgen, Parkplatz Honegg"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509033",
+            "8509032",
+            "8509031",
+            "8509029",
+            "8509030"
+          ],
+          "termini": [
+            "Ennetbürgen, Parkplatz Honegg",
+            "Ennetbürgen, Schule/MZA"
+          ],
+          "public_headsigns": [
+            "Ennetbürgen, Schule/MZA"
+          ],
+          "active_days": 184,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 9,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-04T07:35:00+01:00",
+            "timetable_service_day": "2027-01-04",
+            "trip_id": ".ojp-92-318.1.TA.11.j27",
+            "course": "3182",
+            "display_destination": "Ennetbürgen, Schule/MZA"
+          }
+        }
+      ]
+    },
+    "92-391-A-j27-1": {
+      "public_number": "391",
+      "operator": "Verein Bus alpin",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 50
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8572909",
+            "8511719"
+          ],
+          "termini": [
+            "Alpnach Dorf, Bahnhof",
+            "Alp Lütholdsmatt"
+          ],
+          "public_headsigns": [
+            "Alp Lütholdsmatt"
+          ],
+          "active_days": 50,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T08:05:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-391-A.1.TA.3.j27",
+            "course": "1",
+            "display_destination": "Alp Lütholdsmatt"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8511719",
+            "8572909"
+          ],
+          "termini": [
+            "Alp Lütholdsmatt",
+            "Alpnach Dorf, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Alpnach Dorf, Bahnhof"
+          ],
+          "active_days": 50,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T08:30:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-391-A.1.TA.5.j27",
+            "course": "2",
+            "display_destination": "Alpnach Dorf, Bahnhof"
+          }
+        }
+      ]
+    },
+    "92-41-E-j27-1": {
+      "public_number": "41",
+      "operator": "Auto AG Schwyz",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 180
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8505087",
+            "8577428",
+            "8577427",
+            "8577426",
+            "8577425",
+            "8588115"
+          ],
+          "termini": [
+            "Lauerz, Dorf",
+            "Steinen, Rest. Löwen"
+          ],
+          "public_headsigns": [
+            "Steinen, Rest. Löwen"
+          ],
+          "active_days": 180,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 68,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-11T07:13:00+01:00",
+            "timetable_service_day": "2027-01-11",
+            "trip_id": ".ojp-92-41-E.1.TA.54.j27",
+            "course": "41001",
+            "display_destination": "Steinen, Rest. Löwen"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8588115",
+            "8577425",
+            "8577426",
+            "8577427",
+            "8577428",
+            "8505087"
+          ],
+          "termini": [
+            "Steinen, Rest. Löwen",
+            "Lauerz, Dorf"
+          ],
+          "public_headsigns": [
+            "Lauerz, Dorf"
+          ],
+          "active_days": 180,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 61,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-11T11:51:00+01:00",
+            "timetable_service_day": "2027-01-11",
+            "trip_id": ".ojp-92-41-E.1.TA.91.j27",
+            "course": "41002",
+            "display_destination": "Lauerz, Dorf"
+          }
+        }
+      ]
+    },
+    "92-43-j27-1": {
+      "public_number": "43",
+      "operator": "Sesselbahn Fatschel - Triemel",
+      "mode": "700",
+      "schedules": 10,
+      "calendar_verified": {
+        "first": "20261219",
+        "last": "20270314",
+        "active_days": 86
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509565",
+            "8509564",
+            "8509563",
+            "8574718",
+            "8574719",
+            "8509871",
+            "8574722"
+          ],
+          "termini": [
+            "St. Peter Fatschel, Hochwang",
+            "Peist, Schulhaus"
+          ],
+          "public_headsigns": [
+            "Peist, Schulhaus"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 7,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:00:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-43.1.TA.101.j27",
+            "course": "4308",
+            "display_destination": "Peist, Schulhaus"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509565",
+            "8509564",
+            "8509563",
+            "8574718",
+            "8509569",
+            "8574719",
+            "8584823",
+            "8509555"
+          ],
+          "termini": [
+            "St. Peter Fatschel, Hochwang",
+            "Molinis, Dorf"
+          ],
+          "public_headsigns": [
+            "Molinis, Dorf"
+          ],
+          "active_days": 86,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 14,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:20:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-43.1.TA.144.j27",
+            "course": "4310",
+            "display_destination": "Molinis, Dorf"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509565",
+            "8509564",
+            "8509563",
+            "8574718",
+            "8574719",
+            "8584823",
+            "8509555"
+          ],
+          "termini": [
+            "St. Peter Fatschel, Hochwang",
+            "Molinis, Dorf"
+          ],
+          "public_headsigns": [
+            "Molinis, Dorf"
+          ],
+          "active_days": 86,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 26,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:45:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-43.1.TA.112.j27",
+            "course": "4354",
+            "display_destination": "Molinis, Dorf"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8574722",
+            "8509871",
+            "8574719",
+            "8574718",
+            "8509563",
+            "8509564",
+            "8509565"
+          ],
+          "termini": [
+            "Peist, Schulhaus",
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "public_headsigns": [
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 21,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T08:30:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-43.1.TA.68.j27",
+            "course": "4301",
+            "display_destination": "St. Peter Fatschel, Hochwang"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509555",
+            "8584823",
+            "8574719",
+            "8574718",
+            "8509563",
+            "8509564",
+            "8509565"
+          ],
+          "termini": [
+            "Molinis, Dorf",
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "public_headsigns": [
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 21,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T08:30:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-43.1.TA.46.j27",
+            "course": "4303",
+            "display_destination": "St. Peter Fatschel, Hochwang"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509569",
+            "8574718",
+            "8509563",
+            "8509564",
+            "8509565"
+          ],
+          "termini": [
+            "Pagig, Dorf",
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "public_headsigns": [
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 21,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T09:15:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-43.1.TA.17.j27",
+            "course": "4305",
+            "display_destination": "St. Peter Fatschel, Hochwang"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8584823",
+            "8574719",
+            "8574718",
+            "8509563",
+            "8509564",
+            "8509565"
+          ],
+          "termini": [
+            "St. Peter-Molinis, Bahnhof",
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "public_headsigns": [
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 7,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T10:40:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-43.1.TA.28.j27",
+            "course": "4315",
+            "display_destination": "St. Peter Fatschel, Hochwang"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8584823",
+            "8574719",
+            "8509569",
+            "8574718",
+            "8509563",
+            "8509564",
+            "8509565"
+          ],
+          "termini": [
+            "St. Peter-Molinis, Bahnhof",
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "public_headsigns": [
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 7,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T12:40:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-43.1.TA.76.j27",
+            "course": "4327",
+            "display_destination": "St. Peter Fatschel, Hochwang"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509565",
+            "8509564",
+            "8509563",
+            "8574718",
+            "8509569"
+          ],
+          "termini": [
+            "St. Peter Fatschel, Hochwang",
+            "Pagig, Dorf"
+          ],
+          "public_headsigns": [
+            "Pagig, Dorf"
+          ],
+          "active_days": 61,
+          "first_operating_day": "2026-12-19",
+          "last_operating_day": "2027-03-14",
+          "trip_rows": 7,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T15:05:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-43.1.TA.93.j27",
+            "course": "4304",
+            "display_destination": "Pagig, Dorf"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509555",
+            "8584823",
+            "8574719",
+            "8509569",
+            "8574718",
+            "8509563",
+            "8509564",
+            "8509565"
+          ],
+          "termini": [
+            "Molinis, Dorf",
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "public_headsigns": [
+            "St. Peter Fatschel, Hochwang"
+          ],
+          "active_days": 25,
+          "first_operating_day": "2027-01-04",
+          "last_operating_day": "2027-03-12",
+          "trip_rows": 15,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-01-04T09:30:00+01:00",
+            "timetable_service_day": "2027-01-04",
+            "trip_id": ".ojp-92-43.1.TA.85.j27",
+            "course": "4307",
+            "display_destination": "St. Peter Fatschel, Hochwang"
+          }
+        }
+      ]
+    },
+    "92-435-A-j27-1": {
+      "public_number": "435",
+      "operator": "Bus Ostschweiz",
+      "mode": "700",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20261213",
+        "last": "20270404",
+        "active_days": 63
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8513064",
+            "8574821",
+            "8574822",
+            "8579883",
+            "8579885",
+            "8579881",
+            "8579880"
+          ],
+          "termini": [
+            "Wangs, Talstation Pizolbahn",
+            "Heiligkreuz (Mels), Untergasse"
+          ],
+          "public_headsigns": [
+            "Heiligkreuz (Mels), Untergasse"
+          ],
+          "active_days": 63,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-04-04",
+          "trip_rows": 135,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:02:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-435-A.1.TA.188.j27",
+            "course": "51466",
+            "display_destination": "Heiligkreuz (Mels), Untergasse"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8579880",
+            "8580033",
+            "8579885",
+            "8579883",
+            "8574822",
+            "8574821",
+            "8513064"
+          ],
+          "termini": [
+            "Heiligkreuz (Mels), Untergasse",
+            "Wangs, Talstation Pizolbahn"
+          ],
+          "public_headsigns": [
+            "Wangs, Talstation Pizolbahn"
+          ],
+          "active_days": 63,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-04-04",
+          "trip_rows": 135,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:14:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-435-A.1.TA.99.j27",
+            "course": "51469",
+            "display_destination": "Wangs, Talstation Pizolbahn"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8579880",
+            "8580033"
+          ],
+          "termini": [
+            "Heiligkreuz (Mels), Untergasse",
+            "Plons (Mels), Kaserne"
+          ],
+          "public_headsigns": [
+            "Plons (Mels), Kaserne"
+          ],
+          "active_days": 63,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-04-04",
+          "trip_rows": 8,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T17:14:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-435-A.1.TA.7.j27",
+            "course": "51473",
+            "display_destination": "Plons (Mels), Kaserne"
+          }
+        }
+      ]
+    },
+    "92-481-j27-1": {
+      "public_number": "481",
+      "operator": "Auto Leuk-Leukerbad",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8594506",
+            "8594507",
+            "8594508",
+            "8594509",
+            "8501656"
+          ],
+          "termini": [
+            "Leukerbad, Obere Maressen",
+            "Leukerbad, Busterminal"
+          ],
+          "public_headsigns": [
+            "Leukerbad, Busterminal"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 315,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:00:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-481.1.TA.439.j27",
+            "course": "48134",
+            "display_destination": "Leukerbad, Busterminal"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501656",
+            "8594501",
+            "8594502",
+            "8594503",
+            "8594504",
+            "8594505",
+            "8594506"
+          ],
+          "termini": [
+            "Leukerbad, Busterminal",
+            "Leukerbad, Obere Maressen"
+          ],
+          "public_headsigns": [
+            "Leukerbad, Obere Maressen"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 315,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:20:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-481.1.TA.203.j27",
+            "course": "48135",
+            "display_destination": "Leukerbad, Obere Maressen"
+          }
+        }
+      ]
+    },
+    "92-517-A-j27-1": {
+      "public_number": "517",
+      "operator": "Stalden-Gspon",
+      "mode": "700",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8571035",
+            "8571034",
+            "8571033",
+            "8571142"
+          ],
+          "termini": [
+            "Staldenried, Z'Furrersch Hüs",
+            "Staldenried, Räbwier"
+          ],
+          "public_headsigns": [
+            "Staldenried, Räbwier"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-27T06:52:00+01:00",
+            "timetable_service_day": "2026-12-27",
+            "trip_id": ".ojp-92-517-A.1.TA.1.j27",
+            "course": "101",
+            "display_destination": "Staldenried, Räbwier"
+          }
+        }
+      ]
+    },
+    "92-540-A-j27-1": {
+      "public_number": "540",
+      "operator": "Ernst Marti AG",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8580935",
+            "8506507",
+            "8512996",
+            "8512997",
+            "8512998",
+            "8512999",
+            "8513000",
+            "8587802",
+            "8587804",
+            "8504782"
+          ],
+          "termini": [
+            "Kallnach, Bahnhof",
+            "Kerzers, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Kerzers, Bahnhof"
+          ],
+          "active_days": 254,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 12,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T06:20:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-540-A.1.TA.10.j27",
+            "course": "52301",
+            "display_destination": "Kerzers, Bahnhof"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8504782",
+            "8587804",
+            "8587802",
+            "8513000",
+            "8512999",
+            "8512998",
+            "8512997",
+            "8512996",
+            "8506507",
+            "8580935"
+          ],
+          "termini": [
+            "Kerzers, Bahnhof",
+            "Kallnach, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Kallnach, Bahnhof"
+          ],
+          "active_days": 254,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 12,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T06:45:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-540-A.1.TA.24.j27",
+            "course": "52300",
+            "display_destination": "Kallnach, Bahnhof"
+          }
+        }
+      ]
+    },
+    "92-584-A-j27-1": {
+      "public_number": "584",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 47
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509874",
+            "8509768",
+            "8574631",
+            "8512688"
+          ],
+          "termini": [
+            "Savognin, posta",
+            "Salouf, Cre digl Lai"
+          ],
+          "public_headsigns": [
+            "Salouf, Cre digl Lai"
+          ],
+          "active_days": 47,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T14:24:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-584-A.1.TA.1.j27",
+            "course": "1",
+            "display_destination": "Salouf, Cre digl Lai"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512688",
+            "8574631",
+            "8509768",
+            "8509874"
+          ],
+          "termini": [
+            "Salouf, Cre digl Lai",
+            "Savognin, posta"
+          ],
+          "public_headsigns": [
+            "Savognin, posta"
+          ],
+          "active_days": 47,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T14:52:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-584-A.1.TA.3.j27",
+            "course": "2",
+            "display_destination": "Savognin, posta"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512688",
+            "8574631",
+            "8509768",
+            "8509874",
+            "8583649"
+          ],
+          "termini": [
+            "Salouf, Cre digl Lai",
+            "Savognin, pendicularas/Bahnen"
+          ],
+          "public_headsigns": [
+            "Savognin, pendicularas/Bahnen"
+          ],
+          "active_days": 47,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T15:52:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-584-A.1.TA.4.j27",
+            "course": "4",
+            "display_destination": "Savognin, pendicularas/Bahnen"
+          }
+        }
+      ]
+    },
+    "92-585-A-j27-1": {
+      "public_number": "585",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 5,
+      "calendar_verified": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 132
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8583649",
+            "8509874",
+            "8509768",
+            "8509303",
+            "8509302",
+            "8512689",
+            "8512690"
+          ],
+          "termini": [
+            "Savognin, pendicularas/Bahnen",
+            "Parsonz, Radons"
+          ],
+          "public_headsigns": [
+            "Parsonz, Radons"
+          ],
+          "active_days": 132,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T08:00:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-585-A.1.TA.4.j27",
+            "course": "1",
+            "display_destination": "Parsonz, Radons"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512690",
+            "8512689",
+            "8509302",
+            "8509303",
+            "8509768",
+            "8509874"
+          ],
+          "termini": [
+            "Parsonz, Radons",
+            "Savognin, posta"
+          ],
+          "public_headsigns": [
+            "Savognin, posta"
+          ],
+          "active_days": 132,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T08:31:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-585-A.1.TA.7.j27",
+            "course": "2",
+            "display_destination": "Savognin, posta"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512690",
+            "8512689"
+          ],
+          "termini": [
+            "Parsonz, Radons",
+            "Parsonz, Tigignas"
+          ],
+          "public_headsigns": [
+            "Parsonz, Tigignas"
+          ],
+          "active_days": 132,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 2,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T14:30:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-585-A.1.TA.5.j27",
+            "course": "4",
+            "display_destination": "Parsonz, Tigignas"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512689",
+            "8512690"
+          ],
+          "termini": [
+            "Parsonz, Tigignas",
+            "Parsonz, Radons"
+          ],
+          "public_headsigns": [
+            "Parsonz, Radons"
+          ],
+          "active_days": 132,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 2,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T15:21:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-585-A.1.TA.1.j27",
+            "course": "5",
+            "display_destination": "Parsonz, Radons"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512690",
+            "8512689",
+            "8509302",
+            "8509303",
+            "8509768",
+            "8509874",
+            "8583649"
+          ],
+          "termini": [
+            "Parsonz, Radons",
+            "Savognin, pendicularas/Bahnen"
+          ],
+          "public_headsigns": [
+            "Savognin, pendicularas/Bahnen"
+          ],
+          "active_days": 132,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T16:30:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-585-A.1.TA.8.j27",
+            "course": "8",
+            "display_destination": "Savognin, pendicularas/Bahnen"
+          }
+        }
+      ]
+    },
+    "92-586-A-j27-1": {
+      "public_number": "586",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509797",
+            "8512691"
+          ],
+          "termini": [
+            "Mulegns, vischnanca",
+            "Mulegns, Tga Val Faller"
+          ],
+          "public_headsigns": [
+            "Mulegns, Tga Val Faller"
+          ],
+          "active_days": 134,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T09:00:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-586-A.1.TA.1.j27",
+            "course": "1",
+            "display_destination": "Mulegns, Tga Val Faller"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512691",
+            "8509797"
+          ],
+          "termini": [
+            "Mulegns, Tga Val Faller",
+            "Mulegns, vischnanca"
+          ],
+          "public_headsigns": [
+            "Mulegns, vischnanca"
+          ],
+          "active_days": 134,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T09:15:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-586-A.1.TA.2.j27",
+            "course": "2",
+            "display_destination": "Mulegns, vischnanca"
+          }
+        }
+      ]
+    },
+    "92-587-A-j27-1": {
+      "public_number": "587",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20270515",
+        "last": "20271017",
+        "active_days": 47
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8583649",
+            "8509874",
+            "8509768",
+            "8574631",
+            "8512687"
+          ],
+          "termini": [
+            "Savognin, pendicularas/Bahnen",
+            null
+          ],
+          "public_headsigns": [
+            "Salouf, Munter"
+          ],
+          "active_days": 47,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T08:00:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-587-A.1.TA.4.j27",
+            "course": "3",
+            "display_destination": "Salouf, Munter"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512687",
+            "8574631",
+            "8509768",
+            "8509874"
+          ],
+          "termini": [
+            null,
+            "Savognin, posta"
+          ],
+          "public_headsigns": [
+            "Savognin, posta"
+          ],
+          "active_days": 47,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 4,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T08:36:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-587-A.1.TA.5.j27",
+            "course": "4",
+            "display_destination": "Savognin, posta"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509874",
+            "8509768",
+            "8574631",
+            "8512687"
+          ],
+          "termini": [
+            "Savognin, posta",
+            null
+          ],
+          "public_headsigns": [
+            "Salouf, Munter"
+          ],
+          "active_days": 47,
+          "first_operating_day": "2027-05-15",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-05-15T09:08:00+02:00",
+            "timetable_service_day": "2027-05-15",
+            "trip_id": ".ojp-92-587-A.1.TA.3.j27",
+            "course": "5",
+            "display_destination": "Salouf, Munter"
+          }
+        }
+      ]
+    },
+    "92-588-A-j27-1": {
+      "public_number": "588",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270621",
+        "last": "20271015",
+        "active_days": 85
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509874",
+            "8509894",
+            "8512686"
+          ],
+          "termini": [
+            "Savognin, posta",
+            null
+          ],
+          "public_headsigns": [
+            "Tinizong, Pensa"
+          ],
+          "active_days": 85,
+          "first_operating_day": "2027-06-21",
+          "last_operating_day": "2027-10-15",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-21T09:08:00+02:00",
+            "timetable_service_day": "2027-06-21",
+            "trip_id": ".ojp-92-588-A.1.TA.1.j27",
+            "course": "1",
+            "display_destination": "Tinizong, Pensa"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512686",
+            "8509894",
+            "8509874"
+          ],
+          "termini": [
+            null,
+            "Savognin, posta"
+          ],
+          "public_headsigns": [
+            "Savognin, posta"
+          ],
+          "active_days": 85,
+          "first_operating_day": "2027-06-21",
+          "last_operating_day": "2027-10-15",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-21T09:24:00+02:00",
+            "timetable_service_day": "2027-06-21",
+            "trip_id": ".ojp-92-588-A.1.TA.3.j27",
+            "course": "2",
+            "display_destination": "Savognin, posta"
+          }
+        }
+      ]
+    },
+    "92-589-A-j27-1": {
+      "public_number": "589",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 4,
+      "calendar_verified": {
+        "first": "20270621",
+        "last": "20271015",
+        "active_days": 85
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8583649",
+            "8509874",
+            "8583643",
+            "8512685"
+          ],
+          "termini": [
+            "Savognin, pendicularas/Bahnen",
+            "Savognin, Plang la Curvanera"
+          ],
+          "public_headsigns": [
+            "Savognin, Plang la Curvanera"
+          ],
+          "active_days": 85,
+          "first_operating_day": "2027-06-21",
+          "last_operating_day": "2027-10-15",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-21T08:00:00+02:00",
+            "timetable_service_day": "2027-06-21",
+            "trip_id": ".ojp-92-589-A.1.TA.2.j27",
+            "course": "1",
+            "display_destination": "Savognin, Plang la Curvanera"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512685",
+            "8583643",
+            "8509874"
+          ],
+          "termini": [
+            "Savognin, Plang la Curvanera",
+            "Savognin, posta"
+          ],
+          "public_headsigns": [
+            "Savognin, posta"
+          ],
+          "active_days": 85,
+          "first_operating_day": "2027-06-21",
+          "last_operating_day": "2027-10-15",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-21T08:33:00+02:00",
+            "timetable_service_day": "2027-06-21",
+            "trip_id": ".ojp-92-589-A.1.TA.3.j27",
+            "course": "2",
+            "display_destination": "Savognin, posta"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8509874",
+            "8583643",
+            "8512685"
+          ],
+          "termini": [
+            "Savognin, posta",
+            "Savognin, Plang la Curvanera"
+          ],
+          "public_headsigns": [
+            "Savognin, Plang la Curvanera"
+          ],
+          "active_days": 85,
+          "first_operating_day": "2027-06-21",
+          "last_operating_day": "2027-10-15",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-21T16:30:00+02:00",
+            "timetable_service_day": "2027-06-21",
+            "trip_id": ".ojp-92-589-A.1.TA.1.j27",
+            "course": "5",
+            "display_destination": "Savognin, Plang la Curvanera"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512685",
+            "8583643",
+            "8509874",
+            "8583649"
+          ],
+          "termini": [
+            "Savognin, Plang la Curvanera",
+            "Savognin, pendicularas/Bahnen"
+          ],
+          "public_headsigns": [
+            "Savognin, pendicularas/Bahnen"
+          ],
+          "active_days": 85,
+          "first_operating_day": "2027-06-21",
+          "last_operating_day": "2027-10-15",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-21T16:55:00+02:00",
+            "timetable_service_day": "2027-06-21",
+            "trip_id": ".ojp-92-589-A.1.TA.4.j27",
+            "course": "8",
+            "display_destination": "Savognin, pendicularas/Bahnen"
+          }
+        }
+      ]
+    },
+    "92-592-j27-1": {
+      "public_number": "592",
+      "operator": "Busbetrieb Gemeinde Bergün",
+      "mode": "715",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8574652",
+            "8574735",
+            "8574736"
+          ],
+          "termini": [
+            "Bergün/Bravuogn, staziun",
+            "Bergün/Bravuogn, Tuors Chants"
+          ],
+          "public_headsigns": [
+            "Bergün/Bravuogn, Tuors Chants"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T09:16:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-92-592.1.TA.1.j27",
+            "course": "102",
+            "display_destination": "Bergün/Bravuogn, Tuors Chants"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8574736",
+            "8574735",
+            "8574652"
+          ],
+          "termini": [
+            "Bergün/Bravuogn, Tuors Chants",
+            "Bergün/Bravuogn, staziun"
+          ],
+          "public_headsigns": [
+            "Bergün/Bravuogn, staziun"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 3,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T09:45:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-92-592.1.TA.6.j27",
+            "course": "101",
+            "display_destination": "Bergün/Bravuogn, staziun"
+          }
+        }
+      ]
+    },
+    "92-593-A-j27-1": {
+      "public_number": "593",
+      "operator": "La Punt Ferien",
+      "mode": "715",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270619",
+        "last": "20271017",
+        "active_days": 121
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8587885",
+            "8595975",
+            "8595923",
+            "8595924",
+            "8595925",
+            "8595926",
+            "8595927",
+            "8595928"
+          ],
+          "termini": [
+            "Chamues-ch, plaz",
+            "Preda, Hotel Kulm/Bahnhof"
+          ],
+          "public_headsigns": [
+            "Preda, Hotel Kulm/Bahnhof"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 4,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T08:35:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-92-593-A.1.TA.4.j27",
+            "course": "302",
+            "display_destination": "Preda, Hotel Kulm/Bahnhof"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8595928",
+            "8595927",
+            "8595926",
+            "8595925",
+            "8595924",
+            "8595923",
+            "8595975",
+            "8587885"
+          ],
+          "termini": [
+            "Preda, Hotel Kulm/Bahnhof",
+            "Chamues-ch, plaz"
+          ],
+          "public_headsigns": [
+            "Chamues-ch, plaz"
+          ],
+          "active_days": 121,
+          "first_operating_day": "2027-06-19",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 4,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-19T09:35:00+02:00",
+            "timetable_service_day": "2027-06-19",
+            "trip_id": ".ojp-92-593-A.1.TA.7.j27",
+            "course": "301",
+            "display_destination": "Chamues-ch, plaz"
+          }
+        }
+      ]
+    },
+    "92-599-A-j27-1": {
+      "public_number": "599",
+      "operator": "Tourismus Val Surses Savognin Bivio AG",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270522",
+        "last": "20271017",
+        "active_days": 134
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8509755",
+            "8512692"
+          ],
+          "termini": [
+            "Bivio, posta",
+            "Bivio, La Foppa Septimer"
+          ],
+          "public_headsigns": [
+            "Bivio, La Foppa Septimer"
+          ],
+          "active_days": 134,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T08:05:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-599-A.1.TA.1.j27",
+            "course": "1",
+            "display_destination": "Bivio, La Foppa Septimer"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8512692",
+            "8509755"
+          ],
+          "termini": [
+            "Bivio, La Foppa Septimer",
+            "Bivio, posta"
+          ],
+          "public_headsigns": [
+            "Bivio, posta"
+          ],
+          "active_days": 134,
+          "first_operating_day": "2027-05-22",
+          "last_operating_day": "2027-10-17",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-22T08:20:00+02:00",
+            "timetable_service_day": "2027-05-22",
+            "trip_id": ".ojp-92-599-A.1.TA.2.j27",
+            "course": "2",
+            "display_destination": "Bivio, posta"
+          }
+        }
+      ]
+    },
+    "92-619-j27-1": {
+      "public_number": "619",
+      "operator": "Zugerland Verkehrsbetriebe",
+      "mode": "700",
+      "schedules": 4,
+      "calendar_verified": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8502286",
+            "8595727"
+          ],
+          "termini": [
+            "Unterägeri, Zentrum",
+            "Unterägeri, Chlösterli"
+          ],
+          "public_headsigns": [
+            "Unterägeri, Chlösterli"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 15,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:00:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-619.1.TA.12.j27",
+            "course": "19716",
+            "display_destination": "Unterägeri, Chlösterli"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8595726",
+            "8502286"
+          ],
+          "termini": [
+            "Unterägeri, Klinik Adelheid",
+            "Unterägeri, Zentrum"
+          ],
+          "public_headsigns": [
+            "Unterägeri, Zentrum"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 31,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:11:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-619.1.TA.19.j27",
+            "course": "19718",
+            "display_destination": "Unterägeri, Zentrum"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8502286",
+            "8595726"
+          ],
+          "termini": [
+            "Unterägeri, Zentrum",
+            "Unterägeri, Klinik Adelheid"
+          ],
+          "public_headsigns": [
+            "Unterägeri, Klinik Adelheid"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 31,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:18:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-619.1.TA.64.j27",
+            "course": "19717",
+            "display_destination": "Unterägeri, Klinik Adelheid"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8595727",
+            "8502286"
+          ],
+          "termini": [
+            "Unterägeri, Chlösterli",
+            "Unterägeri, Zentrum"
+          ],
+          "public_headsigns": [
+            "Unterägeri, Zentrum"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 11,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T17:05:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-619.1.TA.79.j27",
+            "course": "19719",
+            "display_destination": "Unterägeri, Zentrum"
+          }
+        }
+      ]
+    },
+    "92-624-j27-1": {
+      "public_number": "624",
+      "operator": "Gemeinde St. Gallenkappel",
+      "mode": "700",
+      "schedules": 5,
+      "calendar_verified": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8594375",
+            "8594376",
+            "8594377",
+            "8594378",
+            "8594379",
+            "8594380",
+            "8594381",
+            "8594382"
+          ],
+          "termini": [
+            "St. Gallenkappel, Holz",
+            "Walde SG, Oberricken"
+          ],
+          "public_headsigns": [
+            "Walde SG, Oberricken"
+          ],
+          "active_days": 253,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T06:30:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-624.1.TA.2.j27",
+            "course": "62401",
+            "display_destination": "Walde SG, Oberricken"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8594382",
+            "8594381",
+            "8594380",
+            "8594379",
+            "8594378",
+            "8594377",
+            "8594376",
+            "8594375",
+            "8594374"
+          ],
+          "termini": [
+            "Walde SG, Oberricken",
+            "St. Gallenkappel, Schule"
+          ],
+          "public_headsigns": [
+            "St. Gallenkappel, Schule"
+          ],
+          "active_days": 254,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 9,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T06:42:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-624.1.TA.13.j27",
+            "course": "62402",
+            "display_destination": "St. Gallenkappel, Schule"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8594374",
+            "8594375",
+            "8594376",
+            "8594377",
+            "8594378",
+            "8594379",
+            "8594380",
+            "8594381",
+            "8594382"
+          ],
+          "termini": [
+            "St. Gallenkappel, Schule",
+            "Walde SG, Oberricken"
+          ],
+          "public_headsigns": [
+            "Walde SG, Oberricken"
+          ],
+          "active_days": 254,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 8,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T12:01:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-624.1.TA.9.j27",
+            "course": "62409",
+            "display_destination": "Walde SG, Oberricken"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8594374",
+            "8594375",
+            "8594376",
+            "8594377",
+            "8594378",
+            "8594379",
+            "8594380"
+          ],
+          "termini": [
+            "St. Gallenkappel, Schule",
+            "Walde SG, Dorf"
+          ],
+          "public_headsigns": [
+            "Walde SG, Dorf"
+          ],
+          "active_days": 253,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T18:01:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-624.1.TA.1.j27",
+            "course": "62421",
+            "display_destination": "Walde SG, Dorf"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8594380",
+            "8594379",
+            "8594378",
+            "8594377",
+            "8594376",
+            "8594375",
+            "8594374"
+          ],
+          "termini": [
+            "Walde SG, Dorf",
+            "St. Gallenkappel, Schule"
+          ],
+          "public_headsigns": [
+            "St. Gallenkappel, Schule"
+          ],
+          "active_days": 253,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T18:12:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-624.1.TA.11.j27",
+            "course": "62422",
+            "display_destination": "St. Gallenkappel, Schule"
+          }
+        }
+      ]
+    },
+    "92-641-j27-1": {
+      "public_number": "641",
+      "operator": "Aletsch-Express Riederalp-Bettmeralp",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270605",
+        "last": "20271024",
+        "active_days": 142
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8530688",
+            "8501954"
+          ],
+          "termini": [
+            "Riederalp West",
+            "Bettmeralp"
+          ],
+          "public_headsigns": [
+            "Bettmeralp"
+          ],
+          "active_days": 142,
+          "first_operating_day": "2027-06-05",
+          "last_operating_day": "2027-10-24",
+          "trip_rows": 35,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-05T08:45:00+02:00",
+            "timetable_service_day": "2027-06-05",
+            "trip_id": ".ojp-92-641.1.TA.25.j27",
+            "course": "64103",
+            "display_destination": "Bettmeralp"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501954",
+            "8530688"
+          ],
+          "termini": [
+            "Bettmeralp",
+            "Riederalp West"
+          ],
+          "public_headsigns": [
+            "Riederalp West"
+          ],
+          "active_days": 142,
+          "first_operating_day": "2027-06-05",
+          "last_operating_day": "2027-10-24",
+          "trip_rows": 35,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-05T09:15:00+02:00",
+            "timetable_service_day": "2027-06-05",
+            "trip_id": ".ojp-92-641.1.TA.60.j27",
+            "course": "64104",
+            "display_destination": "Riederalp West"
+          }
+        }
+      ]
+    },
+    "92-820-j27-1": {
+      "public_number": "820",
+      "operator": "Stadtbus Frauenfeld",
+      "mode": "700",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20270118",
+        "last": "20270118",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8573375",
+            "8513101",
+            "8573303",
+            "8578813",
+            "8582494",
+            "8573305",
+            "8594767",
+            "8594747",
+            "8583325",
+            "8594757",
+            "8573314",
+            "8573313",
+            "8506901",
+            "8583328",
+            "8594742",
+            "8573312",
+            "8513060",
+            "8594734",
+            "8594770",
+            "8594766",
+            "8594749",
+            "8583338",
+            "8595451",
+            "8594746",
+            "8573359",
+            "8573364",
+            "8583333",
+            "8506870",
+            "8513060",
+            "8573375"
+          ],
+          "termini": [
+            "Frauenfeld, Bahnhof",
+            "Frauenfeld, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Frauenfeld, Bahnhof"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-01-18",
+          "last_operating_day": "2027-01-18",
+          "trip_rows": 8,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-18T22:25:00+01:00",
+            "timetable_service_day": "2027-01-18",
+            "trip_id": ".ojp-92-820.1.TA.2.j27",
+            "course": "53900",
+            "display_destination": "Frauenfeld, Bahnhof"
+          }
+        }
+      ]
+    },
+    "92-93-Y-j27-1": {
+      "public_number": "B",
+      "operator": "Dampfbahn-Verein Zürcher Oberland",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20270502",
+        "last": "20271031",
+        "active_days": 15
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8573278",
+            "8587932",
+            "8587950",
+            "8508145",
+            "8580901"
+          ],
+          "termini": [
+            "Bauma, Bahnhof",
+            "Mühlrüti, Hulftegg"
+          ],
+          "public_headsigns": [
+            "Mühlrüti, Hulftegg"
+          ],
+          "active_days": 15,
+          "first_operating_day": "2027-05-02",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 6,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-02T09:30:00+02:00",
+            "timetable_service_day": "2027-05-02",
+            "trip_id": ".ojp-92-93-Y.1.TA.9.j27",
+            "course": "1",
+            "display_destination": "Mühlrüti, Hulftegg"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8580901",
+            "8508145",
+            "8587950",
+            "8587932",
+            "8573278"
+          ],
+          "termini": [
+            "Mühlrüti, Hulftegg",
+            "Bauma, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Bauma, Bahnhof"
+          ],
+          "active_days": 15,
+          "first_operating_day": "2027-05-02",
+          "last_operating_day": "2027-10-31",
+          "trip_rows": 6,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-02T09:55:00+02:00",
+            "timetable_service_day": "2027-05-02",
+            "trip_id": ".ojp-92-93-Y.1.TA.6.j27",
+            "course": "2",
+            "display_destination": "Bauma, Bahnhof"
+          }
+        }
+      ]
+    },
+    "92-945-j27-1": {
+      "public_number": "945",
+      "operator": "Regionalbus Lenzburg",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261213",
+        "last": "20271211",
+        "active_days": 364
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8507329",
+            "8512709",
+            "8574250",
+            "8512838",
+            "8512839",
+            "8512840",
+            "8512841",
+            "8574250",
+            "8512837",
+            "8507329"
+          ],
+          "termini": [
+            "Arbon, Bahnhof Ost",
+            "Arbon, Bahnhof Ost"
+          ],
+          "public_headsigns": [
+            "Arbon, Bahnhof Ost"
+          ],
+          "active_days": 364,
+          "first_operating_day": "2026-12-13",
+          "last_operating_day": "2027-12-11",
+          "trip_rows": 25,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-26T16:06:00+01:00",
+            "timetable_service_day": "2026-12-26",
+            "trip_id": ".ojp-92-945.1.TA.17.j27",
+            "course": "94526",
+            "display_destination": "Arbon, Bahnhof Ost"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8507329",
+            "8512709",
+            "8574250",
+            "8512841",
+            "8512839",
+            "8512840",
+            "8512841",
+            "8574250",
+            "8512837",
+            "8507329"
+          ],
+          "termini": [
+            "Arbon, Bahnhof Ost",
+            "Arbon, Bahnhof Ost"
+          ],
+          "public_headsigns": [
+            "Arbon, Bahnhof Ost"
+          ],
+          "active_days": 23,
+          "first_operating_day": "2027-04-24",
+          "last_operating_day": "2027-09-25",
+          "trip_rows": 8,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-04-24T08:36:00+02:00",
+            "timetable_service_day": "2027-04-24",
+            "trip_id": ".ojp-92-945.1.TA.30.j27",
+            "course": "340",
+            "display_destination": "Arbon, Bahnhof Ost"
+          }
+        }
+      ]
+    },
+    "92-A0C-D-j27-1": {
+      "public_number": "EV4",
+      "operator": "Transports de Martigny et Régions Ersatzverkehr",
+      "mode": "700",
+      "schedules": 4,
+      "calendar_verified": {
+        "first": "20271004",
+        "last": "20271128",
+        "active_days": 56
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8579568",
+            "8501292"
+          ],
+          "termini": [
+            "Finhaut, gare",
+            "Martigny, gare"
+          ],
+          "public_headsigns": [
+            "Martigny, gare"
+          ],
+          "active_days": 40,
+          "first_operating_day": "2027-10-04",
+          "last_operating_day": "2027-11-26",
+          "trip_rows": 6,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-10-04T05:12:00+02:00",
+            "timetable_service_day": "2027-10-04",
+            "trip_id": ".ojp-92-A0C-D.1.TA.103.j27",
+            "course": "426201",
+            "display_destination": "Martigny, gare"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501292",
+            "8579568",
+            "8511866",
+            "8570987"
+          ],
+          "termini": [
+            "Martigny, gare",
+            "Le Châtelard VS, Frontière"
+          ],
+          "public_headsigns": [
+            "Le Châtelard VS, Frontière"
+          ],
+          "active_days": 56,
+          "first_operating_day": "2027-10-04",
+          "last_operating_day": "2027-11-28",
+          "trip_rows": 94,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-10-04T05:40:00+02:00",
+            "timetable_service_day": "2027-10-04",
+            "trip_id": ".ojp-92-A0C-D.1.TA.29.j27",
+            "course": "426200",
+            "display_destination": "Le Châtelard VS, Frontière"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8570987",
+            "8511866",
+            "8579568",
+            "8501292"
+          ],
+          "termini": [
+            "Le Châtelard VS, Frontière",
+            "Martigny, gare"
+          ],
+          "public_headsigns": [
+            "Martigny, gare"
+          ],
+          "active_days": 56,
+          "first_operating_day": "2027-10-04",
+          "last_operating_day": "2027-11-28",
+          "trip_rows": 96,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-10-04T05:45:00+02:00",
+            "timetable_service_day": "2027-10-04",
+            "trip_id": ".ojp-92-A0C-D.1.TA.186.j27",
+            "course": "426203",
+            "display_destination": "Martigny, gare"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501292",
+            "8579568"
+          ],
+          "termini": [
+            "Martigny, gare",
+            "Finhaut, gare"
+          ],
+          "public_headsigns": [
+            "Finhaut, gare"
+          ],
+          "active_days": 40,
+          "first_operating_day": "2027-10-04",
+          "last_operating_day": "2027-11-26",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-10-04T05:59:00+02:00",
+            "timetable_service_day": "2027-10-04",
+            "trip_id": ".ojp-92-A0C-D.1.TA.3.j27",
+            "course": "426202",
+            "display_destination": "Finhaut, gare"
+          }
+        }
+      ]
+    },
+    "92-E-C-j27-1": {
+      "public_number": "E",
+      "operator": "Verkehrsbetriebe Glattal",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 254
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8575918",
+            "8595082"
+          ],
+          "termini": [
+            "Effretikon, Bahnhof",
+            "Effretikon, Oberkempttal"
+          ],
+          "public_headsigns": [
+            "Effretikon, Oberkempttal"
+          ],
+          "active_days": 254,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 15,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T06:23:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-E-C.1.TA.21.j27",
+            "course": "616",
+            "display_destination": "Effretikon, Oberkempttal"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8595082",
+            "8575918"
+          ],
+          "termini": [
+            "Effretikon, Oberkempttal",
+            "Effretikon, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Effretikon, Bahnhof"
+          ],
+          "active_days": 254,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 15,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2026-12-28T06:29:00+01:00",
+            "timetable_service_day": "2026-12-28",
+            "trip_id": ".ojp-92-E-C.1.TA.9.j27",
+            "course": "676",
+            "display_destination": "Effretikon, Bahnhof"
+          }
+        }
+      ]
+    },
+    "92-E-G-j27-1": {
+      "public_number": "E",
+      "operator": "Auto AG Schwyz",
+      "mode": "700",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20270204",
+        "last": "20270208",
+        "active_days": 2
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8505099",
+            "8577436",
+            "8505098",
+            "8505097",
+            "8577435",
+            "8577434",
+            "8577433",
+            "8505096",
+            "8505084",
+            "8577430",
+            "8577431",
+            "8505095",
+            "8577421",
+            "8577422",
+            "8577423",
+            "8505094",
+            "8587531",
+            "8588119",
+            "8588118",
+            "8588116",
+            "8588117",
+            "8587959",
+            "8588115",
+            "8587532"
+          ],
+          "termini": [
+            "Brunnen, See/Schiffstation",
+            "Steinen, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Steinen, Bahnhof"
+          ],
+          "active_days": 2,
+          "first_operating_day": "2027-02-04",
+          "last_operating_day": "2027-02-08",
+          "trip_rows": 10,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-02-05T00:30:00+01:00",
+            "timetable_service_day": "2027-02-04",
+            "trip_id": ".ojp-92-E-G.1.TA.4.j27",
+            "course": "90001",
+            "display_destination": "Steinen, Bahnhof"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8587532",
+            "8588115",
+            "8587959",
+            "8588117",
+            "8588116",
+            "8588118",
+            "8588119",
+            "8505094",
+            "8577423",
+            "8577422",
+            "8577421",
+            "8505095",
+            "8577432",
+            "8577430",
+            "8505084",
+            "8505096",
+            "8577433",
+            "8577434",
+            "8577435",
+            "8505097",
+            "8505098",
+            "8577440",
+            "8577439",
+            "8577438",
+            "8505099"
+          ],
+          "termini": [
+            "Steinen, Bahnhof",
+            "Brunnen, See/Schiffstation"
+          ],
+          "public_headsigns": [
+            "Brunnen, See/Schiffstation"
+          ],
+          "active_days": 2,
+          "first_operating_day": "2027-02-04",
+          "last_operating_day": "2027-02-08",
+          "trip_rows": 10,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-02-05T01:00:00+01:00",
+            "timetable_service_day": "2027-02-04",
+            "trip_id": ".ojp-92-E-G.1.TA.18.j27",
+            "course": "90002",
+            "display_destination": "Brunnen, See/Schiffstation"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8505099",
+            "8577436",
+            "8505098",
+            "8505097",
+            "8577435",
+            "8577434",
+            "8577433",
+            "8505096",
+            "8505084",
+            "8577430",
+            "8577431",
+            "8505095"
+          ],
+          "termini": [
+            "Brunnen, See/Schiffstation",
+            "Schwyz, Zentrum"
+          ],
+          "public_headsigns": [
+            "Schwyz, Zentrum"
+          ],
+          "active_days": 2,
+          "first_operating_day": "2027-02-04",
+          "last_operating_day": "2027-02-08",
+          "trip_rows": 2,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-02-05T05:30:00+01:00",
+            "timetable_service_day": "2027-02-04",
+            "trip_id": ".ojp-92-E-G.1.TA.2.j27",
+            "course": "90011",
+            "display_destination": "Schwyz, Zentrum"
+          }
+        }
+      ]
+    },
+    "92-E-H-j27-1": {
+      "public_number": "E",
+      "operator": "Auto AG Schwyz",
+      "mode": "700",
+      "schedules": 1,
+      "calendar_verified": {
+        "first": "20270204",
+        "last": "20270204",
+        "active_days": 1
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8505669",
+            "8577211",
+            "8577212",
+            "8577213",
+            "8592430",
+            "8577221",
+            "8577220",
+            "8577219",
+            "8592427",
+            "8577217",
+            "8577216",
+            "8577215",
+            "8505670"
+          ],
+          "termini": [
+            "Greppen, Oberhaus",
+            "Weggis, Schiffstation"
+          ],
+          "public_headsigns": [
+            "Weggis, Schiffstation"
+          ],
+          "active_days": 1,
+          "first_operating_day": "2027-02-04",
+          "last_operating_day": "2027-02-04",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-02-04T03:35:00+01:00",
+            "timetable_service_day": "2027-02-04",
+            "trip_id": ".ojp-92-E-H.1.TA.1.j27",
+            "course": "900",
+            "display_destination": "Weggis, Schiffstation"
+          }
+        }
+      ]
+    },
+    "92-E-K-j27-1": {
+      "public_number": "E",
+      "operator": "Automobildienst SZU",
+      "mode": "700",
+      "schedules": 3,
+      "calendar_verified": {
+        "first": "20261214",
+        "last": "20271210",
+        "active_days": 192
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8573565",
+            "8507447",
+            "8573563",
+            "8503972",
+            "8573561",
+            "8573560",
+            "8581674",
+            "8573559",
+            "8573558",
+            "8503754",
+            "8503896",
+            "8573557",
+            "8573556",
+            "8573555",
+            "8573553",
+            "8573552",
+            "8503855"
+          ],
+          "termini": [
+            "Hirzel, Spitzen",
+            "Horgen, Bahnhof"
+          ],
+          "public_headsigns": [
+            "Horgen, Bahnhof"
+          ],
+          "active_days": 190,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 4,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-04T06:57:00+01:00",
+            "timetable_service_day": "2027-01-04",
+            "trip_id": ".ojp-92-E-K.1.TA.6.j27",
+            "course": "38001",
+            "display_destination": "Horgen, Bahnhof"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8503855",
+            "8577912",
+            "8590663",
+            "8590661",
+            "8590652",
+            "8590653",
+            "8590657",
+            "8503990",
+            "8595520"
+          ],
+          "termini": [
+            "Horgen, Bahnhof",
+            "Wädenswil, Hintere Rüti Ost"
+          ],
+          "public_headsigns": [
+            "Wädenswil, Hintere Rüti Ost"
+          ],
+          "active_days": 192,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 5,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-01-04T07:19:00+01:00",
+            "timetable_service_day": "2027-01-04",
+            "trip_id": ".ojp-92-E-K.1.TA.8.j27",
+            "course": "38002",
+            "display_destination": "Wädenswil, Hintere Rüti Ost"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8573565",
+            "8507447",
+            "8573563",
+            "8503972",
+            "8573561",
+            "8573560",
+            "8581674",
+            "8573559",
+            "8573558",
+            "8503754",
+            "8503896",
+            "8573557",
+            "8573556",
+            "8588985"
+          ],
+          "termini": [
+            "Hirzel, Spitzen",
+            "Horgen, Heubach"
+          ],
+          "public_headsigns": [
+            "Horgen, Heubach"
+          ],
+          "active_days": 151,
+          "first_operating_day": "2026-12-14",
+          "last_operating_day": "2027-12-10",
+          "trip_rows": 2,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-01-04T13:15:00+01:00",
+            "timetable_service_day": "2027-01-04",
+            "trip_id": ".ojp-92-E-K.1.TA.1.j27",
+            "course": "1",
+            "display_destination": "Horgen, Heubach"
+          }
+        }
+      ]
+    },
+    "92-EV3-V-j27-1": {
+      "public_number": "EV3",
+      "operator": "Transports de Martigny et Régions Ersatzverkehr",
+      "mode": "700",
+      "schedules": 2,
+      "calendar_verified": {
+        "first": "20271004",
+        "last": "20271128",
+        "active_days": 56
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8595435",
+            "8595436",
+            "8593488"
+          ],
+          "termini": [
+            "Le Trétien, entrée du village",
+            "Les Marécottes, gare"
+          ],
+          "public_headsigns": [
+            "Les Marécottes, gare"
+          ],
+          "active_days": 56,
+          "first_operating_day": "2027-10-04",
+          "last_operating_day": "2027-11-28",
+          "trip_rows": 102,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-10-04T05:21:00+02:00",
+            "timetable_service_day": "2027-10-04",
+            "trip_id": ".ojp-92-EV3-V.1.TA.119.j27",
+            "course": "326201",
+            "display_destination": "Les Marécottes, gare"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8593488",
+            "8595436",
+            "8595435"
+          ],
+          "termini": [
+            "Les Marécottes, gare",
+            "Le Trétien, entrée du village"
+          ],
+          "public_headsigns": [
+            "Le Trétien, entrée du village"
+          ],
+          "active_days": 56,
+          "first_operating_day": "2027-10-04",
+          "last_operating_day": "2027-11-28",
+          "trip_rows": 99,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-10-04T06:00:00+02:00",
+            "timetable_service_day": "2027-10-04",
+            "trip_id": ".ojp-92-EV3-V.1.TA.30.j27",
+            "course": "326200",
+            "display_destination": "Le Trétien, entrée du village"
+          }
+        }
+      ]
+    },
+    "93-T1-j27-1": {
+      "public_number": "T1",
+      "operator": "Dampfbahn Furka-Bergstrecke",
+      "mode": "116",
+      "schedules": 6,
+      "calendar_verified": {
+        "first": "20270617",
+        "last": "20270926",
+        "active_days": 60
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8530612",
+            "8530613",
+            "8530614",
+            "8501634",
+            "8501635",
+            "1661_gen"
+          ],
+          "termini": [
+            "Realp DFB",
+            null
+          ],
+          "public_headsigns": [
+            "Oberwald"
+          ],
+          "active_days": 60,
+          "first_operating_day": "2027-06-17",
+          "last_operating_day": "2027-09-26",
+          "trip_rows": 1,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-17T09:15:00+02:00",
+            "timetable_service_day": "2027-06-17",
+            "trip_id": ".ojp-93-T1.1.TA.5.j27",
+            "course": "325",
+            "display_destination": "Oberwald"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8530612",
+            "8530613",
+            "8530614",
+            "8501634",
+            "8501635",
+            "8501661"
+          ],
+          "termini": [
+            "Realp DFB",
+            "Oberwald"
+          ],
+          "public_headsigns": [
+            "Oberwald"
+          ],
+          "active_days": 60,
+          "first_operating_day": "2027-06-17",
+          "last_operating_day": "2027-09-26",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-17T10:20:00+02:00",
+            "timetable_service_day": "2027-06-17",
+            "trip_id": ".ojp-93-T1.1.TA.3.j27",
+            "course": "133",
+            "display_destination": "Oberwald"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "1661_gen",
+            "8501635"
+          ],
+          "termini": [
+            null,
+            "Gletsch"
+          ],
+          "public_headsigns": [
+            "Gletsch"
+          ],
+          "active_days": 60,
+          "first_operating_day": "2027-06-17",
+          "last_operating_day": "2027-09-26",
+          "trip_rows": 2,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-06-17T11:45:00+02:00",
+            "timetable_service_day": "2027-06-17",
+            "trip_id": ".ojp-93-T1.1.TA.6.j27",
+            "course": "238",
+            "display_destination": "Gletsch"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501635",
+            "1661_gen"
+          ],
+          "termini": [
+            "Gletsch",
+            null
+          ],
+          "public_headsigns": [
+            "Oberwald"
+          ],
+          "active_days": 40,
+          "first_operating_day": "2027-06-17",
+          "last_operating_day": "2027-09-26",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-17T13:10:00+02:00",
+            "timetable_service_day": "2027-06-17",
+            "trip_id": ".ojp-93-T1.1.TA.1.j27",
+            "course": "241",
+            "display_destination": "Oberwald"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "1661_gen",
+            "8501635",
+            "8501634",
+            "8530614",
+            "8530613",
+            "8530612"
+          ],
+          "termini": [
+            null,
+            "Realp DFB"
+          ],
+          "public_headsigns": [
+            "Realp DFB"
+          ],
+          "active_days": 60,
+          "first_operating_day": "2027-06-17",
+          "last_operating_day": "2027-09-26",
+          "trip_rows": 3,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-17T13:50:00+02:00",
+            "timetable_service_day": "2027-06-17",
+            "trip_id": ".ojp-93-T1.1.TA.11.j27",
+            "course": "154",
+            "display_destination": "Realp DFB"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8501635",
+            "8501634",
+            "8530614",
+            "8530613",
+            "8530612"
+          ],
+          "termini": [
+            "Gletsch",
+            "Realp DFB"
+          ],
+          "public_headsigns": [
+            "Realp DFB"
+          ],
+          "active_days": 60,
+          "first_operating_day": "2027-06-17",
+          "last_operating_day": "2027-09-26",
+          "trip_rows": 1,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-17T16:15:00+02:00",
+            "timetable_service_day": "2027-06-17",
+            "trip_id": ".ojp-93-T1.1.TA.8.j27",
+            "course": "366",
+            "display_destination": "Realp DFB"
+          }
+        }
+      ]
+    },
+    "93-T7-j27-1": {
+      "public_number": "T7",
+      "operator": "Brienz Rothorn Bahn AG",
+      "mode": "116",
+      "schedules": 4,
+      "calendar_verified": {
+        "first": "20270508",
+        "last": "20271024",
+        "active_days": 170
+      },
+      "stop_pattern_examples": [
+        {
+          "stop_sequence_didok": [
+            "8508350",
+            "8508351"
+          ],
+          "termini": [
+            "Brienz BRB",
+            "Planalp"
+          ],
+          "public_headsigns": [
+            "Planalp"
+          ],
+          "active_days": 28,
+          "first_operating_day": "2027-05-08",
+          "last_operating_day": "2027-06-04",
+          "trip_rows": 4,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-08T09:45:00+02:00",
+            "timetable_service_day": "2027-05-08",
+            "trip_id": ".ojp-93-T7.1.TA.3.j27",
+            "course": "71",
+            "display_destination": "Planalp"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8508351",
+            "8508350"
+          ],
+          "termini": [
+            "Planalp",
+            "Brienz BRB"
+          ],
+          "public_headsigns": [
+            "Brienz BRB"
+          ],
+          "active_days": 28,
+          "first_operating_day": "2027-05-08",
+          "last_operating_day": "2027-06-04",
+          "trip_rows": 4,
+          "represented_in_original_examples": true,
+          "next": {
+            "actual_departure_timestamp": "2027-05-08T10:45:00+02:00",
+            "timetable_service_day": "2027-05-08",
+            "trip_id": ".ojp-93-T7.1.TA.16.j27",
+            "course": "72",
+            "display_destination": "Brienz BRB"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8508350",
+            "8508351",
+            "8508352"
+          ],
+          "termini": [
+            "Brienz BRB",
+            "Brienzer Rothorn"
+          ],
+          "public_headsigns": [
+            "Brienzer Rothorn"
+          ],
+          "active_days": 142,
+          "first_operating_day": "2027-06-05",
+          "last_operating_day": "2027-10-24",
+          "trip_rows": 9,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-05T08:36:00+02:00",
+            "timetable_service_day": "2027-06-05",
+            "trip_id": ".ojp-93-T7.1.TA.8.j27",
+            "course": "3",
+            "display_destination": "Brienzer Rothorn"
+          }
+        },
+        {
+          "stop_sequence_didok": [
+            "8508352",
+            "8508351",
+            "8508350"
+          ],
+          "termini": [
+            "Brienzer Rothorn",
+            "Brienz BRB"
+          ],
+          "public_headsigns": [
+            "Brienz BRB"
+          ],
+          "active_days": 142,
+          "first_operating_day": "2027-06-05",
+          "last_operating_day": "2027-10-24",
+          "trip_rows": 9,
+          "represented_in_original_examples": false,
+          "next": {
+            "actual_departure_timestamp": "2027-06-05T09:38:00+02:00",
+            "timetable_service_day": "2027-06-05",
+            "trip_id": ".ojp-93-T7.1.TA.19.j27",
+            "course": "4",
+            "display_destination": "Brienz BRB"
+          }
+        }
+      ]
+    }
+  },
+  "distinct_directed_stop_patterns": 138,
+  "patterns_without_original_examples": 54,
+  "future_patterns_without_original_examples": 54,
+  "routes_with_additional_pattern_examples": 21
+}

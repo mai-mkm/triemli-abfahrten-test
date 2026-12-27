@@ -1,0 +1,540 @@
+{
+  "checked_at": "2026-12-26T18:54:57+01:00",
+  "review_baseline": "e754c3703b325278d16532860e142ac18d355dc1",
+  "scope": "Historische öffentliche Betreiberseiten für den Wanderbus Surses und Abgrenzung von Wanderwegen und Buslinien.",
+  "archival_identity_verification": "Vergleich der geladenen Originalfassungen mit der jeweiligen Prüfsumme aus dem öffentlichen Internet-Archive-Index.",
+  "historical_public_carrier_pages": {
+    "20250613013956": {
+      "archive_source": "https://web.archive.org/web/20250613013956id_/https://www.wanderbussurses.ch/",
+      "sha256": "2eda3f152df7f2ee7484bc9a917e30cc9247b7e7a7404e2d74e5b492ace8eb58",
+      "index_digest": "FISS2KIW77SC6KHNUNKEO67AGIGATMLF",
+      "digest_matches_archive_index": true,
+      "page_title": "Wanderbus Surses - Taxi Jäger - sen viadi!",
+      "ticket_and_route_public_mentions": [
+        "Wanderbus Surses",
+        "Lust auf unvergessliche Wanderungen oder abwechslungsreiche Bike-Touren? Unser Wander- und Bikebus bringt dich während der Sommersaison an sieben Tagen pro Woche ganz bequem zu den schönsten Ausgangspunkten. Auch in die entlegensten Täler der Region.",
+        "Munter - Ziteil - Cre digl Lai",
+        "Pensa - Pass digls Orgels - Pensa",
+        "Radons - Alp Schmorras"
+      ],
+      "provided_route_image_labels": [
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-left-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-left-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/tour1-min.png",
+          "alt": "Munter - Ziteil - Cre digl Lai",
+          "class": "card-img-top"
+        },
+        {
+          "src": "/img/tour2-min.png",
+          "alt": "Tour 2",
+          "class": "card-img-top"
+        },
+        {
+          "src": "/img/tour3-min.png",
+          "alt": "Tour 3",
+          "class": "card-img-top"
+        }
+      ]
+    },
+    "20250710075637": {
+      "archive_source": "https://web.archive.org/web/20250710075637id_/https://wanderbussurses.ch/",
+      "sha256": "afb17ce585b28b7de97eaee92e1054ffad5c6e88bbf47fa0645696d80854d87d",
+      "index_digest": "RPNVGUW7TEB7TZUQQC37KSGIA2MD6JPL",
+      "digest_matches_archive_index": true,
+      "page_title": "Wanderbus Surses - Taxi Jäger - sen viadi!",
+      "ticket_and_route_public_mentions": [
+        "Wanderbus Surses",
+        "Lust auf unvergessliche Wanderungen oder abwechslungsreiche Bike-Touren? Unser Wander- und Bikebus bringt dich während der Sommersaison an sieben Tagen pro Woche ganz bequem zu den schönsten Ausgangspunkten. Auch in die entlegensten Täler der Region.",
+        "Munter - Ziteil - Cre digl Lai",
+        "Pensa - Pass digls Orgels - Pensa",
+        "Radons - Alp Schmorras"
+      ],
+      "provided_route_image_labels": [
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-left-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-left-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/tour1-min.png",
+          "alt": "Munter - Ziteil - Cre digl Lai",
+          "class": "card-img-top"
+        },
+        {
+          "src": "/img/tour2-min.png",
+          "alt": "Tour 2",
+          "class": "card-img-top"
+        },
+        {
+          "src": "/img/tour3-min.png",
+          "alt": "Tour 3",
+          "class": "card-img-top"
+        }
+      ]
+    },
+    "20250928143416": {
+      "archive_source": "https://web.archive.org/web/20250928143416id_/https://www.wanderbussurses.ch/",
+      "sha256": "d3080d5f6935ebaa5bec032d8c9a19fbcb9412688508a712dad9273b63b79ef0",
+      "index_digest": "Y4USL53KTV23TIV3UXG3DCUEKNRC5QL5",
+      "digest_matches_archive_index": true,
+      "page_title": "Wanderbus Surses - Taxi Jäger - sen viadi!",
+      "ticket_and_route_public_mentions": [
+        "Wanderbus Surses",
+        "Lust auf unvergessliche Wanderungen oder abwechslungsreiche Bike-Touren? Unser Wander- und Bikebus bringt dich während der Sommersaison an sieben Tagen pro Woche ganz bequem zu den schönsten Ausgangspunkten. Auch in die entlegensten Täler der Region.",
+        "Munter - Ziteil - Cre digl Lai",
+        "Pensa - Pass digls Orgels - Pensa",
+        "Radons - Alp Schmorras"
+      ],
+      "provided_route_image_labels": [
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-left-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-left-carousel"
+        },
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "logo-carousel top-right-carousel"
+        },
+        {
+          "src": "/img/tour1-min.png",
+          "alt": "Munter - Ziteil - Cre digl Lai",
+          "class": "card-img-top"
+        },
+        {
+          "src": "/img/tour2-min.png",
+          "alt": "Tour 2",
+          "class": "card-img-top"
+        },
+        {
+          "src": "/img/tour3-min.png",
+          "alt": "Tour 3",
+          "class": "card-img-top"
+        }
+      ]
+    },
+    "20250928150033": {
+      "archive_source": "https://web.archive.org/web/20250928150033id_/https://www.wanderbussurses.ch/about",
+      "sha256": "891001ef56895e36da797d6c2001bdecb88ddda0fb9a9376685f347f6b622a6f",
+      "index_digest": "PEPVZO6A7XDRTZQKD2YNLKKJOUL5ARTJ",
+      "digest_matches_archive_index": true,
+      "page_title": "Wanderbus Surses - Taxi Jäger - sen viadi!",
+      "ticket_and_route_public_mentions": [],
+      "provided_route_image_labels": [
+        {
+          "src": "/img/logo.png",
+          "alt": "Logo Taxi Jäger",
+          "class": "img-fluid rounded mx-auto d-block scaled-img"
+        }
+      ],
+      "historical_operator_and_role": "Taxi Jäger nannte den Wander- und Bikebus Surses als eigene Dienstleistung."
+    },
+    "20250928151030": {
+      "archive_source": "https://web.archive.org/web/20250928151030id_/https://www.wanderbussurses.ch/help",
+      "sha256": "458e2b2471c1a256ecbdec65efcb06b1c397239da1b98f08a147058f79d7ca0a",
+      "index_digest": "H2LJM4ZTGNULUE6CACNT7O7746GG3RH4",
+      "digest_matches_archive_index": true,
+      "page_title": "Wanderbus Surses - Taxi Jäger - sen viadi!",
+      "ticket_and_route_public_mentions": []
+    }
+  },
+  "single_public_reservation_snapshot": {
+    "source": "https://web.archive.org/web/20251118215610id_/https://www.wanderbussurses.ch/reservation",
+    "original": "https://www.wanderbussurses.ch/reservation",
+    "index_digest": "ESVLWKKNTA2T3T5OZZDCLW4IYV7SVBAS",
+    "date": "20251118215610",
+    "status": 200,
+    "sha256": "3155a101432445b703fbc825e2a525abbd6710741d27355215c22bbf9dc871a4",
+    "archive_digest_match": true,
+    "title": "Wanderbus Surses - Taxi Jäger - sen viadi!",
+    "headings": [
+      "Reservation"
+    ],
+    "public_listing": [
+      "Zurzeit sind keine Fahrten buchbar. Bitte kommen Sie zu einem späteren Zeitpunkt wieder oder nehmen Sie direkt Kontakt mit uns auf."
+    ]
+  },
+  "operator_resource_replay_control": [
+    {
+      "capture_original": "https://www.wanderbussurses.ch/img/titleimg-min.jpg",
+      "capture_digest": "QXPKJAH34G43NHN2FELGXBKNAXWCZUUJ",
+      "checks": [
+        {
+          "url": "https://web.archive.org/web/20250928145210im_/https://www.wanderbussurses.ch/img/titleimg-min.jpg",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.wanderbussurses.ch/img/titleimg-min.jpg",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ]
+    },
+    {
+      "capture_original": "https://www.wanderbussurses.ch/img/tour1-min.png",
+      "capture_digest": "SO6KTKP6LEPNMPJPSRTSHBCP44IMN6IJ",
+      "checks": [
+        {
+          "url": "https://web.archive.org/web/20250928145806im_/https://www.wanderbussurses.ch/img/tour1-min.png",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.wanderbussurses.ch/img/tour1-min.png",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ]
+    },
+    {
+      "capture_original": "https://www.wanderbussurses.ch/img/tour3-min.png",
+      "capture_digest": "3T53UXATDAETKO4QG3FUGMQSP4COGMHO",
+      "checks": [
+        {
+          "url": "https://web.archive.org/web/20250928152305im_/https://www.wanderbussurses.ch/img/tour3-min.png",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.wanderbussurses.ch/img/tour3-min.png",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ]
+    }
+  ],
+  "official_local_documents_for_geometry_control": [
+    {
+      "source": "https://web.archive.org/web/20260718052800id_/https://surses.ch/uploads/files/GL_1e_PMB%20Beilage%20D_Grundlagenkarte_Somtganttrail_1-10000.pdf",
+      "original": "https://surses.ch/uploads/files/GL_1e_PMB%20Beilage%20D_Grundlagenkarte_Somtganttrail_1-10000.pdf",
+      "index_digest": "Y6GGBM2F2NJXO4JCMI2CFOI2K7CB7ZS5",
+      "date": "20260718052800",
+      "status": 200,
+      "sha256": "4174a745e1519e60c570b055c565966e16e2f384b11f4764f967c248500cb9dc",
+      "archive_digest_match": true,
+      "page_count": 1,
+      "relevant_native_lines": [
+        {
+          "page": 1,
+          "text": "Somtganttrail"
+        },
+        {
+          "page": 1,
+          "text": "Somtganttrail"
+        },
+        {
+          "page": 1,
+          "text": "Mountainbikeweg (Somtganttrail)"
+        },
+        {
+          "page": 1,
+          "text": "Mountainbikeweg (Somtganttrail) Variante"
+        },
+        {
+          "page": 1,
+          "text": "Wanderwegnetz (signalisiert) gemäss Inventar Langsamverkehr GR"
+        }
+      ]
+    },
+    {
+      "source": "https://web.archive.org/web/20260718054329id_/https://surses.ch/uploads/files/GL_1a_Planungs-%20und%20Mitwirkungsbericht_PMB_Somtganttrail%20-%20Mitwirkung.pdf",
+      "original": "https://surses.ch/uploads/files/GL_1a_Planungs-%20und%20Mitwirkungsbericht_PMB_Somtganttrail%20-%20Mitwirkung.pdf",
+      "index_digest": "IETK2Q7CLIOPUZTXUU2FPL7OCWYWM7PF",
+      "date": "20260718054329",
+      "status": 200,
+      "sha256": "3b77ee4ce1b3c1a773001cdd804f04ebff6580db669b8f6527ce8987af19efe0",
+      "archive_digest_match": true,
+      "page_count": 14,
+      "relevant_native_lines": [
+        {
+          "page": 1,
+          "text": "▪ Mountainbike-Flowtrail «Somtganttrail»"
+        },
+        {
+          "page": 2,
+          "text": "TR_GEP_Somtganttrail_PMB"
+        },
+        {
+          "page": 4,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 5,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 5,
+          "text": "vor, einen neuen Mountainbike-Flowtrail zwischen der Bergstation Somtgant und"
+        },
+        {
+          "page": 5,
+          "text": "der Mittelstation Tigignas zu erstellen. Das neue Angebot soll mit dazu beitragen,"
+        },
+        {
+          "page": 5,
+          "text": "Geplant ist ein Flowtrail im mittleren Schwierigkeitsgrad mit Start in Somtgant auf"
+        },
+        {
+          "page": 5,
+          "text": "rund 2100 Höhenmetern und Ziel bei der Zwischenstation Tigignas (siehe Abb. 1)."
+        },
+        {
+          "page": 5,
+          "text": "Die Lenkung der Mountainbiker von Tigignas bis nach Savognin erfolgt über den be-"
+        },
+        {
+          "page": 5,
+          "text": "Abb. 1: Geplanter Somtganttrail mit Transferstrecke (Linienführung generalisiert)."
+        },
+        {
+          "page": 5,
+          "text": "Tigignas"
+        },
+        {
+          "page": 5,
+          "text": "Somtgant"
+        },
+        {
+          "page": 6,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 6,
+          "text": "Der geplante Somtganttrail kommt in ein Intensiverholungsgebiet gemäss kantona-"
+        },
+        {
+          "page": 6,
+          "text": "Juliertrail. Der geplante «Somtganttrail» trägt ebenfalls dazu bei, das Angebot für die"
+        },
+        {
+          "page": 7,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 7,
+          "text": "Wanderwege oder Radwege festgelegt (siehe Art. 45 KRG). Bei der Projektierung"
+        },
+        {
+          "page": 7,
+          "text": "plans, welcher ebenfalls die Festlegung eines Flowtrails zwischen Somtgant und Ti-"
+        },
+        {
+          "page": 7,
+          "text": "Die Gemeinde hat entschieden, die Planung des Flowtrails zwischen Somtgant und"
+        },
+        {
+          "page": 7,
+          "text": "Tigignas aufgrund veränderter Rahmenbedingungen und Bedürfnisse nochmals neu"
+        },
+        {
+          "page": 8,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 8,
+          "text": "Nachfolgende Ausführungen zum «Somtganttrail» stützen sich insbesondere auf"
+        },
+        {
+          "page": 8,
+          "text": "Mountainbike-Pisten wie der Somtganttrail sind nur in eine Richtung und nur von"
+        },
+        {
+          "page": 8,
+          "text": "Beim geplanten Somtganttrail handelt es sich um einen Trail im mittleren Schwie-"
+        },
+        {
+          "page": 8,
+          "text": "Der Somtganttrail überwindet auf einer Länge von gut 4.7 km rund 500 Höhenme-"
+        },
+        {
+          "page": 8,
+          "text": "Der Ausgangspunkt des Somtganttrail befindet sich auf rund 2100 Höhenmetern"
+        },
+        {
+          "page": 8,
+          "text": "Der geplante Trail verläuft bis Tigignas Soura abseits des Strassennetzes und des"
+        },
+        {
+          "page": 8,
+          "text": "bedarf. Für den kurzen Abschnitt von Tigignas Soura bis zur Talstation der Gondel-"
+        },
+        {
+          "page": 9,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 9,
+          "text": "Der Somtganttrail tangiert keine inventarisierten Objekte aus dem kantonalen Bio-"
+        },
+        {
+          "page": 10,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 10,
+          "text": "Zwischen den Gebieten Somtgant und Fugna Soura verläuft eine Wegspur, welche"
+        },
+        {
+          "page": 10,
+          "text": "delt sich um einen zwischen Parsonz und Somtgant verlaufenden, ehemaligen Hohl-"
+        },
+        {
+          "page": 10,
+          "text": "der geplante Somtganttrail abseits des historischen Hohlwegs verläuft. Der Hohl-"
+        },
+        {
+          "page": 11,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 11,
+          "text": "Abb. 2: Situation historischer Hohlweg zwischen Parsonz und Somtgant. Quelle: Höhenmodell"
+        },
+        {
+          "page": 11,
+          "text": "Hohlweg Parsonz- Somtgant"
+        },
+        {
+          "page": 11,
+          "text": "Somtganttrail"
+        },
+        {
+          "page": 12,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 12,
+          "text": "Der Somtganttrail wird im Generellen Erschliessungsplan als geplanter Mountain-"
+        },
+        {
+          "page": 12,
+          "text": "cken Mountainbikewege sowie Fuss- und Wanderwege gemäss aktuellem Stand der"
+        },
+        {
+          "page": 13,
+          "text": "TR GEP Somtganttrail"
+        },
+        {
+          "page": 13,
+          "text": "Der geplante Somtganttrail tangiert"
+        },
+        {
+          "page": 14,
+          "text": "TR GEP Somtganttrail"
+        }
+      ]
+    }
+  ],
+  "current_route_comparison": {
+    "92-584-A-j27-1": {
+      "public_label": "584",
+      "destination_name": "Cre digl Lai",
+      "current_gtfs_operator": "Tourismus Val Surses Savognin Bivio AG",
+      "current_stops": [
+        "Savognin, posta",
+        "Cunter, vischnanca",
+        "Salouf, vischnanca",
+        "Salouf, Cre digl Lai"
+      ],
+      "first_current_journey": "2027-05-15T14:24:00+02:00"
+    },
+    "92-585-A-j27-1": {
+      "public_label": "585",
+      "destination_name": "Radons",
+      "current_gtfs_operator": "Tourismus Val Surses Savognin Bivio AG",
+      "current_stops": [
+        "Savognin, pendicularas/Bahnen",
+        "Savognin, posta",
+        "Cunter, vischnanca",
+        "Riom, vischnanca",
+        "Parsonz, vischnanca",
+        "Parsonz, Tigignas",
+        "Parsonz, Radons"
+      ],
+      "first_current_journey": "2027-05-15T08:00:00+02:00"
+    },
+    "92-588-A-j27-1": {
+      "public_label": "588",
+      "destination_name": "Pensa",
+      "current_gtfs_operator": "Tourismus Val Surses Savognin Bivio AG",
+      "current_stops": [
+        "Savognin, posta",
+        "Tinizong, Tga Communala",
+        "Tinizong, Pensa"
+      ],
+      "first_current_journey": "2027-06-21T09:08:00+02:00"
+    },
+    "92-587-A-j27-1": {
+      "public_label": "587",
+      "destination_name": "Munter",
+      "current_gtfs_operator": "Tourismus Val Surses Savognin Bivio AG",
+      "current_stops": [
+        "Savognin, pendicularas/Bahnen",
+        "Savognin, posta",
+        "Cunter, vischnanca",
+        "Salouf, vischnanca",
+        "Salouf, Munter"
+      ],
+      "first_current_journey": "2027-05-15T08:00:00+02:00"
+    }
+  },
+  "finding": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+  "geometry_scope": "Die kommunale Grundlagenkarte und der Mitwirkungsbericht ordnen die fragliche Strecke bei Tigignas dem Mountainbike-Flowtrail Somtganttrail zu. Diese Farbgeometrie steht deshalb für den Freizeitweg.",
+  "new_confirmed_palettes": 0,
+  "remaining_cases": 45,
+  "remaining_variants": 46
+}

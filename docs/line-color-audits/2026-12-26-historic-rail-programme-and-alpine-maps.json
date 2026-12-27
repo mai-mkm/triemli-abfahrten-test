@@ -1,0 +1,1244 @@
+{
+  "checked_at": "2026-12-26T02:58:21+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 15923,
+  "active_review_time_seconds": null,
+  "review_baseline": "4f9e59ca61c8bff4ca3d41891970e7a4add0a6f7",
+  "previous_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 56,
+    "initial_variants": 57,
+    "variants_with_new_operator_evidence": 10,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 0,
+    "open_cases": 56,
+    "open_variants": 57,
+    "active_fallback_counts": {
+      "estimated": 43,
+      "default": 14
+    },
+    "weekly_confirmed": 291,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {},
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://buchen.busalpin.ch/welcome",
+            "document_kind": "Öffentliche Startansicht der Buchungs-Web-App"
+          },
+          "supporting_source": {
+            "url": "https://www.alpnach.ch/fahrplan-bus-alpin",
+            "sha256": "2e2b5c09bc9f7a9a2e4a321f267cdddb5e4e8541a9471faf0b3228dc78c7d20d"
+          },
+          "finding": "Die öffentlich sichtbare Buchungskarte zeigt die Bedienungszone bei Alpnach in Türkis und das allgemeine Markenlogo von Bus alpin. Fahrtspezifische Angaben setzen eine Anmeldung voraus. Der türkise Rand ist die Umrisslinie der Buchungszone. Die bereits erwogene gelbe Fahrplankopfzeile stammt aus der separat genau zugeordneten Broschüre."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "operator_current_download_index": {
+            "url": "https://www.parc-ela.ch/de/node/22/",
+            "sha256": "946e46eb59060738f4c909cfa6a5e19080f1e14c4a79a761734641e6a858852b"
+          },
+          "composite_2026": {
+            "url": "https://www.parc-ela.ch/sites/parc_ela/files/2026-04/2026_Bus%20alpin%20im%20Parc%20Ela_WEB.pdf",
+            "sha256": "277cb6ed6fcf44d791b8bca7d07331c2b541571c2ca18e5b85e23d4701c63acc",
+            "pages_total": 2
+          },
+          "published_older_operator_brochures": [
+            {
+              "url": "https://www.parc-ela.ch/sites/parc_ela/files/2024-04/20240110_Bus%20alpin%20im%20Parc%20Ela_low.pdf",
+              "sha256": "96f902943a52a487f84ada5efc8469d17fb97e69e6e51e777404d92223b91b10"
+            },
+            {
+              "url": "https://www.parc-ela.ch/sites/parc_ela/files/2025-04/Bus%20alpin%20im%20Parc%20Ela_2025.pdf",
+              "sha256": "fe759cef33f0b0ab21777e64b8f06344e4e0b22d6c98f33c1ec951029dd919e7"
+            }
+          ],
+          "passenger_offering": "Albulapass",
+          "finding": "Blau gehört laut Legende zum Fahrweg. Die Haltestellen verwenden dasselbe Symbol wie im benachbarten Val Tuors. Die Sammelsymbole und der Streckenstrich sind getrennte Hinweise, eine einzelne nummerierte Plakette ist in den geprüften Ausgaben nicht belegt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "operator_current_download_index": {
+            "url": "https://www.parc-ela.ch/de/node/22/",
+            "sha256": "946e46eb59060738f4c909cfa6a5e19080f1e14c4a79a761734641e6a858852b"
+          },
+          "composite_2026": {
+            "url": "https://www.parc-ela.ch/sites/parc_ela/files/2026-04/2026_Bus%20alpin%20im%20Parc%20Ela_WEB.pdf",
+            "sha256": "277cb6ed6fcf44d791b8bca7d07331c2b541571c2ca18e5b85e23d4701c63acc",
+            "pages_total": 2
+          },
+          "published_older_operator_brochures": [
+            {
+              "url": "https://www.parc-ela.ch/sites/parc_ela/files/2024-04/20240110_Bus%20alpin%20im%20Parc%20Ela_low.pdf",
+              "sha256": "96f902943a52a487f84ada5efc8469d17fb97e69e6e51e777404d92223b91b10"
+            },
+            {
+              "url": "https://www.parc-ela.ch/sites/parc_ela/files/2025-04/Bus%20alpin%20im%20Parc%20Ela_2025.pdf",
+              "sha256": "fe759cef33f0b0ab21777e64b8f06344e4e0b22d6c98f33c1ec951029dd919e7"
+            }
+          ],
+          "passenger_offering": "Alp Flix",
+          "finding": "Die Karte zeigt den Fahrweg in Blau. Die Haltestellensymbole sind als Bus-alpin-Haltepunkte beschriftet. Die Sammelsymbole und der Streckenstrich sind getrennte Hinweise, eine einzelne nummerierte Plakette ist in den geprüften Ausgaben nicht belegt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [
+        {
+          "operator_current_download_index": {
+            "url": "https://www.parc-ela.ch/de/node/22/",
+            "sha256": "946e46eb59060738f4c909cfa6a5e19080f1e14c4a79a761734641e6a858852b"
+          },
+          "composite_2026": {
+            "url": "https://www.parc-ela.ch/sites/parc_ela/files/2026-04/2026_Bus%20alpin%20im%20Parc%20Ela_WEB.pdf",
+            "sha256": "277cb6ed6fcf44d791b8bca7d07331c2b541571c2ca18e5b85e23d4701c63acc",
+            "pages_total": 2
+          },
+          "published_older_operator_brochures": [
+            {
+              "url": "https://www.parc-ela.ch/sites/parc_ela/files/2024-04/20240110_Bus%20alpin%20im%20Parc%20Ela_low.pdf",
+              "sha256": "96f902943a52a487f84ada5efc8469d17fb97e69e6e51e777404d92223b91b10"
+            },
+            {
+              "url": "https://www.parc-ela.ch/sites/parc_ela/files/2025-04/Bus%20alpin%20im%20Parc%20Ela_2025.pdf",
+              "sha256": "fe759cef33f0b0ab21777e64b8f06344e4e0b22d6c98f33c1ec951029dd919e7"
+            }
+          ],
+          "passenger_offering": "Val Tuors",
+          "finding": "Gold gehört laut Legende zum Fahrweg. Die Haltestellen verwenden trotzdem das blaue Bus-alpin-Symbol. Die Sammelsymbole und der Streckenstrich sind getrennte Hinweise, eine einzelne nummerierte Plakette ist in den geprüften Ausgaben nicht belegt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+            "routes_crc32": "da830e14"
+          },
+          "finding": "Die alte Standardplakette S42 ist für den Aargauer Abschnitt belegt. Beide neuen Kurse des Fahrplanjahres 2027 haben weit entfernte Endpunkte im Tessin (Locarno und Bellinzona). Die partielle Übereinstimmung mit den üblichen S42-Halten belegt deshalb die öffentliche Darstellung der gesamten Sonderfahrt noch nicht.",
+          "course_examples": [
+            "30050 nach Locarno",
+            "30054 nach Bellinzona"
+          ]
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/files/fahrplan/esm_fahrplan_394x210_26_rz-2026-01-21.pdf",
+            "sha256": "36891e6269040935d55b03798333528d3c127bea4310238843f3c54fc640c4ed"
+          },
+          "related_current_event": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "e97ac3310983e6a3e6212c4a66d668e9c80eba46ebf3163c5d13ac87ac6091e6"
+          },
+          "old_timetable_page": 2,
+          "stop_minute_match": true,
+          "original_table_position": {
+            "requested_station": "Pontresina",
+            "matched_departure_as_text": "06.28",
+            "cells": [
+              {
+                "timetable_cell": [
+                  131.67140197753906,
+                  289.14691162109375,
+                  145.4174041748047,
+                  295.8369140625
+                ],
+                "exact_station_in_same_row": true,
+                "name_position": [
+                  [
+                    31.181100845336914,
+                    288.8694152832031,
+                    57.189544677734375,
+                    296.1169128417969
+                  ]
+                ],
+                "surrounding_cell_text": [
+                  [
+                    " 0",
+                    "#231F20"
+                  ],
+                  [
+                    " 0",
+                    "#231F20"
+                  ],
+                  [
+                    "06.28",
+                    "#231F20"
+                  ],
+                  [
+                    "06.36 0",
+                    "#231F20"
+                  ],
+                  [
+                    "/ Chur",
+                    "#ED1C24"
+                  ],
+                  [
+                    ".25 11.44",
+                    "#231F20"
+                  ]
+                ]
+              }
+            ]
+          },
+          "finding": "Das alte Programm nennt für den Bogen nach St. Moritz denselben Startort und dieselbe Abfahrtsminute. Die Uhrzeiten sind in dunkler Schrift gesetzt. Das Programm weist dafür keine nummerierte Linienplakette aus. Die Ausgabe für März 2027 hat der Veranstalter für Anfang Jahr angekündigt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/files/fahrplan/esm_fahrplan_394x210_26_rz-2026-01-21.pdf",
+            "sha256": "36891e6269040935d55b03798333528d3c127bea4310238843f3c54fc640c4ed"
+          },
+          "related_current_event": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "e97ac3310983e6a3e6212c4a66d668e9c80eba46ebf3163c5d13ac87ac6091e6"
+          },
+          "old_timetable_page": 2,
+          "stop_minute_match": true,
+          "original_table_position": {
+            "requested_station": "Scuol-Tarasp",
+            "matched_departure_as_text": "05.26",
+            "cells": [
+              {
+                "timetable_cell": [
+                  180.99429321289062,
+                  192.1690216064453,
+                  194.74029541015625,
+                  198.85902404785156
+                ],
+                "exact_station_in_same_row": true,
+                "name_position": [
+                  [
+                    31.181100845336914,
+                    191.8914337158203,
+                    61.72654724121094,
+                    199.13893127441406
+                  ]
+                ],
+                "surrounding_cell_text": [
+                  [
+                    " ",
+                    "#231F20"
+                  ],
+                  [
+                    "5)",
+                    "#231F20"
+                  ],
+                  [
+                    "05.26",
+                    "#231F20"
+                  ],
+                  [
+                    " 06.02",
+                    "#231F20"
+                  ],
+                  [
+                    " 06.15",
+                    "#231F20"
+                  ],
+                  [
+                    " 06.21",
+                    "#231F20"
+                  ],
+                  [
+                    " 06.26",
+                    "#231F20"
+                  ]
+                ]
+              }
+            ]
+          },
+          "finding": "Das alte Programm nennt für den Bogen nach St. Moritz denselben Startort und dieselbe Abfahrtsminute. Die Uhrzeiten sind in dunkler Schrift gesetzt. Das Programm weist dafür keine nummerierte Linienplakette aus. Die Ausgabe für März 2027 hat der Veranstalter für Anfang Jahr angekündigt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/files/fahrplan/esm_fahrplan_394x210_26_rz-2026-01-21.pdf",
+            "sha256": "36891e6269040935d55b03798333528d3c127bea4310238843f3c54fc640c4ed"
+          },
+          "related_current_event": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "e97ac3310983e6a3e6212c4a66d668e9c80eba46ebf3163c5d13ac87ac6091e6"
+          },
+          "old_timetable_page": 2,
+          "stop_minute_match": false,
+          "original_table_position": {
+            "requested_station": "Samedan",
+            "matched_departure_as_text": "16.18",
+            "cells": [
+              {
+                "timetable_cell": [
+                  478.9507141113281,
+                  378.55523681640625,
+                  492.69671630859375,
+                  385.2452392578125
+                ],
+                "exact_station_in_same_row": false,
+                "name_position": [],
+                "surrounding_cell_text": [
+                  [
+                    "16.01 1",
+                    "#231F20"
+                  ],
+                  [
+                    "16.07 1",
+                    "#231F20"
+                  ],
+                  [
+                    "16.09 1",
+                    "#231F20"
+                  ],
+                  [
+                    "16.18 1",
+                    "#231F20"
+                  ],
+                  [
+                    "16.22 1",
+                    "#231F20"
+                  ],
+                  [
+                    "16.24",
+                    "#231F20"
+                  ],
+                  [
+                    " ",
+                    "#231F20"
+                  ],
+                  [
+                    "1)",
+                    "#231F20"
+                  ],
+                  [
+                    "18.02",
+                    "#231F20"
+                  ]
+                ]
+              }
+            ]
+          },
+          "finding": "Das alte Programm enthält dieselbe Uhrzeit an einer anderen Station. Die Uhrzeiten sind in dunkler Schrift gesetzt. Das Programm weist dafür keine nummerierte Linienplakette aus. Die Ausgabe für März 2027 hat der Veranstalter für Anfang Jahr angekündigt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/files/fahrplan/esm_fahrplan_394x210_26_rz-2026-01-21.pdf",
+            "sha256": "36891e6269040935d55b03798333528d3c127bea4310238843f3c54fc640c4ed"
+          },
+          "related_current_event": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "e97ac3310983e6a3e6212c4a66d668e9c80eba46ebf3163c5d13ac87ac6091e6"
+          },
+          "old_timetable_page": 2,
+          "stop_minute_match": true,
+          "original_table_position": {
+            "requested_station": "Davos Dorf",
+            "matched_departure_as_text": "05.04",
+            "cells": [
+              {
+                "timetable_cell": [
+                  148.11239624023438,
+                  119.43563079833984,
+                  161.8583984375,
+                  126.12562561035156
+                ],
+                "exact_station_in_same_row": true,
+                "name_position": [
+                  [
+                    31.181100845336914,
+                    119.15811920166016,
+                    57.011451721191406,
+                    126.40562438964844
+                  ]
+                ],
+                "surrounding_cell_text": [
+                  [
+                    "ch Maloj",
+                    "#ED1C24"
+                  ],
+                  [
+                    "05.04",
+                    "#231F20"
+                  ],
+                  [
+                    " 05.08",
+                    "#231F20"
+                  ],
+                  [
+                    "|     04",
+                    "#231F20"
+                  ],
+                  [
+                    "|     0",
+                    "#231F20"
+                  ],
+                  [
+                    "|     0",
+                    "#231F20"
+                  ]
+                ]
+              }
+            ]
+          },
+          "finding": "Das alte Programm nennt für den Bogen nach St. Moritz denselben Startort und dieselbe Abfahrtsminute. Die Uhrzeiten sind in dunkler Schrift gesetzt. Das Programm weist dafür keine nummerierte Linienplakette aus. Die Ausgabe für März 2027 hat der Veranstalter für Anfang Jahr angekündigt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://engadin-skimarathon.ch/files/fahrplan/esm_fahrplan_394x210_26_rz-2026-01-21.pdf",
+            "sha256": "36891e6269040935d55b03798333528d3c127bea4310238843f3c54fc640c4ed"
+          },
+          "related_current_event": {
+            "url": "https://engadin-skimarathon.ch/service/anreise",
+            "sha256": "e97ac3310983e6a3e6212c4a66d668e9c80eba46ebf3163c5d13ac87ac6091e6"
+          },
+          "old_timetable_page": 2,
+          "stop_minute_match": true,
+          "original_table_position": {
+            "requested_station": "Landquart",
+            "matched_departure_as_text": "04.11",
+            "cells": [
+              {
+                "timetable_cell": [
+                  115.23049926757812,
+                  176.00599670410156,
+                  128.97650146484375,
+                  182.6959991455078
+                ],
+                "exact_station_in_same_row": true,
+                "name_position": [
+                  [
+                    31.181100845336914,
+                    175.72853088378906,
+                    56.25225067138672,
+                    182.9760284423828
+                  ]
+                ],
+                "surrounding_cell_text": [
+                  [
+                    "04.11",
+                    "#231F20"
+                  ],
+                  [
+                    " 04.57",
+                    "#231F20"
+                  ],
+                  [
+                    "|    ",
+                    "#231F20"
+                  ],
+                  [
+                    " 05.22",
+                    "#231F20"
+                  ],
+                  [
+                    "|    ",
+                    "#231F20"
+                  ]
+                ]
+              }
+            ]
+          },
+          "finding": "Das alte Programm nennt für den Bogen nach St. Moritz denselben Startort und dieselbe Abfahrtsminute. Die Uhrzeiten sind in dunkler Schrift gesetzt. Das Programm weist dafür keine nummerierte Linienplakette aus. Die Ausgabe für März 2027 hat der Veranstalter für Anfang Jahr angekündigt."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buchard-live-plaque-and-corridor-colors.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "historical_netex_metadata": {
+      "archive": "Offizielles NeTEx SKI, Export 30. November 2026, Fahrplanjahr 2027",
+      "time_seconds": 7.73,
+      "documents": {
+        "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_RESOURCE_1_1_202611301511.xml": {
+          "tag_counts": {
+            "Operator": 454
+          },
+          "presentation_counts": {},
+          "crc32": "12d90646"
+        },
+        "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_SERVICE_1_1_202611301511.xml": {
+          "tag_counts": {
+            "Line": 3747
+          },
+          "presentation_counts": {},
+          "crc32": "34503062"
+        },
+        "PROD_NETEX_TT_1.10_CHE_SKI_2027_OEV-SCHWEIZ_COMMON_1_1_202611301511.xml": {
+          "tag_counts": {},
+          "presentation_counts": {},
+          "crc32": "15f6ba42"
+        }
+      }
+    },
+    "catalog_lines_checked_outside_queue": {
+      "finding": "Vier weitere geschätzte oder neutrale Katalogvarianten aus der aktuellen nationalen Routenliste sind nach ihrem letzten Betriebstag archiviert und gehören nicht zur aktiven Aufgabenliste.",
+      "checks": {
+        "91-34-C-j27-1": {
+          "route": {
+            "route_id": "91-34-C-j27-1",
+            "agency_id": "82",
+            "route_short_name": "IR34",
+            "route_long_name": "",
+            "route_desc": "IR",
+            "route_type": "103"
+          },
+          "trips": 1,
+          "dates": 1,
+          "sample_trip_ids": [
+            [
+              ".ojp-91-34-C.1.TA.1.j27",
+              "30395",
+              "Chur",
+              "TA+dz"
+            ]
+          ],
+          "term": [
+            "2026-12-13",
+            "2026-12-13"
+          ],
+          "date_examples": [
+            "2026-12-13"
+          ]
+        },
+        "91-89-A-j27-1": {
+          "route": {
+            "route_id": "91-89-A-j27-1",
+            "agency_id": "72",
+            "route_short_name": "S89",
+            "route_long_name": "",
+            "route_desc": "S",
+            "route_type": "109"
+          },
+          "trips": 1,
+          "dates": 1,
+          "sample_trip_ids": [
+            [
+              ".ojp-91-89-A.1.TA.1.j27",
+              "9551",
+              "Landquart",
+              "TA+j6000"
+            ]
+          ],
+          "term": [
+            "2026-12-17",
+            "2026-12-17"
+          ],
+          "date_examples": [
+            "2026-12-17"
+          ]
+        },
+        "91-8R-Y-j27-1": {
+          "route": {
+            "route_id": "91-8R-Y-j27-1",
+            "agency_id": "72",
+            "route_short_name": "EXT",
+            "route_long_name": "",
+            "route_desc": "EXT",
+            "route_type": "117"
+          },
+          "trips": 4,
+          "dates": 3,
+          "sample_trip_ids": [
+            [
+              ".ojp-91-8R-Y.1.TA.1.j27",
+              "2496",
+              "Chur",
+              "TA+9V"
+            ],
+            [
+              ".ojp-91-8R-Y.1.TA.2.j27",
+              "2498",
+              "Chur",
+              "TA+by"
+            ],
+            [
+              ".ojp-91-8R-Y.1.TA.3.j27",
+              "2402",
+              "Chur",
+              "TA+hl"
+            ],
+            [
+              ".ojp-91-8R-Y.1.TA.4.j27",
+              "2404",
+              "Chur",
+              "TA+hl"
+            ]
+          ],
+          "term": [
+            "2026-12-18",
+            "2026-12-20"
+          ],
+          "date_examples": [
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ]
+        },
+        "92-EV9-A-j27-1": {
+          "route": {
+            "route_id": "92-EV9-A-j27-1",
+            "agency_id": "7231",
+            "route_short_name": "EV9",
+            "route_long_name": "",
+            "route_desc": "EV",
+            "route_type": "700"
+          },
+          "trips": 10,
+          "dates": 1,
+          "sample_trip_ids": [
+            [
+              ".ojp-92-EV9-A.1.TA.1.j27",
+              "44446",
+              "Coppet, gare",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.10.j27",
+              "41801",
+              "Gland, gare nord",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.2.j27",
+              "44444",
+              "Coppet, gare",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.3.j27",
+              "44442",
+              "Coppet, gare",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.4.j27",
+              "41804",
+              "Coppet, gare",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.5.j27",
+              "41806",
+              "Coppet, gare",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.6.j27",
+              "41802",
+              "Coppet, gare",
+              "TA+by"
+            ],
+            [
+              ".ojp-92-EV9-A.1.TA.7.j27",
+              "44445",
+              "Gland, gare nord",
+              "TA+by"
+            ]
+          ],
+          "term": [
+            "2026-12-19",
+            "2026-12-19"
+          ],
+          "date_examples": [
+            "2026-12-19"
+          ]
+        }
+      }
+    }
+  },
+  "coverage_scope": "Amtliche Vorjahresprogramme saisonaler Fahrten mit exakten Stationen und Abfahrtsminuten und die Rolle von Haltestellenmarken, Streckenstrichen und Buchungszonen abgeglichen.",
+  "following_pass": [
+    "Die laufenden Abfragebelege im Tagesverlauf sichern, insbesondere die RhB-Zusatzfahrt und den Hochwang-Bus.",
+    "Das 2027-Spezialprogramm des Engadin Skimarathons nach seiner angekündigten Publikation mit dem Vorjahresprogramm vergleichen.",
+    "Neue amtliche Saisonpublikationen bei Parc Ela und für die reservierungspflichtige Linie 391 prüfen."
+  ],
+  "verification": {
+    "catalog_and_evidence_mirrors_identical": true,
+    "catalog_policy_integrity_and_rollback": "passed",
+    "unit_tests_passed": 50,
+    "syntax_checks": "passed",
+    "route_lookups_per_app": 4734,
+    "lookup_mismatches": 0,
+    "whitespace_check": "passed"
+  }
+}

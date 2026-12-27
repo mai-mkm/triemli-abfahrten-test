@@ -1,0 +1,1767 @@
+{
+  "checked_at": "2026-12-25T23:38:36+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 3938,
+  "active_review_time_seconds": null,
+  "review_baseline": "ec1e12fe5f3794628030245a9786ae3d5e65c01d",
+  "previous_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Aktuelle Betreiber- und Gemeindeaushänge sowie ältere weiterhin verlinkte Fahrgastunterlagen.",
+    "Abgleich exakter Kurse und Halte sowie getrennte Auswertung von Liniennummer, Tabellenfeldern, Kartengeometrie und Richtungspfeilen."
+  ],
+  "summary": {
+    "initial_cases": 83,
+    "initial_variants": 84,
+    "variants_with_new_operator_evidence": 12,
+    "new_confirmed_color_cases": 1,
+    "new_estimates": 3,
+    "open_cases": 82,
+    "open_variants": 83,
+    "active_fallback_counts": {
+      "default": 40,
+      "estimated": 43
+    },
+    "weekly_confirmed": 266,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "routes": [
+        "92-621-A-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "before": {
+        "line": "591",
+        "status": "default"
+      },
+      "after": {
+        "line": "591",
+        "status": "estimated",
+        "colors": [
+          "#F2A900",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "source_urls": [
+          "https://widgets.oev-info.ch/publikation/jahresfpl/90.591.pdf"
+        ]
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "older_official_numbered_line_design_continuity_estimate",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+        "document_sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+        "operator": "7078",
+        "mode": "700",
+        "line": "591",
+        "route_id": "92-591-A-j27-1",
+        "placement": {
+          "previous_document_field": "90.591",
+          "previous_timetable_validity": [
+            "2025-12-14",
+            "2026-12-12"
+          ],
+          "route_label": "Bus Latsch - Stuls",
+          "cover_background_vector": "#F2A900",
+          "cover_figure": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "canvas": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              841.9200439453125
+            ],
+            "title_panel_bbox": [
+              32.279998779296875,
+              79.55999755859375,
+              417.0,
+              195.0
+            ],
+            "rendered_colors": {
+              "#F2A800": 351912,
+              "#FFFFFF": 38556,
+              "#FAE2AA": 1189,
+              "#FCEFD2": 607,
+              "#F4B72C": 430,
+              "#F9DC99": 266
+            }
+          },
+          "identical_course_number": "59103",
+          "identical_departure_time": "07:12",
+          "separate_public_offering": "Die blauen Winter-Skibus-Unterlagen betreffen Reka Feriendorf–Darlux."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Berg%C3%BCn%2FBravuogn%2C+posta_I8574651~Stugl%2FStuls%2C+Dorf_I8581154&day=2026-12-28&time=07_09&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-A.1.TA.5.j27",
+            "course": "59103",
+            "departure": "2026-12-28T07:12:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-A.1.TA.20.j27",
+            "course": "59104",
+            "departure": "2026-12-28T07:32:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "before": {
+        "line": "591",
+        "status": "default"
+      },
+      "after": {
+        "line": "591",
+        "status": "estimated",
+        "colors": [
+          "#F2A900",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "no_reliable_color_default",
+        "method": "Fahrtzuordnung und geprüfte Farbquellen sind im Prüfbericht protokolliert. Ein belastbares Farbpaar oder begründbarer Farbhinweis fehlt. Es gilt der Katalogstandard Weiss mit Schwarz.",
+        "report": "docs/line-color-audits/2026-12-25-remaining-cases-review.json",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "source_urls": [
+          "https://widgets.oev-info.ch/publikation/jahresfpl/90.591.pdf"
+        ]
+      },
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "older_official_numbered_line_design_continuity_estimate",
+        "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+        "document_sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+        "operator": "7078",
+        "mode": "715",
+        "line": "591",
+        "route_id": "92-591-B-j27-1",
+        "placement": {
+          "previous_document_field": "90.591",
+          "previous_timetable_validity": [
+            "2025-12-14",
+            "2026-12-12"
+          ],
+          "route_label": "Bus Latsch - Stuls",
+          "cover_background_vector": "#F2A900",
+          "cover_figure": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/sites/berguen_filisur/files/2026-05/Fahrplan%20Bus%202026.pdf",
+            "sha256": "0831c25bae8603aa9c776cc55422578acecce3a36b162dbbce3795dcb144a2fa",
+            "canvas": [
+              0.0,
+              0.0,
+              595.3200073242188,
+              841.9200439453125
+            ],
+            "title_panel_bbox": [
+              32.279998779296875,
+              79.55999755859375,
+              417.0,
+              195.0
+            ],
+            "rendered_colors": {
+              "#F2A800": 351912,
+              "#FFFFFF": 38556,
+              "#FAE2AA": 1189,
+              "#FCEFD2": 607,
+              "#F4B72C": 430,
+              "#F9DC99": 266
+            }
+          },
+          "identical_course_number": "59101",
+          "identical_departure_time": "06:31",
+          "separate_public_offering": "Die blauen Winter-Skibus-Unterlagen betreffen Reka Feriendorf–Darlux."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/sommerangebot/bus-berguen-latsch-stuls",
+            "sha256": "f252457ad68d46390046f532967c45c4a723523d5400e21cb7dd58339753d021"
+          },
+          {
+            "url": "https://www.berguen-filisur.graubuenden.ch/en/sommerangebot/bus-bergun-latsch-stuls",
+            "sha256": "8271a9491e49de5b01b6e03a7612358d241b55294c8c37a3c214eb1c3040d6d3"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Berg%C3%BCn%2FBravuogn%2C+posta_I8574651~Stugl%2FStuls%2C+Dorf_I8581154&day=2026-12-28&time=06_28&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271211",
+          "active_days": 305
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-591-B.1.TA.9.j27",
+            "course": "59101",
+            "departure": "2026-12-28T06:31:00+01:00",
+            "station": "Bergün/Bravuogn, posta",
+            "destination": "Stugl/Stuls, Dorf",
+            "stops": [
+              "Bergün/Bravuogn, posta",
+              "Bergün/Bravuogn, staziun",
+              "Latsch",
+              "Stugl/Stuls, Dorf"
+            ]
+          },
+          {
+            "trip": ".ojp-92-591-B.1.TA.26.j27",
+            "course": "59102",
+            "departure": "2026-12-28T06:52:00+01:00",
+            "station": "Stugl/Stuls, Dorf",
+            "destination": "Bergün/Bravuogn, posta",
+            "stops": [
+              "Stugl/Stuls, Dorf",
+              "Latsch",
+              "Bergün/Bravuogn, staziun",
+              "Bergün/Bravuogn, posta"
+            ]
+          }
+        ]
+      }
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "before": {
+        "line": "318",
+        "status": "default"
+      },
+      "after": {
+        "line": "318",
+        "status": "estimated",
+        "colors": [
+          "#2F75B5",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "estimated_colors_from_local_official_course_labels",
+        "url": "https://www.schule-ennetbuergen.ch/_doc/474139",
+        "document_sha256": "0664a480bc1a0783fa802c1fbf6c8293a88004a89d41c26399726595605f26f8",
+        "operator": "812",
+        "mode": "700",
+        "line": "318",
+        "route_id": "92-318-j27-1",
+        "placement": {
+          "officially_linked_issued_valid_from": "2025-08-18",
+          "public_name": "Offener Schul- und Ortsbus Ennetbürgen",
+          "route_stops": [
+            "Ennetbürgen, Schule/MZA",
+            "Ennetbürgen, Buochli",
+            "Ennetbürgen, Vorderbiel",
+            "Ennetbürgen, Hasli",
+            "Ennetbürgen, Parkplatz Honegg"
+          ],
+          "local_course_1": {
+            "glyph": "K1",
+            "foreground": "#FFFFFF",
+            "background": "#2F75B5",
+            "bbox": [
+              179.66000366210938,
+              230.67620849609375,
+              192.39776611328125,
+              241.78160095214844
+            ]
+          },
+          "local_course_2": {
+            "glyph": "K2",
+            "foreground": "#FFFFFF",
+            "background": "#2F75B5",
+            "bbox": [
+              179.66000366210938,
+              351.7762145996094,
+              192.39776611328125,
+              362.8816223144531
+            ]
+          },
+          "confirmed_first_route_departure": "07:15"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.schule-ennetbuergen.ch/schulortsbus",
+            "sha256": "f13c908354bee1037c66e68e2922674d86cba41adc0315322189db8895ccee22"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Ennetb%C3%BCrgen%2C+Schule%2FMZA_I8509030~Ennetb%C3%BCrgen%2C+Parkplatz+Honegg_I8509033&day=2027-01-04&time=07_12&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Die Schule verlinkt den lokalen Aushang für den offenen Schul- und Ortsbus über dieselben fünf Halte bis Honegg. Der blaue Kurskopf und die weissen Kursnummern gelten in beiden Richtungen. Der aktuelle GTFS-Kurs 3181 stimmt mit dem lokalen Kurs K1 um 07.15 Uhr überein. Blau mit Weiss bleibt für die öffentliche Liniennummer 318 eine Schätzung.",
+        "service_days": {
+          "first": "20261214",
+          "last": "20271210",
+          "active_days": 184
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-318.1.TA.6.j27",
+            "course": "3181",
+            "departure": "2027-01-04T07:15:00+01:00",
+            "station": "Ennetbürgen, Schule/MZA",
+            "destination": "Ennetbürgen, Parkplatz Honegg",
+            "stops": [
+              "Ennetbürgen, Schule/MZA",
+              "Ennetbürgen, Buochli",
+              "Ennetbürgen, Vorderbiel",
+              "Ennetbürgen, Hasli",
+              "Ennetbürgen, Parkplatz Honegg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-318.1.TA.11.j27",
+            "course": "3182",
+            "departure": "2027-01-04T07:35:00+01:00",
+            "station": "Ennetbürgen, Parkplatz Honegg",
+            "destination": "Ennetbürgen, Schule/MZA",
+            "stops": [
+              "Ennetbürgen, Parkplatz Honegg",
+              "Ennetbürgen, Hasli",
+              "Ennetbürgen, Vorderbiel",
+              "Ennetbürgen, Buochli",
+              "Ennetbürgen, Schule/MZA"
+            ]
+          }
+        ]
+      }
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "before": {
+        "line": "621",
+        "status": "estimated",
+        "colors": [
+          "#004F9E",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "621",
+        "status": "official_badge",
+        "colors": [
+          "#FFFFFF",
+          "#676C6E"
+        ]
+      },
+      "previous_effective_colors": [
+        "#004F9E",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "current_service_timetable_palette_estimate",
+        "url": "https://api.sils.ch/fileadmin/user_upload/sils/PDF/2026_Sils_OrstbusFahrplan_A3_Haltestellen_Rahmen_RZ_low_1.pdf",
+        "operator_index": {
+          "url": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+          "requested": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+          "sha256": "e861d704968a1c84e68a84da54478613240e49497b0bb1516f36bcd2b8bf9287",
+          "status": 200
+        },
+        "document_sha256": "ce1254d0807d2a152766bdc2c965626efabbad5dba4acbbc16501ac61e5281b5",
+        "route_id": "92-621-A-j27-1",
+        "operator": "3183",
+        "mode": "700",
+        "line": "621",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270404",
+          "active_days": 107
+        },
+        "method": "Der amtlich nummerierte Betreiberfahrplan Winter 2026/27 zeigt beide Fahrtabellen und die nummerierten Haltestellenmarkierungen durchgehend blau mit weisser Schrift. Die Zeile mit der amtlichen Liniennummer selbst steht dunkel auf Weiss. Das Farbpaar aus den Tabellen ist daher eine begründete Schätzung für das Linienschild.",
+        "placement": {
+          "type": "current_service_timetable_palette_estimate",
+          "samples": {
+            "morning_table_title": {
+              "bbox_points": [
+                175,
+                301,
+                300,
+                350
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 184459,
+                "#FFFFFF": 30509,
+                "#80A7CE": 370,
+                "#84AAD0": 360,
+                "#FCFCFD": 168,
+                "#0754A1": 116,
+                "#F8FAFC": 113
+              }
+            },
+            "afternoon_table_title": {
+              "bbox_points": [
+                555,
+                301,
+                686,
+                350
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 189318,
+                "#FFFFFF": 35572,
+                "#80A7CE": 565,
+                "#84AAD0": 407,
+                "#03519F": 214,
+                "#FCFCFD": 175,
+                "#0754A1": 120
+              }
+            },
+            "morning_stop_marker": {
+              "bbox_points": [
+                57,
+                539,
+                74,
+                556
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 5442,
+                "#FFFFFF": 4385,
+                "#FAFBFD": 9,
+                "#A6C1DD": 8,
+                "#125BA4": 8,
+                "#02509E": 6,
+                "#004E9D": 6
+              }
+            },
+            "number_in_poster_title": {
+              "bbox_points": [
+                440,
+                258,
+                540,
+                281
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 73103,
+                "#666B6E": 7060,
+                "#83878A": 228,
+                "#C1C3C4": 172,
+                "#929597": 157,
+                "#B1B3B5": 132,
+                "#A2A5A7": 105
+              }
+            }
+          },
+          "line_geometry": {
+            "stroke": "Grau",
+            "morning_direction": "Gelb",
+            "afternoon_direction": "Grün"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "departure": "2026-12-26T07:55:00+01:00",
+            "station": "Sils/Segl Maria, Föglias",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria, Föglias",
+              "Sils/Segl Baselgia,San Lurench",
+              "Sils/Segl Baselgia, Margna",
+              "Sils/Segl Baselgia, Randolina",
+              "Sils/Segl Baselgia, Muttals",
+              "Sils/Segl Baselgia, Silserhof",
+              "Sils/Segl Maria, Alpenrose",
+              "Sils/Segl Maria, Chesa Fonio"
+            ],
+            "trip": ".ojp-92-621-A.1.TA.1.j27"
+          },
+          {
+            "course": "2",
+            "departure": "2026-12-26T13:30:00+01:00",
+            "station": "Sils/Segl Maria,Furtschellasb.",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria,Furtschellasb.",
+              "Sils/Segl Maria, Pas-chs",
+              "Sils/Segl Maria, Fainera",
+              "Sils/Segl Maria, Maria",
+              "Sils/Segl Maria, Posta",
+              "Sils/Segl Maria, Edelweiss",
+              "Sils/Segl Maria,Chesa Cumünela",
+              "Sils/Segl Maria, Chesa Fonio"
+            ],
+            "trip": ".ojp-92-621-A.1.TA.19.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "published_plan_validity": [
+          "2026-12-19",
+          "2027-04-04"
+        ]
+      },
+      "before_estimate": {
+        "type": "current_service_timetable_palette_estimate",
+        "url": "https://api.sils.ch/fileadmin/user_upload/sils/PDF/2026_Sils_OrstbusFahrplan_A3_Haltestellen_Rahmen_RZ_low_1.pdf",
+        "operator_index": {
+          "url": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+          "requested": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+          "sha256": "e861d704968a1c84e68a84da54478613240e49497b0bb1516f36bcd2b8bf9287",
+          "status": 200
+        },
+        "document_sha256": "ce1254d0807d2a152766bdc2c965626efabbad5dba4acbbc16501ac61e5281b5",
+        "route_id": "92-621-A-j27-1",
+        "operator": "3183",
+        "mode": "700",
+        "line": "621",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270404",
+          "active_days": 107
+        },
+        "method": "Der amtlich nummerierte Betreiberfahrplan Winter 2026/27 zeigt beide Fahrtabellen und die nummerierten Haltestellenmarkierungen durchgehend blau mit weisser Schrift. Die Zeile mit der amtlichen Liniennummer selbst steht dunkel auf Weiss. Das Farbpaar aus den Tabellen ist daher eine begründete Schätzung für das Linienschild.",
+        "placement": {
+          "type": "current_service_timetable_palette_estimate",
+          "samples": {
+            "morning_table_title": {
+              "bbox_points": [
+                175,
+                301,
+                300,
+                350
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 184459,
+                "#FFFFFF": 30509,
+                "#80A7CE": 370,
+                "#84AAD0": 360,
+                "#FCFCFD": 168,
+                "#0754A1": 116,
+                "#F8FAFC": 113
+              }
+            },
+            "afternoon_table_title": {
+              "bbox_points": [
+                555,
+                301,
+                686,
+                350
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 189318,
+                "#FFFFFF": 35572,
+                "#80A7CE": 565,
+                "#84AAD0": 407,
+                "#03519F": 214,
+                "#FCFCFD": 175,
+                "#0754A1": 120
+              }
+            },
+            "morning_stop_marker": {
+              "bbox_points": [
+                57,
+                539,
+                74,
+                556
+              ],
+              "rendered_palette_pixels": {
+                "#004F9E": 5442,
+                "#FFFFFF": 4385,
+                "#FAFBFD": 9,
+                "#A6C1DD": 8,
+                "#125BA4": 8,
+                "#02509E": 6,
+                "#004E9D": 6
+              }
+            },
+            "number_in_poster_title": {
+              "bbox_points": [
+                440,
+                258,
+                540,
+                281
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 73103,
+                "#666B6E": 7060,
+                "#83878A": 228,
+                "#C1C3C4": 172,
+                "#929597": 157,
+                "#B1B3B5": 132,
+                "#A2A5A7": 105
+              }
+            }
+          },
+          "line_geometry": {
+            "stroke": "Grau",
+            "morning_direction": "Gelb",
+            "afternoon_direction": "Grün"
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "1",
+            "departure": "2026-12-26T07:55:00+01:00",
+            "station": "Sils/Segl Maria, Föglias",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria, Föglias",
+              "Sils/Segl Baselgia,San Lurench",
+              "Sils/Segl Baselgia, Margna",
+              "Sils/Segl Baselgia, Randolina",
+              "Sils/Segl Baselgia, Muttals",
+              "Sils/Segl Baselgia, Silserhof",
+              "Sils/Segl Maria, Alpenrose",
+              "Sils/Segl Maria, Chesa Fonio"
+            ],
+            "trip": ".ojp-92-621-A.1.TA.1.j27"
+          },
+          {
+            "course": "2",
+            "departure": "2026-12-26T13:30:00+01:00",
+            "station": "Sils/Segl Maria,Furtschellasb.",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria,Furtschellasb.",
+              "Sils/Segl Maria, Pas-chs",
+              "Sils/Segl Maria, Fainera",
+              "Sils/Segl Maria, Maria",
+              "Sils/Segl Maria, Posta",
+              "Sils/Segl Maria, Edelweiss",
+              "Sils/Segl Maria,Chesa Cumünela",
+              "Sils/Segl Maria, Chesa Fonio"
+            ],
+            "trip": ".ojp-92-621-A.1.TA.19.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14",
+        "published_plan_validity": [
+          "2026-12-19",
+          "2027-04-04"
+        ]
+      },
+      "after_evidence": {
+        "type": "official_number_lettering_with_separate_map_stroke",
+        "url": "https://api.sils.ch/fileadmin/user_upload/sils/PDF/2026_Sils_OrstbusFahrplan_A3_Haltestellen_Rahmen_RZ_low_1.pdf",
+        "document_sha256": "ce1254d0807d2a152766bdc2c965626efabbad5dba4acbbc16501ac61e5281b5",
+        "operator": "3183",
+        "mode": "700",
+        "line": "621",
+        "route_id": "92-621-A-j27-1",
+        "placement": {
+          "page": 1,
+          "heading": "Winter 2026/27 | Linie Nr. 90.621",
+          "number_bbox": [
+            498.5829772949219,
+            261.7493591308594,
+            534.4329223632812,
+            278.474365234375
+          ],
+          "published_pdf_number_color": "#676C6E",
+          "rendered_number_pixels": {
+            "#FFFFFF": 30012,
+            "#666B6E": 3279,
+            "#E0E1E2": 58,
+            "#7C8083": 27,
+            "#FEFEFE": 20,
+            "#686C6F": 16,
+            "#F1F2F2": 15,
+            "#656A6D": 14,
+            "#ECEDED": 13
+          },
+          "map_stroke": {
+            "bbox": [
+              544.5756225585938,
+              875.3257446289062,
+              731.7316284179688,
+              1120.544677734375
+            ],
+            "stroke": "#A4ACB1",
+            "fill": null,
+            "width": 5.0289998054504395,
+            "items": 16
+          },
+          "stop_marker_background": "#004F9F",
+          "direction_arrows": {
+            "morning": "#E6AF02",
+            "afternoon": "#00954F"
+          },
+          "checked_departure": "2026-12-26T07:55:00+01:00"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.sils.ch/de/guide/sils-im-engadin/anreise-mobilitaet-vor-ort",
+            "sha256": "e861d704968a1c84e68a84da54478613240e49497b0bb1516f36bcd2b8bf9287"
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=Sils%2FSegl+Maria%2C+F%C3%B6glias_I8509311~Sils%2FSegl+Maria%2CFurtschellasb._I8509606&day=2026-12-26&time=07_52&moment=dep",
+            "type": "current_gtfs_journey_reference"
+          }
+        ],
+        "method": "Der offizielle Ortsbusaushang nennt 90.621 ausdrücklich im Kopf. Die Vektorfarbe der Nummer ist Dunkelgrau auf weissem Grund und die Stichprobe der gerenderten Ziffern bestätigt diese Darstellung. Der Frühkurs Föglias 07.55 und die Saison stimmen mit dem aktuellen Fahrplan überein. Die graue durchgehende Kartengeometrie, die blauen Stationsnummern und die gelb-grünen Richtungspfeile wurden gesondert geprüft.",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270404",
+          "active_days": 107
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-621-A.1.TA.1.j27",
+            "course": "1",
+            "departure": "2026-12-26T07:55:00+01:00",
+            "station": "Sils/Segl Maria, Föglias",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria, Föglias",
+              "Sils/Segl Baselgia,San Lurench",
+              "Sils/Segl Baselgia, Margna",
+              "Sils/Segl Baselgia, Randolina",
+              "Sils/Segl Baselgia, Muttals",
+              "Sils/Segl Baselgia, Silserhof",
+              "Sils/Segl Maria, Alpenrose",
+              "Sils/Segl Maria, Chesa Fonio"
+            ]
+          },
+          {
+            "trip": ".ojp-92-621-A.1.TA.19.j27",
+            "course": "2",
+            "departure": "2026-12-26T13:30:00+01:00",
+            "station": "Sils/Segl Maria,Furtschellasb.",
+            "destination": "Sils/Segl Maria,Furtschellasb.",
+            "stops": [
+              "Sils/Segl Maria,Furtschellasb.",
+              "Sils/Segl Maria, Pas-chs",
+              "Sils/Segl Maria, Fainera",
+              "Sils/Segl Maria, Maria",
+              "Sils/Segl Maria, Posta",
+              "Sils/Segl Maria, Edelweiss",
+              "Sils/Segl Maria,Chesa Cumünela",
+              "Sils/Segl Maria, Chesa Fonio"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "from": "2026-12-19",
+          "to": "2027-04-04"
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+            "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1"
+          },
+          "finding": "Der öffentliche Schulaushang nennt die Firma Waespi in Betzikon als tatsächlichen Betreiber und die Gemeinde Eschenbach ausdrücklich bei der Konzession. Das belegt getrennt von der amtlichen Organisationseintragung die Rollen. Die lokale Zwischendarstellung ist schwarz auf Weiss. Die Suche nach einem eigenständigen Zeichen für Nummer 624 bleibt offen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-492-C-j27-1": {
+      "identity": [
+        "7045",
+        "715",
+        "492"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus."
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die weiterhin auf beiden Sprachfassungen verlinkte Betreiberbroschüre für 90.591 zeigt den Liniennamen weiss auf Orange. Die amtliche Haltefolge und kursgenaue Abfahrt stimmen im neuen Fahrplan für diesen Lauf überein. Die Ausgabe ist für 2026 datiert. Orange mit Weiss ist deshalb für 2027 eine beleggestützte Schätzung; die blaue Darlux-Darstellung gehört zum eigenen Skibus."
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Die Schule verlinkt den lokalen Aushang für den offenen Schul- und Ortsbus über dieselben fünf Halte bis Honegg. Der blaue Kurskopf und die weissen Kursnummern gelten in beiden Richtungen. Der aktuelle GTFS-Kurs 3181 stimmt mit dem lokalen Kurs K1 um 07.15 Uhr überein. Blau mit Weiss bleibt für die öffentliche Liniennummer 318 eine Schätzung."
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://pizol.com/planen-buchen/anreise/",
+            "sha256": "a864635b78a0e2a31db41163d746acb9aef8b4487438592706851423ab0f0030"
+          },
+          "finding": "Die Tourismus-Anreise nennt ab Sargans die Linien 429 und 430 für Wangs Pizolbahn. Der gültige Kurs 435 beginnt in Heiligkreuz und bedient davor die Halte in Mels. Eine eigene Farbdarstellung für 435 bleibt offen.",
+          "network": {
+            "url": "https://www.bsw-bus.ch/fileadmin/bsw/reisen/liniennetzplaene/Liniennetzplan_Buchs_Sargans.pdf",
+            "sha256": "f3adec9d95e64eec8647e2f098c7e934fcafffff3fbcb0e0efb731bc7830af86"
+          }
+        }
+      ],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://d1oh1gq3c6bbc1.cloudfront.net/public/media/47cd717c9bfa50a3e6c2be8dab245984e437d6bcd0c07236acfbfa01d19a59e8-321340.pdf",
+            "sha256": "47cd717c9bfa50a3e6c2be8dab245984e437d6bcd0c07236acfbfa01d19a59e8"
+          },
+          "finding": "Der Gemeindeverweis zum Fahrplanwechsel führt zur Ausgabe 2027 für die Luftseilbahn Stalden–Staldenried–Gspon. Das Blatt trennt Fahrt und Sektionen der Seilbahn. Es liefert keine Darstellung für den eigenen Rufbus 517."
+        }
+      ],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-621-A-j27-1": {
+      "identity": [
+        "3183",
+        "700",
+        "621"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Der offizielle Ortsbusaushang nennt 90.621 ausdrücklich im Kopf. Die Vektorfarbe der Nummer ist Dunkelgrau auf weissem Grund und die Stichprobe der gerenderten Ziffern bestätigt diese Darstellung. Der Frühkurs Föglias 07.55 und die Saison stimmen mit dem aktuellen Fahrplan überein. Die graue durchgehende Kartengeometrie, die blauen Stationsnummern und die gelb-grünen Richtungspfeile wurden gesondert geprüft."
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "sha256": "a6fe74746dbdedfb2e68dad01a267224e914f582a18f275946ba893c80725c2e"
+          },
+          "finding": "Die aktuelle Betreiberseite verknüpft Adelboden Post, Gilbach des Alpes und Geils mit der öffentlichen Fahrplanauskunft. Der örtlich getrennte Portenier- und AFA-Fahrplan liefert keine eigenständige Nummernplakette für die Bergbahnen-Variante."
+        }
+      ],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "sha256": "a6fe74746dbdedfb2e68dad01a267224e914f582a18f275946ba893c80725c2e"
+          },
+          "finding": "Die aktuelle Betreiberseite verknüpft Adelboden Post, Gilbach des Alpes und Geils mit der öffentlichen Fahrplanauskunft. Der örtlich getrennte Portenier- und AFA-Fahrplan liefert keine eigenständige Nummernplakette für die Bergbahnen-Variante."
+        }
+      ],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-90-j27-1": {
+      "identity": [
+        "7046",
+        "700",
+        "90"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.berguen-filisur.graubuenden.ch/de/info-service/anreise/mobilitaet-ort",
+            "sha256": "9e411b8e36329e1273066d80d28c6509ec516d71b1feb89d60fcb2ff3c7e2928"
+          },
+          "finding": "Das Tourismusportal führt Val Tuors als eigenen Bus-alpin-Rufbus im Sommer auf. Die färbbaren Angebote Latsch–Stuls und Reka Feriendorf–Darlux gehören zu anderen Strecken. Für die Fahrt Bergün–Tuors Chants wurde kein konkretes Piktogramm übertragen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-554-A-j27-1": {
+      "identity": [
+        "856",
+        "715",
+        "554"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.hochwang.ch/_files/ugd/d70145_2e43a33844314559a92e427b28dd9f62.pdf",
+            "sha256": "288ff6a1dbccdf8cd3cb9c5f55929b7b862dd22f7bf34c2f5b269a555961e3e5"
+          },
+          "finding": "Der aktuelle örtliche Regionalbus-Fahrplan belegt die Verbindung Molinis–Fatschel-Hochwang und verwendet unterschiedliche blaue Kopfzeilen für die Fahrplantage. Die vorhandene Schätzung bleibt bis zu einer separaten Plakette für Nummer 43 bestehen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.adelboden-lenk.ch/de/Service/Anreise/Skibus",
+            "sha256": "a6fe74746dbdedfb2e68dad01a267224e914f582a18f275946ba893c80725c2e"
+          },
+          "finding": "Die aktuelle Betreiberseite verknüpft Adelboden Post, Gilbach des Alpes und Geils mit der öffentlichen Fahrplanauskunft. Der örtlich getrennte Portenier- und AFA-Fahrplan liefert keine eigenständige Nummernplakette für die Bergbahnen-Variante."
+        }
+      ],
+      "status": "default"
+    },
+    "92-226-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "226"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-227-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "227"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-228-j27-1": {
+      "identity": [
+        "7094",
+        "700",
+        "228"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Beim nächsten archivierten Fahrplanstand die stabilen Kurs- und Haltevergleiche wiederverwenden.",
+      "Für beide 591-Varianten das nächste Betreiberblatt prüfen. Die unveränderte ältere Farbdarstellung bleibt als Schätzung gespeichert.",
+      "Für offene Ortsbusse, regionale Sonderfahrten und saisonale Betreiberpläne den dokumentierten Veröffentlichungszeitpunkt beachten."
+    ]
+  },
+  "parallel_source_checks": {
+    "current_issue_coverage": "Aktuelle örtliche Saisonpläne, gerenderte Originale und ältere Fahrpläne mit identischen Kursen und Haltestellen.",
+    "separate_route_geometry": [
+      "92-621-A-j27-1"
+    ]
+  },
+  "verification": {
+    "npm_test": "8/8",
+    "npm_run_check": "bestanden",
+    "queue_variants_checked": 84,
+    "runtime_lookup_paths_checked": 2,
+    "same_catalog_and_evidence_in_both_apps": true,
+    "operational_release": false
+  }
+}

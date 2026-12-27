@@ -1,0 +1,971 @@
+{
+  "checked_at": "2026-12-26T05:07:06+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 23648,
+  "active_review_time_seconds": null,
+  "review_baseline": "ed323fc2ea398161ada8eca71ea17508babe08d9",
+  "previous_review": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Die veröffentlichte Shuttlebus-Grafik der Sportbahnen mit dem zugehörigen Fahrplan geprüft.",
+    "Die Betreiberangabe des Ortsbusses 624 und die Fahrplangültigkeit aller ausserhalb der Prioritätsliste aufbewahrten Schätz- und Rückfallwerte abgeglichen."
+  ],
+  "summary": {
+    "initial_cases": 53,
+    "initial_variants": 54,
+    "variants_with_new_operator_evidence": 2,
+    "new_confirmed_color_cases": 0,
+    "closed_queue_records": 0,
+    "new_estimates": 1,
+    "open_cases": 53,
+    "open_variants": 54,
+    "active_fallback_counts": {
+      "estimated": 41,
+      "default": 13
+    },
+    "weekly_confirmed": 294,
+    "weekly_goal": 200
+  },
+  "closed_cases": [],
+  "route_changes": {
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "before": {
+        "line": "43",
+        "status": "estimated",
+        "colors": [
+          "#205867",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "43",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#205867",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "current_service_timetable_palette_estimate",
+        "url": "https://da80abdd-ba8e-457a-a310-70345b05368f.filesusr.com/ugd/d70145_2e43a33844314559a92e427b28dd9f62.pdf",
+        "document_sha256": "288ff6a1dbccdf8cd3cb9c5f55929b7b862dd22f7bf34c2f5b269a555961e3e5",
+        "operator_index": {
+          "url": "https://www.hochwang.ch/",
+          "requested": "https://www.hochwang.ch/",
+          "sha256": "6d1d4aa1e5e3b606e84c3207880c30d29465f485e8230e9620f88803afb5cbb9",
+          "status": 200
+        },
+        "operator": "3042",
+        "mode": "700",
+        "line": "43",
+        "route_id": "92-43-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Die Winterfahrten Molinis–Fatschel und zurück stehen unter dem dunkelpetrolfarbenen Hauptabschnitt mit weisser Schrift. Die selteneren Wochentage verwenden helleres Petrol. Die Wahl des Hauptabschnitts ist ein Schätzwert aus dem Regionalbusfahrplan.",
+        "placement": {
+          "type": "current_service_timetable_palette_estimate",
+          "main_service_block": {
+            "page": 1,
+            "bbox_points": [
+              211.5,
+              125.5,
+              642,
+              164.4
+            ],
+            "rendered_palette_pixels": {
+              "#205867": 564406,
+              "#FFFFFF": 29312,
+              "#F1F5F6": 363,
+              "#7799A2": 250,
+              "#F5F7F8": 248,
+              "#537E89": 234,
+              "#5E8691": 217
+            }
+          },
+          "weekday_block": {
+            "page": 1,
+            "bbox_points": [
+              668,
+              125.5,
+              781,
+              164.4
+            ],
+            "rendered_palette_pixels": {
+              "#399FB8": 130801,
+              "#FFFFFF": 20375,
+              "#F6FAFB": 222,
+              "#F3F9FA": 221,
+              "#3CA0B9": 176,
+              "#86C4D3": 169,
+              "#76BDCE": 155
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "4303",
+            "trip": ".ojp-92-43.1.TA.46.j27",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Molinis, Dorf",
+            "destination": "St. Peter Fatschel, Hochwang",
+            "stops": [
+              "Molinis, Dorf",
+              "St. Peter-Molinis, Bahnhof",
+              "St. Peter, Rathaus",
+              "Pagig, Abzw.",
+              "St. Peter, Unterbofel",
+              "St. Peter, Oberbofel",
+              "St. Peter Fatschel, Hochwang"
+            ]
+          },
+          {
+            "course": "4302",
+            "trip": ".ojp-92-43.1.TA.126.j27",
+            "departure": "2026-12-26T14:35:00+01:00",
+            "station": "St. Peter Fatschel, Hochwang",
+            "destination": "Molinis, Dorf",
+            "stops": [
+              "St. Peter Fatschel, Hochwang",
+              "St. Peter, Oberbofel",
+              "St. Peter, Unterbofel",
+              "Pagig, Abzw.",
+              "St. Peter, Rathaus",
+              "St. Peter-Molinis, Bahnhof",
+              "Molinis, Dorf"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-03-14"
+          ]
+        ]
+      },
+      "before_estimate": {
+        "type": "current_service_timetable_palette_estimate",
+        "url": "https://da80abdd-ba8e-457a-a310-70345b05368f.filesusr.com/ugd/d70145_2e43a33844314559a92e427b28dd9f62.pdf",
+        "document_sha256": "288ff6a1dbccdf8cd3cb9c5f55929b7b862dd22f7bf34c2f5b269a555961e3e5",
+        "operator_index": {
+          "url": "https://www.hochwang.ch/",
+          "requested": "https://www.hochwang.ch/",
+          "sha256": "6d1d4aa1e5e3b606e84c3207880c30d29465f485e8230e9620f88803afb5cbb9",
+          "status": 200
+        },
+        "operator": "3042",
+        "mode": "700",
+        "line": "43",
+        "route_id": "92-43-j27-1",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "method": "Die Winterfahrten Molinis–Fatschel und zurück stehen unter dem dunkelpetrolfarbenen Hauptabschnitt mit weisser Schrift. Die selteneren Wochentage verwenden helleres Petrol. Die Wahl des Hauptabschnitts ist ein Schätzwert aus dem Regionalbusfahrplan.",
+        "placement": {
+          "type": "current_service_timetable_palette_estimate",
+          "main_service_block": {
+            "page": 1,
+            "bbox_points": [
+              211.5,
+              125.5,
+              642,
+              164.4
+            ],
+            "rendered_palette_pixels": {
+              "#205867": 564406,
+              "#FFFFFF": 29312,
+              "#F1F5F6": 363,
+              "#7799A2": 250,
+              "#F5F7F8": 248,
+              "#537E89": 234,
+              "#5E8691": 217
+            }
+          },
+          "weekday_block": {
+            "page": 1,
+            "bbox_points": [
+              668,
+              125.5,
+              781,
+              164.4
+            ],
+            "rendered_palette_pixels": {
+              "#399FB8": 130801,
+              "#FFFFFF": 20375,
+              "#F6FAFB": 222,
+              "#F3F9FA": 221,
+              "#3CA0B9": 176,
+              "#86C4D3": 169,
+              "#76BDCE": 155
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "4303",
+            "trip": ".ojp-92-43.1.TA.46.j27",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Molinis, Dorf",
+            "destination": "St. Peter Fatschel, Hochwang",
+            "stops": [
+              "Molinis, Dorf",
+              "St. Peter-Molinis, Bahnhof",
+              "St. Peter, Rathaus",
+              "Pagig, Abzw.",
+              "St. Peter, Unterbofel",
+              "St. Peter, Oberbofel",
+              "St. Peter Fatschel, Hochwang"
+            ]
+          },
+          {
+            "course": "4302",
+            "trip": ".ojp-92-43.1.TA.126.j27",
+            "departure": "2026-12-26T14:35:00+01:00",
+            "station": "St. Peter Fatschel, Hochwang",
+            "destination": "Molinis, Dorf",
+            "stops": [
+              "St. Peter Fatschel, Hochwang",
+              "St. Peter, Oberbofel",
+              "St. Peter, Unterbofel",
+              "Pagig, Abzw.",
+              "St. Peter, Rathaus",
+              "St. Peter-Molinis, Bahnhof",
+              "Molinis, Dorf"
+            ]
+          }
+        ],
+        "published_plan_validity": [
+          [
+            "2026-12-19",
+            "2027-03-14"
+          ]
+        ]
+      },
+      "after_evidence": {
+        "type": "official_route_linked_shuttle_illustration_used_as_color_estimate",
+        "url": "https://static.wixstatic.com/media/4bf2a0_3bf3564f72154ad4b8031436253b8909~mv2.png",
+        "document_sha256": "01e6a4bc6033700dd430c03342967ae27304ff7edaa41920c5926b0a46eb3413",
+        "operator": "3042",
+        "mode": "700",
+        "line": "43",
+        "route_id": "92-43-j27-1",
+        "placement": {
+          "source_alt": "Icon Shuttlebus am Hochwang",
+          "graphic_text": "SHUTTLE",
+          "color_sampling": {
+            "dimensions": [
+              285,
+              285
+            ],
+            "opaque_rgb": [
+              [
+                "#FFFFFF",
+                8831
+              ],
+              [
+                "#000000",
+                3945
+              ],
+              [
+                "#020405",
+                1612
+              ],
+              [
+                "#CFD1D2",
+                445
+              ],
+              [
+                "#9C9E9F",
+                202
+              ],
+              [
+                "#292A30",
+                99
+              ],
+              [
+                "#636466",
+                96
+              ],
+              [
+                "#131216",
+                31
+              ],
+              [
+                "#F3F3F4",
+                16
+              ]
+            ],
+            "transparent_pixels": 65061
+          },
+          "region_layout": "Schwarze Buchstaben und schwarze Fahrzeugkontur. Die Fläche hinter dem Schriftzug im Busbild ist deckend weiss. Der Bereich ausserhalb der Fahrzeugdarstellung ist transparent.",
+          "confirmed_scope": "Verlinkte, kostenlose Winterverbindung über Bahnhof St. Peter-Molinis und die umliegenden Dörfer zur Talstation Hochwang."
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.hochwang.ch/sportbahnen",
+            "sha256": "3104a3d920e4d4f52d7e1506b013498e4a04dcb8c7d84812fefa72369b294e39",
+            "role": "Originaldarstellung mit Bildtitel und direkter Verlinkung des zugehörigen Shuttle-Fahrplans."
+          },
+          {
+            "url": "https://www.hochwang.ch/shuttlebus",
+            "sha256": "d0100c9ba81a75f615c2c88d26c5114f4f6177186c2ad13c2e0273c31af891d7",
+            "role": "Eigene Leistungsseite zum Gratis-Shuttlebus via Bahnhof St. Peter-Molinis."
+          },
+          {
+            "url": "https://www.hochwang.ch/_files/ugd/d70145_2e43a33844314559a92e427b28dd9f62.pdf",
+            "sha256": "288ff6a1dbccdf8cd3cb9c5f55929b7b862dd22f7bf34c2f5b269a555961e3e5",
+            "role": "Abgleich der publizierten Halte und Fahrten. Blaue Tabellenköpfe kennzeichnen dort Verkehrstage."
+          }
+        ],
+        "method": "Der Betreiber verlinkt die schwarz-weisse Shuttlebus-Grafik unmittelbar beim Fahrplan desselben Winterangebots. Die Schrift «SHUTTLE» und die weisse Fläche dahinter sind klar erkennbar. Das bestimmt die Schätzung für die App genauer als die blauen Tabellenköpfe, die Verkehrstage unterscheiden. Die eigentliche öffentliche Nummer 43 fehlt in der Grafik und bleibt als eigene Plakette offen.",
+        "service_days": {
+          "first": "20261219",
+          "last": "20270314",
+          "active_days": 86
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-43.1.TA.46.j27",
+            "course": "4303",
+            "departure": "2026-12-26T08:30:00+01:00",
+            "station": "Molinis, Dorf",
+            "destination": "St. Peter Fatschel, Hochwang",
+            "stops": [
+              "Molinis, Dorf",
+              "St. Peter-Molinis, Bahnhof",
+              "St. Peter, Rathaus",
+              "Pagig, Abzw.",
+              "St. Peter, Unterbofel",
+              "St. Peter, Oberbofel",
+              "St. Peter Fatschel, Hochwang"
+            ]
+          },
+          {
+            "trip": ".ojp-92-43.1.TA.126.j27",
+            "course": "4302",
+            "departure": "2026-12-26T14:35:00+01:00",
+            "station": "St. Peter Fatschel, Hochwang",
+            "destination": "Molinis, Dorf",
+            "stops": [
+              "St. Peter Fatschel, Hochwang",
+              "St. Peter, Oberbofel",
+              "St. Peter, Unterbofel",
+              "Pagig, Abzw.",
+              "St. Peter, Rathaus",
+              "St. Peter-Molinis, Bahnhof",
+              "Molinis, Dorf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.esgo.ch/_docn/512854/Fahrplan_Ortsbus_St._Gallenkappel_ab_1._August_2026.pdf",
+            "sha256": "944580de576e70890cb884e24eb9eb9a0fae78191e86952dedbbbeda54228cb1"
+          },
+          "directory_control": {
+            "url": "https://waespi-reisen.ch/index.php/impressum",
+            "sha256": "8408e42dc0197b22816ccf45964d8ac45cb70cb1260014d32237b73e8665952f"
+          },
+          "finding": "Der Schulaushang nennt Waespi in Betzikon, 8735 St. Gallenkappel. Das Impressum von Waespi-Reisen nennt Au-Wädenswil bei Zürich. Deshalb dienen Bilder und das Logo dieses Namensvetters nicht als Nachweis für den Ortsbus 624."
+        }
+      ],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated",
+      "finding": "Der Betreiber verlinkt die schwarz-weisse Shuttlebus-Grafik unmittelbar beim Fahrplan desselben Winterangebots. Die Schrift «SHUTTLE» und die weisse Fläche dahinter sind klar erkennbar. Das bestimmt die Schätzung für die App genauer als die blauen Tabellenköpfe, die Verkehrstage unterscheiden. Die eigentliche öffentliche Nummer 43 fehlt in der Grafik und bleibt als eigene Plakette offen."
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-operator-cross-border-fahrplan-and-new-year-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "remaining_timetable_inventory_other_estimates": {
+      "official_feed": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+      "dates_checked_inclusive": [
+        "2026-12-26",
+        "2027-12-11"
+      ],
+      "retained_entries_with_past_service": [
+        "91-34-C-j27-1",
+        "91-89-A-j27-1",
+        "91-8R-Y-j27-1",
+        "92-EV9-A-j27-1"
+      ],
+      "retained_entries_without_current_GTFS_route": [
+        "91-1-L-j27-1",
+        "91-18-B-j27-1",
+        "92-400-A-j27-1",
+        "92-A01-L-j27-1",
+        "92-EV-G-j27-1",
+        "92-EV4-U-j27-1",
+        "92-M11-j27-1",
+        "92-M30-j27-1",
+        "92-M51-j27-1",
+        "92-M52-A-j27-1",
+        "92-M53-j27-1",
+        "92-M54-j27-1",
+        "93-7-j27-1"
+      ],
+      "cases_requiring_insertion_into_priority_queue": [],
+      "finding": "Alle 17 ausserhalb der Prioritätsliste verbliebenen Katalogeinträge mit geschätzter oder neutraler Darstellung haben im geprüften GTFS keine Fahrt mehr im verbleibenden Fahrplanjahr. Vier sind bereits abgelaufen. Dreizehn sind Alteinträge ohne aktuelle Routenkennung."
+    }
+  }
+}

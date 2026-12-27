@@ -1,0 +1,716 @@
+{
+  "checked_at": "2026-12-26T19:51:57+01:00",
+  "year": 2027,
+  "operator": "Service d'automobiles TMR",
+  "operator_id": "835",
+  "route_type": "700",
+  "route_id": "92-256-j27-1",
+  "public_line_in_gtfs": "256",
+  "current_gtfs_service_days": {
+    "first": "20270612",
+    "last": "20270920",
+    "active_days": 59
+  },
+  "current_gtfs_trip_examples": [
+    {
+      "trip": ".ojp-92-256.1.TA.21.j27",
+      "course": "25651",
+      "departure": "2027-06-12T08:10:00+02:00",
+      "station": "Bonatchiesse",
+      "destination": "Lourtier, Cabane Brunet",
+      "stops": [
+        "Bonatchiesse",
+        "Lourtier, Brecholey",
+        "Fionnay",
+        "Lourtier, Le Mayen-du-Revers",
+        "Lourtier, La Barmasse",
+        "Lourtier, parking Servay",
+        "Lourtier, Cabane Brunet"
+      ]
+    },
+    {
+      "trip": ".ojp-92-256.1.TA.35.j27",
+      "course": "25652",
+      "departure": "2027-06-12T08:57:00+02:00",
+      "station": "Lourtier, Cabane Brunet",
+      "destination": "Lourtier, La Barmasse",
+      "stops": [
+        "Lourtier, Cabane Brunet",
+        "Lourtier, parking Servay",
+        "Lourtier, La Barmasse"
+      ]
+    }
+  ],
+  "matched_core_stops": [
+    "Bonatchiesse",
+    "Fionnay",
+    "Lourtier, La Barmasse",
+    "Lourtier, parking Servay",
+    "Lourtier, Cabane Brunet"
+  ],
+  "2026_first_departure_comparison": {
+    "Bonatchiesse": [
+      "08:00",
+      "08:10"
+    ],
+    "Cabane Brunet": [
+      "08:42",
+      "08:57"
+    ]
+  },
+  "operator_product_page_2026": {
+    "source": "https://web.archive.org/web/20260721225147id_/https://www.tmrsa.ch/navettes-cabane-de-brunet/",
+    "original": "https://www.tmrsa.ch/navettes-cabane-de-brunet/",
+    "snapshot": "20260721225147",
+    "index_digest": "ZYE55RMV4H227SKF4XVCRXJ33NMBC5UK",
+    "status": 200,
+    "sha256": "8c7e9b39c5598e35eb0423aa11ed50011e2c4f9248adde9c64566f5d3b2f2257",
+    "indexed_original_verified": true,
+    "number_256_inline_label_candidates": []
+  },
+  "latest_exact_passenger_timetable_2026": {
+    "original_url": "https://www.verbier.ch/app/uploads/ot-verbier/2026/07/TMR-Cabane-Brunet.pdf",
+    "archive_source": "https://web.archive.org/web/20260721104926id_/https://www.verbier.ch/app/uploads/ot-verbier/2026/07/TMR-Cabane-Brunet.pdf",
+    "archive_timestamp": "20260721104926",
+    "archive_digest": "7UWRNRUOXDBNX5QLS4O5YHNUNZBL56NG",
+    "http_status": 200,
+    "sha256": "1c38c16434942d5ed4469bfb3cb7b3d4778eab052777d8e6c997d9733e790959",
+    "matches_archive_digest": true,
+    "page_count": 1,
+    "validity_2026": {
+      "usual_first": "2026-06-13",
+      "usual_last": "2026-09-20",
+      "daily": [
+        "2026-07-13",
+        "2026-08-19"
+      ],
+      "date_exception_printed": "2026-09-21"
+    },
+    "page": 1,
+    "named_heading": "Fionnay – cabane Brunet",
+    "direction_text": [
+      {
+        "text": "NAVETTE FIONNAY–CABANE BRUNET",
+        "text_srgb": "#FFFFFF",
+        "rect": [
+          50.96,
+          194.63,
+          309.66,
+          214.46
+        ]
+      },
+      {
+        "text": "CABANE BRUNET–FIONNAY",
+        "text_srgb": "#FFFFFF",
+        "rect": [
+          50.4,
+          419.18,
+          241.39,
+          439.01
+        ]
+      }
+    ],
+    "samples": {
+      "boxed_service_name": {
+        "clip_pts": [
+          112,
+          107,
+          785,
+          161
+        ],
+        "rendering_scale": 2,
+        "top_colors": {
+          "#ED2C28": 76513,
+          "#D63228": 42338,
+          "#FFFFFF": 18586,
+          "#FCE2E2": 1043,
+          "#EF4844": 1038,
+          "#F9E3E2": 516,
+          "#DB4D44": 508,
+          "#EF4441": 119,
+          "#F5CECC": 99,
+          "#F1BAB7": 89
+        },
+        "containing_vectors": [
+          {
+            "rect": [
+              0.0,
+              -0.0,
+              841.89,
+              1190.55
+            ],
+            "color": "#EE2C28",
+            "seqno": 0
+          }
+        ]
+      },
+      "service_table_direction": {
+        "clip_pts": [
+          50,
+          194,
+          312,
+          216
+        ],
+        "rendering_scale": 2,
+        "top_colors": {
+          "#ED2C28": 14964,
+          "#FFFFFF": 4455,
+          "#F4807D": 674,
+          "#F7AAA9": 524,
+          "#FEFEFE": 134,
+          "#EF4844": 84,
+          "#FEF7F7": 74,
+          "#FEFDFD": 57,
+          "#FCE4E4": 52,
+          "#EE433F": 45
+        },
+        "containing_vectors": [
+          {
+            "rect": [
+              0.0,
+              -0.0,
+              841.89,
+              1190.55
+            ],
+            "color": "#EE2C28",
+            "seqno": 0
+          },
+          {
+            "rect": [
+              -0.0,
+              -0.0,
+              672.51,
+              782.3
+            ],
+            "color": "#D63229",
+            "seqno": 1
+          }
+        ]
+      },
+      "page_red_control": {
+        "clip_pts": [
+          517,
+          1171,
+          747,
+          1187
+        ],
+        "rendering_scale": 2,
+        "top_colors": {
+          "#D63228": 13696,
+          "#ED2C28": 949,
+          "#EC2C28": 11,
+          "#D63128": 11,
+          "#E72D28": 10,
+          "#D83128": 10,
+          "#EB2C28": 9,
+          "#DC3028": 8,
+          "#E22E28": 6,
+          "#E12E28": 4
+        },
+        "containing_vectors": [
+          {
+            "rect": [
+              0.0,
+              -0.0,
+              841.89,
+              1190.55
+            ],
+            "color": "#EE2C28",
+            "seqno": 0
+          },
+          {
+            "rect": [
+              175.84,
+              411.29,
+              841.89,
+              1190.55
+            ],
+            "color": "#D63229",
+            "seqno": 2
+          }
+        ]
+      },
+      "route_map": {
+        "clip_pts": [
+          108,
+          851,
+          528,
+          1010
+        ],
+        "rendering_scale": 2,
+        "top_colors": {
+          "#FFFFFF": 176888,
+          "#EFF1F0": 35362,
+          "#464749": 5461,
+          "#FEFEFE": 5330,
+          "#FDFDFD": 2501,
+          "#F0F2F1": 2309,
+          "#FCFCFC": 1901,
+          "#F1F3F2": 1711,
+          "#FBFBFB": 1470,
+          "#F2F4F3": 1275
+        },
+        "containing_vectors": [
+          {
+            "rect": [
+              0.0,
+              -0.0,
+              841.89,
+              1190.55
+            ],
+            "color": "#EE2C28",
+            "seqno": 0
+          },
+          {
+            "rect": [
+              45.35,
+              788.73,
+              568.94,
+              1055.6
+            ],
+            "color": "#FFFFFF",
+            "seqno": 541
+          },
+          {
+            "rect": [
+              45.35,
+              788.73,
+              568.94,
+              1054.87
+            ],
+            "color": "#FFFFFF",
+            "seqno": 542
+          }
+        ]
+      }
+    },
+    "observed_numbered_badge": false,
+    "other_printed_line_number": "12.253 (Anschlüsse Le Châble – La Barmasse)"
+  },
+  "historical_source_comparison": [
+    {
+      "original_url": "https://www.verbier.ch/app/uploads/ot-verbier/2024/09/HoraireNavettes_cabane_Brunet_2024_normal-1.pdf",
+      "archive_source": "https://web.archive.org/web/20240917225835id_/https://www.verbier.ch/app/uploads/ot-verbier/2024/09/HoraireNavettes_cabane_Brunet_2024_normal-1.pdf",
+      "archive_timestamp": "20240917225835",
+      "archive_digest": "TTYPJBWKNVEWHQKSK3ZHHN2SGCMLFOQL",
+      "http_status": 200,
+      "sha256": "463d4788f6922cb782dfd2f3f99055c5110d367f9aba6eb98874e899d82dc2e7",
+      "matches_archive_digest": true,
+      "page_count": 1,
+      "direction_and_service_labels": [
+        {
+          "text": "FIONNAY - CABANE BRUNET",
+          "text_srgb": "#EF4035",
+          "rect": [
+            96.54,
+            309.78,
+            1026.95,
+            404.57
+          ]
+        },
+        {
+          "text": "CABANE BRUNET - FIONNAY",
+          "text_srgb": "#EF4035",
+          "rect": [
+            92.92,
+            866.62,
+            1010.71,
+            961.41
+          ]
+        },
+        {
+          "text": "NAVETTE CABANE BRUNET 2024",
+          "text_srgb": "#EF4035",
+          "rect": [
+            92.9,
+            76.23,
+            1453.51,
+            198.11
+          ]
+        }
+      ],
+      "relevance": "Historischer exakter Fahrweg, separate Titelgestaltung je Ausgabe"
+    },
+    {
+      "original_url": "https://www.verbier.ch/app/uploads/ot-verbier/2025/07/Horaires-navettes-Cabane-Brunet-2025-1.pdf",
+      "archive_source": "https://web.archive.org/web/20250813153011id_/https://www.verbier.ch/app/uploads/ot-verbier/2025/07/Horaires-navettes-Cabane-Brunet-2025-1.pdf",
+      "archive_timestamp": "20250813153011",
+      "archive_digest": "6GCQBFMJ473USXFVH3EIFN76RB3BHIVQ",
+      "http_status": 200,
+      "sha256": "be134375a230bf86ad96e0d9ee13aa7e98ad882b046cb77368c87b91c4436632",
+      "matches_archive_digest": true,
+      "page_count": 1,
+      "direction_and_service_labels": [
+        {
+          "text": "Fionnay — Cabane Brunet",
+          "text_srgb": "#000000",
+          "rect": [
+            45.72,
+            80.58,
+            299.87,
+            104.25
+          ]
+        },
+        {
+          "text": "NAVETTE FIONNAY– CABANE BRUNET",
+          "text_srgb": "#000000",
+          "rect": [
+            303.67,
+            488.52,
+            546.64,
+            502.69
+          ]
+        },
+        {
+          "text": "Cabane  Brunet",
+          "text_srgb": "#000000",
+          "rect": [
+            303.67,
+            605.24,
+            372.29,
+            615.86
+          ]
+        },
+        {
+          "text": "NAVETTE CABANE BRUNET - FIONNAY",
+          "text_srgb": "#000000",
+          "rect": [
+            39.24,
+            647.55,
+            289.49,
+            661.72
+          ]
+        }
+      ],
+      "relevance": "Historischer exakter Fahrweg, separate Titelgestaltung je Ausgabe"
+    },
+    {
+      "original_url": "https://www.verbier.ch/app/uploads/ot-verbier/2025/07/Horaires-navettes-Cabane-Brunet-2025-a-partir-du-7-juillet-1.pdf",
+      "archive_source": "https://web.archive.org/web/20250810153222id_/https://www.verbier.ch/app/uploads/ot-verbier/2025/07/Horaires-navettes-Cabane-Brunet-2025-a-partir-du-7-juillet-1.pdf",
+      "archive_timestamp": "20250810153222",
+      "archive_digest": "LHJY3SC2GDQ2OWIBEKQ653XCEIVM6WZJ",
+      "http_status": 200,
+      "sha256": "c6a1bbec99d8872296848f03393c61ba63fff5257e54ce0846124425c11857fc",
+      "matches_archive_digest": true,
+      "page_count": 1,
+      "direction_and_service_labels": [
+        {
+          "text": "Fionnay — Cabane Brunet",
+          "text_srgb": "#000000",
+          "rect": [
+            45.72,
+            84.06,
+            296.75,
+            105.87
+          ]
+        },
+        {
+          "text": "NAVETTE FIONNAY– CABANE BRUNET",
+          "text_srgb": "#000000",
+          "rect": [
+            303.67,
+            491.25,
+            533.61,
+            504.31
+          ]
+        },
+        {
+          "text": "Cabane  Brunet",
+          "text_srgb": "#000000",
+          "rect": [
+            303.67,
+            605.73,
+            371.19,
+            615.52
+          ]
+        },
+        {
+          "text": "NAVETTE CABANE BRUNET - FIONNAY",
+          "text_srgb": "#000000",
+          "rect": [
+            39.24,
+            643.92,
+            271.91,
+            656.98
+          ]
+        }
+      ],
+      "relevance": "Historischer exakter Fahrweg, separate Titelgestaltung je Ausgabe"
+    },
+    {
+      "original_url": "https://www.verbier.ch/app/uploads/ot-verbier/2025/07/Horaires-navettes-Cabane-Brunet-2025-a-partir-du-7-juillet.pdf",
+      "archive_source": "https://web.archive.org/web/20250810165004id_/https://www.verbier.ch/app/uploads/ot-verbier/2025/07/Horaires-navettes-Cabane-Brunet-2025-a-partir-du-7-juillet.pdf",
+      "archive_timestamp": "20250810165004",
+      "archive_digest": "QKGA76IX7YLU6ZBA2XNS5SQEXMVVCAGI",
+      "http_status": 200,
+      "sha256": "def5985887427f41b3f90b9ddc6fdfefac410a4b30f7487ad833efcf03aa827f",
+      "matches_archive_digest": true,
+      "page_count": 1,
+      "direction_and_service_labels": [
+        {
+          "text": "Fionnay — Cabane Brunet",
+          "text_srgb": "#000000",
+          "rect": [
+            45.72,
+            84.06,
+            296.75,
+            105.87
+          ]
+        },
+        {
+          "text": "NAVETTE FIONNAY– CABANE BRUNET",
+          "text_srgb": "#000000",
+          "rect": [
+            303.67,
+            491.25,
+            533.61,
+            504.31
+          ]
+        },
+        {
+          "text": "Cabane  Brunet",
+          "text_srgb": "#000000",
+          "rect": [
+            303.67,
+            605.73,
+            371.19,
+            615.52
+          ]
+        },
+        {
+          "text": "NAVETTE CABANE BRUNET - FIONNAY",
+          "text_srgb": "#000000",
+          "rect": [
+            39.24,
+            643.92,
+            271.91,
+            656.98
+          ]
+        }
+      ],
+      "relevance": "Historischer exakter Fahrweg, separate Titelgestaltung je Ausgabe"
+    },
+    {
+      "original_url": "https://www.verbier.ch/app/uploads/ot-verbier/2025/09/Horaire-navette-basse-saison.pdf",
+      "archive_source": "https://web.archive.org/web/20251106045226id_/https://www.verbier.ch/app/uploads/ot-verbier/2025/09/Horaire-navette-basse-saison.pdf",
+      "archive_timestamp": "20251106045226",
+      "archive_digest": "7KUAU4F2P3X4E7BVU66DWGQVTG4FDBMB",
+      "http_status": 200,
+      "sha256": "da28c2f6e073257a28563f325dfd9e017ee6d13f025183d2b38e50b6d92e6642",
+      "matches_archive_digest": true,
+      "page_count": 3,
+      "direction_and_service_labels": [],
+      "relevance": "Regionaler Kontrollplan für andere Verbier-Buslinien"
+    }
+  ],
+  "previous_catalogue_pair": [
+    "#E4333D",
+    "#FFFFFF"
+  ],
+  "estimated_catalogue_pair": [
+    "#ED2C28",
+    "#FFFFFF"
+  ],
+  "contrast_on_white_text_wcag_ratio": {
+    "previous": 4.34,
+    "sampled_red": 4.21,
+    "secondary_sampled_red": 4.83
+  },
+  "previous_primary_source": {
+    "url": "https://www.bonatchiesse.ch/_files/ugd/bcceaa_a081cd04e2614b76a876f27a2a1c8d02.pdf?index=true",
+    "document_sha256": "898903b7cd5b69692fcb6b72ace563d239f49634e0637fa71ac0408821af3585",
+    "published_plan_validity": {
+      "archived_flyer_from": "2023-06-10",
+      "archived_flyer_to": "2023-09-17"
+    },
+    "placement": {
+      "page": 2,
+      "historical_timetable_header_samples": [
+        {
+          "bbox_points": [
+            32,
+            347,
+            117,
+            361
+          ],
+          "top_red": {
+            "#E4333D": 15611,
+            "#E5323D": 492,
+            "#F2A4A9": 425,
+            "#EB5C65": 425,
+            "#E3323C": 297,
+            "#E4323D": 292,
+            "#E4323C": 234,
+            "#E3323D": 177,
+            "#E3333D": 155,
+            "#E3323B": 147,
+            "#E3333C": 107,
+            "#E4323B": 106,
+            "#E4333C": 89,
+            "#E2323C": 74,
+            "#E4313C": 66,
+            "#E5323C": 60,
+            "#E3333B": 54,
+            "#E3313C": 50
+          },
+          "main_palette": {
+            "#E4333D": 15611,
+            "#FFFFFF": 3728,
+            "#E5323D": 492,
+            "#F5B2B5": 425,
+            "#EB5C65": 425,
+            "#F2A4A9": 425,
+            "#FCE9EA": 425,
+            "#FEFEFE": 377,
+            "#FEFEFD": 310,
+            "#E3323C": 297
+          }
+        },
+        {
+          "bbox_points": [
+            32,
+            430,
+            117,
+            445
+          ],
+          "top_red": {
+            "#E4333D": 12176,
+            "#E3333D": 1039,
+            "#E3323C": 580,
+            "#E4323C": 511,
+            "#E4323D": 494,
+            "#EA656D": 434,
+            "#E43740": 429,
+            "#EA6068": 425,
+            "#E3323D": 357,
+            "#E3323B": 289,
+            "#E4323B": 227,
+            "#E3333C": 178,
+            "#E4333C": 166,
+            "#E3333B": 148,
+            "#E2323C": 141,
+            "#E4313C": 114,
+            "#E5323D": 113,
+            "#E3313C": 113
+          },
+          "main_palette": {
+            "#E4333D": 12176,
+            "#FFFFFF": 6146,
+            "#E3333D": 1039,
+            "#E3323C": 580,
+            "#E4323C": 511,
+            "#E4323D": 494,
+            "#EA656D": 434,
+            "#E43740": 429,
+            "#FAD8DA": 425,
+            "#EA6068": 425
+          }
+        }
+      ],
+      "geographic_route_sample": {
+        "bbox_points": [
+          195,
+          235,
+          295,
+          325
+        ],
+        "top_red": {
+          "#E20612": 190,
+          "#E20613": 144,
+          "#E30612": 117,
+          "#E20611": 109,
+          "#E30613": 103,
+          "#E10612": 99,
+          "#E30713": 96,
+          "#E10613": 77,
+          "#E10712": 71,
+          "#E20712": 68,
+          "#E30611": 61,
+          "#E10611": 60,
+          "#E30512": 58,
+          "#E10711": 55,
+          "#E20614": 47,
+          "#E20512": 46,
+          "#E10713": 46,
+          "#E20711": 44
+        },
+        "main_palette": {
+          "#FFFFFF": 1632,
+          "#FEFEFE": 1134,
+          "#000000": 415,
+          "#E20612": 190,
+          "#FEFEFD": 155,
+          "#E20613": 144,
+          "#E30612": 117,
+          "#FFFEFF": 114,
+          "#E20611": 109,
+          "#FEFFFF": 105
+        }
+      },
+      "geographic_route_main_red": "#E20612",
+      "shared_stops": [
+        "Bonatchiesse",
+        "Fionnay",
+        "Lourtier, La Barmasse",
+        "Lourtier, parking Servay",
+        "Lourtier, Cabane Brunet"
+      ]
+    },
+    "method": "Der von Val de Bagnes und Verbier Tourisme herausgegebene Sommerplan zeigt auf Seite 2 den Korridor Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet sowohl auf der Karte als auch als konkrete Fahrplantabelle. Der Streckenstrich ist kräftig rot, die Richtungsüberschriften weiss auf einem etwas helleren Rot. Der 2027-Fahrplan belegt dieselbe Verbindung. Die Tabellendarstellung dient als Schätzung, bis der Betreiber die eigene Nummernplakette oder den Saisonplan 2027 zeigt."
+  },
+  "retained_historical_geometry": {
+    "status": "confirmed",
+    "scope": "archived_operating_map_for_the_brunet_route",
+    "color": "#E20612",
+    "drawn_section": "Bonatchiesse–Fionnay–La Barmasse–Servay–Cabane Brunet",
+    "url": "https://www.bonatchiesse.ch/_files/ugd/bcceaa_a081cd04e2614b76a876f27a2a1c8d02.pdf?index=true",
+    "document_sha256": "898903b7cd5b69692fcb6b72ace563d239f49634e0637fa71ac0408821af3585",
+    "edition": "Sommersaison 2023",
+    "archived_source_validity": {
+      "archived_flyer_from": "2023-06-10",
+      "archived_flyer_to": "2023-09-17"
+    },
+    "corridor_matches_current_timetable_year_2027": true,
+    "raster_sample": {
+      "page": 2,
+      "bbox_points": [
+        195,
+        235,
+        295,
+        325
+      ],
+      "rendered_route_color_histogram": {
+        "#E20612": 190,
+        "#E20613": 144,
+        "#E30612": 117,
+        "#E20611": 109,
+        "#E30613": 103,
+        "#E10612": 99,
+        "#E30713": 96,
+        "#E10613": 77,
+        "#E10712": 71,
+        "#E20712": 68,
+        "#E30611": 61,
+        "#E10611": 60,
+        "#E30512": 58,
+        "#E10711": 55,
+        "#E20614": 47,
+        "#E20512": 46,
+        "#E10713": 46,
+        "#E20711": 44
+      }
+    },
+    "matched_stops": [
+      "Bonatchiesse",
+      "Fionnay",
+      "Lourtier, La Barmasse",
+      "Lourtier, parking Servay",
+      "Lourtier, Cabane Brunet"
+    ],
+    "first_documented_at": "2026-12-26T00:38:42+01:00",
+    "source_review_record": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+    "consolidated_prior_evidence": true
+  },
+  "conclusion": "Der offizielle Sommerfahrplan 2026 von Verbier Tourisme und Val de Bagnes zeigt die Namensplakette Fionnay – cabane Brunet und die exakte Richtungsüberschrift in Weiss auf rotem Grund. Der häufigste gerenderte Farbwert unmittelbar um die Überschrift ist #ED2C28. Der amtliche Fahrplan ordnet dieselben fünf Kernhalte 2027 der TMR-Linie 256 zu. Die Betreiberseite und die Sommerpläne zeigen das Angebot unter seinem Namen. Eine eigene Plakette mit der Nummer 256 bleibt unbelegt. Die App-Farbe ist eine Schätzung aus dem jüngsten belegten Saisonfahrplan. Die Kartenfarbe von 2023 ist separat erfasst.",
+  "next_check": "Den Sommerfahrplan 2027 ab Mai und die originale Fahrgastanzeige für Kurse 25651 und 25652 bei Saisonbeginn auf eine nummerierte Plakette prüfen."
+}

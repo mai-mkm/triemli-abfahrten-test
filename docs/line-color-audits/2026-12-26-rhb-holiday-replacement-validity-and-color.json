@@ -1,0 +1,268 @@
+{
+  "checked_at": "2026-12-26T06:58:15+01:00",
+  "review_baseline": "abd0e97bd53bc6429964674095c0b1aab766bf39",
+  "manual_run_status": "in_progress",
+  "previous_review": "docs/line-color-audits/2026-12-26-rhb-christmas-shuttle-official-operations-and-archive-review.json",
+  "scope": "Befristete Neutraldarstellung des zusätzlich eingesetzten Zuges auf dem vorübergehend entfallenden Teilstück der Linie 613.",
+  "official_replacement_scope": {
+    "type": "short_term_replacement",
+    "source": {
+      "url": "https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/dokumente/pdf/news/20261221_MM_Berninalinie_Massnahmen_Kundenlenkung.pdf",
+      "sha256": "2940c62029a249bc247e75610968cc6c5f6b2c1cb95b2bbfc26ce3a84820b526",
+      "pages": 2
+    },
+    "operator": "72",
+    "line": "38",
+    "route": "91-38-C-j27-1",
+    "mode": "117",
+    "from": "2026-12-25",
+    "through": "2027-01-03",
+    "affected_section": [
+      "Samedan",
+      "St. Moritz"
+    ],
+    "replaced_route": "92-613-A-j27-1",
+    "replaced_operator": "865",
+    "replaced_line": "613",
+    "train_course_numbers": [
+      "2141",
+      "2145",
+      "2149",
+      "2150",
+      "2153",
+      "2154",
+      "2157",
+      "2158",
+      "2161",
+      "2162",
+      "2166"
+    ],
+    "planned_train_runs": 110,
+    "colors": [
+      "#FFFFFF",
+      "#000000"
+    ],
+    "prior_display_colors": [
+      "#EB0000",
+      "#FFFFFF"
+    ],
+    "audit": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json"
+  },
+  "archive_comparison": {
+    "published_bus_short_turn_first_seen": "2026-12-19",
+    "changes_to_original_st_moritz_destination": {
+      "20261219": {
+        "source_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "member_crc32": {
+          "routes.txt": "da830e14",
+          "trips.txt": "7549596e",
+          "calendar.txt": "a7280eed",
+          "calendar_dates.txt": "8243d777"
+        },
+        "destination_for_each_of_six_control_courses": "Samedan, Bahnhof",
+        "outside_interval_destination": "St. Moritz, Bahnhof"
+      },
+      "20261215": {
+        "source_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/99ba96ce-6ea9-48f1-bd3d-df7a24710c7f/download/gtfs_fp2027_20261215.zip",
+        "member_crc32": {
+          "routes.txt": "9eaf9b87",
+          "trips.txt": "100fecf0",
+          "calendar.txt": "6538699b",
+          "calendar_dates.txt": "a8b95da6"
+        },
+        "destination_for_each_of_six_control_courses": "St. Moritz, Bahnhof",
+        "outside_interval_destination": "St. Moritz, Bahnhof"
+      },
+      "20261210": {
+        "source_url": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/5e9c3651-d3c5-47de-bdb9-541160b81f0c/download/gtfs_fp2027_20261210.zip",
+        "member_crc32": {
+          "routes.txt": "b286925f",
+          "trips.txt": "84dcce80",
+          "calendar.txt": "78bec1fa",
+          "calendar_dates.txt": "2b7c4b67"
+        },
+        "destination_for_each_of_six_control_courses": "St. Moritz, Bahnhof",
+        "outside_interval_destination": "St. Moritz, Bahnhof"
+      }
+    },
+    "matching_national_calendar_days": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
+    ],
+    "verified_samedan_bound_bus_courses": [
+      "3341",
+      "3345",
+      "3349",
+      "3353",
+      "3357",
+      "3361"
+    ],
+    "train_first_seen_in_archive": "2026-12-15",
+    "earliest_operator_bulletin_date": "2026-12-21",
+    "test_service_day": "20261226",
+    "shared_stop_timing_examples": {
+      "91-38-C-j27-1": [
+        {
+          "trip_id": ".ojp-91-38-C.1.TA.1.j27",
+          "course": "2141",
+          "destination": "St. Moritz",
+          "stops": [
+            {
+              "name": "Samedan",
+              "didok": "8509251",
+              "arrival": "14:17:00",
+              "departure": "14:17:00"
+            },
+            {
+              "name": "Celerina",
+              "didok": "8509252",
+              "arrival": "14:20:00",
+              "departure": "14:21:00"
+            },
+            {
+              "name": "St. Moritz",
+              "didok": "8509253",
+              "arrival": "14:25:00",
+              "departure": "14:25:00"
+            }
+          ]
+        },
+        {
+          "trip_id": ".ojp-91-38-C.1.TA.9.j27",
+          "course": "2150",
+          "destination": "Samedan",
+          "stops": [
+            {
+              "name": "St. Moritz",
+              "didok": "8509253",
+              "arrival": "14:36:00",
+              "departure": "14:36:00"
+            },
+            {
+              "name": "Celerina",
+              "didok": "8509252",
+              "arrival": "14:39:00",
+              "departure": "14:40:00"
+            },
+            {
+              "name": "Samedan",
+              "didok": "8509251",
+              "arrival": "14:44:00",
+              "departure": "14:44:00"
+            }
+          ]
+        }
+      ],
+      "92-613-A-j27-1": [
+        {
+          "trip_id": ".ojp-92-613-A.1.TA.5.j27",
+          "course": "3341",
+          "destination": "Samedan, Bahnhof",
+          "stops": [
+            {
+              "name": "Zuoz, staziun",
+              "didok": "8587889",
+              "arrival": "13:53:00",
+              "departure": "13:53:00"
+            },
+            {
+              "name": "Madulain, vih",
+              "didok": "8587850",
+              "arrival": "13:58:00",
+              "departure": "13:58:00"
+            },
+            {
+              "name": "Bever, Bahnhof",
+              "didok": "8574973",
+              "arrival": "14:06:00",
+              "departure": "14:06:00"
+            },
+            {
+              "name": "Samedan, Bahnhof",
+              "didok": "8574974",
+              "arrival": "14:11:00",
+              "departure": "14:11:00"
+            }
+          ]
+        },
+        {
+          "trip_id": ".ojp-92-613-A.1.TA.34.j27",
+          "course": "3348",
+          "destination": "Zuoz, staziun",
+          "stops": [
+            {
+              "name": "Samedan, Bahnhof",
+              "didok": "8574974",
+              "arrival": "14:48:00",
+              "departure": "14:48:00"
+            },
+            {
+              "name": "Bever, Bahnhof",
+              "didok": "8574973",
+              "arrival": "14:53:00",
+              "departure": "14:53:00"
+            },
+            {
+              "name": "Madulain, vih",
+              "didok": "8587850",
+              "arrival": "15:01:00",
+              "departure": "15:01:00"
+            },
+            {
+              "name": "Zuoz, staziun",
+              "didok": "8587889",
+              "arrival": "15:06:00",
+              "departure": "15:06:00"
+            }
+          ]
+        }
+      ]
+    },
+    "stop_times_crc32": "15437ab1"
+  },
+  "finding": "Im Schweizer Archiv vom 15. Dezember führen alle sechs geprüften Buskurse 613 an den Festtagen noch bis St. Moritz. Die Ausgabe vom 19. Dezember kürzt alle sechs Fahrten an genau denselben Tagen in Samedan. Der Pendelzug zur Überbrückung ist zu diesen Tagen und auf dieses Teilstück beschränkt. Die ersten geprüften Anschlüsse in Samedan dauern sechs Minuten vom Bus zum Zug und vier Minuten vom Zug zum Bus. Dass beide Fahrplanperioden dieselbe GTFS-Routenkennung benutzen, macht die datierte Anzeigeregel erforderlich.",
+  "rule_precedence": "Die bisherige Auslands- und Verkehrstypregel bleibt vorrangig. Die befristete Regel setzt einen exakten GTFS-Routentreffer oder den eindeutigen OJP-LineRef voraus.",
+  "outside_window": "Rot mit Weiss bleibt die geschätzte Darstellung für den Skimarathon vom 14. März 2027. Das reguläre IR-38-Zeichen und der Fahrplan der Linie 613 folgen ihren bestehenden Farbdaten.",
+  "summary": {
+    "neutralised_service_days": 10,
+    "planned_neutralised_train_runs": 110,
+    "open_cases": 51,
+    "open_variants": 52,
+    "weekly_confirmed": 295,
+    "new_confirmed_color_cases": 0
+  },
+  "route_changes": {
+    "91-38-C-j27-1": {
+      "prior": {
+        "line": "38",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ]
+      },
+      "new": {
+        "line": "38",
+        "status": "estimated",
+        "colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "replacementWindows": [
+          {
+            "from": "2026-12-25",
+            "through": "2027-01-03"
+          }
+        ]
+      }
+    }
+  }
+}

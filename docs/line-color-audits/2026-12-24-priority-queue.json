@@ -1,24 +1,23 @@
 {
   "scheduled_research_date": "2026-12-24",
-  "generated_at": "2026-12-25T19:50:01+01:00",
+  "generated_at": "2026-12-26T19:43:48+01:00",
   "timezone": "Europe/Zurich",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "supersedes_previous_priority_list_for_next_run": "docs/line-color-audits/2026-12-21-week-plan.json",
-  "based_on_review_commit": "d67ff4b3183b4bc1af4aa34cff88d4877598d854",
-  "basis": "docs/line-color-audits/2026-12-25-public-replacement-batch.json",
+  "based_on_review_commit": "974c1a53bc8323bad74dadd637dc603f29831578",
+  "basis": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
   "weekly_goal_confirmed_cases": 200,
-  "confirmed_before_next_run": 245,
+  "confirmed_before_next_run": 298,
   "required_new_confirmations_at_next_run": 0,
-  "open_case_count": 115,
-  "open_route_count": 128,
-  "first_wave_cases": 115,
+  "open_case_count": 45,
+  "open_route_count": 46,
+  "first_wave_cases": 45,
   "reserve_cases": 0,
-  "existing_official_timetable_field_candidates": 60,
+  "existing_official_timetable_field_candidates": 25,
   "gtfs_classification": {
-    "übriger Linienbestand": 95,
-    "GTFS-Extraverkehr": 13,
-    "GTFS-Ersatzverkehr": 7
+    "übriger Linienbestand": 39,
+    "GTFS-Extraverkehr": 6
   },
   "source_bundles": [
     {
@@ -27,14 +26,15 @@
         "865",
         "72"
       ],
-      "action": "Linienlegenden und richtungsbezogene Fahrgastzeichen im Winter- und Regionalfahrplan prüfen. Sonderfälle erst mit gleicher Strecke, Fahrt und Gültigkeit übernehmen. Farben von Netzstrichen und Zahlen in Fahrzeitspalten gelten nur als Hinweise.",
+      "action": "Den angekündigten Spezialfahrplan der RhB für den Engadin Skimarathon nach seiner Veröffentlichung auf die offenen Extrafahrten prüfen.",
       "source_urls": [
         "https://invia.ch/DE/engadinmobil.html",
         "https://www.rhb.ch/de/streckennetz/",
-        "https://engadin-skimarathon.ch/"
+        "https://engadin-skimarathon.ch/",
+        "https://engadin-skimarathon.ch/service/anreise"
       ],
-      "open_cases": 8,
-      "cases_without_gtfs_replacement_or_extra_marking": 1
+      "open_cases": 6,
+      "cases_without_gtfs_replacement_or_extra_marking": 0
     },
     {
       "title": "Ostschweizer Bahnlinien",
@@ -50,8 +50,8 @@
         "https://digital.sbb.ch/de/foundation/assets/fpl/",
         "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen"
       ],
-      "open_cases": 6,
-      "cases_without_gtfs_replacement_or_extra_marking": 5
+      "open_cases": 0,
+      "cases_without_gtfs_replacement_or_extra_marking": 0
     },
     {
       "title": "Walliser Busse und RegionAlps",
@@ -72,8 +72,8 @@
         "https://www.tmrsa.ch/info-live/",
         "https://www.regionalps.ch/"
       ],
-      "open_cases": 8,
-      "cases_without_gtfs_replacement_or_extra_marking": 8
+      "open_cases": 4,
+      "cases_without_gtfs_replacement_or_extra_marking": 4
     },
     {
       "title": "Busse Val Surses",
@@ -103,8 +103,8 @@
         "https://www.rtb.ch/reisen/liniennetzplaene",
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/sbb-s-bahn-ostschweiz-2027.pdf"
       ],
-      "open_cases": 5,
-      "cases_without_gtfs_replacement_or_extra_marking": 5
+      "open_cases": 1,
+      "cases_without_gtfs_replacement_or_extra_marking": 1
     },
     {
       "title": "BLS, SBB und Matterhorn Gotthard Bahn",
@@ -121,8 +121,8 @@
         "https://www.oev-info.ch/de/fahrplan-aktuell/fahrplanfelder-abfragen",
         "https://www.matterhorngotthardbahn.ch/de/stories/fahrplan-betriebslage"
       ],
-      "open_cases": 10,
-      "cases_without_gtfs_replacement_or_extra_marking": 6
+      "open_cases": 1,
+      "cases_without_gtfs_replacement_or_extra_marking": 1
     },
     {
       "title": "Regionale Nachweise und Rigi",
@@ -286,7 +286,7 @@
       "new_this_run": false,
       "operator_name": "Auto Leuk-Leukerbad",
       "status_by_route": {
-        "92-481-j27-1": "default"
+        "92-481-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -307,128 +307,21 @@
       ],
       "rank": 1,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_current_local_ringjet_line_badge",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die aktuellen Fahrplandaten bestätigen den Ortsbus Ringjet 481. Das amtliche Fahrplanblatt verwendet das allgemeine Layout. Der Kantonsnetzplan zeigt die Nummer 481 nicht. Weiss mit Schwarz bleibt der Rückfallwert."
-    },
-    {
-      "operator": "11",
-      "mode": "106",
-      "line": "R",
-      "open_routes": [
-        "91-5-Y-j27-1"
+      "documented_obstacle": "Zwei historische Aufnahmen in Leukerbad zeigen die ausgeschriebene Ring-Jet-Anzeige in gelbgrüner Schrift auf dunklem Grund. Der frühere und heutige amtliche Fahrplan belegt die Kontinuität des Ortsbusses. Ohne aktuelle Nummernplakette bleibt die aus Fotografien abgeleitete Farbe eine Schätzung.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
       ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Bundesbahnen SBB",
-      "status_by_route": {
-        "91-5-Y-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "R"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-5-Y-j27-1": {
-          "first": "20270330",
-          "last": "20270409",
-          "active_days": 9
-        }
-      },
-      "priority_score": 7,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "earlier_color_sources": [
-        "https://digital.sbb.ch/de/foundation/assets/fpl/"
-      ],
-      "rank": 2,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-03-09"
-      }
-    },
-    {
-      "operator": "33",
-      "mode": "109",
-      "line": "S",
-      "open_routes": [
-        "91-4Q-Y-j27-1",
-        "91-Y-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS AG (bls)",
-      "status_by_route": {
-        "91-4Q-Y-j27-1": "missing",
-        "91-Y-Y-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "S"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-4Q-Y-j27-1": {
-          "first": "20270410",
-          "last": "20270411",
-          "active_days": 2
-        },
-        "91-Y-Y-j27-1": {
-          "first": "20270410",
-          "last": "20270411",
-          "active_days": 2
-        }
-      },
-      "priority_score": 7,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "earlier_color_sources": [
-        "https://www.tpf.ch/Portals/0/Images/Fichiers/Horaires%20et%20plans/Plans%20du%20r%C3%A9seau/2026/Plan%20des%20bus%20r%C3%A9gionaux.pdf"
-      ],
-      "rank": 3,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-01-24"
-      }
-    },
-    {
-      "operator": "138",
-      "mode": "715",
-      "line": "700",
-      "open_routes": [
-        "92-700-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus Ostschweiz",
-      "status_by_route": {
-        "92-700-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-700-j27-1": {
-          "first": "20261214",
-          "last": "20271211",
-          "active_days": 312
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 4,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Im aktuellen Wilmobil-Nachtnetz steht das On-Demand-Angebot der Zone 916 weiss auf Anthrazit. Acht Abfragen an Halten des Gebiets führen den Rufbus 700 von Bus Ostschweiz. Das Angebotsfeld trägt keine Nummer. Deshalb bleibt die Zuordnung der Farben zur 700 eine Schätzung."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Der öffentlich abrufbare Ringjet-Aushang auf der Tourismusplattform hat denselben SHA-256 wie das geprüfte Jahresfahrplanfeld 12.481 und enthält weiterhin keine eigene Farbplakette.",
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "636",
@@ -440,7 +333,7 @@
       "new_this_run": false,
       "operator_name": "Ernst Marti AG",
       "status_by_route": {
-        "92-540-A-j27-1": "default"
+        "92-540-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -458,13 +351,21 @@
       "official_timetable_fields": [
         "30.540"
       ],
-      "rank": 5,
+      "rank": 2,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-risicar-and-kallnach-physical-stop-sources.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
-      }
+      },
+      "documented_obstacle": "Die amtlichen Originalaufnahmen der eingerichteten Haltestellen, insbesondere Niederried Dorf, zeigen den jeweiligen Haltestellennamen, das Kallnacher Wappen und den Marti-Schriftzug. Die Tabelle ist ein gesonderter Aushang. Eine eigenständige nummerierte Linienplakette lässt sich auch in der Originalauflösung nicht belegen. Hellblau mit dunklem Blau aus dem aktuellen Fahrgastflyer bleibt die Schätzung; die technische Netzgrafik zeichnet die Verbindung rot.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
+      "latest_supplemental_findings": "Der Libero-Gesamtplan führt Kerzers–Golaten als schwarzen Abschnitt mit Weiterführung in Richtung Wileroltigen. Kallnach liegt in diesem Ausschnitt separat an der Bahnstrecke. Die Fahrplanauskunft zeigt am 28. Dezember in Golaten den 540 von Ernst Marti. Die zeitgleichen Stichproben der PostAuto-Linie 551 umgehen Golaten. Dies entspricht dem in der Gemeindevorlage festgehaltenen Wegfall der früheren PostAuto-Bedienung. Der Frimobil-Ausschnitt erfasst Kerzers und die angrenzenden Linien. Eine eigene Darstellung für den vollständigen Bürgerbus Kallnach–Golaten–Kerzers fehlt in den acht geprüften Plänen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "637",
@@ -476,7 +377,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-584-A-j27-1": "default"
+        "92-584-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -495,13 +396,23 @@
       "official_timetable_fields": [
         "90.584"
       ],
-      "rank": 6,
+      "rank": 3,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Cre digl Lai als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
+      "latest_supplemental_findings": "Die SBB bestätigt B 584 Kurs 1 von Savognin nach Cre digl Lai am 15. Mai 2027. Das Bild des Betreiberangebots bleibt die bisherige Farbgrundlage.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -513,7 +424,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-585-A-j27-1": "default"
+        "92-585-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -532,13 +443,20 @@
       "official_timetable_fields": [
         "90.585"
       ],
-      "rank": 7,
+      "rank": 4,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-surses-planned-bus-alpin-and-holiday-service-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber ordnet die durchgehende Fahrt Savognin–Radons dem Bike- und Wanderbus zu. Der eigens beschriebene Nachmittagsbus Tigignas–Radons hat einen anderen Fahrplan. Für die durchgehende Linie 585 ist der gelbe Streifen mit dunkler Beschriftung des Bike- und Wanderbusses ein Farbindiz. Eine eigene Linienplakette für 585 oder ein farbverbindlicher Saisonbeleg 2027 steht aus.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -550,7 +468,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-586-A-j27-1": "default"
+        "92-586-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -569,13 +487,20 @@
       "official_timetable_fields": [
         "90.586"
       ],
-      "rank": 8,
+      "rank": 5,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
+      },
+      "documented_obstacle": "Tourismus Val Surses führt Tga im Val Faller ausdrücklich als Haltestelle des Bike- und Wanderbusses. Das regionale Veranstaltungsangebot bestätigt den benannten Dienst. Der neue amtliche Fahrplan führt dieselbe Endhaltestelle mit einem verkürzten Lauf ab Mulegns. Das gelbe Band der Angebotsgrafik liefert ein Farbindiz. Eine eigene Nummernplakette 586 bleibt zu prüfen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
+      "latest_supplemental_findings": "Die SBB bestätigt B 586 Kurs 1 von Mulegns nach Tga Val Faller im selben Saisonbeginn am 22. Mai 2027. Der Fahrweg bleibt vom separaten Bivio-Shuttle unterscheidbar.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -587,7 +512,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-588-A-j27-1": "default"
+        "92-588-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -606,158 +531,20 @@
       "official_timetable_fields": [
         "90.588"
       ],
-      "rank": 9,
+      "rank": 6,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
-      }
-    },
-    {
-      "operator": "65",
-      "mode": "106",
-      "line": "RE",
-      "open_routes": [
-        "91-1H-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "THURBO",
-      "status_by_route": {
-        "91-1H-Y-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "RE"
+      "documented_obstacle": "Der Tourismusbetreiber nennt Pensa als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-1H-Y-j27-1": {
-          "first": "20270926",
-          "last": "20270926",
-          "active_days": 1
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 10,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "682",
-      "mode": "700",
-      "line": "793",
-      "open_routes": [
-        "92-793-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Wildhaus-Alt St. Johann",
-      "status_by_route": {
-        "92-793-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-793-j27-1": {
-          "first": "20261219",
-          "last": "20270329",
-          "active_days": 101
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "official_timetable_fields": [
-        "80.793"
-      ],
-      "rank": 11,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "682",
-      "mode": "700",
-      "line": "794",
-      "open_routes": [
-        "92-794-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Wildhaus-Alt St. Johann",
-      "status_by_route": {
-        "92-794-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-794-j27-1": {
-          "first": "20261219",
-          "last": "20270228",
-          "active_days": 46
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "official_timetable_fields": [
-        "80.794"
-      ],
-      "rank": 12,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "682",
-      "mode": "700",
-      "line": "795",
-      "open_routes": [
-        "92-795-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Wildhaus-Alt St. Johann",
-      "status_by_route": {
-        "92-795-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-795-B-j27-1": {
-          "first": "20261219",
-          "last": "20270228",
-          "active_days": 46
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "official_timetable_fields": [
-        "80.795"
-      ],
-      "rank": 13,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "7017",
@@ -769,7 +556,7 @@
       "new_this_run": false,
       "operator_name": "Gemeinde St. Gallenkappel",
       "status_by_route": {
-        "92-624-j27-1": "default"
+        "92-624-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -787,340 +574,22 @@
       "official_timetable_fields": [
         "80.624"
       ],
-      "rank": 14,
+      "rank": 7,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-st-gallenkappel-624-original-vehicle-assignment.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7027",
-      "mode": "700",
-      "line": "551",
-      "open_routes": [
-        "92-551-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Walker's Söhne Urnerboden",
-      "status_by_route": {
-        "92-551-A-j27-1": "default"
+        "not_before": "2026-12-30",
+        "follow_up": "Am tatsächlichen Linienkurs oder in einem nummerierten Aushang der Gemeinde eine eigenständige Darstellung von 624 bestätigen."
       },
-      "gtfs_offering_types": [
-        "B"
+      "documented_obstacle": "Der im Gemeindefahrplan genannte Betrieb veröffentlicht ein Fahrzeug ausdrücklich für den Ortsbus St. Gallenkappel–Oberricken. Die Frontanzeige zeigt «Ortsbus» in gelbgrüner Schrift auf dunklem Grund. Diese getrennt gemessenen Anzeigefarben liefern die wahrscheinlichste Darstellung für 624. Die gelbe Lackierung ist eine separate Fläche. Das ältere Foto und die fehlende Nummernplakette lassen die beiden Werte als Schätzung bestehen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-551-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 271
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "72.551"
-      ],
-      "rank": 15,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Der Urnerboden Sprinter ist laut Fahrplan und Auskunft der saisonal verkehrende Reservierungsbus von Walker’s Söhne. Der verlinkte lokale Betreiberauftritt zeigt Fahrzeugfotos und führt das PostAuto-Angebot im Sommer separat. Ein Linienzeichen für die 551 fehlt weiterhin."
-    },
-    {
-      "operator": "7038",
-      "mode": "715",
-      "line": "231",
-      "open_routes": [
-        "92-231-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Autobusbetrieb LEE",
-      "status_by_route": {
-        "92-231-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-231-A-j27-1": {
-          "first": "20261213",
-          "last": "20271017",
-          "active_days": 263
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "31.231"
-      ],
-      "rank": 16,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7045",
-      "mode": "715",
-      "line": "492",
-      "open_routes": [
-        "92-492-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bürgerbus Gondiswil-Huttwil-Ufhusen",
-      "status_by_route": {
-        "92-492-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-492-C-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 254
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "30.492"
-      ],
-      "rank": 17,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7055",
-      "mode": "700",
-      "line": "79",
-      "open_routes": [
-        "92-79-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Funicar AG",
-      "status_by_route": {
-        "92-79-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-79-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "22.079"
-      ],
-      "rank": 18,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7062",
-      "mode": "700",
-      "line": "170",
-      "open_routes": [
-        "92-170-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Office du tourisme de Leysin",
-      "status_by_route": {
-        "92-170-B-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-170-B-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "12.170"
-      ],
-      "rank": 19,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 170 eine eigene Fahrplantabelle in Hellblau mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt."
-    },
-    {
-      "operator": "7062",
-      "mode": "700",
-      "line": "171",
-      "open_routes": [
-        "92-171-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Office du tourisme de Leysin",
-      "status_by_route": {
-        "92-171-A-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-171-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "12.171"
-      ],
-      "rank": 20,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Der weiterhin von Leysin verlinkte Vorjahresplan weist 171 eine eigene Fahrplantabelle in Rosa mit dunkler Schrift zu. Der Plan für 2024/25 verwendete dieselbe Farbfamilie. Das gültige Fahrplanfeld und die Auskunft bestätigen die Linie. Der Farbton stammt aus dem Scan und Schwarz steht für die dunkle Schrift. Für 2026/27 bleibt die Kombination geschätzt."
-    },
-    {
-      "operator": "7070",
-      "mode": "700",
-      "line": "159",
-      "open_routes": [
-        "92-159-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Taxi, Bau- und Traxarbeiten Willi Schaad",
-      "status_by_route": {
-        "92-159-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-159-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "31.159"
-      ],
-      "rank": 21,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7078",
-      "mode": "700",
-      "line": "591",
-      "open_routes": [
-        "92-591-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Busbetrieb Gemeinde Bergün",
-      "status_by_route": {
-        "92-591-A-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-591-A-j27-1": {
-          "first": "20261214",
-          "last": "20271211",
-          "active_days": 305
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "90.591"
-      ],
-      "rank": 22,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7078",
-      "mode": "715",
-      "line": "591",
-      "open_routes": [
-        "92-591-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Busbetrieb Gemeinde Bergün",
-      "status_by_route": {
-        "92-591-B-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-591-B-j27-1": {
-          "first": "20261214",
-          "last": "20271211",
-          "active_days": 305
-        }
-      },
-      "priority_score": 6,
-      "official_timetable_fields": [
-        "90.591"
-      ],
-      "rank": 23,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB bestätigt den Schulbus 62401 am 28. Dezember 2026 bis Walde SG, Oberricken. Seine gezeigte Nummer ist 624. Die Buspiktogramme geben keinen zusätzlichen Farbwert für das nach Nummer und Fahrweg abgeglichene Angebot.",
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "812",
@@ -1132,7 +601,7 @@
       "new_this_run": false,
       "operator_name": "Auto AG Rothenburg",
       "status_by_route": {
-        "92-318-j27-1": "default"
+        "92-318-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1150,52 +619,21 @@
       "official_timetable_fields": [
         "60.318"
       ],
-      "rank": 24,
+      "rank": 8,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Fahrplanfeld und Abfahrten bestätigen den Bus der Auto AG Rothenburg von Ennetbürgen Schule/MZA zum Parkplatz Honegg. Die kommunale Honegg-Seite und der Betreiberauftritt liefern bisher kein eigenes Linienzeichen."
-    },
-    {
-      "operator": "835",
-      "mode": "700",
-      "line": "258",
-      "open_routes": [
-        "92-258-A-j27-1"
+      "documented_obstacle": "Das amtliche Blatt 2026 und die offenen Kartenrelationen stützen beide Richtungen der Verbindung von der Schule Ennetbürgen bis Parkplatz Honegg. Ein Linienfarbwert fehlt in beiden Quellen. Blau mit Weiss ist weiterhin aus dem eigenständig gestalteten Schulaushang abgeleitet.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-raebwier-and-honegg-public-stop-photographs.json",
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
       ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TMR",
-      "status_by_route": {
-        "92-258-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-258-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 135
-        }
-      },
-      "priority_score": 6,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "official_timetable_fields": [
-        "12.258"
-      ],
-      "documented_obstacle": "Der aktuelle Winterfahrplan zeigt den Lunabus Val de Bagnes um 00.45 Uhr ab Verbier und um 01.45 Uhr ab Le Châble unter seinem Namen. Die öffentliche Auskunft bestätigt 258. Die farbigen Linienzeichen 11 und 251 im selben Prospekt gelten für separat belegte Angebote. Ein eigenes Nummernzeichen oder ein eindeutig zugeordneter Streckenstrich der 258 fehlt.",
-      "rank": 25,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Der Gemeindeaushang für dieselben Halte bestätigt K1 und K2 mit #2E75B5 und weisser Schrift; das ist der Kopf der Kursnummern. Die öffentliche Nummer 318 steht im separaten Fahrgastfahrplan.",
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "839",
@@ -1207,7 +645,7 @@
       "new_this_run": false,
       "operator_name": "Zugerland Verkehrsbetriebe",
       "status_by_route": {
-        "92-619-j27-1": "default"
+        "92-619-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1225,14 +663,22 @@
       "official_timetable_fields": [
         "60.619"
       ],
-      "rank": 26,
+      "rank": 9,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-both-directions-boarding-id.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
+        "not_before": "2026-12-30",
+        "follow_up": "Das eigene Linienzeichen für den Ortsverkehr prüfen. Bei einer eigenständigen Darstellung der Rückfahrt zuerst Chlösterli und Klinik über die tatsächliche Fahrtzuordnung unterscheiden."
       },
-      "documented_obstacle": "Das aktuelle Jahresfahrplanfeld belegt die Klinik- und Chlösterli-Fahrten der 619. Der ZVB-Netzplan und die Klinikinformation liefern kein eindeutig zugeordnetes Linienzeichen für diesen Ortsverkehr."
+      "documented_obstacle": "Der offizielle Chlösterli-Fahrplan zeigt beide Fahrtrichtungen in dunkelgrüner Schrift auf weissen Tabellenspalten. Die Rückfahrten 19709 um 13.20 Uhr und 19715 um 15.50 Uhr entsprechen dem aktuellen Feiertagsfahrplan am Abfahrtshalt Chlösterli (DIDOK 8595727). Der Gegenbeleg 19712 hat dasselbe Ziel Unterägeri Zentrum und beginnt an der Klinik Adelheid (DIDOK 8595726). Deshalb wird die Schätzung auf Fahrten mit Ziel Chlösterli oder mit dieser eindeutigen Abfahrtshaltestelle angewandt. Die App zeigt die übrigen ZVB-Kurse 619 auf Weiss mit schwarzer Schrift. Eine eigentliche nummerierte Linie-619-Plakette steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-passenger-timetable-colour.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-zvb-619-concurrent-morning-departures-and-app-colors.json",
+      "latest_supplemental_findings": "Beide Abfahrten der Linie 619 um 06.33 Uhr ab Unterägeri, Zentrum waren nach Ziel, Kursnummer und Uhrzeit eindeutig unterscheidbar. Standard und OJP-Farbauflösung liefern Dunkelgrün für Chlösterli und Schwarz für Klinik Adelheid. Der öffentliche öV-Plus-Monitor zeigt die beiden Zeilen und die Vergleichslinien mit demselben Petrol auf Weiss. Das allgemeine Monitor-Design liefert keine linieneigene Farbe für die Plakette. Die Standard-Abfrage enthielt für beide Soll-Abfahrten keine Abfahrtsprognose.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-zvb-last-evening-619-course-at-zentrum.json"
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "841",
@@ -1244,7 +690,7 @@
       "new_this_run": false,
       "operator_name": "Auto AG Schwyz",
       "status_by_route": {
-        "92-41-E-j27-1": "default"
+        "92-41-E-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1263,14 +709,20 @@
         "https://passepartout.ch/wp-content/uploads/2026/12/Agglo_Luzern_A4_quer_26-web-4.pdf",
         "https://passepartout.ch/wp-content/uploads/2026/12/Liniennetz_und_Tarifzonen_Detailliert_Passepartout_A0_26-print-ohne-EZ.pdf"
       ],
-      "rank": 27,
+      "rank": 10,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-oberems-timetable-and-lauerz-school-source-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die öffentliche Fahrplanauskunft bestätigt Bus 41 von Auto AG Schwyz zwischen Lauerz und Steinen. Betreiber- und Tarifnetze belegen benachbarte Angebote wie die 501 auf Teilabschnitten. Ein eigenständiges Linienzeichen der 41 für diesen Fahrweg ist noch offen."
+      "documented_obstacle": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert. Das aktuelle Eltern-ABC und die kommunalen Richtlinien bestätigen verschiedene Formen des Schülertransports und nennen das Auto-AG-Abonnement. Sie führen weder die Linie 41 noch ein eigenes Zeichen dafür auf.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Der Luzerner Kantonslayer 2027 führt für die Nummer 41 ausdrücklich Auto AG Rothenburg und das Feld 60.041 auf. Das ist eine andere Linienidentität als Lauerz–Steinen bei Auto AG Schwyz.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "11",
@@ -1298,14 +750,21 @@
       },
       "priority_score": 3,
       "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 28,
+      "rank": 11,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die öffentliche SBB-Web-Fahrplanauskunft zeigt EC 3 als Kurs 30459. Für das angeforderte Piktogramm blieb die sichtbare Fläche im geprüften Browser leer. Die bestehende rot-weisse Schätzung bleibt bestehen."
+      "documented_obstacle": "Die Online-Auskunft zeigt Kurs 30459 als EC 3 von Zürich HB nach Basel SBB (19.59–20.52, Gleis 13). Das angeforderte EC-3-Symbol hat weder Zeichenfläche noch SVG-Farbfüllungen. Die kontrollierten IR-37-, IR-36- sowie IC-3-Zeichen desselben Resultats werden dagegen mit 59 × 20 Pixeln in Rot und Weiss gerendert. Damit bleibt die CI-Farbe für den konkreten EC 3 eine Schätzung.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+      "latest_supplemental_findings": "Die SBB liefert für Zürich HB–Basel SBB genau den EC 3 mit Kursnummer 30459. Das angeforderte EC-3-SVG hat weiterhin keinen verwertbaren Farbwert, wie der frühere Vektorvergleich zeigt.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ],
+      "latest_bundled_review_group": "SBB EuroCity"
     },
     {
       "operator": "138",
@@ -1317,7 +776,7 @@
       "new_this_run": false,
       "operator_name": "Bus Ostschweiz",
       "status_by_route": {
-        "92-435-A-j27-1": "default"
+        "92-435-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1333,13 +792,23 @@
       },
       "priority_score": 3,
       "source_bundle": "Bus Ostschweiz und Appenzeller Bahnen",
-      "rank": 29,
+      "rank": 12,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
-      }
+      },
+      "documented_obstacle": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Der offizielle aktuelle Buchs–Sargans-Plan erfasst die Untergasse und enthält eigenständige Zeichen für reguläre Linien wie 432 und 433. Der spezifische Skibus 435 bleibt im Betreiberplan ohne eigenen Treffer.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+        "docs/line-color-audits/2026-12-27-line-435-timed-course-and-published-app.json"
+      ],
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "280",
@@ -1366,14 +835,23 @@
         }
       },
       "priority_score": 3,
-      "rank": 30,
+      "rank": 13,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-raebwier-and-honegg-public-stop-photographs.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Amtlicher Fahrplan und öffentliche Auskunft belegen den Rufbus von Stalden-Gspon. Der kommunal veröffentlichte Fahrplan betrifft die Luftseilbahn und liefert für den Rufbus keine Farbzuordnung. Weiss mit Schwarz bleibt der Rückfallwert."
+      "documented_obstacle": "Zwei öffentliche Bilder zeigen gelbe Haltestellenschilder an der gemeinsam genutzten Haltestelle Räbwier. Die Stationsabfragen zeigen Linie 511 von PostAuto. Das amtliche Feld 12.517 weist den Rufbus Stalden-Gspon zu und nennt den Anschluss an PostAuto. Eine eigene Plakette für 517 ist weiterhin offen.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-staldenried-rufbus-official-fields-and-cableway-replacement-controls.json",
+      "latest_supplemental_findings": "Die amtlichen Felder 12.517 von 2017 bis 2026 bestätigen das eigenständige Rufbusangebot und den Anschluss an PostAuto. Die vier heute verwendeten Halte sind als eigene Folge ab der Ausgabe 2022 sichtbar. Seit 2020 ist die Überschrift in der allgemeinen Fahrplantypografie #231F20 auf Weiss gesetzt. Die separaten kommunalen Aushänge von 2018 und April bis Mai 2024 betreffen befristete Ersatzbusse für die beiden Luftseilbahnabschnitte bis Gspon. Eine eigene Linienplakette für den regulären Rufbus bleibt unbelegt. Die App verwendet weiterhin Weiss mit schwarzer Schrift.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "3002",
@@ -1403,50 +881,22 @@
       "official_timetable_fields": [
         "12.641"
       ],
-      "rank": 31,
+      "rank": 14,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-archived-municipal-fields-and-printed-web-app-links.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-15"
       },
-      "documented_obstacle": "Der weiterhin offiziell verlinkte Sommerfahrplan benennt den Aletsch Express in dunkelgrauer Schrift auf Weiss. Das amtliche Fahrplanfeld 12.641 belegt dasselbe Busangebot zwischen Riederalp und Bettmeralp im Jahr 2027. Die bisherigen Farben des Liniennamens dienen als Schätzung bis zur neuen Saisondarstellung."
-    },
-    {
-      "operator": "3183",
-      "mode": "700",
-      "line": "621",
-      "open_routes": [
-        "92-621-A-j27-1"
+      "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
       ],
-      "new_this_run": false,
-      "operator_name": "Schiffahrtsunternehmung Silsersee",
-      "status_by_route": {
-        "92-621-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-621-A-j27-1": {
-          "first": "20261219",
-          "last": "20270404",
-          "active_days": 107
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "90.621"
-      ],
-      "rank": 32,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Im offiziellen Sommerfahrplan stehen die beiden Richtungstitel in Blau auf Weiss. Die native Schrift ist #4261A3. Der Farbwert betrifft den Richtungsnamen und ergänzt die getrennte pflaumenfarbene Schätzung aus dem Frontschild.",
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "3205",
@@ -1458,7 +908,7 @@
       "new_this_run": false,
       "operator_name": "Verein Bus alpin",
       "status_by_route": {
-        "92-391-A-j27-1": "default"
+        "92-391-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1476,13 +926,16 @@
       "official_timetable_fields": [
         "60.391"
       ],
-      "rank": 33,
+      "rank": 15,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-risicar-and-kallnach-physical-stop-sources.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
+      },
+      "documented_obstacle": "Der mit dem amtlichen Kursweg übereinstimmende Anbieterflyer nennt Risicar GmbH als ausführenden Betrieb. Die öffentliche Flotten- und Referenzgalerie zeigt verschiedene Fahrzeuge ohne belegte Zuweisung zum Lütholdsmatt-Kurs. Die öffentlichen App-Bilder führen das Beispiel Vrin. Türkis auf Hellgelb bleibt die Schätzung aus dem exakt bezeichneten Lütholdsmatt-Fahrplantitel.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "3257",
@@ -1512,115 +965,22 @@
       "official_timetable_fields": [
         "90.593"
       ],
-      "rank": 34,
+      "rank": 16,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
-      }
-    },
-    {
-      "operator": "33",
-      "mode": "102",
-      "line": "IC",
-      "open_routes": [
-        "91-43-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "BLS AG (bls)",
-      "status_by_route": {
-        "91-43-Y-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "IC"
+      "documented_obstacle": "Der Vektorstrich #0062AE ist in der aktuellen öffentlich verlinkten Karte ausdrücklich der Route Albulapass zugeordnet. Er bezeichnet den Fahrweg. Eine separate Nummernplakette, die diese Farbdarstellung bestätigt, steht weiterhin aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "geometry_scope": "operating_map_linked_for_2026_summer_service",
+      "route_geometry_status": "confirmed",
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-43-Y-j27-1": {
-          "first": "20270326",
-          "last": "20270329",
-          "active_days": 4
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 35,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-03-05"
-      }
-    },
-    {
-      "operator": "33",
-      "mode": "103",
-      "line": "IR35",
-      "open_routes": [
-        "91-35-D-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "BLS AG (bls)",
-      "status_by_route": {
-        "91-35-D-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "IR"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-35-D-j27-1": {
-          "first": "20270410",
-          "last": "20270411",
-          "active_days": 2
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 36,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-03-20"
-      }
-    },
-    {
-      "operator": "33",
-      "mode": "106",
-      "line": "RE",
-      "open_routes": [
-        "91-4S-Y-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "BLS AG (bls)",
-      "status_by_route": {
-        "91-4S-Y-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "RE"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-4S-Y-j27-1": {
-          "first": "20270410",
-          "last": "20270410",
-          "active_days": 1
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 37,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-03-20"
-      }
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "371",
@@ -1651,13 +1011,25 @@
         "115",
         "116"
       ],
-      "rank": 38,
+      "rank": 17,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-10"
-      }
+      },
+      "documented_obstacle": " Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+      "latest_supplemental_findings": "Die Nummern der blauen Punkte auf dem offiziellen Chaulin-Plan bezeichnen Besucherorte am Museumsdepot. Der MOB-Netzplan weist am Bahnhof Blonay den roten R35 aus und führt den Museumszug T2 ohne eigene Plakette. Rot vom R35 und Blau von den Kartenpunkten geben deshalb keinen Farbwert für den T2.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-blonay-riviera-vehicle-number-versus-public-line-label.json"
+      ],
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "371",
@@ -1688,85 +1060,26 @@
         "115",
         "116"
       ],
-      "rank": 39,
+      "rank": 18,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-exact-operator-timetable-style.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-09"
-      }
-    },
-    {
-      "operator": "602",
-      "mode": "700",
-      "line": "233",
-      "open_routes": [
-        "92-233-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bergbahnen Adelboden AG",
-      "status_by_route": {
-        "92-233-A-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "B"
+      "documented_obstacle": "Feld 116 und GTFS bestätigen vier Kursnummern an sechs Verkehrstagen. Das Originalangebot zeigt die genaue 10.40-Uhr-Fahrt ab Vevey als schwarze Schrift auf dem weissen Seitenhintergrund. Die gleichen Farben erscheinen bei den Tarifen und im Kalender. Ein eigenes Linienzeichen T3 steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-riviera-belle-epoque-archive-and-mob-map-comparison.json",
+      "latest_supplemental_findings": "Vier Originalfassungen aus 2025 und 2026 sowie die aktuellen deutschen und englischen Betreiberseiten zeigen Riviera Belle-Epoque ab Vevey um 10.40 Uhr. Die ältere Dezember-2024-Fassung nennt 10.36 Uhr. Das im MOB-Netzplan blau gezeigte Belle-Epoque-Angebot ist der eigenständige R30 Montreux–Zweisimmen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-233-A-j27-1": {
-          "first": "20270612",
-          "last": "20271024",
-          "active_days": 135
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.233"
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-blonay-riviera-vehicle-number-versus-public-line-label.json"
       ],
-      "rank": 40,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-22"
-      }
-    },
-    {
-      "operator": "602",
-      "mode": "700",
-      "line": "234",
-      "open_routes": [
-        "92-234-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bergbahnen Adelboden AG",
-      "status_by_route": {
-        "92-234-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-234-A-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.234"
-      ],
-      "rank": 41,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "617",
@@ -1778,7 +1091,7 @@
       "new_this_run": false,
       "operator_name": "Alpintrans GmbH",
       "status_by_route": {
-        "91-619-j27-1": "default"
+        "91-619-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "T"
@@ -1796,13 +1109,15 @@
       "official_timetable_fields": [
         "90.619"
       ],
-      "rank": 42,
+      "rank": 19,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-native-wordmark-and-local-operator-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
-      }
+      },
+      "documented_obstacle": "Die rote Wortmarke bezeichnet im aktuellen Betreiberangebot genau den Express Parc Naziunel, getrennt von der gelben Wagenlackierung. Der Original-PNG enthält durchgehend #C4181F in den opaken Schriftpixeln. Der Betreiber legt das transparente Zeichen über ein Foto und unterscheidet die Richtungen mit Grün und Gelb in der Kursübersicht. Für den App-Hintergrund gilt daher Weiss als Rückfallwert. Das Farbpaar bleibt als Schätzung vermerkt, obwohl die Schriftfarbe belegt ist.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "637",
@@ -1814,7 +1129,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-587-A-j27-1": "default"
+        "92-587-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1830,13 +1145,20 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 43,
+      "rank": 20,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-24"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Munter als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-val-surses-carrier-original-archive-and-bike-map-control.json",
+      "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -1848,7 +1170,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-589-A-j27-1": "default"
+        "92-589-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1864,13 +1186,18 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 44,
+      "rank": 21,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-31"
-      }
+      },
+      "documented_obstacle": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -1882,7 +1209,7 @@
       "new_this_run": false,
       "operator_name": "Tourismus Val Surses Savognin Bivio AG",
       "status_by_route": {
-        "92-599-A-j27-1": "default"
+        "92-599-A-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -1898,120 +1225,20 @@
       },
       "priority_score": 3,
       "source_bundle": "Busse Val Surses",
-      "rank": 45,
+      "rank": 22,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
-    },
-    {
-      "operator": "65",
-      "mode": "103",
-      "line": "IR75",
-      "open_routes": [
-        "91-75-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "THURBO",
-      "status_by_route": {
-        "91-75-A-j27-1": "estimated"
       },
-      "gtfs_offering_types": [
-        "IR"
+      "documented_obstacle": "Bivio-La Foppa und Mulegns-Val Faller haben im amtlichen Fahrplan denselben Sommerfahrkalender, denselben Tourismusbetreiber und dieselben Fahrthinweise. Das Sommerportal in Bivio verweist auf das gemeinsame Wanderbusangebot. Die Gelb-Schwarz-Schätzung für 599 stützt sich auf dieses Angebot und die veröffentlichte Gestaltung des verbundenen Pendeldiensts. Die Unterlagen weisen keine eigene Plakette für 599 aus.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-bivio-la-foppa-exact-upcoming-courses-and-historical-access.json",
+      "latest_supplemental_findings": "Die SBB bestätigt den Hin- und Rückkurs der 599 am 22. Mai 2027 für Bivio, La Foppa Septimer. Der Tourismus beschreibt La Foppa bereits in der archivierten Sommerfassung als Ausflugsziel in Bivio. Das dort erwähnte PostAuto ist die Anreise nach Bivio. Im nationalen Fahrplan bleibt die lokale 599 dem Tourismus Val Surses Savognin Bivio zugeordnet. Das allgemeine SBB-Bussymbol liefert keine eigene Linienfarbe.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-75-A-j27-1": {
-          "first": "20270411",
-          "last": "20270415",
-          "active_days": 5
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 46,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-timetable-batch-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-03-21"
-      },
-      "documented_obstacle": "Die veröffentlichte SBB-Plakette IR75 passt zur GTFS-Linienbezeichnung. Die Darstellung für die kurze von THURBO gemeldete Variante Kreuzlingen–Konstanz konnte noch nicht direkt belegt werden."
-    },
-    {
-      "operator": "654",
-      "mode": "700",
-      "line": "188",
-      "open_routes": [
-        "92-188-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gander Autocar Sàrl",
-      "status_by_route": {
-        "92-188-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-188-B-j27-1": {
-          "first": "20261219",
-          "last": "20270314",
-          "active_days": 86
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "12.188"
-      ],
-      "rank": 47,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "654",
-      "mode": "700",
-      "line": "189",
-      "open_routes": [
-        "92-189-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gander Autocar Sàrl",
-      "status_by_route": {
-        "92-189-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-189-A-j27-1": {
-          "first": "20261219",
-          "last": "20270314",
-          "active_days": 86
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "12.189"
-      ],
-      "rank": 48,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "7005",
@@ -2023,7 +1250,7 @@
       "new_this_run": false,
       "operator_name": "Riffelalp Resort AG Zermatt",
       "status_by_route": {
-        "91-580-j27-1": "default"
+        "91-580-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "T"
@@ -2041,154 +1268,17 @@
       "official_timetable_fields": [
         "12.580"
       ],
-      "rank": 49,
+      "rank": 23,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-30"
-      }
-    },
-    {
-      "operator": "7025",
-      "mode": "700",
-      "line": "240",
-      "open_routes": [
-        "92-240-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Busbetrieb Kandersteg - Gasterntal",
-      "status_by_route": {
-        "92-240-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-240-j27-1": {
-          "first": "20270529",
-          "last": "20271003",
-          "active_days": 128
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.240"
-      ],
-      "rank": 50,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-08"
-      }
-    },
-    {
-      "operator": "7046",
-      "mode": "700",
-      "line": "90",
-      "open_routes": [
-        "92-90-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bürgerbus Kleindietwil-Oeschenbach-Walterswil",
-      "status_by_route": {
-        "92-90-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-90-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 254
-        }
-      },
-      "priority_score": 3,
-      "rank": 51,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7047",
-      "mode": "700",
-      "line": "475",
-      "open_routes": [
-        "92-475-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Vischnaunca Sumvitg",
-      "status_by_route": {
-        "92-475-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-475-A-j27-1": {
-          "first": "20270619",
-          "last": "20271017",
-          "active_days": 121
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "90.475"
-      ],
-      "rank": 52,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-29"
-      }
-    },
-    {
-      "operator": "7049",
-      "mode": "700",
-      "line": "616",
-      "open_routes": [
-        "92-616-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Förderverein Region Gantrisch",
-      "status_by_route": {
-        "92-616-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-616-j27-1": {
-          "first": "20270619",
-          "last": "20271017",
-          "active_days": 36
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "30.616"
-      ],
-      "rank": 53,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-29"
-      }
+      "documented_obstacle": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt T 580 58001 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "7052",
@@ -2218,87 +1308,19 @@
       "official_timetable_fields": [
         "90.188"
       ],
-      "rank": 54,
+      "rank": 24,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-01"
-      }
-    },
-    {
-      "operator": "7065",
-      "mode": "700",
-      "line": "393",
-      "open_routes": [
-        "92-393-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus de la commune de Riddes",
-      "status_by_route": {
-        "92-393-A-j27-1": "estimated"
       },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-393-A-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "12.393"
-      ],
-      "rank": 55,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Die aktuelle Betreiberkarte weist dem gemeinsamen Layer beider Skibusstrecken Rot zu. Die gerichteten Farbfelder der Saisonfahrpläne bezeichnen Fahrtziele. Für eine separate Nummernplakette bleibt Rot mit Weiss eine Schätzung."
-    },
-    {
-      "operator": "7065",
-      "mode": "700",
-      "line": "394",
-      "open_routes": [
-        "92-394-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus de la commune de Riddes",
-      "status_by_route": {
-        "92-394-A-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-394-A-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "12.394"
-      ],
-      "rank": 56,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Die aktuelle Betreiberkarte weist dem gemeinsamen Layer beider Skibusstrecken Rot zu. Die gerichteten Farbfelder der Saisonfahrpläne bezeichnen Fahrtziele. Für eine separate Nummernplakette bleibt Rot mit Weiss eine Schätzung."
+      "documented_obstacle": "Der Betreiber führt Sur–Alp Flix auf seiner Angebotsseite ausdrücklich als Linie 90.188. In der weiter verlinkten Karte bezeichnet der dunkelblaue Strich #1858A4 den Streckenverlauf. Der separate Fahrplantabellenblock derselben Verbindung nutzt Hellblau mit schwarzer Schrift. Für die App bleibt dieses aus der Fahrgasttabelle abgeleitete Paar geschätzt. Eine eigene Nummernplakette steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "geometry_scope": "operating_map_linked_for_2026_summer_service",
+      "route_geometry_status": "confirmed",
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "7067",
@@ -2310,7 +1332,7 @@
       "new_this_run": false,
       "operator_name": "Busbetrieb Oberems-Gruben",
       "status_by_route": {
-        "92-224-6-j27-1": "default"
+        "92-224-6-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2328,14 +1350,21 @@
       "official_timetable_fields": [
         "2246"
       ],
-      "rank": 57,
+      "rank": 25,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-oberems-timetable-and-lauerz-school-source-review.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
       },
-      "documented_obstacle": "Das amtliche Feld 2246 belegt den saisonalen Busbetrieb Oberems–Gruben. Das Betreiberangebot führt den Bus im Fahrplan auf. Ein eigenes Farbpaar für den Sommerbus ist noch offen. Das Fahrplanfeld benennt die Betriebseinheit ALPLIFT AG LTUO."
+      "documented_obstacle": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+      "latest_supplemental_findings": "Die SBB zeigt Oberems–Gruben und die Rückfahrt am ersten Verkehrstag 12. Juni 2027 als B 2246. Das bestätigt die Nummer im Fahrgastangebot zusätzlich zum Fahrplanfeld. Die gelbe Geometrie aus den Kantonsnetzplänen ist separat belegt.",
+      "route_geometry_status": "confirmed",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
+      ],
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "7078",
@@ -2365,121 +1394,19 @@
       "official_timetable_fields": [
         "90.592"
       ],
-      "rank": 58,
+      "rank": 26,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
-      }
-    },
-    {
-      "operator": "7080",
-      "mode": "700",
-      "line": "107",
-      "open_routes": [
-        "92-107-D-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bus alpin Lombachalp",
-      "status_by_route": {
-        "92-107-D-j27-1": "estimated"
       },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-107-D-j27-1": {
-          "first": "20261226",
-          "last": "20270926",
-          "active_days": 162
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "31.107"
-      ],
-      "rank": 59,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-26"
-      }
-    },
-    {
-      "operator": "7081",
-      "mode": "700",
-      "line": "553",
-      "open_routes": [
-        "92-553-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Verein Naturpark Beverin",
-      "status_by_route": {
-        "92-553-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-553-A-j27-1": {
-          "first": "20270626",
-          "last": "20271017",
-          "active_days": 46
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "90.553"
-      ],
-      "rank": 60,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-05"
-      }
-    },
-    {
-      "operator": "7081",
-      "mode": "700",
-      "line": "557",
-      "open_routes": [
-        "92-557-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Verein Naturpark Beverin",
-      "status_by_route": {
-        "92-557-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-557-A-j27-1": {
-          "first": "20270626",
-          "last": "20271017",
-          "active_days": 57
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "90.557"
-      ],
-      "rank": 61,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-05"
-      }
+      "documented_obstacle": "Der Vektorstrich #F79E00 ist in der aktuellen öffentlich verlinkten Karte ausdrücklich Val Tuors zugeordnet. Er bezeichnet den Fahrweg. Eine separate Nummernplakette, die diese Farbdarstellung bestätigt, steht weiterhin aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
+      "geometry_scope": "operating_map_linked_for_2026_summer_service",
+      "route_geometry_status": "confirmed",
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "7088",
@@ -2491,7 +1418,7 @@
       "new_this_run": false,
       "operator_name": "Trägerverein Historische Postautos",
       "status_by_route": {
-        "92-272-B-j27-1": "default"
+        "92-272-B-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2509,124 +1436,28 @@
       "official_timetable_fields": [
         "30.272"
       ],
-      "rank": 62,
+      "rank": 27,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-regional-maps-archived-calendars-and-special-courses.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-16"
-      }
-    },
-    {
-      "operator": "7095",
-      "mode": "700",
-      "line": "421",
-      "open_routes": [
-        "92-421-D-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Ortsbus Andermatt",
-      "status_by_route": {
-        "92-421-D-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "B"
+      "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Die Trägerbroschüre setzt den gesamten Namen «30.272 Historische Postautolinie» schwarz auf weiss. Der separate Linienstrich im Berner Geodatensatz ist orange. Die gelbe Fahrzeugdarstellung bleibt ein eigener Befund.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-421-D-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "60.421"
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+        "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
       ],
-      "rank": 63,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot."
-    },
-    {
-      "operator": "7095",
-      "mode": "700",
-      "line": "422",
-      "open_routes": [
-        "92-422-D-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Ortsbus Andermatt",
-      "status_by_route": {
-        "92-422-D-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-422-D-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "60.422"
-      ],
-      "rank": 64,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot."
-    },
-    {
-      "operator": "7095",
-      "mode": "700",
-      "line": "423",
-      "open_routes": [
-        "92-423-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Ortsbus Andermatt",
-      "status_by_route": {
-        "92-423-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-423-B-j27-1": {
-          "first": "20261213",
-          "last": "20270404",
-          "active_days": 113
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "60.423"
-      ],
-      "rank": 65,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-central-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Das gültige amtliche Fahrplanfeld und die öffentlichen Kurse sichern den Ortsbus ab. Die geprüften Gemeinde- und Tourismusquellen zeigen für diese Streckenvariante kein individuelles Linienzeichen. Die Farben des separat betriebenen Schnellbusses 410 gelten für sein eigenes Angebot."
+      "geometry_scope": "cantonal_general_bus_geometry_for_272_matching_biglen_to_emmenmatt_only",
+      "route_geometry_status": "confirmed",
+      "geometry_source_record": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "797",
@@ -2638,7 +1469,7 @@
       "new_this_run": false,
       "operator_name": "Stadtbus Frauenfeld",
       "status_by_route": {
-        "92-820-j27-1": "missing"
+        "92-820-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2656,157 +1487,21 @@
       "existing_map_candidates": [
         "https://www.ostwind.ch/assets/resources/Dateien/Download/zonenplaene/2027/nachtnetz-ostwind-a4-2027-vereinfacht.pdf"
       ],
-      "rank": 66,
+      "rank": 28,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-frauenfeld-official-bechtelisnacht-archive-and-route-style.json",
       "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "797",
-      "mode": "700",
-      "line": "NT",
-      "open_routes": [
-        "92-NT-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Stadtbus Frauenfeld",
-      "status_by_route": {
-        "92-NT-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-NT-A-j27-1": {
-          "first": "20261213",
-          "last": "20271211",
-          "active_days": 364
-        }
-      },
-      "priority_score": 3,
-      "rank": 67,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "82",
-      "mode": "103",
-      "line": "IR",
-      "open_routes": [
-        "91-39-Y-j27-1",
-        "91-4D-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Südostbahn (sob)",
-      "status_by_route": {
-        "91-39-Y-j27-1": "default",
-        "91-4D-Y-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "IR"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-39-Y-j27-1": {
-          "first": "20270103",
-          "last": "20271105",
-          "active_days": 44
-        },
-        "91-4D-Y-j27-1": {
-          "first": "20270326",
-          "last": "20270326",
-          "active_days": 1
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 68,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "82",
-      "mode": "109",
-      "line": "S42",
-      "open_routes": [
-        "91-42-F-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Südostbahn (sob)",
-      "status_by_route": {
-        "91-42-F-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "S"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-42-F-j27-1": {
-          "first": "20270325",
-          "last": "20270325",
-          "active_days": 1
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "documented_obstacle": "Die ZVV-Auskunft zeigt S42 für Arth-Goldau. Der offene GTFS-Datensatz bedient Bellinzona/Locarno. Die Farbe der Zürcher Quelle gilt nur für die dort dargestellte Linie.",
-      "rank": 69,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-03-04"
-      }
-    },
-    {
-      "operator": "835",
-      "mode": "700",
-      "line": "226",
-      "open_routes": [
-        "92-226-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Service d'automobiles TMR",
-      "status_by_route": {
-        "92-226-B-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-226-B-j27-1": {
-          "first": "20261213",
-          "last": "20270328",
-          "active_days": 98
-        }
-      },
-      "priority_score": 3,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 70,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
+        "reason": "need_current_frauenfeld_numbered_special_service_plaque",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Der Wintersaisonplan zeigt den einzelnen Fahrweg Salvan–Les Granges–Télécabine in Orange. Die Legende und die Fahrplantabellen stimmen mit den öffentlich sichtbaren Kursen der 226 überein. Orange dient als geschätzter Plakettenhintergrund. Dunkle, kontrastreiche Schrift folgt der Beschriftung im Fahrplan. Eine eigene Nummernplakette fehlt."
+      "documented_obstacle": "Der archivierte Originalaushang der Stadt bestätigt den Bechtelisnacht-Rundkurs anhand aller 30 aufeinanderfolgenden Halte und acht Abfahrten ab Bahnhof. Weiss mit dunkelgrauer Schrift ist die aus dem Aushang abgeleitete Schätzung. Der aktuelle Sonderfahrplan oder eine nummerierte Plakette für den 18. Januar 2027 steht aus.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Die Quellenkontrolle findet beim Stadtbus und im Veranstaltungskalender der Bürgergemeinde aktuell keinen Bechtelisnacht-Aushang 2027. Der historische Originalfahrplan bleibt die Grundlage der Schätzung. Beim späteren Abruf meldete die Stadtbusseite HTTP 503.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json"
+      ],
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "835",
@@ -2818,7 +1513,7 @@
       "new_this_run": false,
       "operator_name": "Service d'automobiles TMR",
       "status_by_route": {
-        "92-256-j27-1": "default"
+        "92-256-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2834,50 +1529,24 @@
       },
       "priority_score": 3,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 71,
+      "rank": 29,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-wallis-line-maps-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-brunet-tmr-original-timetables-2024-2026.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-22"
       },
-      "documented_obstacle": "TMR bestätigt die saisonale Brunet-Navette. Der aktuelle GTFS enthält die Variante über Lourtier und Fionnay. Für die konkrete Liniennummer und den Streckenstrich fehlt die verknüpfte Fahrgastdarstellung der Sommersaison 2027."
-    },
-    {
-      "operator": "856",
-      "mode": "715",
-      "line": "554",
-      "open_routes": [
-        "92-554-A-j27-1"
+      "documented_obstacle": "Der offizielle Sommerfahrplan 2026 von Verbier Tourisme und Val de Bagnes zeigt die Namensplakette Fionnay – cabane Brunet und die exakte Richtungsüberschrift in Weiss auf rotem Grund. Der häufigste gerenderte Farbwert unmittelbar um die Überschrift ist #ED2C28. Der amtliche Fahrplan ordnet dieselben fünf Kernhalte 2027 der TMR-Linie 256 zu. Die Betreiberseite und die Sommerpläne zeigen das Angebot unter seinem Namen. Eine eigene Plakette mit der Nummer 256 bleibt unbelegt. Die App-Farbe ist eine Schätzung aus dem jüngsten belegten Saisonfahrplan. Die Kartenfarbe von 2023 ist separat erfasst.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Das aktuelle Winteroriginal der Gemeinde nennt «Brunet» im Ortsnetz zwischen Les Creux und Montaney. Der Lauf der Sommernavette 256 zur Cabane Brunet über Bonatchiesse ist davon getrennt.",
+      "geometry_scope": "archived_operating_map_for_the_brunet_route",
+      "route_geometry_status": "confirmed",
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
       ],
-      "new_this_run": false,
-      "operator_name": "Autobetrieb Sernftal",
-      "status_by_route": {
-        "92-554-A-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "RUB"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-554-A-j27-1": {
-          "first": "20261227",
-          "last": "20270328",
-          "active_days": 44
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "72.554"
-      ],
-      "rank": 72,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-operator-follow-up.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-27"
-      }
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "873",
@@ -2889,7 +1558,7 @@
       "new_this_run": true,
       "operator_name": "Regionalbus Lenzburg",
       "status_by_route": {
-        "92-945-j27-1": "missing"
+        "92-945-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -2904,87 +1573,21 @@
         }
       },
       "priority_score": 3,
-      "rank": 73,
+      "rank": 30,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "9028",
-      "mode": "700",
-      "line": "614",
-      "open_routes": [
-        "92-614-A-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Celerina/Schlarigna",
-      "status_by_route": {
-        "92-614-A-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-614-A-j27-1": {
-          "first": "20261213",
-          "last": "20270329",
-          "active_days": 107
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "90.614"
-      ],
-      "rank": 74,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Das amtliche Jahresfahrplanfeld und die Auskunft bestätigen die Strecke. Die geprüften regionalen Seiten und Fahrpläne lieferten kein zugeordnetes Farbpaar. Weiss mit Schwarz bleibt der Rückfallwert."
-    },
-    {
-      "operator": "9028",
-      "mode": "700",
-      "line": "615",
-      "open_routes": [
-        "92-615-B-j27-1"
+      "documented_obstacle": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Das Betreiberportal bezeichnet ARTOUR aktuell als im Normalbetrieb. Der spezifische Altstadtkurs ist im Fahrplan getrennt erfasst. Es gibt weiterhin keinen neuen numerischen 945-Farbbeleg.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json",
+        "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json"
       ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Celerina/Schlarigna",
-      "status_by_route": {
-        "92-615-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-615-B-j27-1": {
-          "first": "20261213",
-          "last": "20270329",
-          "active_days": 107
-        }
-      },
-      "priority_score": 3,
-      "official_timetable_fields": [
-        "90.615"
-      ],
-      "rank": 75,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-regional-source-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Das amtliche Jahresfahrplanfeld und die Auskunft bestätigen die Strecke. Die geprüften regionalen Seiten und Fahrpläne lieferten kein zugeordnetes Farbpaar. Weiss mit Schwarz bleibt der Rückfallwert."
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "72",
@@ -2996,7 +1599,7 @@
       "new_this_run": false,
       "operator_name": "Rhätische Bahn",
       "status_by_route": {
-        "91-19-j27-1": "missing"
+        "91-19-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EXT"
@@ -3018,13 +1621,25 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 76,
+      "rank": 31,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-02-21"
-      }
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 19 2618 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -3059,14 +1674,76 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 77,
+      "rank": 32,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-public-replacement-batch.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json",
       "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2026-12-25"
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2026-12-25"
+        },
+        "holiday_observation": {
+          "date": "2026-12-26",
+          "courses": [
+            "2141",
+            "2150"
+          ],
+          "check": "Die geplante Anschlusssituation und Fahrgastdarstellung bei den konkreten Festtagsabfahrten prüfen."
+        }
       },
-      "documented_obstacle": "Der Kurs ist als EXT 38 bestätigt. Das angeforderte spezifische Piktogramm ext-38 hat in der Auskunft 0 Pixel Breite. Die RhB-Aushänge zeigen die Nummer 38 auf der Strecke, doch der geprüfte Zusatzkurs ist dort nicht eindeutig zuordenbar. Die bisherige Schätzung bleibt bestehen."
+      "documented_obstacle": "Die RhB und der amtliche Versionsvergleich belegen die kurzfristige Überbrückung gekürzter Kurse 613 zwischen Samedan und St. Moritz. Die Festtagsfahrten erhalten vom 25. Dezember bis einschliesslich 3. Januar die vereinbarte neutrale Darstellung. Für den Skimarathon am 14. März ist die eigene Farbenplakette weiterhin offen.",
+      "temporary_neutral_replacement": {
+        "type": "short_term_replacement",
+        "source": {
+          "url": "https://www.gemeinde-stmoritz.ch/fileadmin/user_upload/dokumente/pdf/news/20261221_MM_Berninalinie_Massnahmen_Kundenlenkung.pdf",
+          "sha256": "2940c62029a249bc247e75610968cc6c5f6b2c1cb95b2bbfc26ce3a84820b526",
+          "pages": 2
+        },
+        "operator": "72",
+        "line": "38",
+        "route": "91-38-C-j27-1",
+        "mode": "117",
+        "from": "2026-12-25",
+        "through": "2027-01-03",
+        "affected_section": [
+          "Samedan",
+          "St. Moritz"
+        ],
+        "replaced_route": "92-613-A-j27-1",
+        "replaced_operator": "865",
+        "replaced_line": "613",
+        "train_course_numbers": [
+          "2141",
+          "2145",
+          "2149",
+          "2150",
+          "2153",
+          "2154",
+          "2157",
+          "2158",
+          "2161",
+          "2162",
+          "2166"
+        ],
+        "planned_train_runs": 110,
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "prior_display_colors": [
+          "#EB0000",
+          "#FFFFFF"
+        ],
+        "audit": "docs/line-color-audits/2026-12-26-rhb-holiday-replacement-validity-and-color.json"
+      },
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-hrdf-christmas-release-and-open-route-color-check.json"
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -3078,7 +1755,7 @@
       "new_this_run": false,
       "operator_name": "Rhätische Bahn",
       "status_by_route": {
-        "91-4-B-j27-1": "missing"
+        "91-4-B-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EXT"
@@ -3100,13 +1777,25 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 78,
+      "rank": 33,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-02-21"
-      }
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 4 2907 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "104",
@@ -3118,7 +1807,7 @@
       "new_this_run": true,
       "operator_name": "Brienz Rothorn Bahn AG",
       "status_by_route": {
-        "93-T7-j27-1": "missing"
+        "93-T7-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "CC"
@@ -3133,58 +1822,17 @@
         }
       },
       "priority_score": 0,
-      "rank": 79,
+      "rank": 34,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-04-17"
-      }
-    },
-    {
-      "operator": "11",
-      "mode": "117",
-      "line": "EXT",
-      "open_routes": [
-        "91-1S-Y-j27-1",
-        "91-5G-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Bundesbahnen SBB",
-      "status_by_route": {
-        "91-1S-Y-j27-1": "estimated",
-        "91-5G-Y-j27-1": "estimated"
       },
-      "gtfs_offering_types": [
-        "EXT"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-1S-Y-j27-1": {
-          "first": "20270618",
-          "last": "20270618",
-          "active_days": 1
-        },
-        "91-5G-Y-j27-1": {
-          "first": "20270510",
-          "last": "20270705",
-          "active_days": 19
-        }
-      },
-      "priority_score": 0,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "earlier_color_sources": [
-        "https://digital.sbb.ch/de/foundation/assets/fpl/"
-      ],
-      "rank": 80,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-continuity-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-01-14"
-      },
-      "documented_obstacle": "Nur eine von drei heutigen Haltefolgen ist vollständig im Vorjahr belegt. Der gemeinsame Routenstamm genügt für die zusätzlichen Fahrten nicht."
+      "documented_obstacle": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt CC T7 71 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "160",
@@ -3196,7 +1844,7 @@
       "new_this_run": false,
       "operator_name": "Dampfbahn Furka-Bergstrecke",
       "status_by_route": {
-        "93-T1-j27-1": "default"
+        "93-T1-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "CC"
@@ -3211,46 +1859,20 @@
         }
       },
       "priority_score": 0,
-      "rank": 81,
+      "rank": 35,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_passenger_symbol_or_untested_course_and_variant",
         "not_before": "2027-05-27"
-      }
-    },
-    {
-      "operator": "222",
-      "mode": "700",
-      "line": "349",
-      "open_routes": [
-        "92-349-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Sportbahnen Melchsee-Frutt (lsm)",
-      "status_by_route": {
-        "92-349-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-349-j27-1": {
-          "first": "20270612",
-          "last": "20271017",
-          "active_days": 128
-        }
-      },
-      "priority_score": 0,
-      "rank": 82,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-22"
-      }
+      "documented_obstacle": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Die Furka-Dampfbahn führt den exakten Korridor Realp–Furka–Gletsch–Oberwald im Originalfahrplan 2027 schwarz auf weiss. Die Farbe der Datumszeile ist ein eigener Gestaltungsbestandteil; ein nummeriertes T1-Zeichen steht dort nicht.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ]
     },
     {
       "operator": "3042",
@@ -3262,7 +1884,7 @@
       "new_this_run": false,
       "operator_name": "Sesselbahn Fatschel - Triemel",
       "status_by_route": {
-        "92-43-j27-1": "default"
+        "92-43-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -3277,148 +1899,20 @@
         }
       },
       "priority_score": 0,
-      "rank": 83,
+      "rank": 36,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "603",
-      "mode": "700",
-      "line": "233",
-      "open_routes": [
-        "92-233-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Bergbahnen Adelboden AG",
-      "status_by_route": {
-        "92-233-B-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "B"
+      "documented_obstacle": "Der Betreiber verlinkt die schwarz-weisse Shuttlebus-Grafik unmittelbar beim Fahrplan desselben Winterangebots. Die Schrift «SHUTTLE» und die weisse Fläche dahinter sind klar erkennbar. Das bestimmt die Schätzung für die App genauer als die blauen Tabellenköpfe, die Verkehrstage unterscheiden. Die eigentliche öffentliche Nummer 43 fehlt in der Grafik und bleibt als eigene Plakette offen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-233-B-j27-1": {
-          "first": "20270612",
-          "last": "20271024",
-          "active_days": 135
-        }
-      },
-      "priority_score": 0,
-      "rank": 84,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-05-22"
-      }
-    },
-    {
-      "operator": "7094",
-      "mode": "700",
-      "line": "226",
-      "open_routes": [
-        "92-226-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Luzein",
-      "status_by_route": {
-        "92-226-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-226-j27-1": {
-          "first": "20270703",
-          "last": "20271024",
-          "active_days": 64
-        }
-      },
-      "priority_score": 0,
-      "rank": 85,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-12"
-      }
-    },
-    {
-      "operator": "7094",
-      "mode": "700",
-      "line": "227",
-      "open_routes": [
-        "92-227-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Luzein",
-      "status_by_route": {
-        "92-227-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-227-j27-1": {
-          "first": "20270703",
-          "last": "20271024",
-          "active_days": 64
-        }
-      },
-      "priority_score": 0,
-      "rank": 86,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-12"
-      }
-    },
-    {
-      "operator": "7094",
-      "mode": "700",
-      "line": "228",
-      "open_routes": [
-        "92-228-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Gemeinde Luzein",
-      "status_by_route": {
-        "92-228-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "92-228-j27-1": {
-          "first": "20270703",
-          "last": "20271024",
-          "active_days": 64
-        }
-      },
-      "priority_score": 0,
-      "rank": 87,
-      "wave": "first",
-      "documented_obstacle": "Schätzung im vorgezogenen Durchgang präzisiert. Ein aktueller Beleg für das genaue Linienzeichen ist noch offen.",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-06-12"
-      }
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Die zeitgleichen Abfragen um 08.30 Uhr unterscheiden die Kurse 4303 ab Molinis und 4301 ab Peist eindeutig. Ein eigener Farbwert fehlt in beiden öffentlichen Auskünften. Schwarz auf Weiss aus der offiziellen SHUTTLE-Grafik bleibt geschätzt.",
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "792",
@@ -3430,7 +1924,7 @@
       "new_this_run": false,
       "operator_name": "Transports Publics Neuchâtelois SA (tc)",
       "status_by_route": {
-        "92-16-H-j27-1": "default"
+        "92-16-H-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -3445,47 +1939,22 @@
         }
       },
       "priority_score": 0,
-      "rank": 88,
+      "rank": 37,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-transn-line16-dated-original-signs.json",
       "next_review": {
-        "reason": "need_operator_specific_color_source",
+        "reason": "need_dedicated_line_16_passenger_plaque_or_palette",
         "not_before": "2026-12-30"
       },
-      "documented_obstacle": "Die SBB-Web-Fahrplanauskunft zeigt den Silvesterbus als B 16 mit der allgemeinen Busnummerndarstellung. Die transN-Linienübersicht für die regulären Nachtverbindungen führt diese Nummer nicht. Der ähnlich verlaufende NoctamRUN 450 hat andere Kursnummern und Fahrzeiten. Für die Linie 16 bleibt der neutrale Rückfallwert bestehen."
-    },
-    {
-      "operator": "83",
-      "mode": "106",
-      "line": "T4",
-      "open_routes": [
-        "91-T4-j27-1"
+      "documented_obstacle": "Die Betreiber-Webauskunft zeigt bei allen vier Silvesterkursen die grüne Plakette mit weisser Nummer. Die Start- und Zielhalte sowie die Zeiten aller vier Kurse bestätigen dieselbe GTFS-Routenkennung. Grün und Weiss stammen aus der gemeinsamen CSS-Grundfarbe, während etwa 107 eine eigene Regel aufweist. Die App-Schätzung ist auf das tatsächlich angezeigte Farbpaar gestützt. Ein separates Linienzeichen oder eine speziell für 16 deklarierte Farbe bleibt offen.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-27-transn-new-year-16-and-regular-noctamrun-450.json"
       ],
-      "new_this_run": false,
-      "operator_name": "VerticAlp SA",
-      "status_by_route": {
-        "91-T4-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "R"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-T4-j27-1": {
-          "first": "20270529",
-          "last": "20271024",
-          "active_days": 149
-        }
-      },
-      "priority_score": 0,
-      "rank": 89,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-05-08"
-      }
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Der aktuelle Sektorplan enthält «Matile 16» als Halt und «Morgarten» als Haltenamen. Auch der Les-Forges-Plan führt Morgarten als Haltenamen. Diese Elemente liefern keine Farbplakette für die Silvesterlinie 16.",
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "908",
@@ -3497,7 +1966,7 @@
       "new_this_run": false,
       "operator_name": "Dampfbahn-Verein Zürcher Oberland",
       "status_by_route": {
-        "92-93-Y-j27-1": "default"
+        "92-93-Y-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -3512,89 +1981,16 @@
         }
       },
       "priority_score": 0,
-      "rank": 90,
+      "rank": 38,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-04-11"
-      }
-    },
-    {
-      "operator": "48",
-      "mode": "117",
-      "line": "EXT2",
-      "open_routes": [
-        "91-EXT-2-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Matterhorn Gotthard Bahn (fo)",
-      "status_by_route": {
-        "91-EXT-2-j27-1": "default"
       },
-      "gtfs_offering_types": [
-        "EXT"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-EXT-2-j27-1": {
-          "first": "20261218",
-          "last": "20270307",
-          "active_days": 36
-        }
-      },
-      "priority_score": -1,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "official_timetable_fields": [
-        "142",
-        "144"
-      ],
-      "rank": 91,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "48",
-      "mode": "117",
-      "line": "EXT3",
-      "open_routes": [
-        "91-EXT-3-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Matterhorn Gotthard Bahn (fo)",
-      "status_by_route": {
-        "91-EXT-3-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EXT"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-EXT-3-j27-1": {
-          "first": "20261218",
-          "last": "20270307",
-          "active_days": 36
-        }
-      },
-      "priority_score": -1,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "official_timetable_fields": [
-        "142",
-        "144"
-      ],
-      "rank": 92,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2026-12-30"
-      }
+      "documented_obstacle": "Das amtliche Feld 70.877 und das aktuelle Angebot des DVZO belegen den Oldtimerbus Bauma–Hulftegg. Auf der älteren Fahrgastbroschüre findet sich für den Oldtimerbus ein eigener roter Hinweis mit weisser Schrift. Er ist von der gelben Fahrzeuglackierung und vom blauen Titel für das Gesamtangebot getrennt. Für die Saison 2027 bleibt das historische Farbpaar eine Schätzung. Im ZVV sind die beiden genauen Kurse als B 1 und B 2 dargestellt. Diese Nummern wechseln mit dem Kurs.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "72",
@@ -3606,7 +2002,7 @@
       "new_this_run": false,
       "operator_name": "Rhätische Bahn",
       "status_by_route": {
-        "91-15-F-j27-1": "missing"
+        "91-15-F-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EXT"
@@ -3625,13 +2021,25 @@
       "existing_map_candidates": [
         "https://invia.ch/uploads/files/low_winterfahrplan_engadin_mobil_2026_27.pdf"
       ],
-      "rank": 93,
+      "rank": 39,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-municipal-timetables-and-reservation-evidence.json",
       "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-02-21"
-      }
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "documented_obstacle": "Der amtlich bestätigte Zusatzkurs 2981 ist in der SBB-Auskunft als EXT 15 bezeichnet. Die Grafik ist auch in den Fahrtdetails 0 Pixel breit. Der originale Marathonfahrplan 2027 ist weiterhin die priorisierte Quelle für diese konkrete Plakette.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 15 2981 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -3643,7 +2051,7 @@
       "new_this_run": false,
       "operator_name": "Rhätische Bahn",
       "status_by_route": {
-        "91-2-D-j27-1": "missing"
+        "91-2-D-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EXT"
@@ -3662,13 +2070,25 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 94,
+      "rank": 40,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-02-21"
-      }
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
+        }
+      },
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die SBB bestätigt EXT 2 2101 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -3680,7 +2100,7 @@
       "new_this_run": false,
       "operator_name": "Rhätische Bahn",
       "status_by_route": {
-        "91-3-V-j27-1": "default"
+        "91-3-V-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "EXT"
@@ -3699,66 +2119,25 @@
       "official_timetable_fields": [
         "90.731"
       ],
-      "rank": 95,
+      "rank": 41,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
       "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-02-21"
-      }
-    },
-    {
-      "operator": "72",
-      "mode": "117",
-      "line": "EXT",
-      "open_routes": [
-        "91-46-Y-j27-1",
-        "91-5C-Y-j27-1",
-        "91-8R-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhätische Bahn",
-      "status_by_route": {
-        "91-46-Y-j27-1": "estimated",
-        "91-5C-Y-j27-1": "estimated",
-        "91-8R-Y-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EXT"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-46-Y-j27-1": {
-          "first": "20270314",
-          "last": "20270314",
-          "active_days": 1
-        },
-        "91-5C-Y-j27-1": {
-          "first": "20261216",
-          "last": "20270301",
-          "active_days": 20
-        },
-        "91-8R-Y-j27-1": {
-          "first": "20261218",
-          "last": "20261220",
-          "active_days": 3
+        "reason": "Der Veranstalter kündigt den Sonderfahrplan auf Anfang 2027 an.",
+        "not_before": "2027-01-04",
+        "source_url": "https://engadin-skimarathon.ch/service/anreise",
+        "previous": {
+          "reason": "need_passenger_symbol_or_untested_course_and_variant",
+          "not_before": "2027-02-21"
         }
       },
-      "priority_score": -1,
-      "source_bundle": "Graubünden und Engadin",
-      "official_timetable_fields": [
-        "90.731",
-        "940",
-        "950"
+      "documented_obstacle": "Für die verbleibenden Varianten gelten die einzeln protokollierten Quellen und Prüfergebnisse.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
+      "latest_supplemental_findings": "Die Seite wurde erreicht. Innerhalb des Prüfintervalls wurde kein auswertbarer Ergebnisdatensatz empfangen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
       ],
-      "rank": 96,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2026-12-30"
-      }
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "773",
@@ -3770,7 +2149,7 @@
       "new_this_run": false,
       "operator_name": "Verkehrsbetriebe Glattal",
       "status_by_route": {
-        "92-E-C-j27-1": "default"
+        "92-E-C-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -3786,269 +2165,25 @@
       },
       "priority_score": -1,
       "source_bundle": "Regionale Nachweise und Rigi",
-      "documented_obstacle": "Die öffentliche ZVV-Haltestellentafel am Bahnhof Effretikon listet die offene E-Variante nicht. Für Oberkempttal hat der Dienst einen Serverfehler geliefert. Die separat veröffentlichte VBG-E-Plakette gehört nach den Richtungen zum Zürcher ETH-Shuttle.",
-      "rank": 97,
+      "documented_obstacle": "Der archivierte VBG-Fahrgastfahrplan zeigt die eingerahmte «Ruftaxi»-Plakette mit weisser Füllung und schwarzgrauer Schrift. Alle 30 Haltestellen- und Zeitenpaare stimmen für beide Richtungen mit der im Fahrplanjahr 2027 als E geführten Verbindung überein. Die Reservierungsangabe nennt Effi-Taxi. Der städtische Einstellungsbeschluss bleibt ohne datierten Nachweis der effektiven Wiederaufnahme bestehen. Der gleiche Gegenwartswortlaut auf der Seite des Grundeigentümers ist schon 2019 und 2025 archiviert. Weiss mit #231F20 bleibt deshalb eine aus der Originalplakette abgeleitete Schätzung. Die ZVV-Websuche bot Oberkempttal nicht als exakten Haltestellentreffer an.",
+      "rank": 42,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-effretikon-vbg-archived-badge-and-scheduled-continuity.json",
       "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A02-T-j27-1",
-        "92-A02-V-j27-1",
-        "92-EV1-O-j27-1"
+        "reason": "resolve_scheduled_renewal_after_confirmed_interruption",
+        "not_before": "2026-12-28"
+      },
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-vbg-e-zvv-registered-station-cross-check.json",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
       ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-A02-T-j27-1": "estimated",
-        "92-A02-V-j27-1": "estimated",
-        "92-EV1-O-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "B",
-        "EV"
+      "latest_supplemental_findings": "Die ZVV-Fahrplanauskunft beantwortet beide Anfragen mit SVC_LOC für den eingetragenen Fahrweg Oberkempttal. Für diese Fahrten bleibt die ZVV-Linienplakette derzeit unbelegt. Die SBB-Einträge sind Soll-Daten. Aus beiden Quellen zusammen lässt sich die effektive Durchführung weder bestätigen noch widerlegen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-hrdf-christmas-release-and-open-route-color-check.json"
       ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A02-T-j27-1": {
-          "first": "20270620",
-          "last": "20270620",
-          "active_days": 1
-        },
-        "92-A02-V-j27-1": {
-          "first": "20270123",
-          "last": "20270425",
-          "active_days": 6
-        },
-        "92-EV1-O-j27-1": {
-          "first": "20270228",
-          "last": "20270302",
-          "active_days": 3
-        }
-      },
-      "priority_score": -3,
-      "earlier_color_sources": [
-        "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
-      ],
-      "rank": 98,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-continuity-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-01-02"
-      },
-      "documented_obstacle": "Im selben Fahrplanjahr sind Betreiber, Haltefolge, Bezeichnung und Kurs 2395 identisch. Der bereits belegte Kurs ist als EV geführt, die weitere Variante als B. Die Verwendung der EV1-Plakette bleibt als Schätzung vermerkt."
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-A03-4-j27-1",
-        "92-EV2-J-j27-1",
-        "92-EV2-S-j27-1",
-        "92-EV2-W-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-A03-4-j27-1": "estimated",
-        "92-EV2-J-j27-1": "estimated",
-        "92-EV2-S-j27-1": "estimated",
-        "92-EV2-W-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B",
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A03-4-j27-1": {
-          "first": "20270325",
-          "last": "20270417",
-          "active_days": 10
-        },
-        "92-EV2-J-j27-1": {
-          "first": "20270416",
-          "last": "20270527",
-          "active_days": 8
-        },
-        "92-EV2-S-j27-1": {
-          "first": "20270404",
-          "last": "20270509",
-          "active_days": 22
-        },
-        "92-EV2-W-j27-1": {
-          "first": "20270416",
-          "last": "20270416",
-          "active_days": 1
-        }
-      },
-      "priority_score": -3,
-      "earlier_color_sources": [
-        "https://github.com/sbb-design-systems/sbb-icons/tree/9320df067c14dec710a082149705c173b569dce6/icons"
-      ],
-      "rank": 99,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-continuity-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-01-30"
-      },
-      "documented_obstacle": "Die beiden Richtungen sind Teilstrecken des Vorjahres. Kurskennungen und Geltungsfenster unterscheiden sich. Die frühere orange Schätzung bleibt bestehen, bis ein aktuelles Zeichen auf dieser Zürcher Variante belegt ist."
-    },
-    {
-      "operator": "11",
-      "mode": "117",
-      "line": "AG",
-      "open_routes": [
-        "91-1O-Y-j27-1",
-        "91-1P-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Bundesbahnen SBB",
-      "status_by_route": {
-        "91-1O-Y-j27-1": "default",
-        "91-1P-Y-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "AG"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-1O-Y-j27-1": {
-          "first": "20270209",
-          "last": "20270209",
-          "active_days": 1
-        },
-        "91-1P-Y-j27-1": {
-          "first": "20270209",
-          "last": "20270209",
-          "active_days": 1
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "BLS, SBB und Matterhorn Gotthard Bahn",
-      "rank": 100,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-01-19"
-      }
-    },
-    {
-      "operator": "65",
-      "mode": "117",
-      "line": "EXT",
-      "open_routes": [
-        "91-3I-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "THURBO",
-      "status_by_route": {
-        "91-3I-Y-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EXT"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-3I-Y-j27-1": {
-          "first": "20270524",
-          "last": "20270531",
-          "active_days": 2
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 101,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-05-03"
-      }
-    },
-    {
-      "operator": "7257",
-      "mode": "700",
-      "line": "EV1",
-      "open_routes": [
-        "92-A0C-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
-      "status_by_route": {
-        "92-A0C-B-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A0C-B-j27-1": {
-          "first": "20270503",
-          "last": "20271128",
-          "active_days": 98
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 102,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-04-12"
-      }
-    },
-    {
-      "operator": "7257",
-      "mode": "700",
-      "line": "EV2",
-      "open_routes": [
-        "92-A0C-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
-      "status_by_route": {
-        "92-A0C-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A0C-C-j27-1": {
-          "first": "20270503",
-          "last": "20271128",
-          "active_days": 98
-        }
-      },
-      "priority_score": -4,
-      "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 103,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-25-public-replacement-batch.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2027-04-12"
-      },
-      "documented_obstacle": "Die Web-Fahrplanauskunft zeigt die geplanten TMR-Kurse als B EV2 mit transparenter Standardnummer in Dunkelgrau. Für die eigene EV2-Plakette des Betreibers liegt weiterhin kein Farbbeleg vor."
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "7257",
@@ -4060,7 +2195,7 @@
       "new_this_run": false,
       "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
       "status_by_route": {
-        "92-EV3-V-j27-1": "default"
+        "92-EV3-V-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -4076,13 +2211,24 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 104,
+      "rank": 43,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
-      }
+      },
+      "documented_obstacle": "Die orange EV-Plakette am Perron Martigny belegt die generische Kennzeichnung für Ersatzverkehr. Die konkrete EV3 bedient Le Trétien–Les Marécottes und hält gemäss 2027er Kursprofil nicht in Martigny. Ihre eigene Linienplakette bleibt offen.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der ältere Kantonsnetzplan zeigt zwischen Le Trétien und Les Marécottes das schwarze reguläre Bahntrassee. Die Plakette der erst für 2027 geplanten Ersatzbuslinie EV3 ist dort nicht ausgewiesen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ],
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
+      ],
+      "latest_bundled_review_group": "TMR Mont-Blanc Express, Bauphase Herbst 2027"
     },
     {
       "operator": "7257",
@@ -4094,7 +2240,7 @@
       "new_this_run": false,
       "operator_name": "Transports de Martigny et Régions Ersatzverkehr",
       "status_by_route": {
-        "92-A0C-D-j27-1": "default"
+        "92-A0C-D-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -4110,318 +2256,24 @@
       },
       "priority_score": -4,
       "source_bundle": "Walliser Busse und RegionAlps",
-      "rank": 105,
+      "rank": 44,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-sbb-bahnhofplaene-and-ec3-passenger-display.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-09-13"
-      }
-    },
-    {
-      "operator": "807",
-      "mode": "700",
-      "line": "E",
-      "open_routes": [
-        "92-E-K-j27-1"
+      },
+      "documented_obstacle": "Der offizielle Bahnhofsaushang Martigny zeigt am betreffenden Bahnhof ein generisches orangefarbenes EV-Zeichen neben den gesonderten Zeichen 311 und N. Das stützt das bisherige Orange mit schwarzer Schrift. Die Linie EV4 ist im Jahresfahrplan erst für Oktober 2027 erfasst. Der Aushang nennt diese Nummer und den Zeitraum nicht.",
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-tmr-original-replacement-posters-ev1-ev2.json",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
+      "latest_supplemental_findings": "Der ältere Kantonsnetzplan zeigt zwischen Finhaut und Martigny das schwarze reguläre Bahntrassee. Ein konkretes Zeichen für den separat geplanten Ersatzbus EV4 bleibt offen.",
+      "other_supplemental_evidence": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
       ],
-      "new_this_run": false,
-      "operator_name": "Automobildienst SZU",
-      "status_by_route": {
-        "92-E-K-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "B"
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": true,
-      "service_days": {
-        "92-E-K-j27-1": {
-          "first": "20261214",
-          "last": "20271210",
-          "active_days": 192
-        }
-      },
-      "priority_score": -4,
-      "rank": 106,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-24-public-timetable-review.json",
-      "next_review": {
-        "reason": "need_operator_specific_color_source",
-        "not_before": "2026-12-30"
-      },
-      "documented_obstacle": "Die offiziellen ZVV-Haltestellentafeln zeigen an den drei passenden SZU-Halten reguläre und Nachtbuslinien. Die Sonderfahrten mit der Kennung E fehlen in den geprüften Haltestellentafeln. Der fallbezogene Farbstatus bleibt offen."
-    },
-    {
-      "operator": "72",
-      "mode": "109",
-      "line": "S89",
-      "open_routes": [
-        "91-89-A-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "Rhätische Bahn",
-      "status_by_route": {
-        "91-89-A-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "S"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-89-A-j27-1": {
-          "first": "20261217",
-          "last": "20261217",
-          "active_days": 1
-        }
-      },
-      "priority_score": -5,
-      "source_bundle": "Graubünden und Engadin",
-      "rank": 107,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "ended_check_archived_public_display"
-      }
-    },
-    {
-      "operator": "82",
-      "mode": "103",
-      "line": "IR34",
-      "open_routes": [
-        "91-34-C-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Schweizerische Südostbahn (sob)",
-      "status_by_route": {
-        "91-34-C-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "IR"
-      ],
-      "classification": "übriger Linienbestand",
-      "separate_special_review": false,
-      "service_days": {
-        "91-34-C-j27-1": {
-          "first": "20261213",
-          "last": "20261213",
-          "active_days": 1
-        }
-      },
-      "priority_score": -5,
-      "source_bundle": "Ostschweizer Bahnlinien",
-      "rank": 108,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "ended_check_archived_public_display"
-      }
-    },
-    {
-      "operator": "232",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-H-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Rhäzüns-Feldis/Veulden",
-      "status_by_route": {
-        "92-EV-H-j27-1": "missing"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-H-j27-1": {
-          "first": "20270405",
-          "last": "20271112",
-          "active_days": 20
-        }
-      },
-      "priority_score": -7,
-      "rank": 109,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-03-15"
-      }
-    },
-    {
-      "operator": "53",
-      "mode": "117",
-      "line": "EXT",
-      "open_routes": [
-        "91-3C-Y-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Transports publics fribourgeois",
-      "status_by_route": {
-        "91-3C-Y-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EXT"
-      ],
-      "classification": "GTFS-Extraverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "91-3C-Y-j27-1": {
-          "first": "20270610",
-          "last": "20270612",
-          "active_days": 3
-        }
-      },
-      "priority_score": -7,
-      "rank": 110,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_passenger_symbol_or_untested_course_and_variant",
-        "not_before": "2027-05-20"
-      }
-    },
-    {
-      "operator": "7000",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-EV-N-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Interimsfahrplan / Horaire interimaire / Orario ad interim",
-      "status_by_route": {
-        "92-EV-N-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV-N-j27-1": {
-          "first": "20270228",
-          "last": "20270302",
-          "active_days": 3
-        }
-      },
-      "priority_score": -7,
-      "rank": 111,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-02-07"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV3",
-      "open_routes": [
-        "92-A0A-X-j27-1"
-      ],
-      "new_this_run": true,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-A0A-X-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A0A-X-j27-1": {
-          "first": "20270423",
-          "last": "20270508",
-          "active_days": 6
-        }
-      },
-      "priority_score": -7,
-      "rank": 112,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-04-02"
-      }
-    },
-    {
-      "operator": "7231",
-      "mode": "700",
-      "line": "EV9",
-      "open_routes": [
-        "92-EV9-A-j27-1",
-        "92-EV9-B-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "SBB Infrastruktur AG Ersatzverkehr",
-      "status_by_route": {
-        "92-EV9-A-j27-1": "estimated",
-        "92-EV9-B-j27-1": "estimated"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-EV9-A-j27-1": {
-          "first": "20261219",
-          "last": "20261219",
-          "active_days": 1
-        },
-        "92-EV9-B-j27-1": {
-          "first": "20270201",
-          "last": "20271031",
-          "active_days": 88
-        }
-      },
-      "priority_score": -7,
-      "rank": 113,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2026-12-30"
-      }
-    },
-    {
-      "operator": "7274",
-      "mode": "700",
-      "line": "EV",
-      "open_routes": [
-        "92-A09-O-j27-1"
-      ],
-      "new_this_run": false,
-      "operator_name": "Lugano-Ponte Tresa Ersatzverkehr",
-      "status_by_route": {
-        "92-A09-O-j27-1": "default"
-      },
-      "gtfs_offering_types": [
-        "EV"
-      ],
-      "classification": "GTFS-Ersatzverkehr",
-      "separate_special_review": true,
-      "service_days": {
-        "92-A09-O-j27-1": {
-          "first": "20270802",
-          "last": "20270821",
-          "active_days": 20
-        }
-      },
-      "priority_score": -7,
-      "rank": 114,
-      "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
-      "next_review": {
-        "reason": "need_current_section_specific_line_badge_or_operation_message",
-        "not_before": "2027-07-12"
-      }
+      "latest_bundled_review_group": "TMR Mont-Blanc Express, Bauphase Herbst 2027"
     },
     {
       "operator": "841",
@@ -4434,8 +2286,8 @@
       "new_this_run": false,
       "operator_name": "Auto AG Schwyz",
       "status_by_route": {
-        "92-E-G-j27-1": "missing",
-        "92-E-H-j27-1": "missing"
+        "92-E-G-j27-1": "estimated",
+        "92-E-H-j27-1": "estimated"
       },
       "gtfs_offering_types": [
         "B"
@@ -4455,13 +2307,28 @@
         }
       },
       "priority_score": -7,
-      "rank": 115,
+      "rank": 45,
       "wave": "first",
-      "latest_evidence": "docs/line-color-audits/2026-12-23-manual-review.json",
+      "latest_evidence": "docs/line-color-audits/2026-12-26-museum-trains-and-greppen-fasnacht-ferry-checks.json",
       "next_review": {
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-01-14"
-      }
+      },
+      "documented_obstacle": "Für den AAGS-Kurs E 900 Greppen–Vitznau–Weggis ist im Fahrplan ein Übergang von zehn Minuten auf das Fasnachtsschiff nach Luzern belegt. Für den anderen AAGS-Korridor Brunnen–Steinen liegen separate Fahrtdaten vor. Die blau-weisse Schätzung aus den Vergleichslinien bleibt bis zur eigenen Darstellung beider Sonderfahrten bestehen.",
+      "documented_obstacles_by_route": {
+        "92-E-G-j27-1": "Brunnen über Ibach und Schwyz nach Steinen. Teile der Strecke stimmen mit der blau-weissen Linie 508 überein.",
+        "92-E-H-j27-1": "Greppen über Vitznau nach Weggis. Teile der Strecke stimmen mit der blau-weissen Linie 502 überein."
+      },
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Der Luzerner Kanton zeigt mit dem allgemeinen blauen Busstrich die regulären Linien 502, 508 und N33. Für die zwei AAGS-Fasnachtsstrecken liefert der Layer keine eigene Linie E.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ],
+      "latest_bundled_review_group": "Fasnachtsfahrten der Auto AG Schwyz"
     }
-  ]
+  ],
+  "archived_variant_count": 4,
+  "archived_case_count": 3,
+  "latest_manual_source_checkpoint": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+  "latest_bundled_source_review": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json"
 }

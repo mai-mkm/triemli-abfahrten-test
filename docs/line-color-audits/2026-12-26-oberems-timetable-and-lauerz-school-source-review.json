@@ -1,0 +1,311 @@
+{
+  "checked_at": "2026-12-26T08:44:10+01:00",
+  "review_baseline": "ffb733597d46254989275886c11ab0a3160dfba7",
+  "manual_run_status": "in_progress",
+  "elapsed_seconds_including_waits": 36672,
+  "scope": "Eigenen Bustitel aus der amtlichen Oberemser Betreiberpublikation mit älterem Aushang und nationalem Fahrplan verglichen. Lokale Schulunterlagen für Linie 41 und die publizierte RhB-Abfahrtstafel als Zusatzquelle gelesen.",
+  "summary": {
+    "new_confirmed_color_cases": 0,
+    "new_documented_estimates": 1,
+    "weekly_confirmed": 298,
+    "open_cases": 46,
+    "open_variants": 47,
+    "open_variants_by_status": {
+      "estimated": 39,
+      "default": 8
+    }
+  },
+  "previous_case_evidence": {
+    "92-41-E-j27-1": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+    "92-224-6-j27-1": "docs/line-color-audits/2026-12-26-gantrisch-numbered-network-badge.json"
+  },
+  "route_changes": {
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "before": {
+        "line": "2246",
+        "status": "default"
+      },
+      "after": {
+        "line": "2246",
+        "status": "estimated",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ]
+      },
+      "before_evidence": null,
+      "before_estimate": null,
+      "after_evidence": {
+        "type": "official_named_route_timetable_heading_color_estimate",
+        "url": "https://www.oberems.ch/images/pdf/Fahrplan_BUS_LTUO_2027.pdf",
+        "document_sha256": "27db17f9725e0156e3d092895c92a6f01a41aa35611cd9ce430dfa4c639a1210",
+        "operator": "7067",
+        "current_timetable_operator": "ALPLIFT AG LTUO Oberems",
+        "mode": "700",
+        "line": "2246",
+        "route_id": "92-224-6-j27-1",
+        "placement": {
+          "page": 1,
+          "text": "BUS TURTMANNTAL Oberems-Gruben",
+          "bbox_points": [
+            148.1783,
+            40.1905,
+            447.0939,
+            56.3481
+          ],
+          "rendered_3x_exact_pixels": {
+            "#FFFFFF": 30147,
+            "#000000": 10260
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "route": "92-224-6-j27-1",
+            "agency": "7067",
+            "label": "2246",
+            "mode": "700",
+            "station": "Oberems, Seilbahn",
+            "station_id": "Parentch:1:sloid:87454",
+            "departure": "2027-06-12T08:10:00+02:00",
+            "trip": ".ojp-92-224-6.1.TA.4.j27",
+            "course": "1001",
+            "direction": "0",
+            "destination": "Gruben VS",
+            "stops": [
+              "Oberems, Seilbahn",
+              "Gruben VS"
+            ],
+            "station_didok": "8587454",
+            "destination_didok": "8587456",
+            "sbb_url": "https://www.sbb.ch/de?stops=Oberems%2C+Seilbahn_I8587454~Gruben+VS_I8587456&day=2027-06-12&time=08_07&moment=dep"
+          },
+          {
+            "route": "92-224-6-j27-1",
+            "agency": "7067",
+            "label": "2246",
+            "mode": "700",
+            "station": "Gruben VS",
+            "station_id": "Parentch:1:sloid:87456",
+            "departure": "2027-06-12T08:35:00+02:00",
+            "trip": ".ojp-92-224-6.1.TA.6.j27",
+            "course": "1002",
+            "direction": "1",
+            "destination": "Oberems, Seilbahn",
+            "stops": [
+              "Gruben VS",
+              "Oberems, Seilbahn"
+            ],
+            "station_didok": "8587456",
+            "destination_didok": "8587454",
+            "sbb_url": "https://www.sbb.ch/de?stops=Gruben+VS_I8587456~Oberems%2C+Seilbahn_I8587454&day=2027-06-12&time=08_32&moment=dep"
+          }
+        ],
+        "controls": {
+          "oberems-2025": {
+            "url": "https://www.oev-info.ch/sites/default/files/fap/2025/pdf/2246.pdf",
+            "sha256": "6b19da635d9151758ca86cac137483e03c7c3ed6d21c667fdbec1046391539e3",
+            "first_page": [
+              {
+                "text": "FAHRPLANJAHR 2025",
+                "color": "#231F20",
+                "bounds": [
+                  486.1,
+                  13.08,
+                  552.72,
+                  22.18
+                ]
+              },
+              {
+                "text": "2246",
+                "color": "#231F20",
+                "bounds": [
+                  42.52,
+                  41.06,
+                  64.12,
+                  54.06
+                ]
+              },
+              {
+                "text": " Oberems - Gruben VS (Busbetrieb Turtmanntal) ",
+                "color": "#231F20",
+                "bounds": [
+                  64.12,
+                  41.06,
+                  275.14,
+                  54.06
+                ]
+              },
+              {
+                "text": "Oberems, Seilbahn",
+                "color": "#231F20",
+                "bounds": [
+                  42.52,
+                  95.57,
+                  99.1,
+                  104.67
+                ]
+              },
+              {
+                "text": "Gruben VS",
+                "color": "#231F20",
+                "bounds": [
+                  42.52,
+                  105.8,
+                  74.14,
+                  114.9
+                ]
+              }
+            ]
+          },
+          "oberems-2027-field": {
+            "url": "https://widgets.oev-info.ch/publikation/jahresfpl/2246.pdf",
+            "sha256": "ec72254497c7e6eec42c648fe62a63f50bc07e5f0a50fdad3aa86c2750229af8",
+            "first_page": [
+              {
+                "text": "FAHRPLANJAHR 2027",
+                "color": "#231F20",
+                "bounds": [
+                  486.1,
+                  13.08,
+                  552.72,
+                  22.18
+                ]
+              },
+              {
+                "text": "2246",
+                "color": "#231F20",
+                "bounds": [
+                  42.52,
+                  41.06,
+                  64.12,
+                  54.06
+                ]
+              },
+              {
+                "text": " Oberems - Gruben VS (Busbetrieb Turtmanntal) ",
+                "color": "#231F20",
+                "bounds": [
+                  64.12,
+                  41.06,
+                  275.14,
+                  54.06
+                ]
+              },
+              {
+                "text": "Oberems, Seilbahn",
+                "color": "#231F20",
+                "bounds": [
+                  42.52,
+                  95.57,
+                  99.1,
+                  104.67
+                ]
+              },
+              {
+                "text": "Gruben VS",
+                "color": "#231F20",
+                "bounds": [
+                  42.52,
+                  105.8,
+                  74.14,
+                  114.9
+                ]
+              }
+            ]
+          }
+        },
+        "historic_color_block": {
+          "url": "https://www.oberems.ch/images/pdf/Bahn_und_Busfahrplan_2026.pdf",
+          "sha256": "79844c10045827a9b65a64a816d384df499c4c37ab9c08fcc47fafecffe48b63",
+          "finding": "Das einzige grüne Feld des kombinierten Aushangs kennzeichnet die Gültigkeitsdaten des Sommerfahrplans 2026. Der eigentliche Bustitel ist auch dort schwarz auf Weiss."
+        },
+        "method": "Das aktuell von der Gemeinde verlinkte Fahrgastblatt bezeichnet den Bus Oberems–Gruben ausdrücklich in schwarzer Schrift auf weissem Grund. Die Abfahrten um 08.10 und 08.35 Uhr stimmen mit dem amtlichen Fahrplan 2027 überein. Die schweizweiten Originalblätter 2025 und 2027 führen die Nummer 2246 ebenfalls im monochromen Standardlayout. Für eine eigenständige Nummernplakette fehlt ein Nachweis. Schwarz auf Weiss ist die begründete App-Schätzung aus der aktuellen Angebotsdarstellung."
+      },
+      "previous_effective_colors": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    }
+  },
+  "school_transport_control": {
+    "route": "92-41-E-j27-1",
+    "operator": "841",
+    "line": "41",
+    "matching_profiles": [
+      {
+        "route": "92-41-E-j27-1",
+        "agency": "841",
+        "label": "41",
+        "mode": "700",
+        "station": "Lauerz, Dorf",
+        "station_id": "Parentch:1:sloid:5087",
+        "departure": "2027-01-11T07:13:00+01:00",
+        "trip": ".ojp-92-41-E.1.TA.54.j27",
+        "course": "41001",
+        "direction": "0",
+        "destination": "Steinen, Rest. Löwen",
+        "stops": [
+          "Lauerz, Dorf",
+          "Lauerz, Mühle",
+          "Lauerz, Seegütli",
+          "Lauerz, Schwanau",
+          "Lauerz, Otten",
+          "Steinen, Rest. Löwen"
+        ],
+        "station_didok": "8505087",
+        "destination_didok": "8588115",
+        "sbb_url": "https://www.sbb.ch/de?stops=Lauerz%2C+Dorf_I8505087~Steinen%2C+Rest.+L%C3%B6wen_I8588115&day=2027-01-11&time=07_10&moment=dep"
+      },
+      {
+        "route": "92-41-E-j27-1",
+        "agency": "841",
+        "label": "41",
+        "mode": "700",
+        "station": "Steinen, Rest. Löwen",
+        "station_id": "Parentch:1:sloid:88115",
+        "departure": "2027-01-11T11:51:00+01:00",
+        "trip": ".ojp-92-41-E.1.TA.91.j27",
+        "course": "41002",
+        "direction": "1",
+        "destination": "Lauerz, Dorf",
+        "stops": [
+          "Steinen, Rest. Löwen",
+          "Lauerz, Otten",
+          "Lauerz, Schwanau",
+          "Lauerz, Seegütli",
+          "Lauerz, Mühle",
+          "Lauerz, Dorf"
+        ],
+        "station_didok": "8588115",
+        "destination_didok": "8505087",
+        "sbb_url": "https://www.sbb.ch/de?stops=Steinen%2C+Rest.+L%C3%B6wen_I8588115~Lauerz%2C+Dorf_I8505087&day=2027-01-11&time=11_48&moment=dep"
+      }
+    ],
+    "official_documents": [
+      {
+        "title": "Richtlinien Schülertransport.pdf",
+        "url": "https://www.schule-lauerz.ch/storage/51f1289c03f3f3f3243bca7ddde6995e4963509e22c6721e2a3f769cfd47ccfd",
+        "sha256": "449cc18ddd2c0349a0445ad2f7d45c039af41a726ebd2adc456ec44aeecb6525",
+        "page": 2
+      },
+      {
+        "title": "FAQ (Eltern ABC) 2026-27.pdf",
+        "url": "https://www.schule-lauerz.ch/storage/fe729c35907f32daff085f67234058c56abca7786f33670ac00138a93e1ad244",
+        "sha256": "f2799418a139c88a365f1df4d1eff8a4c55e0615e94a22855f288e90c9df0256",
+        "page": 15
+      }
+    ],
+    "finding": "Die Schulunterlagen bestätigen die Finanzierung des Auto-AG-Abonnements und beschreiben bei fehlender öV-Verbindung getrennt organisierte oder private Transporte. Eine Verbindung dieser Regel zur eigenen visuellen Darstellung der öffentlichen Linie 41 ist nicht ausgewiesen."
+  },
+  "rhb_public_departures_source": {
+    "url": "https://www.rhb.ch/de/aktuelles/live-abfahrtszeiten/",
+    "sha256": "f15b78665104b52c9f2170e94185c06eff22a1cde4ed3e6f89815ea8abe42bc5",
+    "status": 200,
+    "finding": "Die öffentliche RhB-Seite meldet in ihrem HTML zurzeit nicht verfügbare Live-Abfahrtszeiten und verweist auf den SBB-Online-Fahrplan. Die Einsatzprüfung folgt über die identifizierten Fahrten und die öffentlichen Auskünfte."
+  }
+}

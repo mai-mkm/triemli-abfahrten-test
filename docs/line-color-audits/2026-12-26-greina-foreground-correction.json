@@ -1,0 +1,877 @@
+{
+  "checked_at": "2026-12-26T01:18:02+01:00",
+  "review_baseline": "eb90674e51af6e04e7c7622a5e57fbfcc07ec4e6",
+  "previous_review": "docs/line-color-audits/2026-12-26-greina-historical-route-graphic-review.json",
+  "route": "92-475-A-j27-1",
+  "correction": "Der erste Arbeitsstand hatte die Zuordnung der zwei bestätigten Farbtöne vertauscht. Die Legendenplakette zeigt ein violettes Busemblem und einen violetten Rahmen auf einer weiss gefüllten Fläche. Beide Test-App-Kataloge verwenden jetzt die richtige Orientierung.",
+  "before": {
+    "line": "475",
+    "status": "official_badge",
+    "colors": [
+      "#92268F",
+      "#FFFFFF"
+    ]
+  },
+  "after": {
+    "line": "475",
+    "status": "official_badge",
+    "colors": [
+      "#FFFFFF",
+      "#92268F"
+    ]
+  },
+  "before_evidence": {
+    "type": "official_stable_route_specific_map_symbol",
+    "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+    "document_sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+    "operator": "7047",
+    "mode": "700",
+    "line": "475",
+    "route_id": "92-475-A-j27-1",
+    "placement": {
+      "page": 1,
+      "published_route_name": "Val Sumvitg: Rabius–Runcahez",
+      "actual_route_markers": {
+        "Rabius-Surrein": {
+          "rect": [
+            450.42,
+            233.42,
+            465.66,
+            246.32
+          ],
+          "palette": {
+            "#92268F": 9102,
+            "#FFFFFF": 6312,
+            "#A761A7": 199,
+            "#E0CDE4": 79,
+            "#E9DCED": 78,
+            "#BA86BB": 78,
+            "#F5EFF6": 33,
+            "#C093C3": 32,
+            "#DCC5E0": 29,
+            "#973594": 28,
+            "#A04F9E": 27,
+            "#CDABD1": 23,
+            "#AD6EAE": 3,
+            "#A55DA5": 3
+          }
+        },
+        "Runcahez": {
+          "rect": [
+            479.74,
+            403.5,
+            494.99,
+            416.4
+          ],
+          "palette": {
+            "#92268F": 8283,
+            "#FFFFFF": 6953,
+            "#E0CDE4": 111,
+            "#C8A1CB": 111,
+            "#CDABD1": 108,
+            "#C093C3": 80,
+            "#9C469A": 80,
+            "#BA86BB": 79,
+            "#A254A1": 78,
+            "#B57CB6": 45,
+            "#C69FCA": 45,
+            "#E3D2E7": 44,
+            "#D4B8D8": 13,
+            "#DCC5E0": 10
+          }
+        },
+        "Runcahez in der Legende": {
+          "rect": [
+            754.21,
+            1148.33,
+            771.81,
+            1161.23
+          ],
+          "palette": {
+            "#FFFFFF": 9608,
+            "#92268F": 7595,
+            "#EBEAE5": 236,
+            "#C093C3": 195,
+            "#973594": 142,
+            "#9C469A": 136,
+            "#A254A1": 120,
+            "#9A4298": 118,
+            "#BF97BF": 118,
+            "#BA86BB": 94,
+            "#C69FCA": 92,
+            "#BA87BC": 87,
+            "#A761A7": 72,
+            "#E9DCED": 60
+          }
+        }
+      },
+      "shared_geographic_stroke_color": "#007C89"
+    },
+    "confirming_sources": [
+      {
+        "url": "https://busalpin.ch/regionen/greina/sommer",
+        "sha256": "8d1c4c18b4dd8e9eff842e05adc3949c5f15b31753dcb40d247db3c6cb5767f2",
+        "role": "Aktuelle Betreiberseite verlinkt die Ausgabe 2026."
+      },
+      {
+        "edition": "2024",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2024.pdf",
+        "sha256": "3867a7885ac7cd5de31ebff4791d4ccd470d06c8b0a8ef84521ca09ddb2742fb",
+        "official_edition_index": "https://web.archive.org/web/20240813113116id_/https://busalpin.ch/regionen/greina/sommer/",
+        "official_edition_index_sha256": "a06839bd1537c09cc02901be994fc6aa9b63ca90966464820b71a9fe02e3d0dd",
+        "rendered_route_marks": {
+          "Rabius-Surrein": {
+            "rect": [
+              450.42,
+              233.42,
+              465.66,
+              246.32
+            ],
+            "palette": {
+              "#92268F": 9015,
+              "#FFFFFF": 6312,
+              "#AD6EAE": 123,
+              "#973795": 84,
+              "#E0CDE4": 79,
+              "#A254A1": 79,
+              "#E9DCED": 78,
+              "#BA86BB": 78,
+              "#F5EFF6": 33,
+              "#973594": 29,
+              "#E3D2E7": 29,
+              "#A04F9E": 27,
+              "#C093C3": 23,
+              "#CDABD1": 22
+            }
+          },
+          "Runcahez": {
+            "rect": [
+              479.74,
+              403.5,
+              494.99,
+              416.4
+            ],
+            "palette": {
+              "#92268F": 8282,
+              "#FFFFFF": 6954,
+              "#C093C3": 157,
+              "#E0CDE4": 111,
+              "#C8A1CB": 111,
+              "#CDABD1": 108,
+              "#9C469A": 80,
+              "#A254A1": 78,
+              "#C69FCA": 45,
+              "#E3D2E7": 44,
+              "#B57CB6": 44,
+              "#D4B8D8": 14,
+              "#DCC5E0": 10,
+              "#B47BB5": 6
+            }
+          },
+          "Runcahez in der Legende": {
+            "rect": [
+              754.21,
+              1148.33,
+              771.81,
+              1161.23
+            ],
+            "palette": {
+              "#FFFFFF": 9609,
+              "#92268F": 7595,
+              "#C093C3": 306,
+              "#EBEAE5": 236,
+              "#9C469A": 194,
+              "#973594": 152,
+              "#9A4298": 118,
+              "#BF97BF": 118,
+              "#BA86BB": 93,
+              "#A761A7": 72,
+              "#C69FCA": 68,
+              "#A254A1": 60,
+              "#E9DCED": 60,
+              "#D4B8D8": 34
+            }
+          }
+        }
+      },
+      {
+        "edition": "2025",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2025_Seite_1.pdf",
+        "sha256": "7531df48c0ac8109dac462016c21c5d77404e973b453e4afaded998ce76d0ce6",
+        "official_edition_index": "https://web.archive.org/web/20250916131645id_/https://busalpin.ch/regionen/greina/sommer",
+        "official_edition_index_sha256": "df58fa09d7b2024f023dc9195edb80f77fe3081dfde610055f18d2abfdb29892",
+        "rendered_route_marks": {
+          "Rabius-Surrein": {
+            "rect": [
+              450.42,
+              233.42,
+              465.66,
+              246.32
+            ],
+            "palette": {
+              "#92268F": 9015,
+              "#FFFFFF": 6312,
+              "#AD6EAE": 123,
+              "#973795": 84,
+              "#E0CDE4": 79,
+              "#A254A1": 79,
+              "#E9DCED": 78,
+              "#BA86BB": 78,
+              "#F5EFF6": 33,
+              "#973594": 29,
+              "#E3D2E7": 29,
+              "#A04F9E": 27,
+              "#C093C3": 23,
+              "#CDABD1": 22
+            }
+          },
+          "Runcahez": {
+            "rect": [
+              479.74,
+              403.5,
+              494.99,
+              416.4
+            ],
+            "palette": {
+              "#92268F": 8282,
+              "#FFFFFF": 6954,
+              "#C093C3": 157,
+              "#E0CDE4": 111,
+              "#C8A1CB": 111,
+              "#CDABD1": 108,
+              "#9C469A": 80,
+              "#A254A1": 78,
+              "#C69FCA": 45,
+              "#E3D2E7": 44,
+              "#B57CB6": 44,
+              "#D4B8D8": 14,
+              "#DCC5E0": 10,
+              "#B47BB5": 6
+            }
+          },
+          "Runcahez in der Legende": {
+            "rect": [
+              754.21,
+              1148.33,
+              771.81,
+              1161.23
+            ],
+            "palette": {
+              "#FFFFFF": 9609,
+              "#92268F": 7595,
+              "#C093C3": 306,
+              "#EBEAE5": 236,
+              "#9C469A": 196,
+              "#973594": 176,
+              "#9A4298": 118,
+              "#BF97BF": 118,
+              "#BA86BB": 94,
+              "#A761A7": 72,
+              "#C69FCA": 68,
+              "#A254A1": 60,
+              "#E9DCED": 60,
+              "#D4B8D8": 34
+            }
+          }
+        }
+      },
+      {
+        "edition": "2026",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+        "sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+        "official_edition_index": "https://busalpin.ch/regionen/greina/sommer",
+        "official_edition_index_sha256": "8d1c4c18b4dd8e9eff842e05adc3949c5f15b31753dcb40d247db3c6cb5767f2",
+        "rendered_route_marks": {
+          "Rabius-Surrein": {
+            "rect": [
+              450.42,
+              233.42,
+              465.66,
+              246.32
+            ],
+            "palette": {
+              "#92268F": 9102,
+              "#FFFFFF": 6312,
+              "#A761A7": 199,
+              "#E0CDE4": 79,
+              "#E9DCED": 78,
+              "#BA86BB": 78,
+              "#F5EFF6": 33,
+              "#C093C3": 32,
+              "#DCC5E0": 29,
+              "#973594": 28,
+              "#A04F9E": 27,
+              "#CDABD1": 23,
+              "#AD6EAE": 3,
+              "#A55DA5": 3
+            }
+          },
+          "Runcahez": {
+            "rect": [
+              479.74,
+              403.5,
+              494.99,
+              416.4
+            ],
+            "palette": {
+              "#92268F": 8283,
+              "#FFFFFF": 6953,
+              "#E0CDE4": 111,
+              "#C8A1CB": 111,
+              "#CDABD1": 108,
+              "#C093C3": 80,
+              "#9C469A": 80,
+              "#BA86BB": 79,
+              "#A254A1": 78,
+              "#B57CB6": 45,
+              "#C69FCA": 45,
+              "#E3D2E7": 44,
+              "#D4B8D8": 13,
+              "#DCC5E0": 10
+            }
+          },
+          "Runcahez in der Legende": {
+            "rect": [
+              754.21,
+              1148.33,
+              771.81,
+              1161.23
+            ],
+            "palette": {
+              "#FFFFFF": 9608,
+              "#92268F": 7595,
+              "#EBEAE5": 236,
+              "#C093C3": 195,
+              "#973594": 142,
+              "#9C469A": 136,
+              "#A254A1": 120,
+              "#9A4298": 118,
+              "#BF97BF": 118,
+              "#BA86BB": 94,
+              "#C69FCA": 92,
+              "#BA87BC": 87,
+              "#A761A7": 72,
+              "#E9DCED": 60
+            }
+          }
+        }
+      },
+      {
+        "schedule_position": "Rabius, vitg – Rabius-Surrein, staziun – Surrein – Tenigerbad – Runcahez Val Sumvitg",
+        "operator_code": "7047",
+        "old_gtfs_id": "92-475-A-j26-1",
+        "new_gtfs_id": "92-475-A-j27-1",
+        "reused_stop_patterns": 4,
+        "2026_trip_count": 8,
+        "2027_trip_count": 8,
+        "exact_departure_times_match": false,
+        "feed_verification": {
+          "2026": {
+            "feed_version": "20261128",
+            "trips_crc": "960c54ed",
+            "stops_crc": "500ab55d"
+          },
+          "2027": {
+            "feed_version": "20261219",
+            "trips_crc": "7549596e",
+            "stops_crc": "15437ab1"
+          }
+        }
+      }
+    ],
+    "method": "Die offiziellen Greina-Karten weisen Rabius-Surrein und Runcahez in drei aufeinanderfolgenden Ausgaben dasselbe violette Symbol mit weissem Buspiktogramm zu. Die Legende benennt beide Halte und unterscheidet sie von Busangeboten anderer Täler. Im GTFS 2027 fahren für Linie 475 beim selben Betreiber acht Kurse über dieselben vier Haltefolgen wie 2026. Einzelne Uhrzeiten ändern sich. Für die App gilt die eindeutig zugeordnete Plakettenfarbe. Die Streckenkarte verwendet zusätzlich den türkisen Linienstrich für das gemeinsame Bus-alpin-Netz.",
+    "service_days": {
+      "first": "20270619",
+      "last": "20271017",
+      "active_days": 121
+    },
+    "checked_trip_examples": [
+      {
+        "trip": ".ojp-92-475-A.1.TA.4.j27",
+        "course": "3",
+        "departure": "2027-06-19T09:34:00+02:00",
+        "station": "Rabius, vitg",
+        "destination": "Runcahez Val Sumvitg",
+        "stops": [
+          "Rabius, vitg",
+          "Rabius-Surrein, staziun",
+          "Surrein, vitg",
+          "Surrein, Val",
+          "Bogn Tenigia / Tenigerbad",
+          "Runcahez Val Sumvitg"
+        ]
+      },
+      {
+        "trip": ".ojp-92-475-A.1.TA.5.j27",
+        "course": "4",
+        "departure": "2027-06-19T10:00:00+02:00",
+        "station": "Runcahez Val Sumvitg",
+        "destination": "Rabius-Surrein, staziun",
+        "stops": [
+          "Runcahez Val Sumvitg",
+          "Bogn Tenigia / Tenigerbad",
+          "Surrein, Val",
+          "Surrein, vitg",
+          "Rabius-Surrein, staziun"
+        ]
+      }
+    ],
+    "published_plan_validity": {
+      "checked_service_summers": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "current_matched_gtfs_season": "2027"
+    }
+  },
+  "after_evidence": {
+    "type": "official_stable_route_specific_map_symbol",
+    "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+    "document_sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+    "operator": "7047",
+    "mode": "700",
+    "line": "475",
+    "route_id": "92-475-A-j27-1",
+    "placement": {
+      "page": 1,
+      "published_route_name": "Val Sumvitg: Rabius–Runcahez",
+      "actual_route_markers": {
+        "Rabius-Surrein": {
+          "rect": [
+            450.42,
+            233.42,
+            465.66,
+            246.32
+          ],
+          "palette": {
+            "#92268F": 9102,
+            "#FFFFFF": 6312,
+            "#A761A7": 199,
+            "#E0CDE4": 79,
+            "#E9DCED": 78,
+            "#BA86BB": 78,
+            "#F5EFF6": 33,
+            "#C093C3": 32,
+            "#DCC5E0": 29,
+            "#973594": 28,
+            "#A04F9E": 27,
+            "#CDABD1": 23,
+            "#AD6EAE": 3,
+            "#A55DA5": 3
+          }
+        },
+        "Runcahez": {
+          "rect": [
+            479.74,
+            403.5,
+            494.99,
+            416.4
+          ],
+          "palette": {
+            "#92268F": 8283,
+            "#FFFFFF": 6953,
+            "#E0CDE4": 111,
+            "#C8A1CB": 111,
+            "#CDABD1": 108,
+            "#C093C3": 80,
+            "#9C469A": 80,
+            "#BA86BB": 79,
+            "#A254A1": 78,
+            "#B57CB6": 45,
+            "#C69FCA": 45,
+            "#E3D2E7": 44,
+            "#D4B8D8": 13,
+            "#DCC5E0": 10
+          }
+        },
+        "Runcahez in der Legende": {
+          "rect": [
+            754.21,
+            1148.33,
+            771.81,
+            1161.23
+          ],
+          "palette": {
+            "#FFFFFF": 9608,
+            "#92268F": 7595,
+            "#EBEAE5": 236,
+            "#C093C3": 195,
+            "#973594": 142,
+            "#9C469A": 136,
+            "#A254A1": 120,
+            "#9A4298": 118,
+            "#BF97BF": 118,
+            "#BA86BB": 94,
+            "#C69FCA": 92,
+            "#BA87BC": 87,
+            "#A761A7": 72,
+            "#E9DCED": 60
+          }
+        }
+      },
+      "shared_geographic_stroke_color": "#007C89",
+      "legend_vector_roles": {
+        "page": 1,
+        "legend_crop_pts": [
+          743,
+          1141,
+          783,
+          1167
+        ],
+        "white_background_box_pts": [
+          754.42,
+          1145.14,
+          771.31,
+          1162.03
+        ],
+        "purple_outline_bbox_pts": [
+          754.12,
+          1144.85,
+          771.6,
+          1162.33
+        ],
+        "purple_symbol_bbox_pts": [
+          756.56,
+          1146.52,
+          769.17,
+          1160.65
+        ],
+        "background": "#FFFFFF",
+        "foreground": "#92268F"
+      }
+    },
+    "confirming_sources": [
+      {
+        "url": "https://busalpin.ch/regionen/greina/sommer",
+        "sha256": "8d1c4c18b4dd8e9eff842e05adc3949c5f15b31753dcb40d247db3c6cb5767f2",
+        "role": "Aktuelle Betreiberseite verlinkt die Ausgabe 2026."
+      },
+      {
+        "edition": "2024",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2024.pdf",
+        "sha256": "3867a7885ac7cd5de31ebff4791d4ccd470d06c8b0a8ef84521ca09ddb2742fb",
+        "official_edition_index": "https://web.archive.org/web/20240813113116id_/https://busalpin.ch/regionen/greina/sommer/",
+        "official_edition_index_sha256": "a06839bd1537c09cc02901be994fc6aa9b63ca90966464820b71a9fe02e3d0dd",
+        "rendered_route_marks": {
+          "Rabius-Surrein": {
+            "rect": [
+              450.42,
+              233.42,
+              465.66,
+              246.32
+            ],
+            "palette": {
+              "#92268F": 9015,
+              "#FFFFFF": 6312,
+              "#AD6EAE": 123,
+              "#973795": 84,
+              "#E0CDE4": 79,
+              "#A254A1": 79,
+              "#E9DCED": 78,
+              "#BA86BB": 78,
+              "#F5EFF6": 33,
+              "#973594": 29,
+              "#E3D2E7": 29,
+              "#A04F9E": 27,
+              "#C093C3": 23,
+              "#CDABD1": 22
+            }
+          },
+          "Runcahez": {
+            "rect": [
+              479.74,
+              403.5,
+              494.99,
+              416.4
+            ],
+            "palette": {
+              "#92268F": 8282,
+              "#FFFFFF": 6954,
+              "#C093C3": 157,
+              "#E0CDE4": 111,
+              "#C8A1CB": 111,
+              "#CDABD1": 108,
+              "#9C469A": 80,
+              "#A254A1": 78,
+              "#C69FCA": 45,
+              "#E3D2E7": 44,
+              "#B57CB6": 44,
+              "#D4B8D8": 14,
+              "#DCC5E0": 10,
+              "#B47BB5": 6
+            }
+          },
+          "Runcahez in der Legende": {
+            "rect": [
+              754.21,
+              1148.33,
+              771.81,
+              1161.23
+            ],
+            "palette": {
+              "#FFFFFF": 9609,
+              "#92268F": 7595,
+              "#C093C3": 306,
+              "#EBEAE5": 236,
+              "#9C469A": 194,
+              "#973594": 152,
+              "#9A4298": 118,
+              "#BF97BF": 118,
+              "#BA86BB": 93,
+              "#A761A7": 72,
+              "#C69FCA": 68,
+              "#A254A1": 60,
+              "#E9DCED": 60,
+              "#D4B8D8": 34
+            }
+          }
+        }
+      },
+      {
+        "edition": "2025",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2025_Seite_1.pdf",
+        "sha256": "7531df48c0ac8109dac462016c21c5d77404e973b453e4afaded998ce76d0ce6",
+        "official_edition_index": "https://web.archive.org/web/20250916131645id_/https://busalpin.ch/regionen/greina/sommer",
+        "official_edition_index_sha256": "df58fa09d7b2024f023dc9195edb80f77fe3081dfde610055f18d2abfdb29892",
+        "rendered_route_marks": {
+          "Rabius-Surrein": {
+            "rect": [
+              450.42,
+              233.42,
+              465.66,
+              246.32
+            ],
+            "palette": {
+              "#92268F": 9015,
+              "#FFFFFF": 6312,
+              "#AD6EAE": 123,
+              "#973795": 84,
+              "#E0CDE4": 79,
+              "#A254A1": 79,
+              "#E9DCED": 78,
+              "#BA86BB": 78,
+              "#F5EFF6": 33,
+              "#973594": 29,
+              "#E3D2E7": 29,
+              "#A04F9E": 27,
+              "#C093C3": 23,
+              "#CDABD1": 22
+            }
+          },
+          "Runcahez": {
+            "rect": [
+              479.74,
+              403.5,
+              494.99,
+              416.4
+            ],
+            "palette": {
+              "#92268F": 8282,
+              "#FFFFFF": 6954,
+              "#C093C3": 157,
+              "#E0CDE4": 111,
+              "#C8A1CB": 111,
+              "#CDABD1": 108,
+              "#9C469A": 80,
+              "#A254A1": 78,
+              "#C69FCA": 45,
+              "#E3D2E7": 44,
+              "#B57CB6": 44,
+              "#D4B8D8": 14,
+              "#DCC5E0": 10,
+              "#B47BB5": 6
+            }
+          },
+          "Runcahez in der Legende": {
+            "rect": [
+              754.21,
+              1148.33,
+              771.81,
+              1161.23
+            ],
+            "palette": {
+              "#FFFFFF": 9609,
+              "#92268F": 7595,
+              "#C093C3": 306,
+              "#EBEAE5": 236,
+              "#9C469A": 196,
+              "#973594": 176,
+              "#9A4298": 118,
+              "#BF97BF": 118,
+              "#BA86BB": 94,
+              "#A761A7": 72,
+              "#C69FCA": 68,
+              "#A254A1": 60,
+              "#E9DCED": 60,
+              "#D4B8D8": 34
+            }
+          }
+        }
+      },
+      {
+        "edition": "2026",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+        "sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+        "official_edition_index": "https://busalpin.ch/regionen/greina/sommer",
+        "official_edition_index_sha256": "8d1c4c18b4dd8e9eff842e05adc3949c5f15b31753dcb40d247db3c6cb5767f2",
+        "rendered_route_marks": {
+          "Rabius-Surrein": {
+            "rect": [
+              450.42,
+              233.42,
+              465.66,
+              246.32
+            ],
+            "palette": {
+              "#92268F": 9102,
+              "#FFFFFF": 6312,
+              "#A761A7": 199,
+              "#E0CDE4": 79,
+              "#E9DCED": 78,
+              "#BA86BB": 78,
+              "#F5EFF6": 33,
+              "#C093C3": 32,
+              "#DCC5E0": 29,
+              "#973594": 28,
+              "#A04F9E": 27,
+              "#CDABD1": 23,
+              "#AD6EAE": 3,
+              "#A55DA5": 3
+            }
+          },
+          "Runcahez": {
+            "rect": [
+              479.74,
+              403.5,
+              494.99,
+              416.4
+            ],
+            "palette": {
+              "#92268F": 8283,
+              "#FFFFFF": 6953,
+              "#E0CDE4": 111,
+              "#C8A1CB": 111,
+              "#CDABD1": 108,
+              "#C093C3": 80,
+              "#9C469A": 80,
+              "#BA86BB": 79,
+              "#A254A1": 78,
+              "#B57CB6": 45,
+              "#C69FCA": 45,
+              "#E3D2E7": 44,
+              "#D4B8D8": 13,
+              "#DCC5E0": 10
+            }
+          },
+          "Runcahez in der Legende": {
+            "rect": [
+              754.21,
+              1148.33,
+              771.81,
+              1161.23
+            ],
+            "palette": {
+              "#FFFFFF": 9608,
+              "#92268F": 7595,
+              "#EBEAE5": 236,
+              "#C093C3": 195,
+              "#973594": 142,
+              "#9C469A": 136,
+              "#A254A1": 120,
+              "#9A4298": 118,
+              "#BF97BF": 118,
+              "#BA86BB": 94,
+              "#C69FCA": 92,
+              "#BA87BC": 87,
+              "#A761A7": 72,
+              "#E9DCED": 60
+            }
+          }
+        }
+      },
+      {
+        "schedule_position": "Rabius, vitg – Rabius-Surrein, staziun – Surrein – Tenigerbad – Runcahez Val Sumvitg",
+        "operator_code": "7047",
+        "old_gtfs_id": "92-475-A-j26-1",
+        "new_gtfs_id": "92-475-A-j27-1",
+        "reused_stop_patterns": 4,
+        "2026_trip_count": 8,
+        "2027_trip_count": 8,
+        "exact_departure_times_match": false,
+        "feed_verification": {
+          "2026": {
+            "feed_version": "20261128",
+            "trips_crc": "960c54ed",
+            "stops_crc": "500ab55d"
+          },
+          "2027": {
+            "feed_version": "20261219",
+            "trips_crc": "7549596e",
+            "stops_crc": "15437ab1"
+          }
+        }
+      }
+    ],
+    "method": "Die Greina-Karten 2024, 2025 und 2026 kennzeichnen die Halte Rabius-Surrein und Runcahez mit demselben violetten Rahmen und Busemblem auf weiss gefüllter Fläche. Der 2027er GTFS bestätigt alle vier Haltefolgen und den Betreiber der acht Kurse. Die App übernimmt Weiss als Hintergrund und Violett für die Beschriftung. Der türkise Netzstrich ist zusätzlich im Quellennachweis dokumentiert.",
+    "service_days": {
+      "first": "20270619",
+      "last": "20271017",
+      "active_days": 121
+    },
+    "checked_trip_examples": [
+      {
+        "trip": ".ojp-92-475-A.1.TA.4.j27",
+        "course": "3",
+        "departure": "2027-06-19T09:34:00+02:00",
+        "station": "Rabius, vitg",
+        "destination": "Runcahez Val Sumvitg",
+        "stops": [
+          "Rabius, vitg",
+          "Rabius-Surrein, staziun",
+          "Surrein, vitg",
+          "Surrein, Val",
+          "Bogn Tenigia / Tenigerbad",
+          "Runcahez Val Sumvitg"
+        ]
+      },
+      {
+        "trip": ".ojp-92-475-A.1.TA.5.j27",
+        "course": "4",
+        "departure": "2027-06-19T10:00:00+02:00",
+        "station": "Runcahez Val Sumvitg",
+        "destination": "Rabius-Surrein, staziun",
+        "stops": [
+          "Runcahez Val Sumvitg",
+          "Bogn Tenigia / Tenigerbad",
+          "Surrein, Val",
+          "Surrein, vitg",
+          "Rabius-Surrein, staziun"
+        ]
+      }
+    ],
+    "published_plan_validity": {
+      "checked_service_summers": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "current_matched_gtfs_season": "2027"
+    },
+    "correction_review": "docs/line-color-audits/2026-12-26-greina-foreground-correction.json"
+  },
+  "summary": {
+    "open_cases": 75,
+    "open_variants": 76,
+    "weekly_confirmed": 273,
+    "new_confirmed_color_cases": 0
+  },
+  "verification": {
+    "npm_test": "8 passed",
+    "npm_run_check": "passed",
+    "both_catalogs_and_evidence_identical": true,
+    "targeted_runtime_route_checks_each_app": 4734,
+    "direct_explicit_route_475_check": "#FFFFFF / #92268F in both apps",
+    "current_phase_published": false
+  }
+}

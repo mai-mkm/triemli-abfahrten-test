@@ -1,0 +1,951 @@
+{
+  "checked_at": "2026-12-26T03:17:35+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 17077,
+  "active_review_time_seconds": null,
+  "review_baseline": "0a2e91f02700f110bbd3fe1d7858d9bff31b07cd",
+  "previous_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Prüfung der digitalen Betreiberkarten mit Zuordnung der anklickbaren Symbole zu den Linien und Fahrten.",
+    "Abgleich migrierter Betreiber-URLs, saisonaler Fahrpläne und spezieller Betriebsmeldungen."
+  ],
+  "summary": {
+    "initial_cases": 55,
+    "initial_variants": 56,
+    "variants_with_new_operator_evidence": 1,
+    "new_confirmed_color_cases": 1,
+    "closed_queue_records": 1,
+    "new_estimates": 0,
+    "open_cases": 54,
+    "open_variants": 55,
+    "active_fallback_counts": {
+      "estimated": 42,
+      "default": 13
+    },
+    "weekly_confirmed": 293,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "routes": [
+        "92-EV-N-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "before": {
+        "line": "EV",
+        "status": "estimated",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "after": {
+        "line": "EV",
+        "status": "official_badge",
+        "colors": [
+          "#E84E10",
+          "#000000"
+        ]
+      },
+      "previous_effective_colors": [
+        "#E84E10",
+        "#000000"
+      ],
+      "before_evidence": {
+        "type": "verified_palette_pending_operating_company",
+        "line": "EV",
+        "url": "https://www.sbb.ch/de?stops=Lustenau%2C+Bahnhof_I1201430~St.+Margrethen+SG%2C+Bahnhof_I8574111&day=2027-02-28&time=23_58&moment=dep",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev.svg",
+          "sha256": "342f825b1b9014c3a28f1c41078d0bede88b8e0fdeec55319f9dab82e046dc5e",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ]
+        },
+        "web_check": {
+          "course": "4022",
+          "gtfs_trip": ".ojp-92-EV-N.1.TA.1.j27",
+          "from": "Lustenau, Bahnhof",
+          "to": "St. Margrethen SG, Bahnhof",
+          "departure": "2027-03-01T00:01:00+01:00",
+          "url": "https://www.sbb.ch/de?stops=Lustenau%2C+Bahnhof_I1201430~St.+Margrethen+SG%2C+Bahnhof_I8574111&day=2027-02-28&time=23_58&moment=dep",
+          "status": "pending_operator",
+          "description": "Bus EV EV 4022 Richtung St. Margrethen SG, Bahnhof. Sichtbare SVG-Plakette. Die Interimskennung 7000 ist kein Betreiberbeleg.",
+          "displayed_colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "icon": "ev",
+          "rendered_width_css_px": 59
+        },
+        "board_matches": [
+          {
+            "course": "4022",
+            "route": "92-EV-N-j27-1",
+            "departure": "2027-03-01T00:01:00+01:00",
+            "station": "Lustenau, Bahnhof",
+            "destination": "St. Margrethen SG, Bahnhof",
+            "trip": ".ojp-92-EV-N.1.TA.1.j27",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=1201430&datetime=2027-02-28+23%3A58&limit=15",
+            "sha256": "ce6b8f26edbae0dd7024bcb8d56cb32adb25f1dcc449d393b3acb337cc52aaca",
+            "found": [
+              {
+                "name": "004022",
+                "operator": "Extrabus",
+                "category": "EV",
+                "number": "004022",
+                "to": "St. Margrethen SG, Bahnhof",
+                "departure": "2027-03-01T00:01:00+0100"
+              }
+            ],
+            "count": 15
+          },
+          {
+            "course": "4023",
+            "route": "92-EV-N-j27-1",
+            "departure": "2027-03-01T00:25:00+01:00",
+            "station": "St. Margrethen SG, Bahnhof",
+            "destination": "Lustenau, Bahnhof",
+            "trip": ".ojp-92-EV-N.1.TA.2.j27",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=8574111&datetime=2027-03-01+00%3A22&limit=15",
+            "sha256": "770693750025d58a994302bf47af0fa6773d42b33704a81308a355640bf9fc0b",
+            "found": [
+              {
+                "name": "004023",
+                "operator": "Extrabus",
+                "category": "EV",
+                "number": "004023",
+                "to": "Lustenau, Bahnhof",
+                "departure": "2027-03-01T00:25:00+0100"
+              }
+            ],
+            "count": 15
+          }
+        ],
+        "validity": {
+          "first": "20270228",
+          "last": "20270302",
+          "active_days": 3
+        },
+        "reason": "Die konkrete Linienplakette ist orange mit Schwarz belegt. Die Interimskennung wird in den öffentlichen Daten nur als Extrabus geführt. Der Unternehmenssitz und damit die vorrangige Auslandsregel bleiben zu prüfen.",
+        "operator": "7000",
+        "mode": "700",
+        "reference_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json"
+      },
+      "before_estimate": {
+        "type": "verified_palette_pending_operating_company",
+        "line": "EV",
+        "url": "https://www.sbb.ch/de?stops=Lustenau%2C+Bahnhof_I1201430~St.+Margrethen+SG%2C+Bahnhof_I8574111&day=2027-02-28&time=23_58&moment=dep",
+        "svg": {
+          "url": "https://icons.app.sbb.ch/icons/ev.svg",
+          "sha256": "342f825b1b9014c3a28f1c41078d0bede88b8e0fdeec55319f9dab82e046dc5e",
+          "colors": [
+            "#E84E10",
+            "#000000"
+          ]
+        },
+        "web_check": {
+          "course": "4022",
+          "gtfs_trip": ".ojp-92-EV-N.1.TA.1.j27",
+          "from": "Lustenau, Bahnhof",
+          "to": "St. Margrethen SG, Bahnhof",
+          "departure": "2027-03-01T00:01:00+01:00",
+          "url": "https://www.sbb.ch/de?stops=Lustenau%2C+Bahnhof_I1201430~St.+Margrethen+SG%2C+Bahnhof_I8574111&day=2027-02-28&time=23_58&moment=dep",
+          "status": "pending_operator",
+          "description": "Bus EV EV 4022 Richtung St. Margrethen SG, Bahnhof. Sichtbare SVG-Plakette. Die Interimskennung 7000 ist kein Betreiberbeleg.",
+          "displayed_colors": [
+            "#E84E10",
+            "#000000"
+          ],
+          "icon": "ev",
+          "rendered_width_css_px": 59
+        },
+        "board_matches": [
+          {
+            "course": "4022",
+            "route": "92-EV-N-j27-1",
+            "departure": "2027-03-01T00:01:00+01:00",
+            "station": "Lustenau, Bahnhof",
+            "destination": "St. Margrethen SG, Bahnhof",
+            "trip": ".ojp-92-EV-N.1.TA.1.j27",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=1201430&datetime=2027-02-28+23%3A58&limit=15",
+            "sha256": "ce6b8f26edbae0dd7024bcb8d56cb32adb25f1dcc449d393b3acb337cc52aaca",
+            "found": [
+              {
+                "name": "004022",
+                "operator": "Extrabus",
+                "category": "EV",
+                "number": "004022",
+                "to": "St. Margrethen SG, Bahnhof",
+                "departure": "2027-03-01T00:01:00+0100"
+              }
+            ],
+            "count": 15
+          },
+          {
+            "course": "4023",
+            "route": "92-EV-N-j27-1",
+            "departure": "2027-03-01T00:25:00+01:00",
+            "station": "St. Margrethen SG, Bahnhof",
+            "destination": "Lustenau, Bahnhof",
+            "trip": ".ojp-92-EV-N.1.TA.2.j27",
+            "url": "https://transport.opendata.ch/v1/stationboard?station=8574111&datetime=2027-03-01+00%3A22&limit=15",
+            "sha256": "770693750025d58a994302bf47af0fa6773d42b33704a81308a355640bf9fc0b",
+            "found": [
+              {
+                "name": "004023",
+                "operator": "Extrabus",
+                "category": "EV",
+                "number": "004023",
+                "to": "Lustenau, Bahnhof",
+                "departure": "2027-03-01T00:25:00+0100"
+              }
+            ],
+            "count": 15
+          }
+        ],
+        "validity": {
+          "first": "20270228",
+          "last": "20270302",
+          "active_days": 3
+        },
+        "reason": "Die konkrete Linienplakette ist orange mit Schwarz belegt. Die Interimskennung wird in den öffentlichen Daten nur als Extrabus geführt. Der Unternehmenssitz und damit die vorrangige Auslandsregel bleiben zu prüfen.",
+        "operator": "7000",
+        "mode": "700",
+        "reference_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json"
+      },
+      "after_evidence": {
+        "type": "official_digital_badge_observed_both_directions_operator_to_verify",
+        "url": "https://icons.app.sbb.ch/icons/ev.svg",
+        "document_sha256": "342f825b1b9014c3a28f1c41078d0bede88b8e0fdeec55319f9dab82e046dc5e",
+        "operator": "7000",
+        "mode": "700",
+        "line": "EV",
+        "route_id": "92-EV-N-j27-1",
+        "placement": {
+          "route_identity_2027": "92-EV-N-j27-1",
+          "scheduled_waypoints": [
+            "Lustenau, Bahnhof",
+            "Höchst, Postamt",
+            "St. Margrethen SG, Bahnhof"
+          ],
+          "source_svg_view_box": "0 0 59 20",
+          "snapshot_native_foreground": "#000000",
+          "snapshot_native_background": "#E84E10",
+          "display_observations": [
+            {
+              "url": "https://www.sbb.ch/de?stops=Lustenau%2C+Bahnhof_I1201430~St.+Margrethen+SG%2C+Bahnhof_I8574111&day=2027-02-28&time=23_58&moment=dep",
+              "course": "4022",
+              "public_row": "Bus EV EV 4022 Richtung St. Margrethen SG, Bahnhof",
+              "departure": "2027-03-01T00:01:00+01:00",
+              "arrival": "2027-03-01T00:11:00+01:00",
+              "visible_icon": "ev",
+              "width_css_px": 59,
+              "svg_fills": [
+                "#E84E10",
+                "#000000"
+              ]
+            },
+            {
+              "url": "https://www.sbb.ch/de?stops=St.+Margrethen+SG%2C+Bahnhof_I8574111~Lustenau%2C+Bahnhof_I1201430&day=2027-03-01&time=00_22&moment=dep",
+              "course": "4023",
+              "public_row": "Bus EV EV 4023 Richtung Lustenau, Bahnhof",
+              "departure": "2027-03-01T00:25:00+01:00",
+              "arrival": "2027-03-01T00:34:00+01:00",
+              "visible_icon": "ev",
+              "width_css_px": 59,
+              "svg_fills": [
+                "#E84E10",
+                "#000000"
+              ]
+            }
+          ],
+          "official_timetable_operator_id": "7000",
+          "official_timetable_operator_display": "Interimsfahrplan / Extrabus",
+          "carrier_seat_verification": "pending"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://www.sbb.ch/de?stops=Lustenau%2C+Bahnhof_I1201430~St.+Margrethen+SG%2C+Bahnhof_I8574111&day=2027-02-28&time=23_58&moment=dep",
+            "course": "4022",
+            "public_row": "Bus EV EV 4022 Richtung St. Margrethen SG, Bahnhof",
+            "departure": "2027-03-01T00:01:00+01:00",
+            "arrival": "2027-03-01T00:11:00+01:00",
+            "visible_icon": "ev",
+            "width_css_px": 59,
+            "svg_fills": [
+              "#E84E10",
+              "#000000"
+            ]
+          },
+          {
+            "url": "https://www.sbb.ch/de?stops=St.+Margrethen+SG%2C+Bahnhof_I8574111~Lustenau%2C+Bahnhof_I1201430&day=2027-03-01&time=00_22&moment=dep",
+            "course": "4023",
+            "public_row": "Bus EV EV 4023 Richtung Lustenau, Bahnhof",
+            "departure": "2027-03-01T00:25:00+01:00",
+            "arrival": "2027-03-01T00:34:00+01:00",
+            "visible_icon": "ev",
+            "width_css_px": 59,
+            "svg_fills": [
+              "#E84E10",
+              "#000000"
+            ]
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=Lustenau%2C+Bahnhof&datetime=2027-02-28+23%3A57&limit=40",
+            "sha256": "7d3c76277d692c72f17aa8f97e96cd4017d0cf63b8ee6e77f8a8d07c4189ac81",
+            "course": "4022",
+            "operator_in_schedule": "Extrabus"
+          },
+          {
+            "url": "https://transport.opendata.ch/v1/stationboard?station=St.+Margrethen+SG%2C+Bahnhof&datetime=2027-03-01+00%3A22&limit=40",
+            "sha256": "dcbfec60a0d0f74c066600957c535f6e6cda586d936a4c4bc57d3401ff284ee0",
+            "course": "4023",
+            "operator_in_schedule": "Extrabus"
+          }
+        ],
+        "method": "Beide Kursnummern des konkret zugeordneten Ersatzverkehrs tragen in der SBB-Web-Auskunft sichtbar dasselbe orange EV-Zeichen mit schwarzer Schrift. Die Abfahrtstafeln belegen beide konkreten Fahrten und führen «Extrabus» als Betreiberbezeichnung. Der ausführende Betrieb bleibt separat zu verifizieren. Sobald ein ausländischer Betrieb belegt ist, greift die vereinbarte Regel Weiss mit Schwarz.",
+        "service_days": {
+          "first": "20270228",
+          "last": "20270302",
+          "active_days": 3
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-EV-N.1.TA.1.j27",
+            "course": "4022",
+            "departure": "2027-03-01T00:01:00+01:00",
+            "station": "Lustenau, Bahnhof",
+            "destination": "St. Margrethen SG, Bahnhof",
+            "stops": [
+              "Lustenau, Bahnhof",
+              "Höchst, Postamt",
+              "St. Margrethen SG, Bahnhof"
+            ]
+          },
+          {
+            "trip": ".ojp-92-EV-N.1.TA.2.j27",
+            "course": "4023",
+            "departure": "2027-03-01T00:25:00+01:00",
+            "station": "St. Margrethen SG, Bahnhof",
+            "destination": "Lustenau, Bahnhof",
+            "stops": [
+              "St. Margrethen SG, Bahnhof",
+              "Höchst, Postamt",
+              "Lustenau, Bahnhof"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-rougemont-and-ursern-numbered-lines.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-surses-calendar-and-hrdf-presentation.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-exact-corridors-and-printed-labels-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-wil-on-demand-and-gaeggersteg-graphics.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-beverin-endpoints-and-winter-displays.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-historic-bus-and-night-service-plaques.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-val-faller-and-special-rail-samples.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Beide Kursnummern des konkret zugeordneten Ersatzverkehrs tragen in der SBB-Web-Auskunft sichtbar dasselbe orange EV-Zeichen mit schwarzer Schrift. Die Abfahrtstafeln belegen beide konkreten Fahrten und führen «Extrabus» als Betreiberbezeichnung. Der ausführende Betrieb bleibt separat zu verifizieren. Sobald ein ausländischer Betrieb belegt ist, greift die vereinbarte Regel Weiss mit Schwarz."
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-sbb-ev9-and-upcoming-courses.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "parallel_source_checks": {
+    "open_operator_policy_check": {
+      "route_id": "92-EV-N-j27-1",
+      "pending_fact": "Rechtlicher Betriebssitz des tatsächlich ausführenden Busunternehmens",
+      "reason": "Zurzeit nennt die strukturierte Fahrtauskunft nur die Sammelkennung für den Interimsfahrplan.",
+      "next_primary_source": "https://www.oebb.at/de/fahrplan/baustelleninformation",
+      "foreign_operator_rule": "Vorrang, falls die Betreibergesellschaft ausländisch belegt wird."
+    }
+  },
+  "coverage_scope": "Öffentliche EV-Darstellung des konkret nummerierten Kurses in beiden Richtungen geprüft.",
+  "following_pass": [
+    "Ausführenden Betrieb von Lustenau–Höchst–St. Margrethen anhand einer offiziellen Betriebsmeldung beim Veröffentlichungstermin der Ersatzfahrpläne bestimmen.",
+    "Die vor 16 Uhr laufenden Abfahrten und periodischen Quellenprüfungen weiter beobachten."
+  ],
+  "verification": {
+    "catalog_and_evidence_mirrors_identical": true,
+    "catalog_policy_integrity_and_rollback": "passed",
+    "unit_tests_passed": 50,
+    "syntax_checks": "passed",
+    "route_lookups_per_app": 4734,
+    "lookup_mismatches": 0,
+    "whitespace_check": "passed"
+  }
+}

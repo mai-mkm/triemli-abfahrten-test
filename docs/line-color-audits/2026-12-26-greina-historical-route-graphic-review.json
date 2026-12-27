@@ -1,0 +1,1819 @@
+{
+  "checked_at": "2026-12-26T01:04:08+01:00",
+  "started_at": "2026-12-25T21:32:58+00:00",
+  "requested_cutoff": "2026-12-26T16:00:00+01:00",
+  "measured_research_elapsed_seconds": 9070,
+  "active_review_time_seconds": null,
+  "review_baseline": "27114059f4a2ea72a5cc4d21cb3693dd0bf5dd63",
+  "previous_review": "docs/line-color-audits/2026-12-26-pany-numbered-line-continuity-review.json",
+  "manual_run_status": "in_progress",
+  "scope": [
+    "Die spezifischen Haltemarken und die Streckenfarbe von drei Greina-Karten kontrolliert.",
+    "Die älteren und aktuellen Kursfolgen für alle im Katalog offenen Varianten vorindiziert und die offiziellen Sonderfahrplantafeln geprüft."
+  ],
+  "summary": {
+    "initial_cases": 76,
+    "initial_variants": 77,
+    "variants_with_new_operator_evidence": 7,
+    "new_confirmed_color_cases": 1,
+    "new_estimates": 0,
+    "open_cases": 75,
+    "open_variants": 76,
+    "active_fallback_counts": {
+      "default": 30,
+      "estimated": 46
+    },
+    "weekly_confirmed": 273,
+    "weekly_goal": 200
+  },
+  "closed_cases": [
+    {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "routes": [
+        "92-475-A-j27-1"
+      ]
+    }
+  ],
+  "route_changes": {
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "before": {
+        "line": "475",
+        "status": "estimated",
+        "colors": [
+          "#92268F",
+          "#FFFFFF"
+        ]
+      },
+      "after": {
+        "line": "475",
+        "status": "official_badge",
+        "colors": [
+          "#92268F",
+          "#FFFFFF"
+        ]
+      },
+      "previous_effective_colors": [
+        "#92268F",
+        "#FFFFFF"
+      ],
+      "before_evidence": {
+        "type": "historical_route_terminal_symbol",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+        "operator_index": {
+          "url": "https://busalpin.ch/regionen/greina/sommer",
+          "requested": "https://busalpin.ch/regionen/greina/sommer",
+          "sha256": "57afd9bc37a74424507b0d5876d00a30bc48e6a3b61b4d72dd67f0e00e767f93",
+          "status": 200
+        },
+        "document_sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+        "route_id": "92-475-A-j27-1",
+        "operator": "7047",
+        "mode": "700",
+        "line": "475",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "method": "Der bisher veröffentlichte Greina-Plan weist Rabius-Surrein und Runcahez dasselbe violette Buszeichen mit weissem Symbol zu. Andere Greina-Verbindungen haben andersfarbige Haltezeichen. Die im selben Betreiberangebot verzeichneten Halte und Zeiten entsprechen dem gültigen GTFS. Für die App ist dies ein Schätzwert aus der fortgeführten Verbindung.",
+        "placement": {
+          "type": "historical_route_terminal_symbol",
+          "symbol_crops": {
+            "rabius_bus_marker": {
+              "page": 1,
+              "bbox_points": [
+                450.42,
+                233.42,
+                465.66,
+                246.32
+              ],
+              "rendered_palette_pixels": {
+                "#92268F": 7132,
+                "#FFFFFF": 4847,
+                "#F4EDF5": 252,
+                "#A04F9E": 107,
+                "#973795": 71,
+                "#E9DCED": 70,
+                "#A254A1": 70
+              }
+            },
+            "runcahez_bus_marker": {
+              "page": 1,
+              "bbox_points": [
+                479.74,
+                403.5,
+                494.99,
+                416.4
+              ],
+              "rendered_palette_pixels": {
+                "#92268F": 6546,
+                "#FFFFFF": 5480,
+                "#D4B8D8": 137,
+                "#F4EDF5": 115,
+                "#B37AB4": 99,
+                "#973795": 70,
+                "#E9DCED": 70
+              }
+            },
+            "legend_runcahez_marker": {
+              "page": 1,
+              "bbox_points": [
+                754.21,
+                1148.33,
+                771.81,
+                1161.23
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 7361,
+                "#92268F": 5987,
+                "#EBEAE5": 208,
+                "#973594": 155,
+                "#AA66AA": 134,
+                "#E9DCED": 115,
+                "#9E4E9D": 104
+              }
+            }
+          },
+          "line_geometry": {
+            "color": "#007C89",
+            "scope": "shared Bus alpin stroke",
+            "sample": {
+              "page": 1,
+              "bbox_points": [
+                912.56,
+                1063.87,
+                955.96,
+                1070.91
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 11484,
+                "#007C89": 8004,
+                "#008E9C": 348,
+                "#70B5BF": 348
+              }
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "3",
+            "departure": "2027-06-19T09:34:00+02:00",
+            "station": "Rabius, vitg",
+            "destination": "Runcahez Val Sumvitg",
+            "stops": [
+              "Rabius, vitg",
+              "Rabius-Surrein, staziun",
+              "Surrein, vitg",
+              "Surrein, Val",
+              "Bogn Tenigia / Tenigerbad",
+              "Runcahez Val Sumvitg"
+            ],
+            "trip": ".ojp-92-475-A.1.TA.4.j27"
+          },
+          {
+            "course": "4",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Runcahez Val Sumvitg",
+            "destination": "Rabius-Surrein, staziun",
+            "stops": [
+              "Runcahez Val Sumvitg",
+              "Bogn Tenigia / Tenigerbad",
+              "Surrein, Val",
+              "Surrein, vitg",
+              "Rabius-Surrein, staziun"
+            ],
+            "trip": ".ojp-92-475-A.1.TA.5.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "before_estimate": {
+        "type": "historical_route_terminal_symbol",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+        "operator_index": {
+          "url": "https://busalpin.ch/regionen/greina/sommer",
+          "requested": "https://busalpin.ch/regionen/greina/sommer",
+          "sha256": "57afd9bc37a74424507b0d5876d00a30bc48e6a3b61b4d72dd67f0e00e767f93",
+          "status": 200
+        },
+        "document_sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+        "route_id": "92-475-A-j27-1",
+        "operator": "7047",
+        "mode": "700",
+        "line": "475",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "method": "Der bisher veröffentlichte Greina-Plan weist Rabius-Surrein und Runcahez dasselbe violette Buszeichen mit weissem Symbol zu. Andere Greina-Verbindungen haben andersfarbige Haltezeichen. Die im selben Betreiberangebot verzeichneten Halte und Zeiten entsprechen dem gültigen GTFS. Für die App ist dies ein Schätzwert aus der fortgeführten Verbindung.",
+        "placement": {
+          "type": "historical_route_terminal_symbol",
+          "symbol_crops": {
+            "rabius_bus_marker": {
+              "page": 1,
+              "bbox_points": [
+                450.42,
+                233.42,
+                465.66,
+                246.32
+              ],
+              "rendered_palette_pixels": {
+                "#92268F": 7132,
+                "#FFFFFF": 4847,
+                "#F4EDF5": 252,
+                "#A04F9E": 107,
+                "#973795": 71,
+                "#E9DCED": 70,
+                "#A254A1": 70
+              }
+            },
+            "runcahez_bus_marker": {
+              "page": 1,
+              "bbox_points": [
+                479.74,
+                403.5,
+                494.99,
+                416.4
+              ],
+              "rendered_palette_pixels": {
+                "#92268F": 6546,
+                "#FFFFFF": 5480,
+                "#D4B8D8": 137,
+                "#F4EDF5": 115,
+                "#B37AB4": 99,
+                "#973795": 70,
+                "#E9DCED": 70
+              }
+            },
+            "legend_runcahez_marker": {
+              "page": 1,
+              "bbox_points": [
+                754.21,
+                1148.33,
+                771.81,
+                1161.23
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 7361,
+                "#92268F": 5987,
+                "#EBEAE5": 208,
+                "#973594": 155,
+                "#AA66AA": 134,
+                "#E9DCED": 115,
+                "#9E4E9D": 104
+              }
+            }
+          },
+          "line_geometry": {
+            "color": "#007C89",
+            "scope": "shared Bus alpin stroke",
+            "sample": {
+              "page": 1,
+              "bbox_points": [
+                912.56,
+                1063.87,
+                955.96,
+                1070.91
+              ],
+              "rendered_palette_pixels": {
+                "#FFFFFF": 11484,
+                "#007C89": 8004,
+                "#008E9C": 348,
+                "#70B5BF": 348
+              }
+            }
+          }
+        },
+        "checked_trip_examples": [
+          {
+            "course": "3",
+            "departure": "2027-06-19T09:34:00+02:00",
+            "station": "Rabius, vitg",
+            "destination": "Runcahez Val Sumvitg",
+            "stops": [
+              "Rabius, vitg",
+              "Rabius-Surrein, staziun",
+              "Surrein, vitg",
+              "Surrein, Val",
+              "Bogn Tenigia / Tenigerbad",
+              "Runcahez Val Sumvitg"
+            ],
+            "trip": ".ojp-92-475-A.1.TA.4.j27"
+          },
+          {
+            "course": "4",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Runcahez Val Sumvitg",
+            "destination": "Rabius-Surrein, staziun",
+            "stops": [
+              "Runcahez Val Sumvitg",
+              "Bogn Tenigia / Tenigerbad",
+              "Surrein, Val",
+              "Surrein, vitg",
+              "Rabius-Surrein, staziun"
+            ],
+            "trip": ".ojp-92-475-A.1.TA.5.j27"
+          }
+        ],
+        "national_archive": "https://data.opentransportdata.swiss/dataset/10155d9d-5625-43a4-988c-88a69b3874ac/resource/2804b0d3-76d4-4533-bee9-5d8259c5cafd/download/gtfs_fp2027_20261219.zip",
+        "national_routes_crc32": "da830e14"
+      },
+      "after_evidence": {
+        "type": "official_stable_route_specific_map_symbol",
+        "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+        "document_sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+        "operator": "7047",
+        "mode": "700",
+        "line": "475",
+        "route_id": "92-475-A-j27-1",
+        "placement": {
+          "page": 1,
+          "published_route_name": "Val Sumvitg: Rabius–Runcahez",
+          "actual_route_markers": {
+            "Rabius-Surrein": {
+              "rect": [
+                450.42,
+                233.42,
+                465.66,
+                246.32
+              ],
+              "palette": {
+                "#92268F": 9102,
+                "#FFFFFF": 6312,
+                "#A761A7": 199,
+                "#E0CDE4": 79,
+                "#E9DCED": 78,
+                "#BA86BB": 78,
+                "#F5EFF6": 33,
+                "#C093C3": 32,
+                "#DCC5E0": 29,
+                "#973594": 28,
+                "#A04F9E": 27,
+                "#CDABD1": 23,
+                "#AD6EAE": 3,
+                "#A55DA5": 3
+              }
+            },
+            "Runcahez": {
+              "rect": [
+                479.74,
+                403.5,
+                494.99,
+                416.4
+              ],
+              "palette": {
+                "#92268F": 8283,
+                "#FFFFFF": 6953,
+                "#E0CDE4": 111,
+                "#C8A1CB": 111,
+                "#CDABD1": 108,
+                "#C093C3": 80,
+                "#9C469A": 80,
+                "#BA86BB": 79,
+                "#A254A1": 78,
+                "#B57CB6": 45,
+                "#C69FCA": 45,
+                "#E3D2E7": 44,
+                "#D4B8D8": 13,
+                "#DCC5E0": 10
+              }
+            },
+            "Runcahez in der Legende": {
+              "rect": [
+                754.21,
+                1148.33,
+                771.81,
+                1161.23
+              ],
+              "palette": {
+                "#FFFFFF": 9608,
+                "#92268F": 7595,
+                "#EBEAE5": 236,
+                "#C093C3": 195,
+                "#973594": 142,
+                "#9C469A": 136,
+                "#A254A1": 120,
+                "#9A4298": 118,
+                "#BF97BF": 118,
+                "#BA86BB": 94,
+                "#C69FCA": 92,
+                "#BA87BC": 87,
+                "#A761A7": 72,
+                "#E9DCED": 60
+              }
+            }
+          },
+          "shared_geographic_stroke_color": "#007C89"
+        },
+        "confirming_sources": [
+          {
+            "url": "https://busalpin.ch/regionen/greina/sommer",
+            "sha256": "8d1c4c18b4dd8e9eff842e05adc3949c5f15b31753dcb40d247db3c6cb5767f2",
+            "role": "Aktuelle Betreiberseite verlinkt die Ausgabe 2026."
+          },
+          {
+            "edition": "2024",
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2024.pdf",
+            "sha256": "3867a7885ac7cd5de31ebff4791d4ccd470d06c8b0a8ef84521ca09ddb2742fb",
+            "official_edition_index": "https://web.archive.org/web/20240813113116id_/https://busalpin.ch/regionen/greina/sommer/",
+            "official_edition_index_sha256": "a06839bd1537c09cc02901be994fc6aa9b63ca90966464820b71a9fe02e3d0dd",
+            "rendered_route_marks": {
+              "Rabius-Surrein": {
+                "rect": [
+                  450.42,
+                  233.42,
+                  465.66,
+                  246.32
+                ],
+                "palette": {
+                  "#92268F": 9015,
+                  "#FFFFFF": 6312,
+                  "#AD6EAE": 123,
+                  "#973795": 84,
+                  "#E0CDE4": 79,
+                  "#A254A1": 79,
+                  "#E9DCED": 78,
+                  "#BA86BB": 78,
+                  "#F5EFF6": 33,
+                  "#973594": 29,
+                  "#E3D2E7": 29,
+                  "#A04F9E": 27,
+                  "#C093C3": 23,
+                  "#CDABD1": 22
+                }
+              },
+              "Runcahez": {
+                "rect": [
+                  479.74,
+                  403.5,
+                  494.99,
+                  416.4
+                ],
+                "palette": {
+                  "#92268F": 8282,
+                  "#FFFFFF": 6954,
+                  "#C093C3": 157,
+                  "#E0CDE4": 111,
+                  "#C8A1CB": 111,
+                  "#CDABD1": 108,
+                  "#9C469A": 80,
+                  "#A254A1": 78,
+                  "#C69FCA": 45,
+                  "#E3D2E7": 44,
+                  "#B57CB6": 44,
+                  "#D4B8D8": 14,
+                  "#DCC5E0": 10,
+                  "#B47BB5": 6
+                }
+              },
+              "Runcahez in der Legende": {
+                "rect": [
+                  754.21,
+                  1148.33,
+                  771.81,
+                  1161.23
+                ],
+                "palette": {
+                  "#FFFFFF": 9609,
+                  "#92268F": 7595,
+                  "#C093C3": 306,
+                  "#EBEAE5": 236,
+                  "#9C469A": 194,
+                  "#973594": 152,
+                  "#9A4298": 118,
+                  "#BF97BF": 118,
+                  "#BA86BB": 93,
+                  "#A761A7": 72,
+                  "#C69FCA": 68,
+                  "#A254A1": 60,
+                  "#E9DCED": 60,
+                  "#D4B8D8": 34
+                }
+              }
+            }
+          },
+          {
+            "edition": "2025",
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2025_Seite_1.pdf",
+            "sha256": "7531df48c0ac8109dac462016c21c5d77404e973b453e4afaded998ce76d0ce6",
+            "official_edition_index": "https://web.archive.org/web/20250916131645id_/https://busalpin.ch/regionen/greina/sommer",
+            "official_edition_index_sha256": "df58fa09d7b2024f023dc9195edb80f77fe3081dfde610055f18d2abfdb29892",
+            "rendered_route_marks": {
+              "Rabius-Surrein": {
+                "rect": [
+                  450.42,
+                  233.42,
+                  465.66,
+                  246.32
+                ],
+                "palette": {
+                  "#92268F": 9015,
+                  "#FFFFFF": 6312,
+                  "#AD6EAE": 123,
+                  "#973795": 84,
+                  "#E0CDE4": 79,
+                  "#A254A1": 79,
+                  "#E9DCED": 78,
+                  "#BA86BB": 78,
+                  "#F5EFF6": 33,
+                  "#973594": 29,
+                  "#E3D2E7": 29,
+                  "#A04F9E": 27,
+                  "#C093C3": 23,
+                  "#CDABD1": 22
+                }
+              },
+              "Runcahez": {
+                "rect": [
+                  479.74,
+                  403.5,
+                  494.99,
+                  416.4
+                ],
+                "palette": {
+                  "#92268F": 8282,
+                  "#FFFFFF": 6954,
+                  "#C093C3": 157,
+                  "#E0CDE4": 111,
+                  "#C8A1CB": 111,
+                  "#CDABD1": 108,
+                  "#9C469A": 80,
+                  "#A254A1": 78,
+                  "#C69FCA": 45,
+                  "#E3D2E7": 44,
+                  "#B57CB6": 44,
+                  "#D4B8D8": 14,
+                  "#DCC5E0": 10,
+                  "#B47BB5": 6
+                }
+              },
+              "Runcahez in der Legende": {
+                "rect": [
+                  754.21,
+                  1148.33,
+                  771.81,
+                  1161.23
+                ],
+                "palette": {
+                  "#FFFFFF": 9609,
+                  "#92268F": 7595,
+                  "#C093C3": 306,
+                  "#EBEAE5": 236,
+                  "#9C469A": 196,
+                  "#973594": 176,
+                  "#9A4298": 118,
+                  "#BF97BF": 118,
+                  "#BA86BB": 94,
+                  "#A761A7": 72,
+                  "#C69FCA": 68,
+                  "#A254A1": 60,
+                  "#E9DCED": 60,
+                  "#D4B8D8": 34
+                }
+              }
+            }
+          },
+          {
+            "edition": "2026",
+            "url": "https://busalpin.ch/fileadmin/user_upload/busalpin/regionen/de/Greina/Flyer_Greinabus_2026.pdf",
+            "sha256": "0fa64ad97a64af0ab944805eab8c9fb24c24ccddc29cb324939123d2e52ef1ae",
+            "official_edition_index": "https://busalpin.ch/regionen/greina/sommer",
+            "official_edition_index_sha256": "8d1c4c18b4dd8e9eff842e05adc3949c5f15b31753dcb40d247db3c6cb5767f2",
+            "rendered_route_marks": {
+              "Rabius-Surrein": {
+                "rect": [
+                  450.42,
+                  233.42,
+                  465.66,
+                  246.32
+                ],
+                "palette": {
+                  "#92268F": 9102,
+                  "#FFFFFF": 6312,
+                  "#A761A7": 199,
+                  "#E0CDE4": 79,
+                  "#E9DCED": 78,
+                  "#BA86BB": 78,
+                  "#F5EFF6": 33,
+                  "#C093C3": 32,
+                  "#DCC5E0": 29,
+                  "#973594": 28,
+                  "#A04F9E": 27,
+                  "#CDABD1": 23,
+                  "#AD6EAE": 3,
+                  "#A55DA5": 3
+                }
+              },
+              "Runcahez": {
+                "rect": [
+                  479.74,
+                  403.5,
+                  494.99,
+                  416.4
+                ],
+                "palette": {
+                  "#92268F": 8283,
+                  "#FFFFFF": 6953,
+                  "#E0CDE4": 111,
+                  "#C8A1CB": 111,
+                  "#CDABD1": 108,
+                  "#C093C3": 80,
+                  "#9C469A": 80,
+                  "#BA86BB": 79,
+                  "#A254A1": 78,
+                  "#B57CB6": 45,
+                  "#C69FCA": 45,
+                  "#E3D2E7": 44,
+                  "#D4B8D8": 13,
+                  "#DCC5E0": 10
+                }
+              },
+              "Runcahez in der Legende": {
+                "rect": [
+                  754.21,
+                  1148.33,
+                  771.81,
+                  1161.23
+                ],
+                "palette": {
+                  "#FFFFFF": 9608,
+                  "#92268F": 7595,
+                  "#EBEAE5": 236,
+                  "#C093C3": 195,
+                  "#973594": 142,
+                  "#9C469A": 136,
+                  "#A254A1": 120,
+                  "#9A4298": 118,
+                  "#BF97BF": 118,
+                  "#BA86BB": 94,
+                  "#C69FCA": 92,
+                  "#BA87BC": 87,
+                  "#A761A7": 72,
+                  "#E9DCED": 60
+                }
+              }
+            }
+          },
+          {
+            "schedule_position": "Rabius, vitg – Rabius-Surrein, staziun – Surrein – Tenigerbad – Runcahez Val Sumvitg",
+            "operator_code": "7047",
+            "old_gtfs_id": "92-475-A-j26-1",
+            "new_gtfs_id": "92-475-A-j27-1",
+            "reused_stop_patterns": 4,
+            "2026_trip_count": 8,
+            "2027_trip_count": 8,
+            "exact_departure_times_match": false,
+            "feed_verification": {
+              "2026": {
+                "feed_version": "20261128",
+                "trips_crc": "960c54ed",
+                "stops_crc": "500ab55d"
+              },
+              "2027": {
+                "feed_version": "20261219",
+                "trips_crc": "7549596e",
+                "stops_crc": "15437ab1"
+              }
+            }
+          }
+        ],
+        "method": "Die offiziellen Greina-Karten weisen Rabius-Surrein und Runcahez in drei aufeinanderfolgenden Ausgaben dasselbe violette Symbol mit weissem Buspiktogramm zu. Die Legende benennt beide Halte und unterscheidet sie von Busangeboten anderer Täler. Im GTFS 2027 fahren für Linie 475 beim selben Betreiber acht Kurse über dieselben vier Haltefolgen wie 2026. Einzelne Uhrzeiten ändern sich. Für die App gilt die eindeutig zugeordnete Plakettenfarbe. Die Streckenkarte verwendet zusätzlich den türkisen Linienstrich für das gemeinsame Bus-alpin-Netz.",
+        "service_days": {
+          "first": "20270619",
+          "last": "20271017",
+          "active_days": 121
+        },
+        "checked_trip_examples": [
+          {
+            "trip": ".ojp-92-475-A.1.TA.4.j27",
+            "course": "3",
+            "departure": "2027-06-19T09:34:00+02:00",
+            "station": "Rabius, vitg",
+            "destination": "Runcahez Val Sumvitg",
+            "stops": [
+              "Rabius, vitg",
+              "Rabius-Surrein, staziun",
+              "Surrein, vitg",
+              "Surrein, Val",
+              "Bogn Tenigia / Tenigerbad",
+              "Runcahez Val Sumvitg"
+            ]
+          },
+          {
+            "trip": ".ojp-92-475-A.1.TA.5.j27",
+            "course": "4",
+            "departure": "2027-06-19T10:00:00+02:00",
+            "station": "Runcahez Val Sumvitg",
+            "destination": "Rabius-Surrein, staziun",
+            "stops": [
+              "Runcahez Val Sumvitg",
+              "Bogn Tenigia / Tenigerbad",
+              "Surrein, Val",
+              "Surrein, vitg",
+              "Rabius-Surrein, staziun"
+            ]
+          }
+        ],
+        "published_plan_validity": {
+          "checked_service_summers": [
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "current_matched_gtfs_season": "2027"
+        }
+      }
+    }
+  },
+  "case_checks": {
+    "92-481-j27-1": {
+      "identity": [
+        "855",
+        "700",
+        "481"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-700-j27-1": {
+      "identity": [
+        "138",
+        "715",
+        "700"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-540-A-j27-1": {
+      "identity": [
+        "636",
+        "700",
+        "540"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-584-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "584"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-585-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "585"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-586-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "586"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-588-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "588"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-624-j27-1": {
+      "identity": [
+        "7017",
+        "700",
+        "624"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-551-A-j27-1": {
+      "identity": [
+        "7027",
+        "700",
+        "551"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-231-A-j27-1": {
+      "identity": [
+        "7038",
+        "715",
+        "231"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-159-A-j27-1": {
+      "identity": [
+        "7070",
+        "700",
+        "159"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-A-j27-1": {
+      "identity": [
+        "7078",
+        "700",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-591-B-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "591"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-318-j27-1": {
+      "identity": [
+        "812",
+        "700",
+        "318"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-258-A-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "258"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-619-j27-1": {
+      "identity": [
+        "839",
+        "700",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-archive-and-operator-apps-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-41-E-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "41"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-digital-operator-maps-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aags.ch/fahrplan-3",
+            "browser_verified": true
+          },
+          "other_official_page": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+          "finding": "Die gerenderte Linienauswahl von Auto AG Schwyz listet ab Dezember 2026 die Linien 501–541 sowie N33. Der markierte Korridor Lauerz–Steinen erscheint in dieser Auswahl über benachbarte Linien. Für den separat im GTFS belegten Kurzbus 41 ist weiterhin eine Plakettenquelle offen."
+        }
+      ],
+      "status": "default"
+    },
+    "91-3-S-j27-1": {
+      "identity": [
+        "11",
+        "102",
+        "EC3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-435-A-j27-1": {
+      "identity": [
+        "138",
+        "700",
+        "435"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-517-A-j27-1": {
+      "identity": [
+        "280",
+        "700",
+        "517"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-641-j27-1": {
+      "identity": [
+        "3002",
+        "700",
+        "641"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-mettmen-and-aletsch-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-391-A-j27-1": {
+      "identity": [
+        "3205",
+        "700",
+        "391"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-593-A-j27-1": {
+      "identity": [
+        "3257",
+        "715",
+        "593"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-T2-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-T3-A-j27-1": {
+      "identity": [
+        "371",
+        "106",
+        "T3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-233-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-234-A-j27-1": {
+      "identity": [
+        "602",
+        "700",
+        "234"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "91-619-j27-1": {
+      "identity": [
+        "617",
+        "900",
+        "619"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-587-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "587"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-589-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "589"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-599-A-j27-1": {
+      "identity": [
+        "637",
+        "700",
+        "599"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-B-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-189-A-j27-1": {
+      "identity": [
+        "654",
+        "700",
+        "189"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-580-j27-1": {
+      "identity": [
+        "7005",
+        "900",
+        "580"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-240-j27-1": {
+      "identity": [
+        "7025",
+        "700",
+        "240"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-475-A-j27-1": {
+      "identity": [
+        "7047",
+        "700",
+        "475"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "official_badge",
+      "finding": "Die offiziellen Greina-Karten weisen Rabius-Surrein und Runcahez in drei aufeinanderfolgenden Ausgaben dasselbe violette Symbol mit weissem Buspiktogramm zu. Die Legende benennt beide Halte und unterscheidet sie von Busangeboten anderer Täler. Im GTFS 2027 fahren für Linie 475 beim selben Betreiber acht Kurse über dieselben vier Haltefolgen wie 2026. Einzelne Uhrzeiten ändern sich. Für die App gilt die eindeutig zugeordnete Plakettenfarbe. Die Streckenkarte verwendet zusätzlich den türkisen Linienstrich für das gemeinsame Bus-alpin-Netz."
+    },
+    "92-616-j27-1": {
+      "identity": [
+        "7049",
+        "700",
+        "616"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-188-A-j27-1": {
+      "identity": [
+        "7052",
+        "700",
+        "188"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-393-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "393"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-394-A-j27-1": {
+      "identity": [
+        "7065",
+        "700",
+        "394"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-224-6-j27-1": {
+      "identity": [
+        "7067",
+        "700",
+        "2246"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-592-j27-1": {
+      "identity": [
+        "7078",
+        "715",
+        "592"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-553-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "553"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "official_map_url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+            "sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+            "specific_new_comparison": {
+              "92-553-A-j27-1": {
+                "identity": [
+                  "7081",
+                  "700",
+                  "553"
+                ],
+                "new_trip_count": 10,
+                "num_stop_patterns": 2,
+                "matches": [
+                  {
+                    "historical_route_id": "92-553-A-j26-1",
+                    "matches_stable_stem": true,
+                    "matched_full_stop_sets": 2,
+                    "old_trip_count": 10,
+                    "same_stop_patterns": true,
+                    "same_course_numbers_and_departure_times": true
+                  }
+                ]
+              },
+              "92-557-A-j27-1": {
+                "identity": [
+                  "7081",
+                  "700",
+                  "557"
+                ],
+                "new_trip_count": 4,
+                "num_stop_patterns": 2,
+                "matches": [
+                  {
+                    "historical_route_id": "92-557-A-j26-1",
+                    "matches_stable_stem": true,
+                    "matched_full_stop_sets": 2,
+                    "old_trip_count": 4,
+                    "same_stop_patterns": true,
+                    "same_course_numbers_and_departure_times": false
+                  }
+                ]
+              }
+            },
+            "prior_edition_original_response": "HTTP 404",
+            "rendered_markers": {
+              "Wanderbus general face": {
+                "rect": [
+                  595.27,
+                  55.72,
+                  605.05,
+                  66.47
+                ],
+                "palette": {
+                  "#00A3DC": 4725,
+                  "#000000": 2086,
+                  "#0082B0": 75,
+                  "#005775": 69,
+                  "#0086B5": 69,
+                  "#00698E": 66,
+                  "#F9FCF6": 58,
+                  "#FFFFFD": 44,
+                  "#0098CD": 41,
+                  "#00202B": 35,
+                  "#003649": 34,
+                  "#FFFFFE": 33,
+                  "#F8FBF5": 33,
+                  "#FDFEFB": 27
+                }
+              },
+              "Tguma section": {
+                "rect": [
+                  790.77,
+                  353.84,
+                  803.47,
+                  365.57
+                ],
+                "palette": {
+                  "#25ACDF": 1185,
+                  "#000000": 295,
+                  "#FFFFFF": 186,
+                  "#145E79": 66,
+                  "#CAD8D9": 45,
+                  "#D2D6DF": 45,
+                  "#C9D8DD": 45,
+                  "#CBD5DE": 36,
+                  "#C1C4CD": 36,
+                  "#C7BBA5": 36,
+                  "#C7D6DD": 36,
+                  "#D4DCDE": 36,
+                  "#D9DDDE": 36,
+                  "#DAE1E9": 36
+                }
+              },
+              "Lai da Vons section": {
+                "rect": [
+                  621.67,
+                  408.58,
+                  631.44,
+                  418.35
+                ],
+                "palette": {
+                  "#25ACDF": 1476,
+                  "#FFFFFF": 1062,
+                  "#C2CEDA": 45,
+                  "#C0CDD5": 41,
+                  "#C2CCD8": 40,
+                  "#50BCE5": 30,
+                  "#7BCDEB": 28,
+                  "#CDC2BC": 25,
+                  "#A48E65": 25,
+                  "#B5B8BF": 25,
+                  "#A78152": 25,
+                  "#CBD0D4": 25,
+                  "#B3BBC6": 25,
+                  "#BCC4D1": 25
+                }
+              }
+            }
+          },
+          "finding": "Der Jahresvergleich bestätigt den unveränderten Fahrplan für 553. Die beiden Blautöne im Kalibrierfeld und im eingezeichneten Teilstück sind dokumentiert. Eine lesbare zugeordnete Nummernplakette bleibt offen; die ältere verlinkte Flyerdatei war beim Abruf HTTP 404."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-557-A-j27-1": {
+      "identity": [
+        "7081",
+        "700",
+        "557"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-route-map-and-current-operator-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "official_map_url": "https://www.naturpark-beverin.ch/sites/naturpark_beverin/files/2026-07/Wanderbus-Angebot_Naturpark_Beverin_Faltprospekt_Web_2026_korr.pdf",
+            "sha256": "644bf4e702f61f84f2af4ed4f140fb235d5e1c4017dc018ac39b417964db7af9",
+            "specific_new_comparison": {
+              "92-553-A-j27-1": {
+                "identity": [
+                  "7081",
+                  "700",
+                  "553"
+                ],
+                "new_trip_count": 10,
+                "num_stop_patterns": 2,
+                "matches": [
+                  {
+                    "historical_route_id": "92-553-A-j26-1",
+                    "matches_stable_stem": true,
+                    "matched_full_stop_sets": 2,
+                    "old_trip_count": 10,
+                    "same_stop_patterns": true,
+                    "same_course_numbers_and_departure_times": true
+                  }
+                ]
+              },
+              "92-557-A-j27-1": {
+                "identity": [
+                  "7081",
+                  "700",
+                  "557"
+                ],
+                "new_trip_count": 4,
+                "num_stop_patterns": 2,
+                "matches": [
+                  {
+                    "historical_route_id": "92-557-A-j26-1",
+                    "matches_stable_stem": true,
+                    "matched_full_stop_sets": 2,
+                    "old_trip_count": 4,
+                    "same_stop_patterns": true,
+                    "same_course_numbers_and_departure_times": false
+                  }
+                ]
+              }
+            },
+            "prior_edition_original_response": "HTTP 404",
+            "rendered_markers": {
+              "Wanderbus general face": {
+                "rect": [
+                  595.27,
+                  55.72,
+                  605.05,
+                  66.47
+                ],
+                "palette": {
+                  "#00A3DC": 4725,
+                  "#000000": 2086,
+                  "#0082B0": 75,
+                  "#005775": 69,
+                  "#0086B5": 69,
+                  "#00698E": 66,
+                  "#F9FCF6": 58,
+                  "#FFFFFD": 44,
+                  "#0098CD": 41,
+                  "#00202B": 35,
+                  "#003649": 34,
+                  "#FFFFFE": 33,
+                  "#F8FBF5": 33,
+                  "#FDFEFB": 27
+                }
+              },
+              "Tguma section": {
+                "rect": [
+                  790.77,
+                  353.84,
+                  803.47,
+                  365.57
+                ],
+                "palette": {
+                  "#25ACDF": 1185,
+                  "#000000": 295,
+                  "#FFFFFF": 186,
+                  "#145E79": 66,
+                  "#CAD8D9": 45,
+                  "#D2D6DF": 45,
+                  "#C9D8DD": 45,
+                  "#CBD5DE": 36,
+                  "#C1C4CD": 36,
+                  "#C7BBA5": 36,
+                  "#C7D6DD": 36,
+                  "#D4DCDE": 36,
+                  "#D9DDDE": 36,
+                  "#DAE1E9": 36
+                }
+              },
+              "Lai da Vons section": {
+                "rect": [
+                  621.67,
+                  408.58,
+                  631.44,
+                  418.35
+                ],
+                "palette": {
+                  "#25ACDF": 1476,
+                  "#FFFFFF": 1062,
+                  "#C2CEDA": 45,
+                  "#C0CDD5": 41,
+                  "#C2CCD8": 40,
+                  "#50BCE5": 30,
+                  "#7BCDEB": 28,
+                  "#CDC2BC": 25,
+                  "#A48E65": 25,
+                  "#B5B8BF": 25,
+                  "#A78152": 25,
+                  "#CBD0D4": 25,
+                  "#B3BBC6": 25,
+                  "#BCC4D1": 25
+                }
+              }
+            }
+          },
+          "finding": "Die Haltefolge der beiden Sommerfahrpläne stimmt überein. Die Kurszeiten unterscheiden sich. Streckenfarbe und Sammelsymbol sind im Parkplan vorhanden. Ein eigener Nachweis für die Nummernplakette bleibt offen."
+        }
+      ],
+      "status": "estimated"
+    },
+    "92-272-B-j27-1": {
+      "identity": [
+        "7088",
+        "700",
+        "272"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-421-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "421"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-422-D-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "422"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-423-B-j27-1": {
+      "identity": [
+        "7095",
+        "700",
+        "423"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-municipal-mark-and-vehicle-signs-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-820-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "820"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-NT-A-j27-1": {
+      "identity": [
+        "797",
+        "700",
+        "NT"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.frauenfeld.ch/wohnen-mobilitaet/mobilitaet/stadtbus.html/621",
+            "browser_http_status": 503,
+            "error": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+          },
+          "finding": "Der GTFS-Jahresvergleich ordnet die 165 erfassten Kursdatensätze derselben NT-Variante zu. Für den älteren Stadtbus-Fahrgastauftritt bleibt die offizielle Plakettenquelle ausstehend."
+        }
+      ],
+      "status": "default"
+    },
+    "91-42-F-j27-1": {
+      "identity": [
+        "82",
+        "109",
+        "S42"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-256-j27-1": {
+      "identity": [
+        "835",
+        "700",
+        "256"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-945-j27-1": {
+      "identity": [
+        "873",
+        "700",
+        "945"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-19-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "19"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-38-C-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "38"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-4-B-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T7-j27-1": {
+      "identity": [
+        "104",
+        "116",
+        "T7"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "93-T1-j27-1": {
+      "identity": [
+        "160",
+        "116",
+        "T1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-43-j27-1": {
+      "identity": [
+        "3042",
+        "700",
+        "43"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-233-B-j27-1": {
+      "identity": [
+        "603",
+        "700",
+        "233"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-current-communal-timetables-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-16-H-j27-1": {
+      "identity": [
+        "792",
+        "700",
+        "16"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-summer-winter-map-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-93-Y-j27-1": {
+      "identity": [
+        "908",
+        "700",
+        "B"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-historic-operator-presentation-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-15-F-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "15"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-2-D-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "91-3-V-j27-1": {
+      "identity": [
+        "72",
+        "117",
+        "3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-C-j27-1": {
+      "identity": [
+        "773",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A02-T-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV2-W-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-A0C-B-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV1"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-C-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV2"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV3-V-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV3"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-A0C-D-j27-1": {
+      "identity": [
+        "7257",
+        "700",
+        "EV4"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-local-skibus-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-E-K-j27-1": {
+      "identity": [
+        "807",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "default"
+    },
+    "92-EV-N-j27-1": {
+      "identity": [
+        "7000",
+        "700",
+        "EV"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-operator-transfer-and-network-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-EV9-B-j27-1": {
+      "identity": [
+        "7231",
+        "700",
+        "EV9"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-25-atlas-corridor-and-operator-review.json",
+      "new_source_checks": [],
+      "status": "estimated"
+    },
+    "92-E-G-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "browser_verified": true
+          },
+          "other_official_page": "https://www.aags.ch/fahrplan-3",
+          "finding": "Die aktuellen Betriebsmeldungen weisen die provisorischen Perrons Schwyz und Brunnen und ihre jeweiligen regulären Linien aus. Die separate Zuordnung des geplanten Fasnachtskurses E zur farbigen Fahrgastdarstellung bleibt offen."
+        }
+      ],
+      "status": "default"
+    },
+    "92-E-H-j27-1": {
+      "identity": [
+        "841",
+        "700",
+        "E"
+      ],
+      "former_review": "docs/line-color-audits/2026-12-26-buergerbus-timetable-and-archive-review.json",
+      "new_source_checks": [
+        {
+          "source": {
+            "url": "https://www.aags.ch/service/aktuelle-betriebsmeldungen",
+            "browser_verified": true
+          },
+          "other_official_page": "https://www.aags.ch/fahrplan-3",
+          "finding": "Die geplante Sonderfahrt aus dem GTFS bleibt anhand des Veranstaltungskorridors zu prüfen. Die offizielle Linienauswahl und die gerenderten Betriebsmeldungen lieferten dafür noch keine farbige E-Plakette."
+        }
+      ],
+      "status": "default"
+    }
+  },
+  "resume": {
+    "queue": "docs/line-color-audits/2026-12-24-priority-queue.json",
+    "next_sources": [
+      "Die ausstehenden Saisonfahrpläne auf den dokumentierten Betreiberseiten nach ihrer Veröffentlichung prüfen.",
+      "Abgleichen, ob neue Betriebsmeldungen die betroffenen Ersatzfahrten und ihre öffentliche Darstellung eindeutig ausweisen."
+    ]
+  },
+  "coverage_scope": {
+    "annual_transport_continuity": {
+      "2026_routes_reviewed": 143,
+      "2027_variants_reviewed": 77,
+      "fully_identical_course_and_time_variants": 25,
+      "elapsed_comparison_seconds": 4.656,
+      "2026_index_extraction_seconds": 33,
+      "2027_index_extraction_seconds": 11
+    },
+    "observed_at": "2026-12-26T01:04:08+01:00"
+  },
+  "verification": {
+    "npm_test": "8 passed",
+    "npm_run_check": "passed",
+    "both_catalogs_and_evidence_identical": true,
+    "targeted_runtime_route_checks_each_app": 4734,
+    "current_phase_published": false
+  }
+}
