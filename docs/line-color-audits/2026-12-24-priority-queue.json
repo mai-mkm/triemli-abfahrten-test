@@ -359,7 +359,10 @@
       "documented_obstacle": "Die amtlichen Originalaufnahmen der eingerichteten Haltestellen, insbesondere Niederried Dorf, zeigen den jeweiligen Haltestellennamen, das Kallnacher Wappen und den Marti-Schriftzug. Die Tabelle ist ein gesonderter Aushang. Eine eigenständige nummerierte Linienplakette lässt sich auch in der Originalauflösung nicht belegen. Hellblau mit dunklem Blau aus dem aktuellen Fahrgastflyer bleibt die Schätzung; die technische Netzgrafik zeichnet die Verbindung rot.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-bergun-current-winter-booklet-line-591.json",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json",
-      "latest_supplemental_findings": "Der Libero-Gesamtplan führt Kerzers–Golaten als schwarzen Abschnitt mit Weiterführung in Richtung Wileroltigen. Kallnach liegt in diesem Ausschnitt separat an der Bahnstrecke. Die Fahrplanauskunft zeigt am 28. Dezember in Golaten den 540 von Ernst Marti. Die zeitgleichen Stichproben der PostAuto-Linie 551 umgehen Golaten. Dies entspricht dem in der Gemeindevorlage festgehaltenen Wegfall der früheren PostAuto-Bedienung. Der Frimobil-Ausschnitt erfasst Kerzers und die angrenzenden Linien. Eine eigene Darstellung für den vollständigen Bürgerbus Kallnach–Golaten–Kerzers fehlt in den acht geprüften Plänen."
+      "latest_supplemental_findings": "Der Libero-Gesamtplan führt Kerzers–Golaten als schwarzen Abschnitt mit Weiterführung in Richtung Wileroltigen. Kallnach liegt in diesem Ausschnitt separat an der Bahnstrecke. Die Fahrplanauskunft zeigt am 28. Dezember in Golaten den 540 von Ernst Marti. Die zeitgleichen Stichproben der PostAuto-Linie 551 umgehen Golaten. Dies entspricht dem in der Gemeindevorlage festgehaltenen Wegfall der früheren PostAuto-Bedienung. Der Frimobil-Ausschnitt erfasst Kerzers und die angrenzenden Linien. Eine eigene Darstellung für den vollständigen Bürgerbus Kallnach–Golaten–Kerzers fehlt in den acht geprüften Plänen.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
+      ]
     },
     {
       "operator": "637",
@@ -1408,14 +1411,18 @@
         "not_before": "2027-05-16"
       },
       "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
-      "latest_supplemental_findings": "Die SBB bestätigt am 6. Juni 2027 die beiden Kurse 27212 und 27213 des historischen Busangebots zwischen Langnau und Biglen. Die Erstauskunft vom öffentlichen Stationsdienst lieferte im Sommerfenster keine passende Zeile. Die SBB-Auskunft bestätigt die öffentliche Liniennummer 272 in beiden Richtungen.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json",
+      "latest_supplemental_findings": "Der Berner Geodatensatz führt 30.272 mit der Betreiberkennung THP. Der Strich ist gemäss offizieller Darstellungsdatei #FF8700 für die allgemeine Buskategorie. Neun heutige Halte zwischen Biglen Bahnhof und Emmenmatt liegen bis zu 8,1 m vom erfassten Strich entfernt. Langnau und Biglen Dorf liegen ausserhalb dieses Kartenausschnitts der Linie. Die Gelb-Schwarz-Schätzung für die App bleibt durch den Nachweis der historischen Postautos begründet.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json"
       ],
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
-      ]
+        "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
+      ],
+      "geometry_scope": "cantonal_general_bus_geometry_for_272_matching_biglen_to_emmenmatt_only",
+      "route_geometry_status": "confirmed",
+      "geometry_source_record": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
     },
     {
       "operator": "797",
