@@ -320,7 +320,8 @@
         "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
-      "latest_supplemental_findings": "Der öffentlich abrufbare Ringjet-Aushang auf der Tourismusplattform hat denselben SHA-256 wie das geprüfte Jahresfahrplanfeld 12.481 und enthält weiterhin keine eigene Farbplakette."
+      "latest_supplemental_findings": "Der öffentlich abrufbare Ringjet-Aushang auf der Tourismusplattform hat denselben SHA-256 wie das geprüfte Jahresfahrplanfeld 12.481 und enthält weiterhin keine eigene Farbplakette.",
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "636",
@@ -363,7 +364,8 @@
       "latest_supplemental_findings": "Der Libero-Gesamtplan führt Kerzers–Golaten als schwarzen Abschnitt mit Weiterführung in Richtung Wileroltigen. Kallnach liegt in diesem Ausschnitt separat an der Bahnstrecke. Die Fahrplanauskunft zeigt am 28. Dezember in Golaten den 540 von Ernst Marti. Die zeitgleichen Stichproben der PostAuto-Linie 551 umgehen Golaten. Dies entspricht dem in der Gemeindevorlage festgehaltenen Wegfall der früheren PostAuto-Bedienung. Der Frimobil-Ausschnitt erfasst Kerzers und die angrenzenden Linien. Eine eigene Darstellung für den vollständigen Bürgerbus Kallnach–Golaten–Kerzers fehlt in den acht geprüften Plänen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "637",
@@ -409,7 +411,8 @@
       ],
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -452,7 +455,8 @@
       "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -495,7 +499,8 @@
       "latest_supplemental_findings": "Die SBB bestätigt B 586 Kurs 1 von Mulegns nach Tga Val Faller im selben Saisonbeginn am 22. Mai 2027. Der Fahrweg bleibt vom separaten Bivio-Shuttle unterscheidbar.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -538,7 +543,8 @@
       "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "7017",
@@ -582,7 +588,8 @@
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
-      "latest_supplemental_findings": "Die SBB bestätigt den Schulbus 62401 am 28. Dezember 2026 bis Walde SG, Oberricken. Seine gezeigte Nummer ist 624. Die Buspiktogramme geben keinen zusätzlichen Farbwert für das nach Nummer und Fahrweg abgeglichene Angebot."
+      "latest_supplemental_findings": "Die SBB bestätigt den Schulbus 62401 am 28. Dezember 2026 bis Walde SG, Oberricken. Seine gezeigte Nummer ist 624. Die Buspiktogramme geben keinen zusätzlichen Farbwert für das nach Nummer und Fahrweg abgeglichene Angebot.",
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "812",
@@ -621,10 +628,12 @@
       },
       "documented_obstacle": "Das amtliche Blatt 2026 und die offenen Kartenrelationen stützen beide Richtungen der Verbindung von der Schule Ennetbürgen bis Parkplatz Honegg. Ein Linienfarbwert fehlt in beiden Quellen. Blau mit Weiss ist weiterhin aus dem eigenständig gestalteten Schulaushang abgeleitet.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-raebwier-and-honegg-public-stop-photographs.json"
+        "docs/line-color-audits/2026-12-26-raebwier-and-honegg-public-stop-photographs.json",
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
       ],
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
-      "latest_supplemental_findings": "Die SBB zeigt die Linie 318 am 4. Januar 2027 in beiden Richtungen zwischen Schule/MZA und Parkplatz Honegg an den amtlich zugeordneten Abfahrtszeiten. Eine separate Farbplakette zur Nummer erscheint in den geprüften Fahrtdaten nicht."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Der Gemeindeaushang für dieselben Halte bestätigt K1 und K2 mit #2E75B5 und weisser Schrift; das ist der Kopf der Kursnummern. Die öffentliche Nummer 318 steht im separaten Fahrgastfahrplan.",
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "839",
@@ -668,7 +677,8 @@
       "latest_supplemental_findings": "Beide Abfahrten der Linie 619 um 06.33 Uhr ab Unterägeri, Zentrum waren nach Ziel, Kursnummer und Uhrzeit eindeutig unterscheidbar. Standard und OJP-Farbauflösung liefern Dunkelgrün für Chlösterli und Schwarz für Klinik Adelheid. Der öffentliche öV-Plus-Monitor zeigt die beiden Zeilen und die Vergleichslinien mit demselben Petrol auf Weiss. Das allgemeine Monitor-Design liefert keine linieneigene Farbe für die Plakette. Die Standard-Abfrage enthielt für beide Soll-Abfahrten keine Abfahrtsprognose.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-zvb-last-evening-619-course-at-zentrum.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "841",
@@ -711,7 +721,8 @@
       "latest_supplemental_findings": "Der Luzerner Kantonslayer 2027 führt für die Nummer 41 ausdrücklich Auto AG Rothenburg und das Feld 60.041 auf. Das ist eine andere Linienidentität als Lauerz–Steinen bei Auto AG Schwyz.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "11",
@@ -752,7 +763,8 @@
       "latest_supplemental_findings": "Die SBB liefert für Zürich HB–Basel SBB genau den EC 3 mit Kursnummer 30459. Das angeforderte EC-3-SVG hat weiterhin keinen verwertbaren Farbwert, wie der frühere Vektorvergleich zeigt.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_bundled_review_group": "SBB EuroCity"
     },
     {
       "operator": "138",
@@ -789,12 +801,14 @@
       },
       "documented_obstacle": "Der SBB-Bahnhofplan Sargans zeigt an getrennten Kanten die regulären Linien 430, 431, 432 und 433 mit weissen Nummernfeldern und schwarzer Schrift. Linie 435 hält am Bahnhof Mels. Der geprüfte Fahrplan führt keine Haltestelle am Bahnhof Sargans. Die publizierte Frontanzeige des Pizol-Skibusses bleibt der direkte Hinweis für die Schätzung.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-active-winter-bus-morning-course-and-palette-lookups.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-line-435-timed-course-and-published-app.json",
-      "latest_supplemental_findings": "Die Stichproben um 08.12.30 und 08.14.35 Uhr an der Untergasse bestätigen Kurs 51437 (Bus Ostschweiz), Soll-Abfahrt 08.14 Uhr und Ziel Wangs, Talstation Pizolbahn. Die SBB nennt 08.29 Uhr als Soll-Ankunft. In der öffentlichen Datenquelle der Standard-App fehlten in den geprüften Fahrtabschnitten Ankunfts- und Abfahrtsprognosen. Die veröffentlichte Standard-App zeigte für dieselbe Fahrt in Mels mit Soll-Abfahrt 08.17 Uhr eine weisse Plakette mit schwarzer Schrift. Der Countdown zeigte um 08.15.55 Uhr regulär 2 Minuten und um 08.16.40 Uhr grün 1 Minute. Um 08.17.18 Uhr war die Fahrt aus der Liste entfernt. Ohne Ankunftsprognose setzt die veröffentlichte Countdown-Logik den Grünwechsel in die letzte Minute der Soll-Zeit. Das bleibt die veröffentlichte Standarddarstellung. Die Farbschätzung im Prüfbranch stützt sich auf die separat belegte Skibus-Frontanzeige. Search.ch liefert für 435 ein leeres Farbfeld. Die SBB-Darstellung lieferte in der Stichprobe ein allgemeines Buspiktogramm.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Der offizielle aktuelle Buchs–Sargans-Plan erfasst die Untergasse und enthält eigenständige Zeichen für reguläre Linien wie 432 und 433. Der spezifische Skibus 435 bleibt im Betreiberplan ohne eigenen Treffer.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
-        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
-      ]
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
+        "docs/line-color-audits/2026-12-27-line-435-timed-course-and-published-app.json"
+      ],
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "280",
@@ -836,7 +850,8 @@
         "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "3002",
@@ -876,10 +891,12 @@
       "documented_obstacle": "Beide amtlichen Aushänge erfassen dieselben Endpunkte und dieselbe Betreiberbezeichnung ALEX. Die älteren Kartenrelationen haben nur colour:text=#000000 und keinen Hintergrundwert. Der Schweizer Originalexport 2026 enthält für die beiden Farbwerte keine Spalten. Die Kartenangabe bleibt gegenüber dem Fahrzeugzeichen als unbelegter Sekundärwert vermerkt.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
       ],
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
-      "latest_supplemental_findings": "Der archivierte Kantonsplan zeigt bei Riederalp und Bettmeralp die senkrechten schwarzen Seilbahnverbindungen und die gelben regionalen Buslinien im Tal. Das konkrete Aletsch-Express-Angebot zwischen Riederalp West und Bettmeralp besitzt dort keine eigene Nummernplakette."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Im offiziellen Sommerfahrplan stehen die beiden Richtungstitel in Blau auf Weiss. Die native Schrift ist #4261A3. Der Farbwert betrifft den Richtungsnamen und ergänzt die getrennte pflaumenfarbene Schätzung aus dem Frontschild.",
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "3205",
@@ -917,7 +934,8 @@
         "not_before": "2027-05-01"
       },
       "documented_obstacle": "Der mit dem amtlichen Kursweg übereinstimmende Anbieterflyer nennt Risicar GmbH als ausführenden Betrieb. Die öffentliche Flotten- und Referenzgalerie zeigt verschiedene Fahrzeuge ohne belegte Zuweisung zum Lütholdsmatt-Kurs. Die öffentlichen App-Bilder führen das Beispiel Vrin. Türkis auf Hellgelb bleibt die Schätzung aus dem exakt bezeichneten Lütholdsmatt-Fahrplantitel.",
-      "prior_case_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json"
+      "prior_case_evidence": "docs/line-color-audits/2026-12-26-historic-rail-programme-and-alpine-maps.json",
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "3257",
@@ -961,7 +979,8 @@
       "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "371",
@@ -1009,7 +1028,8 @@
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
         "docs/line-color-audits/2026-12-26-blonay-riviera-vehicle-number-versus-public-line-label.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "371",
@@ -1058,7 +1078,8 @@
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
         "docs/line-color-audits/2026-12-26-blonay-riviera-vehicle-number-versus-public-line-label.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "617",
@@ -1095,7 +1116,8 @@
         "reason": "need_operator_specific_color_source",
         "not_before": "2027-05-29"
       },
-      "documented_obstacle": "Die rote Wortmarke bezeichnet im aktuellen Betreiberangebot genau den Express Parc Naziunel, getrennt von der gelben Wagenlackierung. Der Original-PNG enthält durchgehend #C4181F in den opaken Schriftpixeln. Der Betreiber legt das transparente Zeichen über ein Foto und unterscheidet die Richtungen mit Grün und Gelb in der Kursübersicht. Für den App-Hintergrund gilt daher Weiss als Rückfallwert. Das Farbpaar bleibt als Schätzung vermerkt, obwohl die Schriftfarbe belegt ist."
+      "documented_obstacle": "Die rote Wortmarke bezeichnet im aktuellen Betreiberangebot genau den Express Parc Naziunel, getrennt von der gelben Wagenlackierung. Der Original-PNG enthält durchgehend #C4181F in den opaken Schriftpixeln. Der Betreiber legt das transparente Zeichen über ein Foto und unterscheidet die Richtungen mit Grün und Gelb in der Kursübersicht. Für den App-Hintergrund gilt daher Weiss als Rückfallwert. Das Farbpaar bleibt als Schätzung vermerkt, obwohl die Schriftfarbe belegt ist.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "637",
@@ -1135,7 +1157,8 @@
       "latest_supplemental_findings": "Die geprüften 2025er Originalseiten von Taxi Jäger bestätigen die Namen der Wanderbusziele Munter, Cre digl Lai, Pensa und Radons. Dieselben Ziele erscheinen im nationalen Fahrplanjahr 2027. Die historischen Tourenkarten nennen die Wanderwege nach Ankunft. Die Nummernplaketten für 2027 bleiben offen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -1173,7 +1196,8 @@
       "documented_obstacle": "Der Tourismusbetreiber nennt Plang la Curvanera als ausdrückliches Ziel seines Bike- und Wanderbusses. Die amtliche Haltefolge 2027 führt dasselbe Ziel. Die Angebotsseite zeigt den Shuttle mit einem gelben Streifen. Gelb mit Schwarz ist eine Schätzung für das gemeinsame Angebot. Die genauen Zeiten und die Gestaltung der Saisonausgabe 2027 werden nach der Veröffentlichung erneut abgeglichen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "637",
@@ -1213,7 +1237,8 @@
       "latest_supplemental_findings": "Die SBB bestätigt den Hin- und Rückkurs der 599 am 22. Mai 2027 für Bivio, La Foppa Septimer. Der Tourismus beschreibt La Foppa bereits in der archivierten Sommerfassung als Ausflugsziel in Bivio. Das dort erwähnte PostAuto ist die Anreise nach Bivio. Im nationalen Fahrplan bleibt die lokale 599 dem Tourismus Val Surses Savognin Bivio zugeordnet. Das allgemeine SBB-Bussymbol liefert keine eigene Linienfarbe.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Val Surses, Wanderbusse"
     },
     {
       "operator": "7005",
@@ -1252,7 +1277,8 @@
       },
       "documented_obstacle": "Die Betreiberaufnahme zeigt ein helles Schild mit dunkelbrauner Schrift am Tram der Linie 580. Die Schätzung orientiert sich am Schild. Rot ist die Wagenlackierung. Beleuchtung und fehlende Nummer 580 auf dem Schild lassen keine gesicherte Farbangabe für eine Linienplakette zu.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt T 580 58001 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
+      "latest_supplemental_findings": "Die SBB bestätigt T 580 58001 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "7052",
@@ -1293,7 +1319,8 @@
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "geometry_scope": "operating_map_linked_for_2026_summer_service",
       "route_geometry_status": "confirmed",
-      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json"
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "7067",
@@ -1336,7 +1363,8 @@
       "route_geometry_status": "confirmed",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "7078",
@@ -1377,7 +1405,8 @@
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-whole-year-coverage-and-public-operator-comparison.json",
       "geometry_scope": "operating_map_linked_for_2026_summer_service",
       "route_geometry_status": "confirmed",
-      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json"
+      "geometry_source_record": "docs/line-color-audits/2026-12-26-alp-flix-map-roles-and-transn-archive-controls.json",
+      "latest_bundled_review_group": "Parc Ela und Bus alpin"
     },
     {
       "operator": "7088",
@@ -1415,18 +1444,20 @@
         "not_before": "2027-05-16"
       },
       "documented_obstacle": "Der Trägerverein veröffentlicht Feld 30.272 für 2027 mit Kurs 27212 ab Langnau um 10.15 Uhr. Seine Aufnahmen zeigen mehrere gelbe Fahrzeuge am tatsächlichen Linienweg in Arni und Moosegg. Gelb und Schwarz sind als App-Schätzung aus der Fahrgastdarstellung abgeleitet. Der Trägerverein ist im Fahrplan eigenständig verzeichnet.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json",
-      "latest_supplemental_findings": "Der Berner Geodatensatz führt 30.272 mit der Betreiberkennung THP. Der Strich ist gemäss offizieller Darstellungsdatei #FF8700 für die allgemeine Buskategorie. Neun heutige Halte zwischen Biglen Bahnhof und Emmenmatt liegen bis zu 8,1 m vom erfassten Strich entfernt. Langnau und Biglen Dorf liegen ausserhalb dieses Kartenausschnitts der Linie. Die Gelb-Schwarz-Schätzung für die App bleibt durch den Nachweis der historischen Postautos begründet.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Die Trägerbroschüre setzt den gesamten Namen «30.272 Historische Postautolinie» schwarz auf weiss. Der separate Linienstrich im Berner Geodatensatz ist orange. Die gelbe Fahrzeugdarstellung bleibt ein eigener Befund.",
       "other_supplemental_evidence": [
         "docs/line-color-audits/2026-12-26-libero-and-frimobil-border-maps-for-540-and-272.json"
       ],
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
-        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
+        "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
       ],
       "geometry_scope": "cantonal_general_bus_geometry_for_272_matching_biglen_to_emmenmatt_only",
       "route_geometry_status": "confirmed",
-      "geometry_source_record": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json"
+      "geometry_source_record": "docs/line-color-audits/2026-12-27-bern-cantonal-272-geometry-and-540-corridor-control.json",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "797",
@@ -1469,7 +1500,8 @@
       "latest_supplemental_findings": "Die Quellenkontrolle findet beim Stadtbus und im Veranstaltungskalender der Bürgergemeinde aktuell keinen Bechtelisnacht-Aushang 2027. Der historische Originalfahrplan bleibt die Grundlage der Schätzung. Beim späteren Abruf meldete die Stadtbusseite HTTP 503.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "835",
@@ -1505,14 +1537,16 @@
         "not_before": "2027-05-22"
       },
       "documented_obstacle": "Der offizielle Sommerfahrplan 2026 von Verbier Tourisme und Val de Bagnes zeigt die Namensplakette Fionnay – cabane Brunet und die exakte Richtungsüberschrift in Weiss auf rotem Grund. Der häufigste gerenderte Farbwert unmittelbar um die Überschrift ist #ED2C28. Der amtliche Fahrplan ordnet dieselben fünf Kernhalte 2027 der TMR-Linie 256 zu. Die Betreiberseite und die Sommerpläne zeigen das Angebot unter seinem Namen. Eine eigene Plakette mit der Nummer 256 bleibt unbelegt. Die App-Farbe ist eine Schätzung aus dem jüngsten belegten Saisonfahrplan. Die Kartenfarbe von 2023 ist separat erfasst.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
-      "latest_supplemental_findings": "Der ältere Kantonsplan zeichnet den saisonalen Busweg Lourtier–Fionnay–Mauvoisin gestrichelt in Gelb. Die aktuelle Navette 256 fährt als eigenes Angebot zur Cabane Brunet. Die gemeinsame Region reicht für eine Übertragung der Farbe nicht aus.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Das aktuelle Winteroriginal der Gemeinde nennt «Brunet» im Ortsnetz zwischen Les Creux und Montaney. Der Lauf der Sommernavette 256 zur Cabane Brunet über Bonatchiesse ist davon getrennt.",
       "geometry_scope": "archived_operating_map_for_the_brunet_route",
       "route_geometry_status": "confirmed",
       "geometry_source_record": "docs/line-color-audits/2026-12-26-local-shuttle-and-timetable-palettes-review.json",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
+      ],
+      "latest_bundled_review_group": "Walliser Orts- und Saisonbusse"
     },
     {
       "operator": "873",
@@ -1547,11 +1581,13 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Der QR-Code aus dem unveränderten gedruckten ARTOUR-Aushang führt über die öffentliche Kurz-URL zur ARTOUR-Seite des Herausgebers TGA. Von dort führt der Fahrplanlink zum bereits geprüften Fahrgastblatt mit indigoblauen Tabellenköpfen. Der gedruckte Link eröffnet keine zusätzliche Linienplakette für 945.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
-      "latest_supplemental_findings": "Das Thurgauer ÖV-Konzept nennt unter 945 den älteren Abschnitt Hohentannen–Schweizersholz. Die exakte Stationsauskunft am 26. Dezember 2026 ordnet die heutige 945 dem Rundkurs ab Arbon Bahnhof Ost und dem Kürzel RBL zu. Die Fahrgastinformation der TGA bezeichnet denselben Rundkurs als ARTOUR. Die ältere Thurgauer Nummer gehört zu einer anderen Verbindung. Die indigo gestaltete aktuelle TGA-Fahrplantabelle bleibt die Schätzgrundlage.",
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Das Betreiberportal bezeichnet ARTOUR aktuell als im Normalbetrieb. Der spezifische Altstadtkurs ist im Fahrplan getrennt erfasst. Es gibt weiterhin keinen neuen numerischen 945-Farbbeleg.",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+        "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json",
+        "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json"
+      ],
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "72",
@@ -1602,7 +1638,8 @@
       "latest_supplemental_findings": "Die SBB bestätigt EXT 19 2618 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -1705,7 +1742,8 @@
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
         "docs/line-color-audits/2026-12-26-hrdf-christmas-release-and-open-route-color-check.json"
-      ]
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -1756,7 +1794,8 @@
       "latest_supplemental_findings": "Die SBB bestätigt EXT 4 2907 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "104",
@@ -1792,7 +1831,8 @@
       },
       "documented_obstacle": "Die Brienz Rothorn Bahn nennt auf der aktuellen Fahrplanseite die Fahrten bis zur Mittelstation Planalp ab 8. Mai 2027. Die offizielle Aufnahme zeigt die roten Wagen desselben Bahnangebots. Ein zweiter Beleg ist das rote weisse Bahnzeichen auf der Fahrplanseite. Das gemessene Wagenrot mit weisser Schrift bleibt eine Schätzung für die GTFS-Linie T7. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt CC T7 71 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
+      "latest_supplemental_findings": "Die SBB bestätigt CC T7 71 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "160",
@@ -1827,8 +1867,12 @@
         "not_before": "2027-05-27"
       },
       "documented_obstacle": "Die offizielle Betreiberseite führt die konkrete Verbindung Realp–Gletsch–Oberwald unter dem blauen Schriftzug «furka bergstrecke». Der verlinkte Fahrplan passt zum aktuellen Schweizer Fahrplan. Weiss mit Blau orientiert sich am Angebotszeichen. Die eigene Nummer T1 ist im Schild nicht enthalten. Die SBB zeigt die separate öffentliche Nummer neben dem allgemeinen Zuggattungs- oder Verkehrsmittelsymbol.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json",
-      "latest_supplemental_findings": "Die SBB bestätigt CC T1 325 mit dem genauen Fahrweg. Ein Nummernsymbol mit eigenen Farbwerten war in dieser Auskunft nicht verfügbar."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Die Furka-Dampfbahn führt den exakten Korridor Realp–Furka–Gletsch–Oberwald im Originalfahrplan 2027 schwarz auf weiss. Die Farbe der Datumszeile ist ein eigener Gestaltungsbestandteil; ein nummeriertes T1-Zeichen steht dort nicht.",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-sbb-museum-and-marathon-course-identities.json"
+      ]
     },
     {
       "operator": "3042",
@@ -1867,7 +1911,8 @@
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
       ],
       "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
-      "latest_supplemental_findings": "Die zeitgleichen Abfragen um 08.30 Uhr unterscheiden die Kurse 4303 ab Molinis und 4301 ab Peist eindeutig. Ein eigener Farbwert fehlt in beiden öffentlichen Auskünften. Schwarz auf Weiss aus der offiziellen SHUTTLE-Grafik bleibt geschätzt."
+      "latest_supplemental_findings": "Die zeitgleichen Abfragen um 08.30 Uhr unterscheiden die Kurse 4303 ab Molinis und 4301 ab Peist eindeutig. Ein eigener Farbwert fehlt in beiden öffentlichen Auskünften. Schwarz auf Weiss aus der offiziellen SHUTTLE-Grafik bleibt geschätzt.",
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "792",
@@ -1904,10 +1949,12 @@
       "documented_obstacle": "Die Betreiber-Webauskunft zeigt bei allen vier Silvesterkursen die grüne Plakette mit weisser Nummer. Die Start- und Zielhalte sowie die Zeiten aller vier Kurse bestätigen dieselbe GTFS-Routenkennung. Grün und Weiss stammen aus der gemeinsamen CSS-Grundfarbe, während etwa 107 eine eigene Regel aufweist. Die App-Schätzung ist auf das tatsächlich angezeigte Farbpaar gestützt. Ein separates Linienzeichen oder eine speziell für 16 deklarierte Farbe bleibt offen.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
       "supplementary_checks": [
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-27-transn-new-year-16-and-regular-noctamrun-450.json"
       ],
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-transn-new-year-16-and-regular-noctamrun-450.json",
-      "latest_supplemental_findings": "Der Nachtlinienplan 2027 zeigt beim NoctamRUN 450 eine blaue Plakette mit weisser Schrift. Der Place-Pury-Aushang zeigt ebenfalls 450 in Blau und Weiss. Im regulären 450-Fahrplan bezeichnet die kleine 16 eine Laufzeit in Minuten. Die dokumentierten 450-Kurse sind für Freitagnacht und Samstagnacht angesetzt. Der Silvester-Sonderfahrplan 16 für die Nacht Donnerstag auf Freitag bleibt ein eigener Belegfall. Das Veranstaltungsprogramm bestätigt den Anlass an einem bedienten Ort. Eigene Farben oder eine eigene Nummernplakette 16 sind dort nicht publiziert."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json",
+      "latest_supplemental_findings": "Der aktuelle Sektorplan enthält «Matile 16» als Halt und «Morgarten» als Haltenamen. Auch der Les-Forges-Plan führt Morgarten als Haltenamen. Diese Elemente liefern keine Farbplakette für die Silvesterlinie 16.",
+      "latest_bundled_review_group": "Winter-, Fest- und Stadtverkehr"
     },
     {
       "operator": "908",
@@ -1942,7 +1989,8 @@
         "not_before": "2027-04-11"
       },
       "documented_obstacle": "Das amtliche Feld 70.877 und das aktuelle Angebot des DVZO belegen den Oldtimerbus Bauma–Hulftegg. Auf der älteren Fahrgastbroschüre findet sich für den Oldtimerbus ein eigener roter Hinweis mit weisser Schrift. Er ist von der gelben Fahrzeuglackierung und vom blauen Titel für das Gesamtangebot getrennt. Für die Saison 2027 bleibt das historische Farbpaar eine Schätzung. Im ZVV sind die beiden genauen Kurse als B 1 und B 2 dargestellt. Diese Nummern wechseln mit dem Kurs.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json"
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-szu-e-official-zvv-dated-color-plaques.json",
+      "latest_bundled_review_group": "Historische und touristische Einzelangebote"
     },
     {
       "operator": "72",
@@ -1990,7 +2038,8 @@
       "latest_supplemental_findings": "Die SBB bestätigt EXT 15 2981 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -2038,7 +2087,8 @@
       "latest_supplemental_findings": "Die SBB bestätigt EXT 2 2101 mit dem genauen Fahrweg. Die Anfrage des nummerierten EXT-Symbols liefert HTTP 403.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "72",
@@ -2086,7 +2136,8 @@
       "latest_supplemental_findings": "Die Seite wurde erreicht. Innerhalb des Prüfintervalls wurde kein auswertbarer Ergebnisdatensatz empfangen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_bundled_review_group": "RhB und Engadin Skimarathon"
     },
     {
       "operator": "773",
@@ -2131,7 +2182,8 @@
         "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
         "docs/line-color-audits/2026-12-26-hrdf-christmas-release-and-open-route-color-check.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Schul-, Bürger- und Ortsbusse"
     },
     {
       "operator": "7257",
@@ -2175,7 +2227,8 @@
       ],
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "TMR Mont-Blanc Express, Bauphase Herbst 2027"
     },
     {
       "operator": "7257",
@@ -2219,7 +2272,8 @@
       ],
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_bundled_review_group": "TMR Mont-Blanc Express, Bauphase Herbst 2027"
     },
     {
       "operator": "841",
@@ -2269,10 +2323,12 @@
       "latest_supplemental_findings": "Der Luzerner Kanton zeigt mit dem allgemeinen blauen Busstrich die regulären Linien 502, 508 und N33. Für die zwei AAGS-Fasnachtsstrecken liefert der Layer keine eigene Linie E.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
-      ]
+      ],
+      "latest_bundled_review_group": "Fasnachtsfahrten der Auto AG Schwyz"
     }
   ],
   "archived_variant_count": 4,
   "archived_case_count": 3,
-  "latest_manual_source_checkpoint": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json"
+  "latest_manual_source_checkpoint": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+  "latest_bundled_source_review": "docs/line-color-audits/2026-12-27-bundled-review-and-estimate-backtest.json"
 }
