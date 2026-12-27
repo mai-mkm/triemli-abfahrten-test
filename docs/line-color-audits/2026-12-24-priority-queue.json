@@ -660,8 +660,11 @@
       },
       "documented_obstacle": "Der offizielle Chlösterli-Fahrplan zeigt beide Fahrtrichtungen in dunkelgrüner Schrift auf weissen Tabellenspalten. Die Rückfahrten 19709 um 13.20 Uhr und 19715 um 15.50 Uhr entsprechen dem aktuellen Feiertagsfahrplan am Abfahrtshalt Chlösterli (DIDOK 8595727). Der Gegenbeleg 19712 hat dasselbe Ziel Unterägeri Zentrum und beginnt an der Klinik Adelheid (DIDOK 8595726). Deshalb wird die Schätzung auf Fahrten mit Ziel Chlösterli oder mit dieser eindeutigen Abfahrtshaltestelle angewandt. Die App zeigt die übrigen ZVB-Kurse 619 auf Weiss mit schwarzer Schrift. Eine eigentliche nummerierte Linie-619-Plakette steht aus.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-zvb-619-chloesterli-passenger-timetable-colour.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-zvb-last-evening-619-course-at-zentrum.json",
-      "latest_supplemental_findings": "Der letzte vor der Pause angesetzte Abendkurs der 619 ist für 19.30 Uhr ab Unterägeri, Zentrum nach Klinik Adelheid durch die exakte Standard-Abfrage und die Abfahrtsanzeige von öV Plus bestätigt. Die sichtbare 619 und die Vergleichsnummern tragen dort dieselbe Textfarbe #1D4050 auf Weiss. Die Paletten der regulären Vergleichslinien im ZVB-Netzplan sind verschieden. Die beiden App-Lookups ordnen die beobachtete Fahrt der weissen Darstellung mit schwarzer Schrift zu."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-zvb-619-concurrent-morning-departures-and-app-colors.json",
+      "latest_supplemental_findings": "Beide Abfahrten der Linie 619 um 06.33 Uhr ab Unterägeri, Zentrum waren nach Ziel, Kursnummer und Uhrzeit eindeutig unterscheidbar. Standard und OJP-Farbauflösung liefern Dunkelgrün für Chlösterli und Schwarz für Klinik Adelheid. Der öffentliche öV-Plus-Monitor zeigt die beiden Zeilen und die Vergleichslinien mit demselben Petrol auf Weiss. Das allgemeine Monitor-Design liefert keine linieneigene Farbe für die Plakette. Die Standard-Abfrage enthielt für beide Soll-Abfahrten keine Abfahrtsprognose.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-zvb-last-evening-619-course-at-zentrum.json"
+      ]
     },
     {
       "operator": "841",
