@@ -1889,7 +1889,9 @@
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
-      ]
+      ],
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-transn-new-year-16-and-regular-noctamrun-450.json",
+      "latest_supplemental_findings": "Der Nachtlinienplan 2027 zeigt beim NoctamRUN 450 eine blaue Plakette mit weisser Schrift. Der Place-Pury-Aushang zeigt ebenfalls 450 in Blau und Weiss. Im regulären 450-Fahrplan bezeichnet die kleine 16 eine Laufzeit in Minuten. Die dokumentierten 450-Kurse sind für Freitagnacht und Samstagnacht angesetzt. Der Silvester-Sonderfahrplan 16 für die Nacht Donnerstag auf Freitag bleibt ein eigener Belegfall. Das Veranstaltungsprogramm bestätigt den Anlass an einem bedienten Ort. Eigene Farben oder eine eigene Nummernplakette 16 sind dort nicht publiziert."
     },
     {
       "operator": "908",
