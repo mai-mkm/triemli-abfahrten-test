@@ -316,10 +316,11 @@
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-original-archive-ringjet-aletsch-and-schoolbus-comparison.json",
         "docs/line-color-audits/2026-12-26-historical-national-timetable-editions-and-route-titles.json",
-        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json"
+        "docs/line-color-audits/2026-12-26-searchch-exact-variant-and-color-control-comparison.json",
+        "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json"
       ],
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-cantonal-wallis-geometry-and-leukerbad-shuttle-control.json",
-      "latest_supplemental_findings": "Der offizielle Aushang 2025/26 zeigt den zusätzlichen Wintershuttle Leukerbad–Flaschen in Orange mit weisser Schrift. Der Hinweis nennt die gemeinsam bedienten Halte des regulären Ortsbusses. Die beiden gültigen 481-Fahrwege enden im Ortsgebiet und bedienen Flaschen nicht. Der Aushang bestätigt die schon für 2026/27 belegte Trennung beider Angebote."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Der öffentlich abrufbare Ringjet-Aushang auf der Tourismusplattform hat denselben SHA-256 wie das geprüfte Jahresfahrplanfeld 12.481 und enthält weiterhin keine eigene Farbplakette."
     },
     {
       "operator": "636",
@@ -706,8 +707,11 @@
         "not_before": "2026-12-30"
       },
       "documented_obstacle": "Fünf Halte der Verbindung Lauerz–Steinen stehen in derselben Reihenfolge beziehungsweise Gegenrichtung im offiziellen Kursweg der Linie 501 desselben Betreibers. Weiss mit roter Schrift ist die daraus abgeleitete Schätzung für den Schulbus 41. Der unterschiedliche Endhalt Steinen und die eigene Liniennummer bleiben dokumentiert. Das aktuelle Eltern-ABC und die kommunalen Richtlinien bestätigen verschiedene Formen des Schülertransports und nennen das Auto-AG-Abonnement. Sie führen weder die Linie 41 noch ein eigenes Zeichen dafür auf.",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json",
-      "latest_supplemental_findings": "Die SBB bestätigt die öffentliche 41 für die Kurse 41001 und 41002 zwischen Lauerz und Steinen. Die zusätzlich sichtbare 501 ist ein anderes Angebot. Die in 2027 gültigen Unterlagen führen weiterhin keine eigenständige 41-Plakette."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Der Luzerner Kantonslayer 2027 führt für die Nummer 41 ausdrücklich Auto AG Rothenburg und das Feld 60.041 auf. Das ist eine andere Linienidentität als Lauerz–Steinen bei Auto AG Schwyz.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-early-2027-local-operator-and-school-timetable-checks.json"
+      ]
     },
     {
       "operator": "11",
@@ -1461,8 +1465,11 @@
       },
       "documented_obstacle": "Der archivierte Originalaushang der Stadt bestätigt den Bechtelisnacht-Rundkurs anhand aller 30 aufeinanderfolgenden Halte und acht Abfahrten ab Bahnhof. Weiss mit dunkelgrauer Schrift ist die aus dem Aushang abgeleitete Schätzung. Der aktuelle Sonderfahrplan oder eine nummerierte Plakette für den 18. Januar 2027 steht aus.",
       "prior_case_evidence": "docs/line-color-audits/2026-12-26-evening-bechtelisnacht-and-transn-identity-checks.json",
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json",
-      "latest_supplemental_findings": "Das Thurgauer ÖV-Konzept verwendet 820 im kantonalen Nachtnetz für Strecken zwischen Schaffhausen, Stein am Rhein, Kreuzlingen und Romanshorn. Für den Bechtelisnacht-Rundkurs 820 in Frauenfeld gilt der separate städtische Aushang. Ein Farbwert aus den Nachtlinien wäre einer anderen Verbindung zugeordnet."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Die Quellenkontrolle findet beim Stadtbus und im Veranstaltungskalender der Bürgergemeinde aktuell keinen Bechtelisnacht-Aushang 2027. Der historische Originalfahrplan bleibt die Grundlage der Schätzung. Beim späteren Abruf meldete die Stadtbusseite HTTP 503.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-thurgau-archived-number-collisions-for-arbon-and-frauenfeld.json"
+      ]
     },
     {
       "operator": "835",
@@ -1858,7 +1865,9 @@
       "documented_obstacle": "Der Betreiber verlinkt die schwarz-weisse Shuttlebus-Grafik unmittelbar beim Fahrplan desselben Winterangebots. Die Schrift «SHUTTLE» und die weisse Fläche dahinter sind klar erkennbar. Das bestimmt die Schätzung für die App genauer als die blauen Tabellenköpfe, die Verkehrstage unterscheiden. Die eigentliche öffentliche Nummer 43 fehlt in der Grafik und bleibt als eigene Plakette offen.",
       "supplementary_checks": [
         "docs/line-color-audits/2026-12-26-atlas-business-organisation-and-actual-service-roles.json"
-      ]
+      ],
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Die zeitgleichen Abfragen um 08.30 Uhr unterscheiden die Kurse 4303 ab Molinis und 4301 ab Peist eindeutig. Ein eigener Farbwert fehlt in beiden öffentlichen Auskünften. Schwarz auf Weiss aus der offiziellen SHUTTLE-Grafik bleibt geschätzt."
     },
     {
       "operator": "792",
@@ -2256,10 +2265,14 @@
         "92-E-G-j27-1": "Brunnen über Ibach und Schwyz nach Steinen. Teile der Strecke stimmen mit der blau-weissen Linie 508 überein.",
         "92-E-H-j27-1": "Greppen über Vitznau nach Weggis. Teile der Strecke stimmen mit der blau-weissen Linie 502 überein."
       },
-      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json",
-      "latest_supplemental_findings": "Die öffentliche SBB-Routenabfrage bestätigt die beiden Fasnachtsbuskurse 90001 und 90002 zwischen Brunnen und Steinen entsprechend dem amtlichen Fahrplan. Die SBB zeigt das allgemeine Buspiktogramm. Der SBB-Routenplaner bestätigt den Fasnachtskurs 900 um 03.35 Uhr ab Greppen und dessen Ankunft um 04.00 Uhr in Weggis. Die SBB zeigt das allgemeine Buspiktogramm."
+      "latest_supplemental_evidence": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json",
+      "latest_supplemental_findings": "Der Luzerner Kanton zeigt mit dem allgemeinen blauen Busstrich die regulären Linien 502, 508 und N33. Für die zwei AAGS-Fasnachtsstrecken liefert der Layer keine eigene Linie E.",
+      "supplementary_checks": [
+        "docs/line-color-audits/2026-12-26-sbb-exact-course-identities-and-passenger-icons.json"
+      ]
     }
   ],
   "archived_variant_count": 4,
-  "archived_case_count": 3
+  "archived_case_count": 3,
+  "latest_manual_source_checkpoint": "docs/line-color-audits/2026-12-27-manual-continuation-source-and-course-checkpoint.json"
 }
